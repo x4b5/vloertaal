@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, Sparkle } from '../kit';
+import { Sparkle, Ground, PAL, Shine } from '../kit';
 import { Kettle } from './parts';
 
 export default {

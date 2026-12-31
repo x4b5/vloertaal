@@ -13,7 +13,6 @@ import kruipruimte from './homeinstall/kruipruimte';
 import cvketel from './homeinstall/cvketel';
 import radiator from './homeinstall/radiator';
 import waterdruk from './homeinstall/waterdruk';
-import ontluchten from './homeinstall/ontluchten';
 import thermostaat from './homeinstall/thermostaat';
 import gasleiding from './homeinstall/gasleiding';
 import zonnepaneel from './homeinstall/zonnepaneel';
@@ -24,7 +23,6 @@ import filter from './homeinstall/filter';
 import schaduw from './homeinstall/schaduw';
 import dak from './homeinstall/dak';
 import dakpan from './homeinstall/dakpan';
-import dakgoot from './homeinstall/dakgoot';
 import ankerpunt from './homeinstall/ankerpunt';
 import harnas from './homeinstall/harnas';
 import wind from './homeinstall/wind';
@@ -40,7 +38,6 @@ export default {
   ...cvketel,
   ...radiator,
   ...waterdruk,
-  ...ontluchten,
   ...thermostaat,
   ...gasleiding,
   ...zonnepaneel,
@@ -51,7 +48,6 @@ export default {
   ...schaduw,
   ...dak,
   ...dakpan,
-  ...dakgoot,
   ...ankerpunt,
   ...harnas,
   ...wind,

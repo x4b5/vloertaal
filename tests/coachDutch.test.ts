@@ -139,7 +139,7 @@ describe('the "NL" button in a lesson: Dutch under the help line, for the coach'
   it('knows every Dutch text with a placeholder other than {n}: each is filled by hand, with its Dutch line', () => {
     // A new key here needs its `nl` filled where its English and help line are (mapText, or the
     // date in Dutch): then add it to this list.
-    const byHand = ['heardAlmost', 'keptNofM', 'lastUpdated', 'lawStale', 'lawStaleBe', 'micStepsIosOther', 'remindEveryDay', 'shareInvite', 'thenNowFirst', 'whichOneIs'];
+    const byHand = ['heardAlmost', 'keptNofM', 'lastUpdated', 'lawStale', 'lawStaleBe', 'micStepsIosOther', 'remindEveryDay', 'shareInvite', 'sourceChecked', 'sourceUpdated', 'thenNowFirst', 'whichOneIs'];
     const found = Object.entries(uiNl)
       .filter(([, t]) => allForms(t).some((form) => /\{(?!n\})\w+\}/.test(form)))
       .map(([k]) => k)

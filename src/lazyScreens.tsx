@@ -7,7 +7,7 @@ import { LOAD_ERROR } from './lib/errors';
  * Screens a learner does not need on the first open, each in a file of its own, so the app's
  * main file is smaller on a slow phone connection: Settings, the pocket card, the day-streak
  * milestone with the reminder and home-screen pages and the backup (Milestone, Keep), the
- * coaches' page and the owner's admin page.
+ * coaches' page, the test "Wat ken je al?" and the owner's admin page.
  *
  * Calm, never a spinner:
  *  - main.tsx renders the first screen once its file is here (with the help language), so the
@@ -48,10 +48,27 @@ const admin = part(() => import('./components/Admin'));
 const certificate = part(() => import('./components/Certificate'));
 /** "Luister op de werkvloer": only opened once a scene's mix is on the server, so not warmed. */
 const scene = part(() => import('./components/Scene'));
-const PARTS: Part<unknown>[] = [settings, pocket, milestone, coaches, admin, certificate];
+/** "Het verhaal": its screens and the Dutch story itself (src/content/verhaal.ts). */
+const story = part(() => import('./components/Verhaal'));
+/** "Wat ken je al?": the test, its offer, result and page; its line on the home is in ToetsHomeLine.tsx. */
+const toets = part(() => import('./components/Toets'));
+/** "Oefen samen": a chat for two, after a lesson. */
+const samen = part(() => import('./components/Samen'));
+/** "Mijn woorden", and the words the search on "Alle onderwerpen" finds (the same rows). */
+const myWords = part(() => import('./components/MyWords'));
+/** "Een gesprek": a topic's conversation, with the conversations themselves (src/content/gesprekken.ts). */
+const gesprek = part(() => import('./components/GesprekScreen'));
+/** "Dit ken ik al": how the short check of a topic went. */
+const check = part(() => import('./components/Check'));
+/** "Wat is er nieuw?" (from Over) and the card for a colleague: out of the start (24 December 2026). */
+const news = part(() => import('./components/News'));
+const colleague = part(() => import('./components/ColleagueCard'));
+/** The sizes that keep every lesson screen on one screen (src/components/useFitScreen.ts): first, a lesson may open soon. */
+const fitScreen = part(() => import('./components/FitScreen'));
+const PARTS: Part<unknown>[] = [fitScreen, news, colleague, check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
-const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene };
+const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, news, colleague, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, 'check-result': check, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
 
 /** The app background while a screen's file loads: no spinner, nothing to tap, nothing jumps. */
 function Waiting() {
@@ -99,7 +116,7 @@ class LoadFailed extends Component<{ children: ReactNode }, { error: unknown; ch
 }
 
 /** A screen of a file of its own, used as the component itself (same props). */
-function screen<M, P extends object>(of: Part<M>, pick: (m: M) => ComponentType<P>, name: string): ComponentType<P> {
+function screen<M, P extends object>(of: Part<M>, pick: (m: M) => ComponentType<P>, name: string, Wait: ComponentType = Waiting): ComponentType<P> {
   type Loaded = { default: ComponentType<P> };
   const make = () => lazy((): Promise<Loaded> => {
     const m = of.loaded();
@@ -121,7 +138,7 @@ function screen<M, P extends object>(of: Part<M>, pick: (m: M) => ComponentType<
     const Shown = Lazy as unknown as ComponentType<P>;
     return (
       <LoadFailed>
-        <Suspense fallback={<Waiting />}>
+        <Suspense fallback={<Wait />}>
           <Shown {...props} />
         </Suspense>
       </LoadFailed>
@@ -141,7 +158,20 @@ export const Admin = screen(admin, (m) => m.Admin, 'Admin');
 export const CertificateScreen = screen(certificate, (m) => m.CertificateScreen, 'CertificateScreen');
 export const CertEarned = screen(certificate, (m) => m.CertEarned, 'CertEarned');
 export const CoachCardScreen = screen(certificate, (m) => m.CoachCardScreen, 'CoachCardScreen');
+export const StoryScreen = screen(story, (m) => m.StoryScreen, 'StoryScreen');
+export const StoryList = screen(story, (m) => m.StoryList, 'StoryList');
+export const Samen = screen(samen, (m) => m.Samen, 'Samen');
+export const Gesprek = screen(gesprek, (m) => m.GesprekScreen, 'Gesprek');
+export const CheckResult = screen(check, (m) => m.CheckResult, 'CheckResult');
+export const News = screen(news, (m) => m.News, 'News');
+export const ColleagueCard = screen(colleague, (m) => m.ColleagueCard, 'ColleagueCard');
 export const SceneScreen = screen(scene, (m) => m.SceneScreen, 'SceneScreen');
+export const MyWords = screen(myWords, (m) => m.MyWords, 'MyWords');
+export const FoundWords = screen(myWords, (m) => m.FoundWords, 'FoundWords', () => null);
+export const ToetsOfferPage = screen(toets, (m) => m.ToetsOfferPage, 'ToetsOfferPage');
+export const ToetsPage = screen(toets, (m) => m.ToetsPage, 'ToetsPage');
+export const ToetsPlayer = screen(toets, (m) => m.ToetsPlayer, 'ToetsPlayer');
+export const ToetsResult = screen(toets, (m) => m.ToetsResult, 'ToetsResult');
 
 let start: Promise<void> = Promise.resolve();
 

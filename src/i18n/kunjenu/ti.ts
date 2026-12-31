@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "እቲ ጸቕጢ ካብ ዓቐኑ ንላዕሊ ምዃኑ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "ኣብ ምርኽኻብ እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "ሓደ ሰብ ደጊሙ ከርእየኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "ብዝተፈለየ መንገዲ ከም ዝተሓዝ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "ውጥን ክፍሊት ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "ብዘይ ስልጠና ሪች ትራክ ከም ዘይዝውር ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -246,6 +245,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "ኣብ ምምሕዳር ከተማ ዘሎ ቆጸራ ናብ ካልእ ግዜ ክቕይር እኽእል እየ።", // nieuw, nalezen
     'kjn.u.caseworker.2': "ኣብ ኣየናይ ዓውዲ ስራሕ ከም ዝደሊ ክነግር እኽእል እየ።", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "ካበይ ከም ዝመጻእኩን ኣበይ ከም ዝነብርን ክነግር እኽእል።", // nieuw, nalezen
+    'kjn.u.family.2': "ብዛዕባ ስድራቤተይ ገለ ነገር ክነግር እኽእል።", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "ኣብ ድኳን ሓደ ነገር ኣበይ ከም ዘሎ ክሓትት እኽእል።", // nieuw, nalezen
+    'kjn.u.groceries.2': "ካልእ ዓቐን ክሓትት እኽእል።", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "ሰዓት ክንደይ ከም ዝኾነ ክነግር እኽእል።", // nieuw, nalezen
+    'kjn.u.clock.2': "መዓልትን ወርሕን ዘለዎ ዕለት ክርዳእ እኽእል።", // nieuw, nalezen
+    'kjn.u.clock.3': "ክሳብ ሽሕ ዘሎ ቁጽርታት ክርዳእ እኽእል።", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "ሓደ ሰብ መን ምዃኑ ክብል እኽእል።", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "ኣበይ ከም ዝሕምም ክብል እኽእል።", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "መዓስ ከም ዝሰርሕ ክብል እኽእል፦ መዓልቲ፡ ድሕሪ ቀትሪ ወይ ለይቲ።", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "ኣብ ናጻ ግዜይ እንታይ ምግባር ከም ዝፈቱ ክነግር እኽእል።", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "ንሓኪም እንታይ ከም ዝሓመምኩ ክነግር እኽእል።", // nieuw, nalezen
+    'kjn.u.doctor.2': "ምስ ሓኪም ስድራ ቆጸራ ክገብር እኽእል።", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "ኣብ ገዛይ እንታይ ከም ዝተበላሸወ ክነግር እኽእል።", // nieuw, nalezen
+    'kjn.u.findhome.2': "ብኽፋል ምኽፋል ከም ዝከኣል ክሓትት እኽእል።", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "እቶተይ ከም ዝተቐየረ ክነግር እኽእል።", // nieuw, nalezen
+    'kjn.u.digid.2': "ንኮድ ናተይ ከም ዘየካፍል ክነግር እኽእል።", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "ሓገዝ ከም ዘድልየኒ ክነግር እኽእል።", // nieuw, nalezen
+    'kjn.u.safehome.2': "ሓደ ዝርርብ ምስጢር ምዃኑ ክሓትት እኽእል።", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "ኣብ መጠንቀቕታ እንታይ ከም ዝተጻሕፈ ክሓትት እኽእል።", // nieuw, nalezen
+    'kjn.u.alert.2': "ኣብ ናይ ህጹጽ ግዜ ኣቕሑ እንታይ ከም ዘሎ ክነግር እኽእል።", // nieuw, nalezen
   },
 };
 

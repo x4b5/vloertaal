@@ -573,7 +573,7 @@ const t: CultureTranslation = {
     'c.cv.o3': 'Schreib, dass du einen Abschluss hast, damit du besser aussiehst.',
     'c.cv.w': 'Berufserfahrung zählt, auch aus dem Ausland. Ehrlichkeit ist wichtig: Arbeitgeber können es prüfen.',
     'c.interview': 'Das Vorstellungsgespräch',
-    'c.interview.b': 'Komm pünktlich: 5 bis 10 Minuten früher. Grüß höflich und schau die Person an. Erzähl kurz, was du kannst. Selbst Fragen stellen ist normal und gut, zum Beispiel zu den Stunden, der Arbeit oder Schulungen. Am Ende darfst du fragen, wann du etwas hörst. Du kannst ruhig sagen, dass du noch Niederländisch lernst. Ein Arbeitgeber darf nicht nach deiner Religion, einer Schwangerschaft oder deiner Gesundheit fragen. Du musst nicht antworten: Du darfst höflich sagen, dass du lieber nicht antwortest.',
+    'c.interview.b': 'Komm pünktlich: 5 bis 10 Minuten früher. Grüß höflich und schau die Person an. Erzähl kurz, was du kannst. Selbst Fragen stellen ist normal und gut, zum Beispiel zu den Stunden, der Arbeit oder Schulungen. Am Ende darfst du fragen, wann du etwas hörst. Du kannst ruhig sagen, dass du noch Niederländisch lernst. Ein Arbeitgeber darf nicht nach deiner Religion, einer Schwangerschaft oder deiner Gesundheit fragen. Du musst nicht antworten: Du darfst höflich sagen, dass du lieber nicht antwortest. Kannst du einen Teil dieser Arbeit wegen deiner Gesundheit nicht machen? Dann musst du das sagen.', // nieuw, nalezen
     'c.interview.p': 'Darf ich auch etwas fragen? Wie viele Stunden pro Woche ist die Arbeit?',
     'c.interview.s': 'Am Ende des Gesprächs fragt der Arbeitgeber: „Heb je nog vragen?“ Was machst du?',
     'c.interview.o1': 'Stell eine Frage zu den Stunden oder zu Schulungen.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -581,7 +581,7 @@ const t: CultureTranslation = {
     'c.interview.o3': 'Erzähl mehr über dich, um zu zeigen, dass du gut arbeitest.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.interview.w': 'Fragen zeigen, dass du dich für die Stelle interessierst. Arbeitgeber hier erwarten sie oft.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.findwork': 'Hol dir deinen Vertrag auf Papier',
-    'c.findwork.b': 'Frag immer nach einem schriftlichen Vertrag und einer Kopie für dich. Lies ihn, bevor du unterschreibst, oder bitte jemanden, dem du vertraust, um Hilfe. Eine Zeitarbeitsfirma (uitzendbureau) darf kein Geld von dir verlangen, um dir Arbeit zu vermitteln. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
+    'c.findwork.b': 'Frag immer nach einem schriftlichen Vertrag und einer Kopie für dich. Lies ihn, bevor du unterschreibst, oder bitte jemanden, dem du vertraust, um Hilfe. Mit der Kamera im Google Übersetzer kannst du ihn in deiner Sprache lesen. Deck zuerst deine BSN ab. Die App macht Fehler, also bitte auch einen Menschen, ihn dir zu erklären. Eine Zeitarbeitsfirma (uitzendbureau) darf kein Geld von dir verlangen, um dir Arbeit zu vermitteln. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
     'c.findwork.p': 'Darf ich den Vertrag zuerst lesen?',
     'c.findwork.s': 'Ein neuer Arbeitgeber sagt: „Unterschreib jetzt hier. Lesen kannst du später.“ Was machst du?',
     'c.findwork.o1': 'Bitte um Zeit zum Lesen oder um eine Kopie.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -630,7 +630,7 @@ const t: CultureTranslation = {
     'c.payslip.o3': 'Warte einen Monat: Auf der nächsten Lohnabrechnung stimmt es dann.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.payslip.w': 'Fehler auf einer Lohnabrechnung passieren. Danach zu fragen ist normal und dein Recht. Deine eigenen Notizen mit Daten und Stunden helfen sehr.',
     'c.extra': 'Urlaubsgeld und Mindestlohn',
-    'c.extra.b': 'Du bekommst Urlaubsgeld (vakantiegeld): mindestens 8 % von deinem Bruttolohn. Die meisten Arbeitgeber zahlen es einmal im Jahr, im Mai oder Juni. Dein Lohn darf nie niedriger sein als der gesetzliche Mindestlohn (minimumloon); für Arbeitnehmer unter 21 ist er niedriger. Der Betrag ändert sich jedes Jahr: Schau auf rijksoverheid.nl nach. Ein Tarifvertrag (cao) gibt oft extra Geld für Überstunden oder Nachtarbeit. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
+    'c.extra.b': 'Du bekommst Urlaubsgeld (vakantiegeld): mindestens 8 % von deinem Bruttolohn. Die meisten Arbeitgeber zahlen es einmal im Jahr, im Mai oder Juni. Dein Lohn darf nie niedriger sein als der gesetzliche Mindestlohn (minimumloon); für Arbeitnehmer unter 21 ist er niedriger. Der Betrag ändert sich jedes Jahr im Januar und im Juli: Schau auf rijksoverheid.nl nach. Ein Tarifvertrag (cao) gibt oft extra Geld für Überstunden oder Nachtarbeit. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.', // nieuw, nalezen
     'c.extra.p': 'Wann bekomme ich mein Urlaubsgeld?',
     'c.extra.s': 'Ein Kollege sagt: „Im Mai bekommst du extra Geld vom Chef.“ Was ist das?',
     'c.extra.o1': 'Urlaubsgeld: mindestens 8 % von deinem Bruttolohn.',
@@ -726,7 +726,7 @@ const t: CultureTranslation = {
     'c.leave.o3': 'Bitte einen Kollegen, es dem Chef am Tag vorher zu sagen.',
     'c.leave.w': 'Dein Arbeitgeber muss meistens Ja sagen. Er darf nur aus einem sehr wichtigen Grund Nein sagen, und dann schriftlich innerhalb von 2 Wochen. Wer früh fragt, hat die besten Chancen auf ein Ja.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.illness': 'Deine Rechte, wenn du krank bist',
-    'c.illness.b': 'Wenn du krank bist, muss dein Arbeitgeber mindestens 70 % deines Lohns zahlen, bis zu 2 Jahre lang. Ein Tarifvertrag (cao) gibt oft mehr. Es kann bis zu 2 Karenztage (wachtdagen) ohne Lohn geben, aber nur, wenn das in deinem Vertrag oder im Tarifvertrag steht. Dein Chef darf nicht fragen, welche Krankheit du hast. Über deine Gesundheit und deine Arbeit sprichst du mit dem Betriebsarzt (bedrijfsarts). Ruf deinen Arbeitgeber an, wenn du wieder gesund bist (betermelden). Im ersten Jahr bekommst du mindestens den Mindestlohn. Ein befristeter Vertrag endet am Enddatum, auch wenn du krank bist. Arbeitest du über eine Zeitarbeitsfirma? Wenn dein Vertrag eine Zeitarbeitsklausel (uitzendbeding) hat, kann er enden, wenn du krank wirst. Frag dann beim UWV nach der Ziektewet, oder frag bei einer Gewerkschaft. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
+    'c.illness.b': 'Wenn du krank bist, muss dein Arbeitgeber mindestens 70 % deines Lohns zahlen, bis zu 2 Jahre lang. Ein Tarifvertrag (cao) gibt oft mehr. Es kann bis zu 2 Karenztage (wachtdagen) ohne Lohn geben, aber nur, wenn das in deinem Vertrag oder im Tarifvertrag steht. Dein Chef darf nicht fragen, welche Krankheit du hast. Über deine Gesundheit und deine Arbeit sprichst du mit dem Betriebsarzt (bedrijfsarts). Ruf deinen Arbeitgeber an, wenn du wieder gesund bist (betermelden). Im ersten Jahr bekommst du mindestens den Mindestlohn. Ein befristeter Vertrag endet am Enddatum, auch wenn du krank bist. Arbeitest du über eine Zeitarbeitsfirma, die Mitglied bei ABU oder NBBU ist? Dann endet dein Vertrag nicht, weil du krank bist, sondern nur am Enddatum. Bei einer anderen Zeitarbeitsfirma kann er enden, wenn er eine Zeitarbeitsklausel (uitzendbeding) hat. Ist dein Vertrag zu Ende und du bist noch krank? Frag bei der Zeitarbeitsfirma oder beim UWV nach der Ziektewet, oder frag bei einer Gewerkschaft. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.', // nieuw, nalezen
     'c.illness.x': 'Du bist krank und willst in dein Heimatland? Frag zuerst deinen Arbeitgeber oder die Zeitarbeitsfirma. Ohne Erlaubnis kann dein Lohn gestoppt werden. Gib dort deine Adresse an und geh ans Telefon.', // nieuw, nalezen (uit een ander land, 10 nov 2026) // nagelezen AI 22 nov
     'c.illness.p': 'Ich bin wieder gesund. Ich komme morgen zur Arbeit.',
     'c.illness.s': 'Du bist eine Woche krank. Dein Arbeitgeber schickt dich zum Betriebsarzt. Was machst du?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -4330,13 +4330,33 @@ const t: CultureTranslation = {
     'c.deductions.q': "Die Kosten für den Bus ziehen wir von deinem Lohn ab.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a': "Ist das erlaubt? Das frage ich zuerst nach.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions': "Was darf von deinem Lohn abgehen?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.deductions.b': "Du hast ein Recht auf mindestens denselben Lohn wie Mitarbeiter des Entleihers, die dieselbe Arbeit machen. Geld, das von deinem Lohn abgezogen wird (inhouding), muss auf deiner Lohnabrechnung stehen. Steuern und Beiträge gehen nach dem Gesetz ab. Außer diesen darf die Zeitarbeitsfirma vom Mindestlohn nur zwei Kosten abziehen: die Miete für deine Wohnung und den Beitrag für die Krankenversicherung, und nur, wenn du schriftlich zugestimmt hast. Andere Kosten, wie Transport, Arbeitskleidung, Bußgelder oder eine Gebühr für die Vermittlung eines Jobs, dürfen nicht vom Mindestlohn abgezogen werden. Verstehst du einen Abzug nicht? Bitte die Zeitarbeitsfirma, ihn schriftlich zu erklären. Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.deductions.p': "Wofür ist dieser Abzug?", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.deductions.b': "Du hast ein Recht auf mindestens denselben Lohn wie Mitarbeiter des Entleihers, die dieselbe Arbeit machen. Geld, das von deinem Lohn abgezogen wird (inhouding), muss auf deiner Lohnabrechnung stehen. Steuern und Beiträge gehen nach dem Gesetz ab. Außer diesen darf die Zeitarbeitsfirma vom Mindestlohn nur zwei Kosten abziehen: die Miete für deine Wohnung und den Beitrag für die Krankenversicherung, und nur, wenn du schriftlich zugestimmt hast. Andere Kosten, wie Transport, Arbeitskleidung, Bußgelder oder eine Gebühr für die Vermittlung eines Jobs, dürfen nicht vom Mindestlohn abgezogen werden. Verstehst du einen Abzug nicht? Bitte die Zeitarbeitsfirma, ihn schriftlich zu erklären. Eine Krankenversicherung gehört nicht immer zur Arbeit. Frag die Zeitarbeitsfirma, ob du über sie versichert bist, und bitte um die Police (polis). Bist du nicht versichert? Kümmere dich schnell selbst darum. Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.", // nieuw, nalezen
+    'c.deductions.p': "Bin ich über die Zeitarbeitsfirma versichert?", // nieuw, nalezen
     'c.deductions.s': "Die Zeitarbeitsfirma zieht dir Geld vom Lohn ab für den Bus zur Arbeit. Du verdienst den Mindestlohn. Was machst du?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o1': "Frag nach: Das ist nicht erlaubt.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o2': "Nichts: Du fährst ja jeden Tag mit dem Bus.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Fahr nicht mehr mit dem Bus, und geh zu Fuß.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Vom Mindestlohn dürfen nur Miete und Krankenversicherung abgehen, und nur mit deinem schriftlichen Ja. Die Gewerkschaft oder das Juridisch Loket kann dir helfen.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Du machst etwas kaputt", // nieuw, nalezen
+    'w.latenvallen': "fallen lassen (etwas fällt dir aus den Händen)", // nieuw, nalezen
+    'w.metopzet': "mit Absicht (du wolltest es tun)", // nieuw, nalezen
+    'w.kapotmaken': "kaputt machen", // nieuw, nalezen
+    'w.aansprakelijk': "haftbar (muss den Schaden bezahlen)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "die Haftpflichtversicherung (sie zahlt, wenn du in deiner Freizeit etwas von anderen kaputt machst)", // nieuw, nalezen
+    'w.verstandig': "vernünftig (eine gute Idee)", // nieuw, nalezen
+    's.breaking.1': "Ich habe aus Versehen etwas kaputt gemacht.", // nieuw, nalezen
+    's.breaking.2': "Ich möchte den Schaden sofort melden.", // nieuw, nalezen
+    's.breaking.3': "Wer bezahlt den Schaden?", // nieuw, nalezen
+    'c.breaking.q': "Was ist passiert?", // nieuw, nalezen
+    'c.breaking.a': "Der Scanner ist heruntergefallen. Er ist kaputt.", // nieuw, nalezen
+    'c.breaking': "Etwas kaputt: Wer bezahlt?", // nieuw, nalezen
+    'c.breaking.b': "Hast du bei der Arbeit aus Versehen etwas kaputt gemacht? Melde es sofort. Meistens bezahlt dein Arbeitgeber den Schaden, nicht du. Das kann anders sein, wenn du es mit Absicht getan hast oder wusstest, dass es sehr gefährlich war. Hast du in deiner Freizeit etwas von anderen kaputt gemacht? Dann musst du oft selbst bezahlen. Dafür ist die Haftpflichtversicherung (aansprakelijkheidsverzekering). Sie ist nicht Pflicht, aber vernünftig. Will dein Arbeitgeber wegen eines Schadens Geld von deinem Lohn abziehen? Unterschreib nicht sofort. Hol dir zuerst Hilfe, zum Beispiel beim Juridisch Loket. Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Muss ich diesen Schaden selbst bezahlen?", // nieuw, nalezen
+    'c.breaking.s': "Dir fällt bei der Arbeit ein Scanner herunter. Er ist kaputt. Was machst du?", // nieuw, nalezen
+    'c.breaking.o1': "Melde es sofort deinem Vorgesetzten.", // nieuw, nalezen
+    'c.breaking.o2': "Leg den Scanner zurück, und sag nichts.", // nieuw, nalezen
+    'c.breaking.o3': "Sag, dass es dein Kollege war.", // nieuw, nalezen
+    'c.breaking.w': "Das kann allen passieren. Melde es sofort: Meistens bezahlt dein Arbeitgeber den Schaden, nicht du.", // nieuw, nalezen
     'l.agencyhome': "Wohnen und Hilfe", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "die Unterkunft (ein Ort zum Wohnen, den die Zeitarbeitsfirma organisiert)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "der Mitbewohner (eine Person, die im selben Haus wohnt)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4679,7 +4699,7 @@ const t: CultureTranslation = {
     'c.holiday.o3': "Vergiss sie: Sie sind jetzt weg.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.holiday.w': "Freie Tage sind zum Ausruhen, und sie können verfallen. Wenn du rechtzeitig fragst, kannst du sie noch planen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special': "Eine Hochzeit, eine Beerdigung, ein Baby", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.special.b': "Ist dein Baby geboren, und bist du der Partner? Dann bekommst du 1 Woche bezahlten Geburtsurlaub, in den ersten 4 Wochen. Dein Tarifvertrag gibt oft Sonderurlaub (bijzonder verlof) für deine Hochzeit oder für eine Beerdigung in deiner Familie. Feiertage, wie Weihnachten: Kein Gesetz sagt, dass du frei hast. Dein Vertrag oder Tarifvertrag sagt, ob du frei hast oder ob du mehr Lohn bekommst. Bitte rechtzeitig um deine freien Tage. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.special.b': "Ist dein Baby geboren, und bist du der Partner? Dann bekommst du 1 Woche bezahlten Geburtsurlaub, in den ersten 4 Wochen. Danach kannst du bis zu 5 Wochen extra bekommen, innerhalb von 6 Monaten nach der Geburt. Dann zahlt das UWV höchstens 70 % deines Lohns. Dein Tarifvertrag gibt oft Sonderurlaub (bijzonder verlof) für deine Hochzeit oder für eine Beerdigung in deiner Familie. Feiertage, wie Weihnachten: Kein Gesetz sagt, dass du frei hast. Dein Vertrag oder Tarifvertrag sagt, ob du frei hast oder ob du mehr Lohn bekommst. Bitte rechtzeitig um deine freien Tage. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
     'c.special.p': "Meine Frau bekommt ein Baby. Wie beantrage ich Geburtsurlaub?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special.s': "Dein Vater ist im Ausland gestorben. Du willst zur Beerdigung. Was machst du?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special.o1': "Sag es deinem Arbeitgeber, und frag, welchen Urlaub du bekommen kannst.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -6698,6 +6718,585 @@ const t: CultureTranslation = {
     'c.passon.o2': "Warte, bis die Gemeinde danach fragt.", // nieuw, nalezen
     'c.passon.o3': "Melde es nach deinem ersten Arbeitsmonat.", // nieuw, nalezen
     'c.passon.w': "Dann kann die Gemeinde rechtzeitig den richtigen Betrag ausrechnen, und du musst später nichts zurückzahlen.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "Du und deine Familie", // nieuw, nalezen
+    'l.aboutme': "Über dich", // nieuw, nalezen
+    'w.wonen': "wohnen", // nieuw, nalezen
+    'w.taal': "die Sprache", // nieuw, nalezen
+    'w.hobby': "das Hobby (was du in deiner Freizeit gern machst)", // nieuw, nalezen
+    'w.muziek': "die Musik", // nieuw, nalezen
+    'w.voetballen': "Fußball spielen", // nieuw, nalezen
+    'w.leeftijd': "das Alter (wie alt du bist)", // nieuw, nalezen
+    's.aboutme.1': "Ich wohne in Utrecht.", // nieuw, nalezen
+    's.aboutme.2': "Ich spreche zwei Sprachen.", // nieuw, nalezen
+    's.aboutme.3': "Mein Hobby ist Musik.", // nieuw, nalezen
+    'c.aboutme.q': "Woher kommst du?", // nieuw, nalezen
+    'c.aboutme.a': "Aus Marokko. Jetzt wohne ich in Breda.", // nieuw, nalezen
+    'c.aboutme': "Frag etwas zurück", // nieuw, nalezen
+    'c.aboutme.b': "Menschen, die du triffst, fragen oft, woher du kommst oder was du gern machst. Das ist eine freundliche Art, ein Gespräch zu beginnen. Gib eine kurze Antwort und frag dann etwas zurück. So lernt ihr euch kennen.", // nieuw, nalezen
+    'c.aboutme.p': "Und du? Was machst du gern?", // nieuw, nalezen
+    'c.aboutme.s': "In der Pause fragt jemand, was dein Hobby ist. Was machst du?", // nieuw, nalezen
+    'c.aboutme.o1': "Kurz etwas erzählen und das Gleiche zurückfragen.", // nieuw, nalezen
+    'c.aboutme.o2': "Nur „ja“ sagen und wieder auf dein Handy schauen.", // nieuw, nalezen
+    'c.aboutme.o3': "Sagen, dass das keine normale Frage ist.", // nieuw, nalezen
+    'c.aboutme.w': "Eine Gegenfrage zeigt Interesse. Dann geht das Gespräch von selbst weiter.", // nieuw, nalezen
+    'l.myfamily': "Deine Familie", // nieuw, nalezen
+    'w.moeder': "die Mutter", // nieuw, nalezen
+    'w.vader': "der Vater", // nieuw, nalezen
+    'w.broer': "der Bruder", // nieuw, nalezen
+    'w.zus': "die Schwester", // nieuw, nalezen
+    'w.zoon': "der Sohn", // nieuw, nalezen
+    'w.dochter': "die Tochter", // nieuw, nalezen
+    's.myfamily.1': "Meine Schwester wohnt in Polen.", // nieuw, nalezen
+    's.myfamily.2': "Mein Bruder arbeitet auf dem Bau.", // nieuw, nalezen
+    's.myfamily.3': "Meine Tochter ist fünf Jahre alt.", // nieuw, nalezen
+    'c.myfamily.q': "Hast du Geschwister?", // nieuw, nalezen
+    'c.myfamily.a': "Ja, einen Bruder und zwei Schwestern.", // nieuw, nalezen
+    'c.myfamily': "Du entscheidest, was du erzählst", // nieuw, nalezen
+    'c.myfamily.b': "Viele Menschen sprechen in der Pause über ihre Familie. Eine Frage nach deiner Familie ist meistens nett gemeint. Aber du musst nicht alles erzählen. Ist es privat oder tut es weh? Dann sag das freundlich.", // nieuw, nalezen
+    'c.myfamily.p': "Darüber spreche ich lieber nicht.", // nieuw, nalezen
+    'c.myfamily.s': "Jemand fragt nach deiner Familie. Du willst nicht darüber sprechen. Was machst du?", // nieuw, nalezen
+    'c.myfamily.o1': "Freundlich sagen, dass du lieber nicht darüber sprichst.", // nieuw, nalezen
+    'c.myfamily.o2': "Wütend werden, weil es niemanden etwas angeht.", // nieuw, nalezen
+    'c.myfamily.o3': "Alles erzählen, weil du antworten musst.", // nieuw, nalezen
+    'c.myfamily.w': "Du bestimmst, was du teilst. Ein freundlicher Satz reicht, und die Leute respektieren das.", // nieuw, nalezen
+    'l.together': "Partner, Kinder und Freunde", // nieuw, nalezen
+    'w.getrouwd': "verheiratet", // nieuw, nalezen
+    'w.gescheiden': "geschieden", // nieuw, nalezen
+    'w.vriend': "der Freund (auch: der feste Freund)", // nieuw, nalezen
+    'w.kinderen': "die Kinder", // nieuw, nalezen
+    'w.baby': "das Baby", // nieuw, nalezen
+    'w.oma': "die Oma", // nieuw, nalezen
+    's.together.1': "Ich bin verheiratet.", // nieuw, nalezen
+    's.together.2': "Wir haben drei Kinder.", // nieuw, nalezen
+    's.together.3': "Meine Oma wohnt bei uns.", // nieuw, nalezen
+    'c.together.q': "Was machst du dieses Wochenende?", // nieuw, nalezen
+    'c.together.a': "Ich gehe zu einem Freund. Er hat ein Baby.", // nieuw, nalezen
+    'c.together': "Ein Baby ist da: Gratuliere und frag, wann du kommen darfst", // nieuw, nalezen
+    'c.together.b': "Hat jemand ein Baby bekommen? Sag „gefeliciteerd“ oder schick eine Karte. In den Niederlanden kommt man nicht einfach vorbei: Frag zuerst, wann du kommen darfst. Oft bekommst du einen Zwieback mit kleinen Zuckerstreuseln in Rosa, Blau oder Weiß. Ein kleines Geschenk ist nett, aber kein Muss.", // nieuw, nalezen
+    'c.together.p': "Herzlichen Glückwunsch! Wann darf ich vorbeikommen?", // nieuw, nalezen
+    'c.together.s': "Ein Freund hat gestern ein Baby bekommen. Du willst das Baby sehen. Was machst du?", // nieuw, nalezen
+    'c.together.o1': "Gratulieren und fragen, wann es gut passt.", // nieuw, nalezen
+    'c.together.o2': "Heute Abend mit deiner ganzen Familie hingehen.", // nieuw, nalezen
+    'c.together.o3': "Nichts sagen, bis ihr euch wiederseht.", // nieuw, nalezen
+    'c.together.w': "Die ersten Tage sind voll und anstrengend. Mit einer Verabredung ist wirklich Zeit für dich.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "Lebensmittel und Kleidung", // nieuw, nalezen
+    'l.foodday': "Essen für jeden Tag", // nieuw, nalezen
+    'w.brood': "das Brot", // nieuw, nalezen
+    'w.melk': "die Milch", // nieuw, nalezen
+    'w.kaas': "der Käse", // nieuw, nalezen
+    'w.groente': "das Gemüse", // nieuw, nalezen
+    'w.fruit': "das Obst", // nieuw, nalezen
+    'w.rijst': "der Reis", // nieuw, nalezen
+    's.foodday.1': "Ich bringe Brot mit.", // nieuw, nalezen
+    's.foodday.2': "Möchtest du auch etwas Obst?", // nieuw, nalezen
+    's.foodday.3': "Es ist keine Milch mehr da.", // nieuw, nalezen
+    'c.foodday.q': "Was isst du in der Pause?", // nieuw, nalezen
+    'c.foodday.a': "Brot mit Käse. Und du?", // nieuw, nalezen
+    'c.foodday': "Das Mittagessen ist hier oft kalt", // nieuw, nalezen
+    'c.foodday.b': "Viele Menschen in den Niederlanden essen mittags Brot, oft mit Käse. Das warme Essen gibt es meistens am Abend, gegen sechs Uhr. Natürlich darfst du essen, was du willst. Vor dem Essen sagt man zueinander „eet smakelijk“.", // nieuw, nalezen
+    'c.foodday.p': "Guten Appetit!", // nieuw, nalezen
+    'c.foodday.s': "Du setzt dich an einen Tisch. Die anderen fangen gerade an zu essen. Was machst du?", // nieuw, nalezen
+    'c.foodday.o1': "„Eet smakelijk“ sagen und dann essen.", // nieuw, nalezen
+    'c.foodday.o2': "Warten, bis alle mit dem Essen fertig sind.", // nieuw, nalezen
+    'c.foodday.o3': "Dein Essen nehmen und dich allein hinsetzen.", // nieuw, nalezen
+    'c.foodday.w': "Das ist eine kleine, freundliche Gewohnheit. Oft hörst du „jij ook“ oder „dank je“ zurück.", // nieuw, nalezen
+    'l.supermarket': "Im Supermarkt", // nieuw, nalezen
+    'w.supermarkt': "der Supermarkt", // nieuw, nalezen
+    'w.boodschappen': "die Einkäufe (was du für zu Hause kaufst)", // nieuw, nalezen
+    'w.boodschappenlijstje': "der Einkaufszettel", // nieuw, nalezen
+    'w.mandje': "der Einkaufskorb", // nieuw, nalezen
+    'w.zelfscankassa': "die Selbstbedienungskasse (du scannst und zahlst selbst)", // nieuw, nalezen
+    'w.goedkoop': "billig, günstig", // nieuw, nalezen
+    's.supermarket.1': "Wo finde ich den Reis?", // nieuw, nalezen
+    's.supermarket.2': "Ich kaufe nach der Arbeit ein.", // nieuw, nalezen
+    's.supermarket.3': "Dieser Käse ist günstig.", // nieuw, nalezen
+    'c.supermarket.q': "Möchten Sie den Bon mitnehmen?", // nieuw, nalezen
+    'c.supermarket.a': "Ja, gern. Und eine Tüte, bitte.", // nieuw, nalezen
+    'c.supermarket': "Eine Kontrolle an der Selbstbedienungskasse ist normal", // nieuw, nalezen
+    'c.supermarket.b': "In vielen Supermärkten kannst du selbst scannen und zahlen. Manchmal kontrolliert jemand vom Personal ein paar deiner Sachen. Das ist Zufall und passiert allen. Ist beim Scannen etwas schiefgegangen? Sag es gleich, dann löst ihr es zusammen.", // nieuw, nalezen
+    'c.supermarket.p': "Können Sie mir kurz beim Scannen helfen?", // nieuw, nalezen
+    'c.supermarket.s': "An der Selbstbedienungskasse siehst du, dass du eine Sache nicht gescannt hast. Was machst du?", // nieuw, nalezen
+    'c.supermarket.o1': "Vor dem Bezahlen jemanden vom Personal um Hilfe bitten.", // nieuw, nalezen
+    'c.supermarket.o2': "Bezahlen und weitergehen, denn es ist nur eine Sache.", // nieuw, nalezen
+    'c.supermarket.o3': "Alle deine Sachen stehen lassen und weggehen.", // nieuw, nalezen
+    'c.supermarket.w': "Jeder macht mal einen Fehler. Wenn du es selbst sagst, gibt es kein Problem.", // nieuw, nalezen
+    'l.clothes': "Kleidung kaufen", // nieuw, nalezen
+    'w.kleren': "die Kleidung", // nieuw, nalezen
+    'w.broek': "die Hose", // nieuw, nalezen
+    'w.trui': "der Pullover", // nieuw, nalezen
+    'w.schoenen': "die Schuhe", // nieuw, nalezen
+    'w.sokken': "die Socken", // nieuw, nalezen
+    'w.shirt': "das Shirt, das T-Shirt", // nieuw, nalezen
+    's.clothes.1': "Ich suche eine schwarze Hose.", // nieuw, nalezen
+    's.clothes.2': "Haben Sie diesen Pullover eine Größe größer?", // nieuw, nalezen
+    's.clothes.3': "Diese Schuhe sind zu klein.", // nieuw, nalezen
+    'c.clothes.q': "Kann ich Ihnen helfen?", // nieuw, nalezen
+    'c.clothes.a': "Ja, ich suche einen warmen Pullover.", // nieuw, nalezen
+    'c.clothes': "Frag vor dem Bezahlen nach dem Umtausch", // nieuw, nalezen
+    'c.clothes.b': "Passt es zu Hause nicht? In vielen Geschäften darfst du Kleidung umtauschen, aber ein Geschäft muss das nicht tun, wenn nichts kaputt ist. Frag also vor dem Bezahlen. Heb den Bon auf und lass das Preisschild dran. Kaufst du online? Dann hast du meistens 14 Tage Bedenkzeit.", // nieuw, nalezen
+    'c.clothes.p': "Kann ich das umtauschen, wenn es nicht passt?", // nieuw, nalezen
+    'c.clothes.s': "Du kaufst eine Hose für deinen Sohn. Du bist bei der Größe nicht sicher. Was machst du?", // nieuw, nalezen
+    'c.clothes.o1': "Fragen, ob du umtauschen darfst, und den Bon aufheben.", // nieuw, nalezen
+    'c.clothes.o2': "Das Preisschild abschneiden und den Bon wegwerfen.", // nieuw, nalezen
+    'c.clothes.o3': "Drei Größen kaufen, denn jedes Geschäft nimmt sie zurück.", // nieuw, nalezen
+    'c.clothes.w': "Jedes Geschäft hat eigene Regeln. Mit dem Bon zeigst du, wo und wann du es gekauft hast.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "Uhrzeit, Monate und Zahlen", // nieuw, nalezen
+    'l.clocktime': "Wie spät ist es?", // nieuw, nalezen
+    'w.klok': "die Uhr", // nieuw, nalezen
+    'w.kwartover': "Viertel nach acht (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "Viertel vor neun (8:45)", // nieuw, nalezen
+    'w.halfacht': "halb acht (7:30)", // nieuw, nalezen
+    'w.ochtend': "der Morgen", // nieuw, nalezen
+    'w.avond': "der Abend", // nieuw, nalezen
+    's.clocktime.1': "Wie spät ist es?", // nieuw, nalezen
+    's.clocktime.2': "Es ist halb acht.", // nieuw, nalezen
+    's.clocktime.3': "Ich fange um Viertel nach acht an.", // nieuw, nalezen
+    'c.clocktime.q': "Um wie viel Uhr fängst du morgen an?", // nieuw, nalezen
+    'c.clocktime.a': "Um halb acht. Ich komme mit dem Bus.", // nieuw, nalezen
+    'c.clocktime': "„Half acht“ ist 7:30, nicht 8:30", // nieuw, nalezen
+    'c.clocktime.b': "Auf Niederländisch bedeutet „half acht“: auf halbem Weg zu acht Uhr, also 7:30. Das ist wie im Deutschen, aber in vielen anderen Sprachen ist es umgekehrt. Deshalb kommen Leute manchmal eine Stunde zu spät. Nicht sicher? Sag die Zeit in Ziffern und frag, ob es stimmt.", // nieuw, nalezen
+    'c.clocktime.p': "Halb acht, ist das sieben Uhr dreißig?", // nieuw, nalezen
+    'c.clocktime.s': "Jemand sagt: „We beginnen om half negen.“ Wann fängst du an?", // nieuw, nalezen
+    'c.clocktime.o1': "Um 8:30.", // nieuw, nalezen
+    'c.clocktime.o2': "Um 9:30.", // nieuw, nalezen
+    'c.clocktime.o3': "Um 9:00.", // nieuw, nalezen
+    'c.clocktime.w': "„Half negen“ ist auf halbem Weg zu neun Uhr. Also 8:30.", // nieuw, nalezen
+    'l.months1': "Januar bis Juni", // nieuw, nalezen
+    'w.januari': "Januar", // nieuw, nalezen
+    'w.februari': "Februar", // nieuw, nalezen
+    'w.maart': "März", // nieuw, nalezen
+    'w.april': "April", // nieuw, nalezen
+    'w.mei': "Mai", // nieuw, nalezen
+    'w.juni': "Juni", // nieuw, nalezen
+    's.months1.1': "Ich habe im März Geburtstag.", // nieuw, nalezen
+    's.months1.2': "Im Mai habe ich eine Woche frei.", // nieuw, nalezen
+    's.months1.3': "Mein Vertrag beginnt am ersten Juni.", // nieuw, nalezen
+    'c.months1.q': "In welchem Monat hast du Geburtstag?", // nieuw, nalezen
+    'c.months1.a': "Im April. Und du?", // nieuw, nalezen
+    'c.months1': "Erst der Tag, dann der Monat", // nieuw, nalezen
+    'c.months1.b': "In den Niederlanden schreibst du zuerst den Tag, dann den Monat und dann das Jahr. 3-5 ist also der dritte Mai und nicht der fünfte März. Die Monate schreibt man auf Niederländisch klein. Bist du bei einem Datum nicht sicher? Sag den Monat als Wort.", // nieuw, nalezen
+    'c.months1.p': "Ist das der dritte Mai oder der fünfte März?", // nieuw, nalezen
+    'c.months1.s': "In einem Brief steht, dass dein Termin am 4-6 ist. Wann ist das?", // nieuw, nalezen
+    'c.months1.o1': "Am vierten Juni.", // nieuw, nalezen
+    'c.months1.o2': "Am sechsten April.", // nieuw, nalezen
+    'c.months1.o3': "Zwischen vier und sechs Uhr.", // nieuw, nalezen
+    'c.months1.w': "Der Tag steht hier immer vorn. 4-6 ist also der vierte Juni.", // nieuw, nalezen
+    'l.months2': "Juli bis Dezember", // nieuw, nalezen
+    'w.juli': "Juli", // nieuw, nalezen
+    'w.augustus': "August", // nieuw, nalezen
+    'w.september': "September", // nieuw, nalezen
+    'w.oktober': "Oktober", // nieuw, nalezen
+    'w.november': "November", // nieuw, nalezen
+    'w.december': "Dezember", // nieuw, nalezen
+    's.months2.1': "Im August fahre ich in den Urlaub.", // nieuw, nalezen
+    's.months2.2': "Im Dezember ist viel los.", // nieuw, nalezen
+    's.months2.3': "Mein Vertrag endet im Oktober.", // nieuw, nalezen
+    'c.months2.q': "Wann fährst du in den Urlaub?", // nieuw, nalezen
+    'c.months2.a': "Im Juli, zwei Wochen.", // nieuw, nalezen
+    'c.months2': "Was ist „week 32“?", // nieuw, nalezen
+    'c.months2.b': "In den Niederlanden spricht man oft von Wochennummern. Jede Woche im Jahr hat eine Nummer, von 1 bis 52 oder 53. Du hörst das bei der Arbeit, in der Schule und wenn ein Paket oder eine Reparatur geplant wird. Die Nummer steht im Kalender auf deinem Handy. Oder frag einfach nach dem Datum.", // nieuw, nalezen
+    'c.months2.p': "Welches Datum ist das?", // nieuw, nalezen
+    'c.months2.s': "Jemand sagt: „Ik kom in week 32.“ Du weißt nicht, wann das ist. Was machst du?", // nieuw, nalezen
+    'c.months2.o1': "Fragen, welches Datum das ist.", // nieuw, nalezen
+    'c.months2.o2': "Von heute an 32 Tage zählen.", // nieuw, nalezen
+    'c.months2.o3': "Ja sagen und abwarten.", // nieuw, nalezen
+    'c.months2.w': "Auch Niederländer schlagen Wochennummern nach. Nach dem Datum zu fragen ist ganz normal.", // nieuw, nalezen
+    'l.bignumbers': "Große Zahlen", // nieuw, nalezen
+    'w.veertig': "vierzig (40)", // nieuw, nalezen
+    'w.vijftig': "fünfzig (50)", // nieuw, nalezen
+    'w.zestig': "sechzig (60)", // nieuw, nalezen
+    'w.negentig': "neunzig (90)", // nieuw, nalezen
+    'w.honderd': "hundert (100)", // nieuw, nalezen
+    'w.duizend': "tausend (1000)", // nieuw, nalezen
+    's.bignumbers.1': "Da stehen hundert Kartons.", // nieuw, nalezen
+    's.bignumbers.2': "Das kostet fünfzig Euro.", // nieuw, nalezen
+    's.bignumbers.3': "Es kamen tausend Menschen.", // nieuw, nalezen
+    'c.bignumbers.q': "Wie viele sind es?", // nieuw, nalezen
+    'c.bignumbers.a': "Achtzig. Ich habe sie zweimal gezählt.", // nieuw, nalezen
+    'c.bignumbers': "45: erst die Fünf, dann die Vierzig", // nieuw, nalezen
+    'c.bignumbers.b': "Auf Niederländisch sagst du die letzte Ziffer zuerst: 45 ist „vijfenveertig“. So verwechselt man 45 und 54 leicht. Geht es um Geld, eine Uhrzeit oder eine Adresse? Schreib die Zahl auf und zeig sie. Oder bitte die andere Person, sie aufzuschreiben.", // nieuw, nalezen
+    'c.bignumbers.p': "Können Sie die Zahl aufschreiben?", // nieuw, nalezen
+    'c.bignumbers.s': "Du hörst: „Het kost vijfenzestig euro.“ Wie viel ist das?", // nieuw, nalezen
+    'c.bignumbers.o1': "65 Euro.", // nieuw, nalezen
+    'c.bignumbers.o2': "56 Euro.", // nieuw, nalezen
+    'c.bignumbers.o3': "560 Euro.", // nieuw, nalezen
+    'c.bignumbers.w': "Du hörst zuerst die Fünf und dann die Sechzig. Zusammen ist das 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "Menschen, Gefühle und Körper", // nieuw, nalezen
+    'l.peoplearound': "Menschen um dich herum", // nieuw, nalezen
+    'w.jongen': "der Junge", // nieuw, nalezen
+    'w.meisje': "das Mädchen", // nieuw, nalezen
+    'w.vrouw': "die Frau", // nieuw, nalezen
+    'w.vriendin': "die Freundin", // nieuw, nalezen
+    'w.buurman': "der Nachbar", // nieuw, nalezen
+    'w.heten': "heißen", // nieuw, nalezen
+    's.peoplearound.1': "Der Junge spielt draußen.", // nieuw, nalezen
+    's.peoplearound.2': "Mein Nachbar ist nett.", // nieuw, nalezen
+    's.peoplearound.3': "Sie heißt Sara.", // nieuw, nalezen
+    'c.peoplearound.q': "Wer ist diese Frau?", // nieuw, nalezen
+    'c.peoplearound.a': "Das ist meine Freundin. Sie heißt Dewi.", // nieuw, nalezen
+    'l.feelings': "Wie fühlst du dich?", // nieuw, nalezen
+    'w.blij': "glücklich, froh", // nieuw, nalezen
+    'w.verdrietig': "traurig", // nieuw, nalezen
+    'w.honger': "der Hunger", // nieuw, nalezen
+    'w.lachen': "lachen", // nieuw, nalezen
+    'w.voelen': "fühlen", // nieuw, nalezen
+    'w.denken': "denken", // nieuw, nalezen
+    's.feelings.1': "Meine Tochter ist froh.", // nieuw, nalezen
+    's.feelings.2': "Ich habe Hunger.", // nieuw, nalezen
+    's.feelings.3': "Ich denke an meine Familie.", // nieuw, nalezen
+    'c.feelings.q': "Warum lacht ihr?", // nieuw, nalezen
+    'c.feelings.a': "Wir sind froh. Die Arbeit ist fertig.", // nieuw, nalezen
+    'l.headtotoe': "Dein Körper", // nieuw, nalezen
+    'w.neus': "die Nase", // nieuw, nalezen
+    'w.oor': "das Ohr", // nieuw, nalezen
+    'w.mond': "der Mund", // nieuw, nalezen
+    'w.tand': "der Zahn", // nieuw, nalezen
+    'w.been': "das Bein", // nieuw, nalezen
+    'w.voet': "der Fuß", // nieuw, nalezen
+    's.headtotoe.1': "Mein Fuß tut weh.", // nieuw, nalezen
+    's.headtotoe.2': "Mit diesem Ohr höre ich nichts.", // nieuw, nalezen
+    's.headtotoe.3': "Das Kind hat einen neuen Zahn.", // nieuw, nalezen
+    'c.headtotoe.q': "Ist dein Bein gebrochen?", // nieuw, nalezen
+    'c.headtotoe.a': "Nein, aber es tut weh.", // nieuw, nalezen
+    'l.howitlooks': "Wie sieht es aus?", // nieuw, nalezen
+    'w.mooi': "schön", // nieuw, nalezen
+    'w.lelijk': "hässlich", // nieuw, nalezen
+    'w.klein': "klein", // nieuw, nalezen
+    'w.vuil': "schmutzig", // nieuw, nalezen
+    'w.dik': "dick", // nieuw, nalezen
+    'w.dun': "dünn", // nieuw, nalezen
+    's.howitlooks.1': "Was für ein schönes Haus!", // nieuw, nalezen
+    's.howitlooks.2': "Diese Jacke ist zu klein.", // nieuw, nalezen
+    's.howitlooks.3': "Der Boden ist schmutzig.", // nieuw, nalezen
+    'c.howitlooks.q': "Ist dieser Pullover dick genug?", // nieuw, nalezen
+    'c.howitlooks.a': "Nein, er ist zu dünn. Draußen ist es kalt.", // nieuw, nalezen
+    'l.whatcolour': "Weiß, schwarz und grau", // nieuw, nalezen
+    'w.wit': "weiß", // nieuw, nalezen
+    'w.zwart': "schwarz", // nieuw, nalezen
+    'w.grijs': "grau", // nieuw, nalezen
+    'w.bruin': "braun", // nieuw, nalezen
+    'w.jurk': "das Kleid", // nieuw, nalezen
+    'w.hemd': "das Hemd", // nieuw, nalezen
+    's.whatcolour.1': "Die Wand ist weiß.", // nieuw, nalezen
+    's.whatcolour.2': "Ich suche eine schwarze Hose.", // nieuw, nalezen
+    's.whatcolour.3': "Sie trägt ein schönes Kleid.", // nieuw, nalezen
+    'c.whatcolour.q': "Welche Farbe hat das Auto?", // nieuw, nalezen
+    'c.whatcolour.a': "Grau, mit einer weißen Tür.", // nieuw, nalezen
+    'u.dayandtown': "Tag, Stadt und Freizeit", // nieuw, nalezen
+    'l.daynight': "Tag und Nacht", // nieuw, nalezen
+    'w.dag': "der Tag", // nieuw, nalezen
+    'w.middag': "der Nachmittag", // nieuw, nalezen
+    'w.nacht': "die Nacht", // nieuw, nalezen
+    'w.jaar': "das Jahr", // nieuw, nalezen
+    'w.soms': "manchmal", // nieuw, nalezen
+    'w.vaak': "oft", // nieuw, nalezen
+    's.daynight.1': "Ich arbeite manchmal in der Nacht.", // nieuw, nalezen
+    's.daynight.2': "Am Nachmittag bin ich zu Hause.", // nieuw, nalezen
+    's.daynight.3': "Ich wohne seit einem Jahr hier.", // nieuw, nalezen
+    'c.daynight.q': "Arbeitest du oft in der Nacht?", // nieuw, nalezen
+    'c.daynight.a': "Nein, ich arbeite oft am Nachmittag.", // nieuw, nalezen
+    'l.seasons': "Die vier Jahreszeiten", // nieuw, nalezen
+    'w.lente': "der Frühling", // nieuw, nalezen
+    'w.zomer': "der Sommer", // nieuw, nalezen
+    'w.herfst': "der Herbst", // nieuw, nalezen
+    'w.winter': "der Winter", // nieuw, nalezen
+    'w.warm': "warm", // nieuw, nalezen
+    'w.droog': "trocken", // nieuw, nalezen
+    's.seasons.1': "Im Sommer ist es warm.", // nieuw, nalezen
+    's.seasons.2': "Im Herbst regnet es oft.", // nieuw, nalezen
+    's.seasons.3': "Die Wäsche ist trocken.", // nieuw, nalezen
+    'c.seasons.q': "Ist es hier im Winter kalt?", // nieuw, nalezen
+    'c.seasons.a': "Ja, manchmal mit Schnee.", // nieuw, nalezen
+    'l.intown': "In der Stadt", // nieuw, nalezen
+    'w.kopen': "kaufen", // nieuw, nalezen
+    'w.winkel': "der Laden", // nieuw, nalezen
+    'w.markt': "der Markt", // nieuw, nalezen
+    'w.stad': "die Stadt", // nieuw, nalezen
+    'w.dorp': "das Dorf", // nieuw, nalezen
+    'w.fietsen': "Rad fahren", // nieuw, nalezen
+    's.intown.1': "Ich kaufe Obst auf dem Markt.", // nieuw, nalezen
+    's.intown.2': "Ich wohne in einem kleinen Dorf.", // nieuw, nalezen
+    's.intown.3': "Wir fahren mit dem Rad in die Stadt.", // nieuw, nalezen
+    'c.intown.q': "Wo ist ein guter Laden?", // nieuw, nalezen
+    'c.intown.a': "In der Stadt, neben dem Markt.", // nieuw, nalezen
+    'l.lunchtime': "Kochen und Mittagessen", // nieuw, nalezen
+    'w.koken': "kochen", // nieuw, nalezen
+    'w.water': "das Wasser", // nieuw, nalezen
+    'w.thee': "der Tee", // nieuw, nalezen
+    'w.suiker': "der Zucker", // nieuw, nalezen
+    'w.zout': "das Salz", // nieuw, nalezen
+    'w.lunch': "das Mittagessen", // nieuw, nalezen
+    's.lunchtime.1': "Ich koche heute Abend Reis.", // nieuw, nalezen
+    's.lunchtime.2': "Das Wasser ist heiß.", // nieuw, nalezen
+    's.lunchtime.3': "Es ist zu viel Salz drin.", // nieuw, nalezen
+    'c.lunchtime.q': "Tee mit Zucker?", // nieuw, nalezen
+    'c.lunchtime.a': "Nein, ohne Zucker, danke.", // nieuw, nalezen
+    'l.freetime': "Freizeit", // nieuw, nalezen
+    'w.boek': "das Buch", // nieuw, nalezen
+    'w.film': "der Film", // nieuw, nalezen
+    'w.sport': "der Sport", // nieuw, nalezen
+    'w.vogel': "der Vogel", // nieuw, nalezen
+    'w.tuin': "der Garten", // nieuw, nalezen
+    'w.wandelen': "spazieren gehen", // nieuw, nalezen
+    's.freetime.1': "Dieses Buch ist schön.", // nieuw, nalezen
+    's.freetime.2': "Wir schauen einen Film.", // nieuw, nalezen
+    's.freetime.3': "Im Garten sitzt ein Vogel.", // nieuw, nalezen
+    'c.freetime.q': "Was ist dein Lieblingssport?", // nieuw, nalezen
+    'c.freetime.a': "Fußball. Und ich gehe gern spazieren.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "Beim Arzt", // nieuw, nalezen
+    'l.symptoms': "Sagen, was dir fehlt", // nieuw, nalezen
+    'w.hoesten': "husten", // nieuw, nalezen
+    'w.keelpijn': "die Halsschmerzen", // nieuw, nalezen
+    'w.oorpijn': "die Ohrenschmerzen", // nieuw, nalezen
+    'w.jeuk': "der Juckreiz", // nieuw, nalezen
+    'w.pijnstiller': "das Schmerzmittel", // nieuw, nalezen
+    'w.allergisch': "allergisch (dein Körper reagiert schlecht auf etwas)", // nieuw, nalezen
+    's.symptoms.1': "Ich huste schon seit zwei Wochen.", // nieuw, nalezen
+    's.symptoms.2': "Mein Arm juckt.", // nieuw, nalezen
+    's.symptoms.3': "Ich bin allergisch gegen Nüsse.", // nieuw, nalezen
+    'c.symptoms.q': "Seit wann haben Sie Beschwerden?", // nieuw, nalezen
+    'c.symptoms.a': "Seit drei Tagen. Es wird schlimmer.", // nieuw, nalezen
+    'c.symptoms': "Die Assistentin fragt, warum du anrufst", // nieuw, nalezen
+    'c.symptoms.b': "Bei den meisten Beschwerden rufst du zuerst deinen eigenen Hausarzt (huisarts) an. Die Assistentin fragt, was los ist und seit wann. Das ist normal: So weiß sie, wie dringend es ist. Auch sie muss es geheim halten. Sag, dass es privat ist, wenn du am Telefon nicht alles erzählen willst.", // nieuw, nalezen
+    'c.symptoms.p': "Ich hätte gern einen Termin beim Hausarzt.", // nieuw, nalezen
+    'c.symptoms.s': "Du rufst beim Hausarzt an. Die Assistentin fragt, was los ist. Was machst du?", // nieuw, nalezen
+    'c.symptoms.o1': "Kurz sagen, was los ist und seit wann.", // nieuw, nalezen
+    'c.symptoms.o2': "Auflegen und direkt ins Krankenhaus fahren.", // nieuw, nalezen
+    'c.symptoms.o3': "Sagen, dass sie das nichts angeht.", // nieuw, nalezen
+    'c.symptoms.w': "Mit einer kurzen Antwort kann sie dir besser helfen und sehen, wie schnell du kommen musst.", // nieuw, nalezen
+    'l.gpvisit': "Beim Hausarzt", // nieuw, nalezen
+    'w.doktersassistente': "die Arzthelferin", // nieuw, nalezen
+    'w.verwijzing': "die Überweisung (ein Brief von deinem Hausarzt für das Krankenhaus)", // nieuw, nalezen
+    'w.specialist': "der Facharzt (ein Arzt im Krankenhaus für eine Art von Beschwerden)", // nieuw, nalezen
+    'w.bloedprikken': "Blut abnehmen (für einen Test)", // nieuw, nalezen
+    'w.bijsluiter': "der Beipackzettel (das Papier in der Medikamentenpackung)", // nieuw, nalezen
+    'w.onderzoek': "die Untersuchung (der Arzt schaut, was los ist)", // nieuw, nalezen
+    's.gpvisit.1': "Brauche ich eine Überweisung?", // nieuw, nalezen
+    's.gpvisit.2': "Wie oft muss ich dieses Medikament nehmen?", // nieuw, nalezen
+    's.gpvisit.3': "Können Sie es noch einmal erklären?", // nieuw, nalezen
+    'c.gpvisit.q': "Nehmen Sie Medikamente?", // nieuw, nalezen
+    'c.gpvisit.a': "Ja, jeden Morgen eine Tablette.", // nieuw, nalezen
+    'c.gpvisit': "Erst dein Hausarzt, dann das Krankenhaus", // nieuw, nalezen
+    'c.gpvisit.b': "Für einen Facharzt im Krankenhaus brauchst du meistens eine Überweisung vom Hausarzt. Ein Besuch beim Hausarzt zählt nicht für deine Selbstbeteiligung (eigen risico). Ein Bluttest, Medikamente oder das Krankenhaus können dich aber Geld kosten, bis deine Selbstbeteiligung aufgebraucht ist. Frag also vorher danach. Ist es ein Notfall? Dann brauchst du keine Überweisung.", // nieuw, nalezen
+    'c.gpvisit.p': "Zählt das zu meiner Selbstbeteiligung?", // nieuw, nalezen
+    'c.gpvisit.s': "Dein Knie tut seit Wochen weh, und du willst zu einem Facharzt. Was machst du?", // nieuw, nalezen
+    'c.gpvisit.o1': "Zuerst einen Termin bei deinem Hausarzt machen.", // nieuw, nalezen
+    'c.gpvisit.o2': "Nachts in die Notaufnahme gehen.", // nieuw, nalezen
+    'c.gpvisit.o3': "112 anrufen und nach einem Facharzt fragen.", // nieuw, nalezen
+    'c.gpvisit.w': "Der Hausarzt kann dir oft schon helfen, und sonst gibt er dir eine Überweisung.", // nieuw, nalezen
+    'l.pregnancy': "Ein Baby bekommen", // nieuw, nalezen
+    'w.zwangerschap': "die Schwangerschaft", // nieuw, nalezen
+    'w.verloskundige': "die Hebamme (sie hilft dir in der Schwangerschaft und bei der Geburt)", // nieuw, nalezen
+    'w.echo': "der Ultraschall (ein Bild vom Baby im Bauch)", // nieuw, nalezen
+    'w.bevallen': "ein Kind zur Welt bringen", // nieuw, nalezen
+    'w.kraamzorg': "die Wochenbettbetreuung (Hilfe zu Hause in den ersten Tagen nach der Geburt)", // nieuw, nalezen
+    'w.consultatiebureau': "die Mütter- und Kinderberatung (dort wird geschaut, wie dein Baby wächst)", // nieuw, nalezen
+    's.pregnancy.1': "Meine Frau ist schwanger.", // nieuw, nalezen
+    's.pregnancy.2': "Wann ist der nächste Ultraschall?", // nieuw, nalezen
+    's.pregnancy.3': "Wie organisiere ich die Wochenbettbetreuung?", // nieuw, nalezen
+    'c.pregnancy.q': "Wann kommt das Baby?", // nieuw, nalezen
+    'c.pregnancy.a': "Im September. Es ist unser erstes.", // nieuw, nalezen
+    'c.pregnancy': "Ein Baby unterwegs? Ruf früh die Hebamme an", // nieuw, nalezen
+    'c.pregnancy.b': "In den Niederlanden gehst du bei einer normalen Schwangerschaft zu einer Hebamme (verloskundige). Du kannst sie selbst anrufen und brauchst keine Überweisung. In den ersten Tagen nach der Geburt kommt eine Pflegerin (kraamzorg) zu dir nach Hause und hilft. Organisiere das früh, denn es kann ausgebucht sein. Danach gehst du mit deinem Baby zum consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.p': "Ich hätte gern einen Termin bei der Hebamme.", // nieuw, nalezen
+    'c.pregnancy.s': "Du oder deine Partnerin ist schwanger. Was machst du zuerst?", // nieuw, nalezen
+    'c.pregnancy.o1': "Eine Hebamme anrufen und einen Termin machen.", // nieuw, nalezen
+    'c.pregnancy.o2': "Warten, bis das Baby fast da ist.", // nieuw, nalezen
+    'c.pregnancy.o3': "Gleich zum consultatiebureau gehen.", // nieuw, nalezen
+    'c.pregnancy.w': "Die Hebamme prüft früh, ob alles gut ist, und sagt, was du organisieren musst.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "Eine Wohnung finden und behalten", // nieuw, nalezen
+    'l.homesearch': "Eine Wohnung suchen", // nieuw, nalezen
+    'w.appartement': "die Wohnung, das Apartment", // nieuw, nalezen
+    'w.woningcorporatie': "die Wohnungsgesellschaft (sie vermietet bezahlbare Wohnungen)", // nieuw, nalezen
+    'w.socialehuur': "die Sozialwohnungen (Wohnungen mit niedrigerer Miete)", // nieuw, nalezen
+    'w.wachtlijst': "die Warteliste", // nieuw, nalezen
+    'w.makelaar': "der Makler (jemand, der Wohnungen verkauft oder vermietet)", // nieuw, nalezen
+    'w.bezichtiging': "die Besichtigung (du schaust dir die Wohnung an)", // nieuw, nalezen
+    's.homesearch.1': "Ich suche eine Wohnung mit zwei Zimmern.", // nieuw, nalezen
+    's.homesearch.2': "Wie lang ist die Warteliste?", // nieuw, nalezen
+    's.homesearch.3': "Wann ist die Besichtigung?", // nieuw, nalezen
+    'c.homesearch.q': "Stehen Sie schon auf der Warteliste?", // nieuw, nalezen
+    'c.homesearch.a': "Ja, seit letztem Jahr.", // nieuw, nalezen
+    'c.homesearch': "Melde dich heute an, zahle nie vor der Besichtigung", // nieuw, nalezen
+    'c.homesearch.b': "Auf eine Sozialwohnung wartest du oft jahrelang. Melde dich also so früh wie möglich an, auch wenn du noch nicht umziehen willst. Jede Region hat eine eigene Website. Pass auf bei Wohnungen in den sozialen Medien: Zahle nie, bevor du die Wohnung gesehen und einen Vertrag hast. Wer zuerst Geld will, ist oft ein Betrüger.", // nieuw, nalezen
+    'c.homesearch.p': "Ich möchte mich als wohnungssuchend anmelden.", // nieuw, nalezen
+    'c.homesearch.s': "Online siehst du eine billige Wohnung. Du musst die Kaution heute zahlen, vor der Besichtigung. Was machst du?", // nieuw, nalezen
+    'c.homesearch.o1': "Nichts zahlen und fragen, ob du sie erst sehen darfst.", // nieuw, nalezen
+    'c.homesearch.o2': "Schnell zahlen, denn sonst bekommt sie jemand anders.", // nieuw, nalezen
+    'c.homesearch.o3': "Jetzt die Hälfte zahlen, den Rest nach der Besichtigung.", // nieuw, nalezen
+    'c.homesearch.w': "Ein echter Vermieter zeigt dir die Wohnung zuerst. Wenn du vorher zahlst, ist dein Geld oft weg.", // nieuw, nalezen
+    'l.rentproblem': "Ein Problem mit deiner Wohnung", // nieuw, nalezen
+    'w.verhuurder': "der Vermieter (die Person oder Firma, bei der du mietest)", // nieuw, nalezen
+    'w.huurverhoging': "die Mieterhöhung", // nieuw, nalezen
+    'w.huurcommissie': "die Mietkommission (sie entscheidet, wenn du und dein Vermieter euch nicht einig seid)", // nieuw, nalezen
+    'w.servicekosten': "die Nebenkosten (Geld zusätzlich zur Miete, zum Beispiel für das Putzen der Treppe)", // nieuw, nalezen
+    'w.onderhoud': "die Instandhaltung (etwas in gutem Zustand halten)", // nieuw, nalezen
+    'w.buren': "die Nachbarn", // nieuw, nalezen
+    's.rentproblem.1': "Die Heizung funktioniert nicht.", // nieuw, nalezen
+    's.rentproblem.2': "Wann kommen Sie, um es zu reparieren?", // nieuw, nalezen
+    's.rentproblem.3': "Ich verstehe die Mieterhöhung nicht.", // nieuw, nalezen
+    'c.rentproblem.q': "Was ist das Problem mit der Wohnung?", // nieuw, nalezen
+    'c.rentproblem.a': "Im Schlafzimmer ist Schimmel. Ich habe Fotos.", // nieuw, nalezen
+    'c.rentproblem': "Etwas kaputt? Melde es deinem Vermieter schriftlich", // nieuw, nalezen
+    'c.rentproblem.b': "Gibt es Schimmel oder ein Leck, oder ist die Heizung kaputt? Melde es deinem Vermieter per E-Mail oder Brief, mit Fotos und Datum. Behalte eine Kopie. Bitte um Reparatur innerhalb von sechs Wochen, oder schneller, wenn es dringend ist. Passiert nichts? Bei vielen Wohnungen kannst du zur Huurcommissie gehen. Hör nicht einfach auf, Miete zu zahlen, denn dann kannst du deine Wohnung verlieren. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.rentproblem.p': "Ich schicke Ihnen heute eine E-Mail mit Fotos.", // nieuw, nalezen
+    'c.rentproblem.s': "Die Heizung ist seit einer Woche kaputt. Du hast angerufen, aber nichts passiert. Was machst du?", // nieuw, nalezen
+    'c.rentproblem.o1': "Eine E-Mail mit Datum schicken und eine Kopie behalten.", // nieuw, nalezen
+    'c.rentproblem.o2': "Keine Miete mehr zahlen, bis es wieder warm ist.", // nieuw, nalezen
+    'c.rentproblem.o3': "Bis zum Frühling warten, denn dann wird es warm.", // nieuw, nalezen
+    'c.rentproblem.w': "Schriftlich kannst du beweisen, wann du es gemeldet hast. Das brauchst du, wenn du später Hilfe suchst.", // nieuw, nalezen
+    'l.energybill': "Die Energierechnung", // nieuw, nalezen
+    'w.energierekening': "die Energierechnung (für Strom und Gas)", // nieuw, nalezen
+    'w.gas': "das Gas (zum Kochen und Heizen)", // nieuw, nalezen
+    'w.energiecontract': "der Energievertrag", // nieuw, nalezen
+    'w.termijnbedrag': "der Abschlag (was du jeden Monat im Voraus zahlst)", // nieuw, nalezen
+    'w.verbruik': "der Verbrauch (wie viel du verbrauchst)", // nieuw, nalezen
+    'w.zuinig': "sparsam (du nimmst nur, was du brauchst)", // nieuw, nalezen
+    's.energybill.1': "Mach das Licht aus, das ist sparsam.", // nieuw, nalezen
+    's.energybill.2': "Mein Abschlag ist zu hoch.", // nieuw, nalezen
+    's.energybill.3': "Wie viel Gas verbrauchen wir?", // nieuw, nalezen
+    'c.energybill.q': "Warum ist deine Rechnung so hoch?", // nieuw, nalezen
+    'c.energybill.a': "Es war ein kalter Winter.", // nieuw, nalezen
+    'c.energybill': "Eine Rechnung, die du nicht zahlen kannst? Ruf sofort an", // nieuw, nalezen
+    'c.energybill.b': "Für Gas und Strom zahlst du jeden Monat einen festen Betrag. Einmal im Jahr siehst du, was du wirklich verbraucht hast. Dann bekommst du Geld zurück, oder du musst nachzahlen. Ist das zu viel auf einmal? Ruf sofort dein Energieunternehmen an und frag, ob du in Raten zahlen kannst. Auch die Gemeinde kann dir kostenlos helfen.", // nieuw, nalezen
+    'c.energybill.p': "Kann ich in Raten zahlen?", // nieuw, nalezen
+    'c.energybill.s': "Du musst 400 Euro für Energie nachzahlen. So viel hast du nicht. Was machst du?", // nieuw, nalezen
+    'c.energybill.o1': "Sofort anrufen und nach Ratenzahlung fragen.", // nieuw, nalezen
+    'c.energybill.o2': "Den Brief weglegen und den nächsten nicht öffnen.", // nieuw, nalezen
+    'c.energybill.o3': "Schnell online bei jemandem Geld leihen.", // nieuw, nalezen
+    'c.energybill.w': "Unternehmen sind oft mit Raten einverstanden. Wenn du wartest, kommen Kosten dazu.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD und Zuschüsse", // nieuw, nalezen
+    'l.digidlogin': "Deine DigiD", // nieuw, nalezen
+    'w.digid': "die DigiD (dein Login für die Behörden)", // nieuw, nalezen
+    'w.activeren': "aktivieren (dafür sorgen, dass es funktioniert)", // nieuw, nalezen
+    'w.activeringscode': "der Aktivierungscode (er kommt in einem Brief)", // nieuw, nalezen
+    'w.machtigen': "bevollmächtigen (jemanden etwas für dich regeln lassen)", // nieuw, nalezen
+    'w.loket': "der Schalter (wo du in einem Amt Hilfe bekommst)", // nieuw, nalezen
+    'w.berichtenbox': "das digitale Postfach (dort liest du Post von den Behörden)", // nieuw, nalezen
+    's.digidlogin.1': "Ich möchte DigiD beantragen.", // nieuw, nalezen
+    's.digidlogin.2': "Der Aktivierungscode ist noch nicht da.", // nieuw, nalezen
+    's.digidlogin.3': "Zu welchem Schalter muss ich?", // nieuw, nalezen
+    'c.digidlogin.q': "Darf ich kurz deine DigiD benutzen?", // nieuw, nalezen
+    'c.digidlogin.a': "Nein, die gehört nur mir.", // nieuw, nalezen
+    'c.digidlogin': "Hilfe nötig? Bevollmächtige jemanden, teile deine DigiD nicht", // nieuw, nalezen
+    'c.digidlogin.b': "Mit DigiD meldest du dich bei den Behörden, beim Finanzamt und bei deiner Krankenversicherung an. Wer deine DigiD hat, kann deine Zuschüsse ändern und deine Daten sehen. Gib sie also niemandem, auch nicht der Familie. Soll dir jemand helfen? Du kannst diese Person bevollmächtigen (machtigen): Dann benutzt sie ihre eigene DigiD. Viele Bibliotheken helfen dir auch kostenlos.", // nieuw, nalezen
+    'c.digidlogin.p': "Ich gebe meine DigiD niemandem.", // nieuw, nalezen
+    'c.digidlogin.s': "Ein Freund will ein Formular für dich ausfüllen und fragt nach deinem DigiD-Passwort. Was machst du?", // nieuw, nalezen
+    'c.digidlogin.o1': "Selbst einloggen und es zusammen machen.", // nieuw, nalezen
+    'c.digidlogin.o2': "Das Passwort in einer Nachricht schicken.", // nieuw, nalezen
+    'c.digidlogin.o3': "Es für später auf einen Zettel schreiben.", // nieuw, nalezen
+    'c.digidlogin.w': "So behältst du die Kontrolle über deine Daten und bekommst trotzdem Hilfe.", // nieuw, nalezen
+    'l.childmoney': "Kindergeld und Zuschüsse", // nieuw, nalezen
+    'w.kinderbijslag': "das Kindergeld (Geld für Eltern von der SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "der Zuschuss zur Kinderbetreuung (Hilfe bei den Kosten)", // nieuw, nalezen
+    'w.kwartaal': "das Quartal (drei Monate)", // nieuw, nalezen
+    'w.schatten': "schätzen (sagen, wie viel es ungefähr ist)", // nieuw, nalezen
+    'w.stopzetten': "beenden, stoppen (einen Zuschuss oder ein Abo)", // nieuw, nalezen
+    'w.ouders': "die Eltern", // nieuw, nalezen
+    's.childmoney.1': "Habe ich Anspruch auf einen Zuschuss?", // nieuw, nalezen
+    's.childmoney.2': "Ich möchte Kindergeld beantragen.", // nieuw, nalezen
+    's.childmoney.3': "Mein Einkommen ist höher geworden.", // nieuw, nalezen
+    'c.childmoney.q': "Wie viel verdienen Sie dieses Jahr?", // nieuw, nalezen
+    'c.childmoney.a': "Ich weiß es nicht genau. Ich schätze es.", // nieuw, nalezen
+    'c.childmoney': "Mehr Einkommen? Melde es, sonst zahlst du später zurück", // nieuw, nalezen
+    'c.childmoney.b': "Ein Zuschuss (toeslag) hilft bei Kosten wie Miete, Krankenversicherung oder Kinderbetreuung. Wie viel du bekommst, hängt von deinem Einkommen ab und davon, wer bei dir wohnt. Verdienst du mehr, oder zieht jemand bei dir ein? Melde es innerhalb von vier Wochen, sonst musst du später vielleicht viel zurückzahlen. Kindergeld ist etwas anderes: Das beantragst du bei der SVB, und es hängt nicht von deinem Einkommen ab. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.childmoney.p': "Ich möchte mein neues Einkommen melden.", // nieuw, nalezen
+    'c.childmoney.s': "Du wirst mehr Stunden arbeiten. Du bekommst einen Mietzuschuss. Was machst du?", // nieuw, nalezen
+    'c.childmoney.o1': "Dein neues Einkommen sofort melden.", // nieuw, nalezen
+    'c.childmoney.o2': "Auf einen Brief vom Finanzamt warten.", // nieuw, nalezen
+    'c.childmoney.o3': "Es am Ende des Jahres melden.", // nieuw, nalezen
+    'c.childmoney.w': "Dann stimmt der Betrag wieder, und du bekommst später keine hohe Rechnung.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "Sicher zu Hause", // nieuw, nalezen
+    'l.homesafe': "Wenn es zu Hause nicht sicher ist", // nieuw, nalezen
+    'w.ruzie': "der Streit (mit Worten)", // nieuw, nalezen
+    'w.slaan': "schlagen", // nieuw, nalezen
+    'w.verbieden': "verbieten (sagen, dass etwas nicht erlaubt ist)", // nieuw, nalezen
+    'w.opsluiten': "jemanden einsperren", // nieuw, nalezen
+    'w.huilen': "weinen", // nieuw, nalezen
+    'w.huiselijkgeweld': "die häusliche Gewalt (Gewalt durch Partner oder Familie)", // nieuw, nalezen
+    's.homesafe.1': "Ich habe Angst, nach Hause zu gehen.", // nieuw, nalezen
+    's.homesafe.2': "Es ist nicht meine Schuld.", // nieuw, nalezen
+    's.homesafe.3': "Kann ich mit jemandem sprechen?", // nieuw, nalezen
+    'c.homesafe.q': "Ist zu Hause alles in Ordnung?", // nieuw, nalezen
+    'c.homesafe.a': "Nein, nicht gut. Ich möchte gern reden.", // nieuw, nalezen
+    'c.homesafe': "Nicht sicher zu Hause? Veilig Thuis hört zu, Tag und Nacht", // nieuw, nalezen
+    'c.homesafe.b': "Schlagen, bedrohen, jemanden einsperren oder Geld wegnehmen ist nie erlaubt, auch nicht durch Partner oder Familie. Es ist nicht deine Schuld. Du kannst Veilig Thuis kostenlos anrufen, Tag und Nacht: 0800-2000. Du musst deinen Namen nicht sagen. Ist gerade Gefahr? Ruf 112 an.", // nieuw, nalezen
+    'c.homesafe.p': "Ich brauche Hilfe. Ich bin nicht sicher.", // nieuw, nalezen
+    'c.homesafe.s': "Eine Freundin erzählt, dass ihr Partner sie schlägt. Was machst du?", // nieuw, nalezen
+    'c.homesafe.o1': "Zuhören und ihr von Veilig Thuis erzählen.", // nieuw, nalezen
+    'c.homesafe.o2': "Sagen, dass das privat ist.", // nieuw, nalezen
+    'c.homesafe.o3': "Zu ihrem Partner gehen und wütend werden.", // nieuw, nalezen
+    'c.homesafe.w': "Sie entscheidet, was sie tut. Du hilfst, indem du zuhörst und weißt, wo es Hilfe gibt. Auch du kannst für einen Rat anrufen.", // nieuw, nalezen
+    'l.safehelp': "Hilfe bekommen", // nieuw, nalezen
+    'w.wijkteam': "das Nachbarschaftsteam (es hilft kostenlos bei Problemen zu Hause)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "der Sozialarbeiter, die Sozialarbeiterin (hilft dir bei Problemen)", // nieuw, nalezen
+    'w.opvang': "die Notunterkunft (ein sicherer Ort für einige Zeit)", // nieuw, nalezen
+    'w.scheiding': "die Scheidung, die Trennung", // nieuw, nalezen
+    'w.aangiftedoen': "Anzeige erstatten (bei der Polizei)", // nieuw, nalezen
+    'w.steunen': "unterstützen", // nieuw, nalezen
+    's.safehelp.1': "Ist dieses Gespräch geheim?", // nieuw, nalezen
+    's.safehelp.2': "Ich möchte Anzeige erstatten.", // nieuw, nalezen
+    's.safehelp.3': "Wo kann ich heute Nacht schlafen?", // nieuw, nalezen
+    'c.safehelp.q': "Möchten Sie, dass jemand mitgeht?", // nieuw, nalezen
+    'c.safehelp.a': "Ja, gern. Ich gehe lieber nicht allein.", // nieuw, nalezen
+    'c.safehelp': "Angst um deine Aufenthaltserlaubnis? Hol dir zuerst Rat", // nieuw, nalezen
+    'c.safehelp.b': "Manche Menschen bleiben bei einem gewalttätigen Partner, weil ihre Aufenthaltserlaubnis von ihm abhängt. Für Opfer von häuslicher Gewalt gibt es besondere Regeln: Manchmal kannst du eine eigene Erlaubnis bekommen. Lass dir damit also keine Angst machen. Frag Veilig Thuis oder eine Anwaltskanzlei, was für dich gilt. Eine Notunterkunft kann dir einen sicheren Schlafplatz geben, auch mit deinen Kindern. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.safehelp.p': "Kann ich mit einem Anwalt sprechen?", // nieuw, nalezen
+    'c.safehelp.s': "Jemand zu Hause sagt: „Wenn du gehst, wirst du ausgewiesen.“ Was machst du?", // nieuw, nalezen
+    'c.safehelp.o1': "Veilig Thuis oder einen Anwalt fragen, ob das stimmt.", // nieuw, nalezen
+    'c.safehelp.o2': "Es glauben und nicht mehr darüber sprechen.", // nieuw, nalezen
+    'c.safehelp.o3': "Deinen Pass abgeben, damit es ruhig bleibt.", // nieuw, nalezen
+    'c.safehelp.w': "Eine Drohung ist nicht dasselbe wie das Gesetz. Wer die Regeln kennt, kann dir sagen, was du tun kannst.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "Im Notfall", // nieuw, nalezen
+    'l.nlalert': "Eine Warnung auf deinem Handy", // nieuw, nalezen
+    'w.nlalert': "der NL-Alert (eine Warnung der Regierung auf deinem Handy)", // nieuw, nalezen
+    'w.binnenblijven': "drinnen bleiben", // nieuw, nalezen
+    'w.nieuws': "die Nachrichten", // nieuw, nalezen
+    'w.evacueren': "evakuieren (ein gefährliches Gebiet verlassen)", // nieuw, nalezen
+    'w.ramp': "die Katastrophe", // nieuw, nalezen
+    'w.overstroming': "die Überschwemmung", // nieuw, nalezen
+    's.nlalert.1': "Bleiben Sie drinnen und machen Sie die Fenster zu.", // nieuw, nalezen
+    's.nlalert.2': "Was steht in der Nachricht?", // nieuw, nalezen
+    's.nlalert.3': "Warne auch die Nachbarn.", // nieuw, nalezen
+    'c.nlalert.q': "Mein Handy macht viel Lärm. Was ist das?", // nieuw, nalezen
+    'c.nlalert.a': "Das ist ein NL-Alert. Lies die Nachricht.", // nieuw, nalezen
+    'c.nlalert': "Ein NL-Alert sagt, was los ist und was du tun musst", // nieuw, nalezen
+    'c.nlalert.b': "Ist in deiner Nähe Gefahr, zum Beispiel Rauch von einem großen Brand? Dann macht dein Handy ein lautes Geräusch und zeigt eine Nachricht: einen NL-Alert. Darin steht, was los ist und was du tun musst. Mach das sofort, und hilf Menschen, die es nicht lesen können. Manchmal ist es ein Test: Dann steht darin, dass du nichts tun musst.", // nieuw, nalezen
+    'c.nlalert.p': "Was müssen wir jetzt tun?", // nieuw, nalezen
+    'c.nlalert.s': "Du bekommst einen NL-Alert, aber du verstehst das Niederländisch nicht. Was machst du?", // nieuw, nalezen
+    'c.nlalert.o1': "Gleich jemanden fragen oder es übersetzen.", // nieuw, nalezen
+    'c.nlalert.o2': "Es wegklicken, denn es ist sicher Werbung.", // nieuw, nalezen
+    'c.nlalert.o3': "112 anrufen und fragen, was die Nachricht bedeutet.", // nieuw, nalezen
+    'c.nlalert.w': "Die Nachricht kann für deine Sicherheit wichtig sein. 112 ist nur da, wenn jemand sofort Hilfe braucht.", // nieuw, nalezen
+    'l.emergencykit': "Bereit für drei Tage", // nieuw, nalezen
+    'w.noodpakket': "das Notfallpaket (Sachen für den Fall, dass es keinen Strom oder kein Wasser gibt)", // nieuw, nalezen
+    'w.stroomuitval': "der Stromausfall", // nieuw, nalezen
+    'w.radio': "das Radio", // nieuw, nalezen
+    'w.deken': "die Decke", // nieuw, nalezen
+    'w.houdbaar': "lange haltbar (es wird nicht schnell schlecht)", // nieuw, nalezen
+    'w.powerbank': "die Powerbank (sie lädt dein Handy ohne Steckdose)", // nieuw, nalezen
+    's.emergencykit.1': "Der Strom ist ausgefallen.", // nieuw, nalezen
+    's.emergencykit.2': "Hast du eine Taschenlampe?", // nieuw, nalezen
+    's.emergencykit.3': "Wir haben Wasser für drei Tage.", // nieuw, nalezen
+    'c.emergencykit.q': "Hast du zu Hause ein Notfallpaket?", // nieuw, nalezen
+    'c.emergencykit.a': "Ja, mit Wasser, Essen und einem Radio.", // nieuw, nalezen
+    'c.emergencykit': "Wasser und Essen für drei Tage", // nieuw, nalezen
+    'c.emergencykit.b': "Die Regierung bittet alle, für drei Tage ohne Strom oder Wasser bereit zu sein. Leg zu Hause zusammen: Wasser (drei Liter pro Person und Tag), haltbares Essen, eine Taschenlampe, ein Radio mit Batterien, warme Decken und etwas Bargeld. Du musst nicht alles auf einmal kaufen. Macht in der Familie auch aus, wo ihr euch trefft.", // nieuw, nalezen
+    'c.emergencykit.p': "Haben wir genug Wasser im Haus?", // nieuw, nalezen
+    'c.emergencykit.s': "Du willst ein Notfallpaket machen, aber du hast wenig Geld. Was machst du?", // nieuw, nalezen
+    'c.emergencykit.o1': "Mit Wasser anfangen und jede Woche eine Sache kaufen.", // nieuw, nalezen
+    'c.emergencykit.o2': "Geld leihen und diese Woche alles kaufen.", // nieuw, nalezen
+    'c.emergencykit.o3': "Nichts tun, denn hier passiert das doch nie.", // nieuw, nalezen
+    'c.emergencykit.w': "Oft hast du schon viel zu Hause. Jeder kleine Schritt hilft.", // nieuw, nalezen
   },
 };
 

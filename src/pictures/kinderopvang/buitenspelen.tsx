@@ -1,3 +1,6 @@
+import { grasstrook } from '../echt/figspul2';
+import { Zon } from '../echt/vast';
+import { vlieger } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Move, PAL, SKIN } from '../kit';
 import { Child } from '../child';
@@ -9,11 +12,9 @@ export default {
   'w.buitenspelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The sun */}
-      <circle cx="24" cy="24" r="11" fill={PAL.yellow} />
-      <path d="M24 6V9M24 39V42M6 24H9M39 24H42M11 11L13.4 13.4M34.6 34.6L37 37M11 37L13.4 34.6M34.6 13.4L37 11" stroke={PAL.yellow} strokeWidth="3.2" />
+      <Zon x={24} y={24} r={13} />
       {/* The grass */}
-      <path d="M8 104Q8 94 20 94H100Q112 94 112 104V106H8Z" fill={PAL.leaf} />
-      <path d="M80 94H100Q112 94 112 104V106H80Z" fill={PAL.leafShade} />
+      <g transform="translate(0 -2)">{grasstrook()}</g>
       {/* The child (child.tsx), running to the right, the kite's string in its raised hand */}
       <Child
         x={44} y={99} s={1.12} age="child" step={1} skin={SKIN.jada} hair="tails" tone="dark" lash
@@ -22,11 +23,8 @@ export default {
       />
       {/* The kite on its string, swaying from the hand */}
       <Move kind="turn" turn={28} at={[66, 40]}>
-        <path d="M66 40Q84 46 96 40" fill="none" stroke={PAL.slate} strokeWidth="1.8" />
-        <path d="M96 40Q91 47 97 52Q102 58 97 64" fill="none" stroke={PAL.red} strokeWidth="2.2" />
-        <path d="M96 8L108 22L96 40L84 22Z" fill={PAL.red} />
-        <path d="M96 8L108 22L96 22Z" fill={PAL.redShade} />
-        <path d="M84 22H108M96 8V40" stroke={PAL.yellow} strokeWidth="2.2" />
+        <path d="M66 40Q86 40 96 23" fill="none" stroke={PAL.steelDark} strokeWidth="1.2" />
+        {vlieger()}
       </Move>
     </g>
   ),

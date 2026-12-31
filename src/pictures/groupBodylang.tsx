@@ -1,6 +1,11 @@
 import type { JSX } from 'react';
-import { Bust } from './bust';
-import { Arrow, Hand, Handshake, Motion, Move, PAL, SKIN, Sparkle } from './kit';
+import { Bust, Figure } from './bust';
+import { Handshake } from './handen';
+import { Arrow } from './kitMeer';
+import { Ground, Hand, Move, PAL, r1, SKIN, Sparkle } from './kit';
+import { ThumbUp } from './handwerk';
+import { Film } from './film';
+import { zacht } from './gang';
 
 /**
  * Word pictures of "Lichaamstaal" (l.bodylang) and "Gebaren op de werkvloer" (l.handsigns), in
@@ -29,24 +34,27 @@ function SoundIn({ x, y }: { x: number; y: number }) {
 }
 
 export default {
-  // "een hand geven": to shake hands — two hands from both sides shake (the kit's handshake, as
-  // "de afspraak", w.afspraak, but without its tick), a short up-and-down arrow on each side.
+  // "een hand geven": to shake hands — Henk and Amina stand opposite each other and shake hands, both
+  // pleased.
   'w.handgeven': () => (
-    <g>
-      <Handshake x={60} y={70} s={1.06} rotate={-8} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
-      {/* Short up-and-down arrows on both sides: the hands shake */}
-      <g stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        <path d="M22 28V50M17 33L22 27L27 33M17 45L22 51L27 45" />
-        <path d="M98 90V112M93 95L98 89L103 95M93 107L98 113L103 107" />
-      </g>
-    </g>
+    <Film ms={2800} draw={(t) => {
+      const d = t >= 1 ? 0 : -2.6 * Math.abs(Math.sin(t * Math.PI * 3)) * (1 - zacht(t, 0.8, 1));
+      return (
+        <g>
+          <Ground cx={60} cy={106} rx={48} ry={4} />
+          <Figure who="henk" x={27} y={106} s={1} step={0.15} hand={false} near={[[13, -61], [23, r1(-62 + d)]]} />
+          <Figure who="amina" x={93} y={106} s={1} step={0.15} left hand={false} near={[[13, -61], [23, r1(-62 + d)]]} />
+          <Handshake x={60} y={r1(44 + d)} s={0.36} rotate={-4} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
+        </g>
+      );
+    }} />
   ),
 
   // "knikken": to nod — Bram, pleased, his head tipped forward a little; beside his chin a short
-  // arrow with a head at both ends, up and down. On the intro card the head nods once.
+  // arrow with a head at both ends, up and down. On the intro card the head nods.
   'w.knikken': () => (
     <g>
-      <Bust who="bram" x={52} y={122} scale={0.74} expr="pleased" tilt={6} />
+      <Bust who="bram" x={52} y={122} scale={0.74} expr="pleased" tilt={6} knik />
       <g strokeLinecap="round" strokeLinejoin="round">
         <path d="M96 38V82" stroke={PAL.sky} strokeWidth="6" />
         <path d="M86 46L96 33L106 46Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" />
@@ -55,12 +63,10 @@ export default {
     </g>
   ),
 
-  // "glimlachen": to smile — Jada, close up, with a warm smile; a sparkle beside her face.
+  // "glimlachen": to smile — Jada's face, large, with a clear smile.
   'w.glimlachen': () => (
     <g>
-      <Bust who="jada" x={58} y={124} scale={0.8} expr="joy" />
-      <Sparkle x={100} y={40} r={9} color={PAL.yellow} />
-      <Sparkle x={18} y={58} r={6} color={PAL.yellow} />
+      <Bust who="jada" x={60} y={142} scale={1.12} expr="joy" />
     </g>
   ),
 
@@ -75,25 +81,15 @@ export default {
   // "serieus": serious — Amina close up, a calm face without a smile, looking straight at you.
   'w.serieus': () => (
     <g>
-      <Bust who="amina" x={60} y={128} scale={0.86} expr="neutral" />
+      <Bust who="amina" x={60} y={128} scale={0.86} emotion="serious" />
     </g>
   ),
 
   // "de duim omhoog": thumbs up — one big hand in a yellow sleeve, the thumb up; a sparkle by it.
   'w.duimomhoog': () => (
     <g>
-      <Hand pose="thumb" x={58} y={112} scale={1.5} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <ThumbUp x={79} y={69} mirror scale={1.42} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Sparkle x={94} y={30} r={9} color={PAL.yellow} />
-    </g>
-  ),
-
-  // "zwaaien": to wave — Amina waves her raised hand to and fro (short marks beside it). On the
-  // intro card the hand waves.
-  'w.zwaaien': () => (
-    <g>
-      <Bust who="amina" x={48} y={122} scale={0.7} expr="pleased" reach={[{ side: 'r', x: 99, y: 62, rotate: 6, scale: 0.72, fore: 27, move: { kind: 'wave', turn: -16 } }]} />
-      <Motion x={92} y={22} dir={-150} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
-      <Motion x={114} y={30} dir={-30} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
     </g>
   ),
 
@@ -101,7 +97,7 @@ export default {
   // to it from the right.
   'w.verstaan': () => (
     <g>
-      <Bust who="bram" x={46} y={124} scale={0.74} expr="thinking" reach={[{ side: 'r', x: 70, y: 82, rotate: -8, scale: 0.6, pose: 'open', mirror: true, elbow: [80, 116] }]} />
+      <Bust who="bram" look="l" x={46} y={124} scale={0.74} expr="thinking" reach={[{ side: 'r', x: 62.5, y: 85, rotate: 20, scale: 0.58, pose: 'side', mirror: true, elbow: [76, 126] }]} />
       <SoundIn x={88} y={62} />
     </g>
   ),
@@ -110,7 +106,7 @@ export default {
   // goes up once.
   'w.omhoog': () => (
     <g>
-      <Hand pose="point" x={38} y={116} scale={1.2} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="point" x={38} y={100} scale={1.1} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       <Move kind="slow" dy={20} once>
         <Arrow from={[88, 104]} to={[88, 14]} color={PAL.sky} width={11} head={18} />
       </Move>
@@ -121,7 +117,7 @@ export default {
   // arrow goes down once.
   'w.omlaag': () => (
     <g>
-      <Hand pose="point" x={38} y={4} rotate={180} scale={1.2} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="point" x={38} y={20} rotate={180} scale={1.1} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       <Move kind="slow" dy={-20} once>
         <Arrow from={[88, 16]} to={[88, 106]} color={PAL.sky} width={11} head={18} />
       </Move>

@@ -32,6 +32,11 @@ import { be as evbike } from './units/evbike';
 import { be as field } from './units/field';
 import { be as feast } from './units/feast';
 import { be as caseworker } from './units/caseworker';
+import { be as doctor } from './units/doctor';
+import { be as findhome } from './units/findhome';
+import { be as digid } from './units/digid';
+import { be as safehome } from './units/safehome';
+import { be as alert } from './units/alert';
 
 /**
  * The Belgian lessons and tips: a file of their own, loaded only for a learner in Belgium
@@ -47,6 +52,7 @@ export const BY_NL: Record<string, BeTaal | undefined> = {
   'u.grow': grow, 'u.health': health, 'u.money': money, 'u.travel': travel, 'u.lost': lost, 'u.shop': shop,
   'u.ai': ai, 'u.kas': kas, 'u.stage': stage, 'u.society': society, 'u.online': online,
   'u.uitzend': uitzend, 'u.evbike': evbike, 'u.field': field, 'u.feast': feast, 'u.caseworker': caseworker,
+  'u.doctor': doctor, 'u.findhome': findhome, 'u.digid': digid, 'u.safehome': safehome, 'u.alert': alert,
 };
 
 /** Where this file was loaded from (saved with the app for offline use). */

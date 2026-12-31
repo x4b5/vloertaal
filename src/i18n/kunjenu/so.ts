@@ -188,7 +188,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Waan sheegi karaa in cadaadisku xad-dhaafay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Wareejinta waan ka sheegi karaa wixii dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Waan ka codsan karaa qof inuu mar kale i tuso.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Waan sheegi karaa in si ka duwan la iila dhaqmo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Waan weydiisan karaa qorshe lacag-bixineed.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Waan sheegi karaa inaanan reachtruck kaxayn tababar la'aan.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -243,6 +242,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Waan u wareejin karaa ballan dowladda hoose waqti kale.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Waan sheegi karaa qaybta shaqada ee aan shaqo ka raadinayo.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Waan sheegi karaa meesha aan ka imid iyo meesha aan deggenahay.", // nieuw, nalezen
+    'kjn.u.family.2': "Wax ayaan ka sheegi karaa qoyskayga.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Dukaanka waan ku weydiin karaa meesha wax yaallo.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Cabbir kale waan codsan karaa.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Waan sheegi karaa saacadda.", // nieuw, nalezen
+    'kjn.u.clock.2': "Waan fahmi karaa taariikh leh maalin iyo bil.", // nieuw, nalezen
+    'kjn.u.clock.3': "Waan fahmi karaa tirooyinka ilaa kun.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Waan sheegi karaa cidda uu qof yahay.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Waan sheegi karaa meesha i xanuunaysa.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Waan sheegi karaa goorta aan shaqeeyo: maalintii, galabtii ama habeenkii.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Waan ka sheekayn karaa waxa aan jeclahay waqtigayga firaaqada.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Dhakhtarka waan u sheegi karaa waxa i haya.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Dhakhtarka qoyska ballan waan ka samaysan karaa.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Waan sheegi karaa waxa gurigayga ka jaban.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Waan weydiin karaa inaan qayb-qayb u bixin karo.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Waan sheegi karaa in dakhligaygu isbeddelay.", // nieuw, nalezen
+    'kjn.u.digid.2': "Waan sheegi karaa inaanan koodhkayga cidna siin.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Waan sheegi karaa inaan caawimo u baahanahay.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Waan weydiin karaa in sheekadu qarsoodi tahay.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Waan weydiin karaa waxa digniin ku qoran.", // nieuw, nalezen
+    'kjn.u.alert.2': "Waan sheegi karaa waxa ku jira xidhmada degdegga.", // nieuw, nalezen
   },
 };
 export default t;

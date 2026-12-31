@@ -296,6 +296,7 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.hirer.a.why': 'De vraag is of je ergens nieuw wilt beginnen: ja, en een vraag over de tijd.',
   'c.phases.a.why': 'Je hoort dat de opdracht stopt: oké, en je vraagt om ander werk.',
   'c.deductions.a.why': 'Je hoort over een inhouding: je vraagt of dat mag, en zoekt het uit.',
+  'c.breaking.a.why': 'De vraag is wat er is gebeurd: je zegt eerlijk wat er viel, en dat het kapot is.',
   'c.agencyhome.a.why': 'Je moet snel uit de woning: dat is kort, en eerst vraag je advies.',
   'c.size.a.why': 'De vraag is hoe groot de vloer is: de berekening, en de uitkomst.',
   'c.vancheck.a.why': 'De vraag is of de bus in orde is: nee, en wat er kapot is.',
@@ -470,4 +471,45 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.langroute.a.why': 'Gevraagd hoe het op school gaat: wat goed gaat, en wat moeilijk is.',
   'c.towork.a.why': 'Gevraagd in welke branche: de techniek, en je vroegere beroep.',
   'c.passon.a.why': 'Gevraagd of er iets veranderd is: ja, je werkt nu, en hoeveel uur.',
+  // "Jezelf en je familie" (u.family, 23 December 2026).
+  'c.aboutme.a.why': 'Gevraagd waar je vandaan komt: je land, en waar je nu woont.',
+  'c.myfamily.a.why': 'Gevraagd naar broers of zussen: ja, en hoeveel.',
+  'c.together.a.why': 'Gevraagd naar je weekend: bij wie je op bezoek gaat, en het nieuws.',
+  // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+  'c.foodday.a.why': 'Gevraagd wat je eet: noem het, en vraag hetzelfde terug.',
+  'c.supermarket.a.why': 'Gevraagd of je de bon wilt: ja, en je vraagt om een tas.',
+  'c.clothes.a.why': 'Gevraagd of je hulp nodig hebt: ja, en wat je zoekt.',
+  // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+  'c.clocktime.a.why': 'Gevraagd hoe laat je begint: de tijd, en hoe je komt.',
+  'c.months1.a.why': 'Gevraagd naar je verjaardag: de maand, en je vraagt het terug.',
+  'c.months2.a.why': 'Gevraagd wanneer je vakantie is: de maand, en hoelang.',
+  'c.bignumbers.a.why': 'Gevraagd hoeveel het er zijn: het getal, en dat je het nagekeken hebt.',
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  'c.peoplearound.a.why': 'Gevraagd wie zij is: wat ze van je is, en haar naam.',
+  'c.feelings.a.why': 'Gevraagd waarom jullie lachen: je geeft de reden.',
+  'c.headtotoe.a.why': 'Gevraagd of het gebroken is: nee, maar je zegt dat het pijn doet.',
+  'c.howitlooks.a.why': 'Gevraagd of hij dik genoeg is: nee, en waarom.',
+  'c.whatcolour.a.why': 'Gevraagd naar de kleur: je noemt de kleur.',
+  'c.daynight.a.why': 'Gevraagd naar de nacht: nee, en wanneer je wel werkt.',
+  'c.seasons.a.why': 'Gevraagd naar de winter: ja, en nog iets erbij.',
+  'c.intown.a.why': 'Gevraagd waar: je noemt de plek.',
+  'c.lunchtime.a.why': 'Gevraagd of je suiker wilt: nee, beleefd gezegd.',
+  'c.freetime.a.why': 'Gevraagd naar jouw sport: je noemt hem, en zegt nog iets.',
+  // "Bij de dokter" (u.doctor, 23 December 2026).
+  'c.symptoms.a.why': 'Gevraagd sinds wanneer: hoeveel dagen, en dat het erger wordt.',
+  'c.gpvisit.a.why': 'Gevraagd naar medicijnen: ja, hoeveel en wanneer.',
+  'c.pregnancy.a.why': 'Gevraagd wanneer de baby komt: de maand, en dat het de eerste is.',
+  // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+  'c.homesearch.a.why': 'Gevraagd of je op de lijst staat: ja, en sinds wanneer.',
+  'c.rentproblem.a.why': 'Gevraagd wat het probleem is: wat je ziet en waar, met foto\'s.',
+  'c.energybill.a.why': 'Gevraagd waarom de rekening hoog is: je geeft de reden.',
+  // "DigiD en toeslagen" (u.digid, 23 December 2026).
+  'c.digidlogin.a.why': 'Gevraagd om je DigiD: nee, want die is alleen van jou.',
+  'c.childmoney.a.why': 'Gevraagd naar je inkomen: je weet het niet precies, dus je schat het.',
+  // "Veilig thuis" (u.safehome, 23 December 2026).
+  'c.homesafe.a.why': 'Gevraagd hoe het thuis gaat: niet goed, en je wilt praten.',
+  'c.safehelp.a.why': 'Gevraagd of er iemand mee moet: ja, je wilt niet alleen gaan.',
+  // "Noodsituaties" (u.alert, 23 December 2026).
+  'c.nlalert.a.why': 'Gevraagd wat het lawaai is: een waarschuwing, en wat je nu doet.',
+  'c.emergencykit.a.why': 'Gevraagd naar een noodpakket: ja, en wat erin zit.',
 };

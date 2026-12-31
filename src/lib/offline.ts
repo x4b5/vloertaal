@@ -17,7 +17,7 @@ import { persistStorage } from './install';
 import { dataSaverOn } from './dataSaver';
 import { ensureRegionTexts, ensureWorkSectors, isRegionTextsLoaded, isWorkSectorsLoaded, LANG_CODES, loadedPackUrls } from '../i18n';
 import { anyRegionLoaded, loadedRegionUrls } from '../content/regio';
-import { loadedPicturesUrl } from '../pictures';
+import { loadedPictureUrls } from '../pictures';
 
 /**
  * "Save for offline", per unit: on a bus, in a greenhouse or on a site without signal the unit
@@ -229,9 +229,8 @@ export function shellUrls(): string[] {
   }
   // The help language's own file (loaded on demand, src/i18n/index.ts), whatever the resource list
   // kept; and the learner's region's file and its texts (src/content/regio), when a region is on.
-  for (const url of [...loadedPackUrls(), ...loadedRegionUrls()]) sameOrigin(url);
-  const pics = loadedPicturesUrl();
-  if (pics) sameOrigin(pics);
+  // And the word pictures' files (src/pictures).
+  for (const url of [...loadedPackUrls(), ...loadedRegionUrls(), ...loadedPictureUrls()]) sameOrigin(url);
   // The "Zo werkt het hier" tips (their own file, src/lib/tips.ts).
   const tips = loadedTipsUrl();
   if (tips) sameOrigin(tips);
@@ -470,7 +469,7 @@ export function warmUrls(own: (string | undefined)[], resources: string[], origi
 export function warmLanguageCache(): void {
   if (!navigator.serviceWorker?.controller) return;
   const resources = (performance.getEntriesByType?.('resource') ?? []).map((e) => e.name);
-  for (const url of warmUrls([...loadedPackUrls(), ...loadedRegionUrls(), loadedPicturesUrl(), loadedTipsUrl(), loadedLessonTextsUrl(), loadedBeTaalUrl()], resources, location.origin)) fetch(url).catch(() => {});
+  for (const url of warmUrls([...loadedPackUrls(), ...loadedRegionUrls(), ...loadedPictureUrls(), loadedTipsUrl(), loadedLessonTextsUrl(), loadedBeTaalUrl()], resources, location.origin)) fetch(url).catch(() => {});
 }
 
 /**

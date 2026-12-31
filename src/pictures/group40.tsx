@@ -1,6 +1,13 @@
+import { Armen, Romp, Schrijfarm } from './echt/tafelmens';
+import { leuning, tafelblad, tafelvlak } from './echt/aantafel';
+import { lamp } from './echt/werkspul';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow, Dots } from './kitMeer';
+import { Box, Ground, Hand, Motion, Move, PAL, r1, SKIN, Sparkle } from './kit';
+import { Bubble } from './kitMeer';
+import { Film } from './film';
+import { zacht } from './gang';
 
 /**
  * Word pictures, group 40 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -15,18 +22,6 @@ import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine,
  *    paper on it, a bubble between them), the idea (a lamp that is lit) and raising your hand
  *    (Jada, one hand straight up). "de beurt", "de mening" and "de agenda" have no picture.
  */
-
-/** A table seen from the front: the top and two legs (the people sit behind it). */
-function Table({ x = 10, y = 84, w = 100 }: { x?: number; y?: number; w?: number }) {
-  return (
-    <g>
-      <rect x={x + 8} y={y + 8} width="7" height="18" rx="2" fill={PAL.cardDark} />
-      <rect x={x + w - 15} y={y + 8} width="7" height="18" rx="2" fill={PAL.cardDark} />
-      <rect x={x} y={y} width={w} height="11" rx="3" fill={PAL.wood} />
-      <path d={`M${x + 4} ${y + 2.6}H${x + w - 4}`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
 
 /** A stack of three boxes; `lean` turns the upper two (crooked), else they stand straight. */
 function Stack({ lean = false }: { lean?: boolean }) {
@@ -51,14 +46,26 @@ export default {
   'w.dichtplakken': () => (
     <g>
       <Ground cx={56} cy={106} rx={46} ry={4} />
-      <Box x={12} y={60} w={68} h={44} depth={20} />
-      {/* The roll of tape at the back end of the strip: on the intro card it rolls over the box
-          along the strip to here (taping it shut) */}
-      <Move kind="from" dx={-30} dy={8} once>
-        <circle cx="68" cy="42" r="12" fill="#f6dcae" />
-        <circle cx="68" cy="42" r="11" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
-        <circle cx="68" cy="42" r="5" fill={PAL.cardDark} />
-      </Move>
+      <Box x={12} y={60} w={68} h={44} depth={20} tape={false} />
+      {/* The roll goes over the box, turning, and the tape comes off it behind it */}
+      <Film ms={3000} draw={(t) => {
+        const q = 1 - zacht(t, 0.16, 0.94);
+        const p = r1(q);
+        return (
+          <>
+            <clipPath id="plakband"><path d={`M0 120V${r1(41 + 26 * q)}H120V120Z`} /></clipPath>
+            <g clipPath="url(#plakband)"><Box x={12} y={60} w={68} h={44} depth={20} /></g>
+            <g transform={`translate(${r1(-22 * p)} ${r1(20 * p)})`}>
+              <Hand pose="pinch" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} arm={100} />
+              <circle cx="68" cy="42" r="12" fill="#f6dcae" />
+              <circle cx="68" cy="42" r="11" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
+              <path d="M68 42V31.500" stroke={PAL.cardShade} strokeWidth="1.200" transform={`rotate(${r1(-140 * q)} 68 42)`} />
+              <circle cx="68" cy="42" r="5" fill={PAL.cardDark} />
+              <Hand pose="knijp" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} />
+            </g>
+          </>
+        );
+      }} />
       <CurveArrow from={[22, 40]} to={[52, 20]} bend={-8} color={PAL.green} width={6} head={11} />
     </g>
   ),
@@ -85,18 +92,23 @@ export default {
   // people read as "a conversation" (see "het gesprek", w.gesprek), not as the team.
   'w.werkoverleg': () => (
     <g>
-      <Bust who="amina" x={23} y={101} scale={0.5} expr="pleased" />
-      <Bust who="bram" x={97} y={101} scale={0.5} expr="pleased" flip />
-      <Bust who="henk" x={60} y={100} scale={0.52} expr="pleased" talk />
-      <Table x={4} y={90} w={112} />
-      {[[16, 30], [50, 70], [86, 104]].map(([a, b]) => (
-        <g key={a}>
-          <path d={`M${a} 93H${b}L${b + 2} 89.4H${a + 2}Z`} fill={PAL.paper} />
-          <path d={`M${a + 4} 91.2H${b - 5}`} stroke={PAL.line} strokeWidth="1.3" strokeLinecap="round" />
-        </g>
-      ))}
-      <Bubble x={66} y={6} w={40} h={24} tail="left">
-        <Dots cx={86} cy={18} gap={9} r={3} />
+      <g transform="translate(21 57) scale(0.68)">{leuning()}</g>
+      <g transform="translate(60 57) scale(0.68)">{leuning()}</g>
+      <g transform="translate(99 57) scale(0.68)">{leuning()}</g>
+      <Romp who="amina" x={21} y={85} scale={0.46} />
+      <Romp who="bram" x={99} y={85} scale={0.46} />
+      <Romp who="henk" x={60} y={85} scale={0.46} />
+      <Bust who="amina" x={21} y={85} scale={0.46} expr="pleased" />
+      <Bust who="bram" x={99} y={85} scale={0.46} expr="pleased" flip />
+      <Bust who="henk" x={60} y={85} scale={0.46} expr="pleased" talk />
+      {tafelvlak()}
+      {[21, 60, 99].map((x) => <g key={x} transform={`translate(${x} 109) scale(.72)`}>{tafelblad()}</g>)}
+      <Armen who="amina" x={21} y={85} k={0.46} sleeve={[PAL.green, PAL.greenShade]} wat="l" />
+      <Schrijfarm who="amina" x={21} y={85} scale={0.46} elbow={[41, 91.500]} pen={[21, 107.500]} s={0.29} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="henk" x={60} y={85} k={0.46} />
+      <Armen who="bram" x={99} y={85} k={0.46} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Bubble x={64} y={3} w={36} h={21} naar={[68, 60, 78]}>
+        <Dots cx={82} cy={13.5} gap={8} r={2.7} />
       </Bubble>
     </g>
   ),
@@ -107,26 +119,9 @@ export default {
   'w.idee': () => (
     <g>
       <Move kind="show" once>
-        <Motion x={60} y={20} dir={-90} spread={120} n={5} len={8} gap={6} color={PAL.yellowShade} width={4} />
+        <Motion x={60} y={47} dir={-90} spread={200} n={7} len={7} gap={39} color={PAL.yellowShade} width={4} />
       </Move>
-      <rect x="48" y="80" width="24" height="18" rx="4" fill={PAL.mist} />
-      <path d="M48 86H72M48 92H72" stroke={PAL.steel} strokeWidth="2" />
-      <rect x="53" y="96" width="14" height="8" rx="4" fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[86, 52, 16, 40]}>
-        <path d="M60 22C76 22 88 34 88 50C88 61 81 67 77 73C75 76 74 78 74 82H46C46 78 45 76 43 73C39 67 32 61 32 50C32 34 44 22 60 22Z" fill={PAL.yellow} />
-      </Shade>
-      <path d="M54 80V66L60 60L66 66V80" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round" />
-      <Shine d="M42 46Q43 34 54 30" color={PAL.yellowShine} width={4.5} opacity={0.8} />
-    </g>
-  ),
-
-  // "je hand opsteken": to raise your hand — Jada raises one hand straight up, her other arm down.
-  // On the intro card her hand goes up.
-  // Once and slowly (the hand goes up: it happens once).
-  'w.handopsteken': () => (
-    <g>
-      {/* A raised arm from her shoulder, not a hand in the air (6 December 2026) */}
-      <Bust who="jada" x={52} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 92, y: 52, rotate: 4, scale: 0.6, elbow: [94, 84], move: { kind: 'turn', turn: 50, once: true } }]} />
+      {lamp()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

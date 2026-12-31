@@ -4,7 +4,8 @@ import { KEYS } from './storageKeys';
  * "Tijd per woord" (the owner, 19 December 2026: "een schuifknop waarmee de gebruiker kan bepalen
  * hoe snel de flow gaat"): how much time a new word's card gives, on a slider in Settings (Lessen,
  * under Tempo). One card of a new word runs in four parts (src/components/Exercises.tsx IntroCard):
- *  1. the picture and the meaning, then the Dutch word appears (WORD_AFTER_MEANING_MS);
+ *  1. the picture and the meaning, then the Dutch word appears: when the learner taps "Luister" (28 December
+ *     2026), or by itself on a word seen before and in Settings' example (WORD_AFTER_MEANING_MS);
  *  2. the word is said (its speed is "Tempo", src/lib/tempo.ts: not this slider);
  *  3. "Zeg het hardop": the bar that gives the time to say it yourself (src/lib/sayAloud.ts turnMs);
  *  4. a short pause (ECHO_GAP_MS), and the word is said once more ("Klopte het?").
@@ -57,6 +58,15 @@ export function forgetWordTime(): void {
 /** The factor of a step (the chosen one by default). */
 export function wordTimeFactor(step = wordTimeStep()): number {
   return WORD_TIME_FACTORS[valid(step) ? step : WORD_TIME_DEFAULT];
+}
+
+/**
+ * After "Luister" the Dutch word shows at once and is said this much later, so the learner reads it
+ * first (Xavier, 28 December 2026: 0.8 s, longer for a longer word): 60 ms more for every letter past
+ * eight, at most 2 s, times "Tijd per woord". The button is out of sight meanwhile (LessonPlayer).
+ */
+export function readMs(nl: string, factor = wordTimeFactor()): number {
+  return Math.round(Math.min(2000, 800 + 60 * Math.max(0, nl.replace(/[^\p{L}]/gu, '').length - 8)) * factor);
 }
 
 /** The Dutch name of each step (Settings shows it in the help language too). */

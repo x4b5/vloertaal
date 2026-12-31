@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Cross, PAL, Shade, Tick } from '../kit';
+import { Cross, Tick } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 /** One rule on the board: an icon in a round frame, two text lines, and a tick or a cross. */
 const row = (y: number, icon: ReactNode, ok: boolean) => (

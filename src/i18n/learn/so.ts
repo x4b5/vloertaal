@@ -284,6 +284,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Waxaa la weydiiyay inaad meel cusub ka bilowdo: haa, iyo su'aal ku saabsan waqtiga.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Waxaa la sheegay in shaqadu joogsanayso: hagaag, oo shaqo kale ayaad weydiinaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Waxaa lagu sheegay jarid: waxaad weydiinaysaa in la oggol yahay, oo waad hubinaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Waxaa la weydiinayaa waxa dhacay: si daacad ah ayaad u sheegaysaa waxa dhacay iyo inuu jabay.", // nieuw, nalezen
     'c.agencyhome.a.why': "Waxaa la yiri dhowaan ka bax: taasi waa gaaban tahay, oo marka hore talo ayaad weydiinaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Waxaa la sheegay in jadwalku isbeddelay: hagaag, iyo maalintee.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -459,6 +460,47 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Waxaa lagu weydiiyay sida dugsigu u socdo: waxa si fiican u socda, iyo waxa adag.", // nieuw, nalezen
     'c.towork.a.why': "Waxaa lagu weydiiyay qaybta shaqada: farsamada, iyo shaqadii aad hore u haysay.", // nieuw, nalezen
     'c.passon.a.why': "Waxaa lagu weydiiyay haddii wax isbeddeleen: haa, hadda waad shaqeysaa, iyo immisa saacadood.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Waxaa lagu weydiiyay meesha aad ka timid: dalkaaga, iyo meesha aad hadda deggan tahay.", // nieuw, nalezen
+    'c.myfamily.a.why': "Waxaa lagu weydiiyay walaalahaaga: haa, iyo tirada.", // nieuw, nalezen
+    'c.together.a.why': "Waxaa lagu weydiiyay dhammaadka toddobaadka: cidda aad booqanayso, iyo warka cusub.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Waxaa lagu weydiiyay waxa aad cunto: waad sheegtaa, isla su'aashana waad celisaa.", // nieuw, nalezen
+    'c.supermarket.a.why': "Waxaa lagu weydiiyay inaad rasiidka rabto: haa, bacna waad codsataa.", // nieuw, nalezen
+    'c.clothes.a.why': "Waxaa lagu weydiiyay inaad caawimo rabto: haa, iyo waxa aad raadinayso.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Waxaa lagu weydiiyay goorta aad bilaabayso: saacadda, iyo sida aad ku imanayso.", // nieuw, nalezen
+    'c.months1.a.why': "Waxaa lagu weydiiyay dhalashadaada: bisha, isla su'aashana waad celisaa.", // nieuw, nalezen
+    'c.months2.a.why': "Waxaa lagu weydiiyay fasaxaaga: bisha, iyo muddada.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Waxaa lagu weydiiyay tirada: nambarka, iyo inaad hubisay.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Waxaa lagu weydiiyay cidda ay tahay: waxa ay kuu tahay, iyo magaceeda.", // nieuw, nalezen
+    'c.feelings.a.why': "Waxaa la idin weydiiyay sababta aad u qoslaysaan: waxaad sheegaysaa sababta.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Waxaa lagu weydiiyay inay jaban tahay: maya, laakiin waxaad sheegaysaa inay xanuunayso.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Waxaa lagu weydiiyay inay ku filan tahay: maya, iyo sababta.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Waxaa lagu weydiiyay midabka: waxaad sheegaysaa midabka.", // nieuw, nalezen
+    'c.daynight.a.why': "Waxaa lagu weydiiyay habeenka: maya, iyo goorta aad shaqayso.", // nieuw, nalezen
+    'c.seasons.a.why': "Waxaa lagu weydiiyay jiilaalka: haa, iyo wax dheeraad ah.", // nieuw, nalezen
+    'c.intown.a.why': "Waxaa lagu weydiiyay xagga: waxaad sheegaysaa meesha.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Waxaa lagu weydiiyay sonkor: maya, si edeb leh.", // nieuw, nalezen
+    'c.freetime.a.why': "Waxaa lagu weydiiyay isboortigaaga: waad sheegaysaa, wax kalena waad ku dartaa.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Waxaa lagu weydiiyay goorta ay bilaabatay: maalmaha, iyo inay ka sii darayso.", // nieuw, nalezen
+    'c.gpvisit.a.why': "Waxaa lagu weydiiyay dawooyinka: haa, immisa iyo goorma.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Waxaa lagu weydiiyay goorta ilmuhu dhalanayo: bisha, iyo inuu yahay kii ugu horreeyay.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Waxaa lagu weydiiyay inaad liiska ku jirto: haa, iyo ilaa goorma.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Waxaa lagu weydiiyay dhibaatada: waxa aad aragto iyo meesha, sawirro la socdaan.", // nieuw, nalezen
+    'c.energybill.a.why': "Waxaa lagu weydiiyay sababta biilku u badan yahay: sababta ayaad sheegtaa.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "Waxaa lagu weydiistay DigiD-gaaga: maya, waayo adiga keliya ayaa iska leh.", // nieuw, nalezen
+    'c.childmoney.a.why': "Waxaa lagu weydiiyay dakhligaaga: si sax ah uma garanaysid, markaa waad qiyaastaa.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Waxaa lagu weydiiyay xaaladda guriga: ma fiicna, waxaadna rabtaa inaad hadasho.", // nieuw, nalezen
+    'c.safehelp.a.why': "Waxaa lagu weydiiyay in qof ku raaco: haa, ma rabtid inaad keligaa tagto.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Waxaa lagu weydiiyay buuqa: waa digniin, iyo waxa hadda la sameeyo.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Waxaa lagu weydiiyay xidhmada degdegga: haa, iyo waxa ku jira.", // nieuw, nalezen
   },
 };
 export default t;

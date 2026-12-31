@@ -64,6 +64,8 @@ regels die we in de code aanhouden, en wat er al gedaan is.
   - Op de pagina staat een klein voorbeeld van de startpagina dat meteen verandert. Je blijft op de pagina na het kiezen.
 
 - **Lettergrootte in oefeningen:** drie vaste maten en een kleine (`--fs-word` 28 px, `--fs-question` 22 px, `--fs-answer` 18 px, `--fs-small` 16 px), in rem zodat "Tekstgrootte" ze meeschaalt. Arabisch, Farsi, Dari en Tigrinya: antwoorden 2 px groter.
+  - Op een breed scherm (vanaf 760 px) heeft een les precies vier maten: 32 px voor het Nederlandse woord, 22 px voor de opdracht en Nederlandse zinnen, 20 px voor antwoorden en betekenissen, 16 px voor kleine tekst. Het Nederlandse woord is altijd het grootst (Xavier, 28 december 2026; `src/tekst.css`, getest in `e2e/fit.flow.ts`).
+  - Op een telefoon volgen woorden en zinnen de breedte; labels en kleine regels zijn 16 px.
 - **Uitleg in Werkregels (keuze B):**
   - Een goed antwoord geeft geen eigen reactie ("Goed. Zo weet …") meer, alleen de uitleg.
   - De uitleg is de kern in één of twee zinnen (`why`). Voorzichtige woorden ("meestal", "in de meeste bedrijven") blijven in beeld.
@@ -76,6 +78,20 @@ regels die we in de code aanhouden, en wat er al gedaan is.
   - **Werkjas:** fel oranje met marineblauw, blauwe luidsprekers als een overall, marine in de lesbalk. (De twee reflecterende strepen op de hoofdknop zijn op 4 november weer weggehaald: ze leidden af.)
   - **Donker:** signaalgeel; een zachte gloed om de hoofdknop en de les van nu.
   - De tekens staan alleen op de rand van een scherm: nooit achter tekst of een oefening, niets om op te tikken, niets beweegt.
+
+- **Startpagina (24 december 2026, keuze van de eigenaar: "te druk"):**
+  - boven alleen de titel van het onderwerp met de streepjes, zonder tekening (Bram staat al bij de gele kaart);
+  - alleen de les van nu is een kaart, over de hele breedte;
+  - "6 lessen" klapt de titels van alle lessen uit;
+  - de streepjes en de bolletjes in die lijst hebben dezelfde kleuren: groen is klaar, geel is de les van nu (zoals de kaart), grijs komt nog;
+  - "Opnieuw beginnen" is een klein linkje;
+  - het uitklaprijtje telt niet mee voor de max-3-regel (`scripts/max3/count.cjs`).
+
+- **Scherm van een onderwerp (25 december 2026, keuze van de eigenaar):**
+  - zoals de startpagina: alleen de volgende les is een kaart, "5 lessen" klapt de rest uit (een onderwerp dat klaar is, toont de lessen open);
+  - de tekening is lager;
+  - onder de lessen staat "Alle onderwerpen" met drie plaatjes, zodat je ziet dat er meer is;
+  - geen knop voor het spiekkaartje: die komt alleen nog bij "Certificaat behaald".
 
 ## Hoe we meten
 
@@ -91,7 +107,7 @@ spelelementen oefenen (`src/lib/play.ts`). De lessen blijven hetzelfde; alleen d
 - **Punten**: 10 voor elk goed antwoord, ×2 vanaf 3 op rij en ×3 vanaf 5 op rij. "Bijna goed" telt de
   helft. Een fout breekt alleen de reeks: er gaan geen punten af. De teller staat bovenin de les; de
   winst zweeft er even boven.
-- **Geluid**: een helderder geluidje dat bij elk goed antwoord op rij een toon hoger klinkt, een korte
+- **Geluid**: een levendiger geluidje dat bij elk goed antwoord op rij een toon hoger klinkt, een korte
   fanfare bij 3, 5 en 8 op rij en aan het eind van de les. "Zonder geluid" zet ze uit.
 - **Beweging**: verende knoppen, de teller springt, confetti op de uitslag (één keer, ongeveer 2 s).
 - **De uitslag** toont de punten van de les en al je punten.

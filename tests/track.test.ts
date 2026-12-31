@@ -3,7 +3,7 @@ import { units } from '../src/content/curriculum';
 import { allCourseUnits, courseUnits, findLessonIn, isPlayable, registerRulesCourse } from '../src/content/courses';
 import { findLesson } from '../src/content/curriculum';
 import { toCourseUnits } from '../src/content/regels/course';
-import { coursePlan, sectors, type SectorChoice } from '../src/content/sectors';
+import { coursePlan, sectors, type SectorChoice, unitSector } from '../src/content/sectors';
 import { RULES_STUB } from '../src/dev/rulesStub';
 import { lessonAllowed, OPEN_TO_ALL, previewUnits, unitAllowed } from '../src/lib/access';
 import { earnCertificates, earnedCertificates, unitIndex } from '../src/lib/certificate';
@@ -126,21 +126,26 @@ const PARENT = ['u.parent'];
 const FEAST = ['u.feast'];
 /** "De klantmanager" (u.caseworker, 21 December 2026): a basis unit appended after "Feestdagen en geloof", the same way. */
 const CASEWORKER = ['u.caseworker'];
+/** Daily life (23 December 2026): five units about the home, the doctor and the government, appended after "De klantmanager", the same way. */
+const DAILY = ['u.doctor', 'u.findhome', 'u.digid', 'u.safehome', 'u.alert'];
+/** Daily life for beginners (23 December 2026): with the basics, right after "Feedback" (u.feedback). */
+const EVERYDAY = ['u.family', 'u.groceries', 'u.clock', 'u.peoplebody', 'u.dayandtown'];
 const expectedOrder = (own: string | string[] | null) => {
-  const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
+  const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id === 'u.feedback' ? [id, ...EVERYDAY] : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
   const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE, ...DERDE, ...FIELD, ...TRUCK].filter((id) => !main.includes(id));
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
-    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...PARENT, ...FEAST, ...CASEWORKER, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK, ...PARENT, ...FEAST, ...CASEWORKER];
+    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...PARENT, ...FEAST, ...CASEWORKER, ...DAILY, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK, ...PARENT, ...FEAST, ...CASEWORKER, ...DAILY];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */
 const TAAL_ORDER: Record<string, string[]> = {
   undefined: expectedOrder(null),
-  none: expectedOrder(null),
+  // "Weet ik nog niet" (23 December 2026): the basis first, then every sector's units.
+  none: [...expectedOrder(null).filter((id) => !unitSector(id)), ...expectedOrder(null).filter((id) => unitSector(id))],
   logistics: expectedOrder(['u.warehouse', 'u.delivery', 'u.stock', 'u.truck']),
   construction: expectedOrder(['u.build', 'u.afbouw', 'u.ruwbouw']),
   production: expectedOrder(['u.factory', 'u.machines', 'u.montage', 'u.process']),
@@ -307,8 +312,8 @@ describe("the work-rules track ('regels')", () => {
     // Another sector: r.build goes to "Andere sectoren".
     expect(ids(coursePlan('care', 'regels').main)).toEqual(['r.start', 'r.veilig', 'r.loon']);
     expect(ids(coursePlan('care', 'regels').other)).toEqual(['r.build']);
-    // No sector: the course in its own order.
-    expect(ids(routeOrder('none', 'regels'))).toEqual(['r.start', 'r.veilig', 'r.build', 'r.loon']);
+    // No sector: the basis in course order, the sectors' units at the end.
+    expect(ids(routeOrder('none', 'regels'))).toEqual(['r.start', 'r.veilig', 'r.loon', 'r.build']);
     expect(unitIndex(courseUnits('regels')[3], 'care')).toBe(2);
   });
 
@@ -394,8 +399,12 @@ describe("the work-rules track ('regels')", () => {
       }
       expect(ids(coursePlan('technical', 'regels').main)).toContain('r.techniek');
       expect(ids(coursePlan('garage', 'regels').main)).toContain('r.werkplaats');
-      // With no sector chosen (or "Weet ik nog niet") they are in the whole course.
-      for (const id of ['r.techniek', 'r.werkplaats']) expect(ids(coursePlan('none', 'regels').main)).toContain(id);
+      // Before the choice they are in the whole course; with "Weet ik nog niet" under "Andere sectoren".
+      for (const id of ['r.techniek', 'r.werkplaats']) {
+        expect(ids(coursePlan(undefined, 'regels').main)).toContain(id);
+        expect(ids(coursePlan('none', 'regels').main)).not.toContain(id);
+        expect(ids(coursePlan('none', 'regels').other)).toContain(id);
+      }
       // The preview and the trial lesson follow the course's first unit.
       expect(previewUnits('regels')).toEqual([course[0].id]);
       expect(tryLessonId('regels')).toBe(course[0].lessons[0].id);

@@ -3,8 +3,12 @@ import { beRulesUnits, beSectorRulesUnits } from '../content/regels/be';
 import { RULES_DISCLAIMER_BE } from '../content/regels/disclaimer';
 import { LAST_UPDATE } from '../content/updates';
 import { LANG_PAGES } from './langPages';
+import { LEARN_PAGES } from './learnPages';
+import { LEARN } from '../content/learn';
 import { linkRows } from './linkRows';
-import { BELGIUM_PATH, COACH_PATH, PRIVACY_PATH, RULES_PATH, TOPICS_PATH } from './paths';
+import { BELGIUM_PATH, COACH_PATH, PRIVACY_PATH, RULES_PATH, TOPICS_PATH, TRAINING_PATH, TRAINING_SECTOR_PATHS } from './paths';
+import { TRAINING_SECTORS } from './trainingPages';
+import { PRIVACY_SHORT_PAGES } from './privacyShortPage';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { SECTOR_PAGES } from './sectorPages';
 import { TOPIC_PAGES } from './topicPages';
@@ -32,6 +36,7 @@ export const FAQ: readonly Faq[] = [
   { q: 'Is Vloertaal gratis?', a: 'Ja. Vloertaal is gratis: geen abonnement, geen reclame, en we verkopen geen gegevens.' },
   { q: 'Heb ik een account nodig?', a: 'Nee. Wat je leert, staat alleen op je eigen telefoon of computer. Je opent Vloertaal in de browser en kunt het op je beginscherm zetten.' },
   { q: 'In welke talen krijg ik uitleg?', a: `Vloertaal legt het Nederlands uit in 14 talen: ${HELP_LANGS}. Of in eenvoudig Engels.` },
+  { q: 'Kan ik mijn Nederlands verbeteren als ik geen werk zoek?', a: 'Ja. Vloertaal heeft veel voorbeelden van het werk, maar ook lessen over de dokter, geld, wonen, reizen en school. Je kiest zelf een onderwerp. De lessen gaan van nul naar A1, op weg naar A2.' },
   { q: 'Werkt Vloertaal ook in België?', a: 'Ja, voor Vlaanderen. Kies bij de start “België”. Dan leer je Vlaamse woorden, zoals loonbrief en interimkantoor, en in Werkregels de regels van België. De Belgische lessen zijn nieuw en nog niet nagekeken door een expert.' },
   { q: 'Wat is Werkregels?', a: 'Werkregels is voor wie al Nederlands spreekt. Je leert hoe werken in Nederland of België gaat: je loon, je contract, ziek zijn, veilig werken en je rechten. Het is algemene informatie, geen juridisch advies.' },
   { q: 'Vervangt Vloertaal een taalcursus?', a: 'Nee. Vloertaal is een extra: korte lessen van een paar minuten per dag. Een taalcursus of een taalcoach blijft nodig.' },
@@ -139,7 +144,7 @@ export function llmsTxt(): string {
 
 > Vloertaal is een gratis web-app om Nederlands te leren voor je werk, in Nederland en in België (Vlaanderen), met uitleg in 14 hulptalen of in eenvoudig Engels. Geen account, geen reclame. Het is nog een testversie.
 
-In English: Vloertaal is a free web app to learn Dutch for work in the Netherlands and Belgium (Flanders), with help in 14 languages or plain English. No account, no ads. It is still a test version.
+In English: Vloertaal is a free web app to learn or improve Dutch, mostly for work in the Netherlands and Belgium (Flanders), with help in 14 languages or plain English. From zero to A1, on the way to A2. Also for people without a job. No account, no ads. It is still a test version.
 
 ${about('a.what')}
 
@@ -161,10 +166,13 @@ ${link('/', 'Vloertaal', 'de app')}
 ${link(BELGIUM_PATH, 'Werken in België (Vlaanderen)')}
 ${link(RULES_PATH, 'Werkregels', 'de regels op het werk')}
 ${link(COACH_PATH, 'Voor begeleiders en werkgevers')}
+${link(TRAINING_PATH, 'Taaltraining op de werkvloer', 'gratis oefenmateriaal voor werkgevers, met een plan voor vier weken')}
+${TRAINING_SECTORS.map((id) => link(TRAINING_SECTOR_PATHS[id], `Taaltraining ${SECTOR_PAGES.find((p) => p.id === id)!.name.toLowerCase()}`)).join('\n')}
 ${link(TOPICS_PATH, 'Alle onderwerpen')}
 ${link('/intro/', 'Waarom Vloertaal?')}
 ${link('/nieuw/', 'Wat is er nieuw?', 'het logboek')}
 ${link(PRIVACY_PATH, 'Privacy')}
+${PRIVACY_SHORT_PAGES.map((p) => link(p.path, `Privacy in het kort (${p.nativeName})`)).join('\n')}
 
 ## Sectoren
 
@@ -173,6 +181,12 @@ ${SECTOR_PAGES.map((p) => link(p.path, p.name)).join('\n')}
 ## In je eigen taal
 
 ${LANG_PAGES.map((p) => link(p.path, p.nativeName)).join('\n')}
+
+## Nederlands leren en verbeteren, in je eigen taal
+
+Voor wie Nederlands wil leren of verbeteren, ook zonder werk. Met in elke hulptaal woordenlijsten met vertaling: tijd, gezondheid, geld, wonen, solliciteren, en acht sectoren.
+
+${LEARN_PAGES.map((p) => link(p.path, LEARN[p.code].title)).join('\n')}
 
 ## Tips over werken hier, in je eigen taal
 

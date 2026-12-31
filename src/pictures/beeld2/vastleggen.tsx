@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Shine } from '../kit';
+import { PAL, SKIN, Shine } from '../kit';
+import { WritingHand } from '../handwerk';
 
 /** The photo of "een foto maken" (dec4/fotomaken.tsx) printed out: the box with its dented
  *  corner on a light ground, in a white border. Its box 44 x 38 from (x, y). */
@@ -45,14 +46,7 @@ export default {
       {/* The written lines under the photo */}
       <path d="M32 72Q35 69 38 72T44 72T50 72T56 72T62 72T68 72M32 84Q35 81 38 84T44 84T50 84T56 84M32 96H62" fill="none" stroke={PAL.navy} strokeWidth="2.4" />
       {/* The pen in the hand, its tip at the end of the second line */}
-      <g transform="translate(58 85) rotate(38.8)">
-        <path d="M0 0L9 -4V4Z" fill={PAL.paperShade} />
-        <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
-        <rect x="9" y="-4" width="44" height="8" rx="1.5" fill={PAL.blue} />
-        <rect x="9" y="1" width="44" height="3" fill={PAL.blueShade} />
-        <rect x="51" y="-4" width="7" height="8" rx="1.6" fill={PAL.slate} />
-      </g>
-      <Hand pose="pinch" x={106} y={95.4} rotate={-78} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={30} mirror />
+      <WritingHand x={58} y={85} scale={0.8} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={90} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

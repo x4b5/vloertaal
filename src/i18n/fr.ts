@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Ce code n’est pas bon. Essaie encore.',
     unlock: 'Débloquer',
     sector: 'Ton travail',
-    chooseSector: 'Où travailles-tu ?',
+    chooseSector: 'Dans quel secteur travailles-tu ?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'Dans quel pays travailles-tu ?',
     countryHint: 'Tu reçois alors les mots et les conseils de ce pays.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Révision du jour',
     reviewTodayN: { one: 'Mot à revoir : {n} · quelques minutes', many: 'Mots à revoir : {n} · quelques minutes', other: 'Mots à revoir : {n} · quelques minutes' },
     notSureYet: 'Je ne sais pas encore',
+    lifeChoice: 'J’apprends pour la vie de tous les jours', // nieuw, nalezen
+    homeTitle: 'Où habites-tu ?',
+    homeHint: 'Tu reçois alors les leçons sur le logement, la santé et l’argent de cet endroit.', // nieuw, nalezen
+    borderNote: 'Tu n’habites pas et ne travailles pas dans le même pays. Pour toi, cela peut être différent. Demande un conseil gratuit au GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Logistique',
     sectorConstruction: 'Construction',
     sectorProduction: 'Production',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Oui, aller à Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Par thème',
     inOrder: 'Dans l’ordre',
-    searchTopics: 'Chercher un sujet', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Chercher un mot ou un sujet', // nieuw, nalezen
     searchNone: 'Aucun sujet avec ce mot.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'leçon', many: 'leçons', other: 'leçons' },
     lessonsUnitOne: 'leçon',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'Pour un nouveau mot : combien de temps pour regarder, écouter et le dire toi-même ?', // nieuw, nalezen
     wordTimeLots: 'Beaucoup de temps', // nieuw, nalezen
     wordTimeMore: 'Plus de temps', // nieuw, nalezen
+    watchAgain: 'Revoir', // nieuw, nalezen
+    fromEarlier: 'D’une leçon précédente', // nieuw, nalezen
     wordTimeLess: 'Moins de temps', // nieuw, nalezen
     wordTimeLittle: 'Peu de temps', // nieuw, nalezen
     wordTimeSee: 'Le mot apparaît', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Bravo ! Changer de rôle et recommencer ?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Changer de rôle', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Terminer', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Une conversation', // nieuw, nalezen
+    gesprekIntro: 'Tu entends l’autre personne. Ensuite, dis ta phrase à voix haute.', // nieuw, nalezen
+    gesprekAgain: 'Encore une fois, de mémoire', // nieuw, nalezen
+    gesprekEnd: 'Tu as eu toute une conversation en néerlandais !', // nieuw, nalezen
     checkStart: 'Je connais déjà : test court', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Tu connais déjà ça. Cocher ce sujet ?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'Alors pas encore de certificat. Tu l’as après les leçons.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Des leçons courtes sur ton téléphone, avec de l’aide dans ta langue. Sans compte.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Ouvre sur ton téléphone :', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Essaie aujourd’hui au travail', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Retiens cette phrase pour le jour où tu en auras besoin', // nieuw, nalezen
     briefjeCoach: 'Des questions ? Demande à ton accompagnateur :', // nieuw, nalezen
     workTryWhen: 'Quand :', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Alors dis :', // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Une leçon ou la révision du jour', // nieuw, nalezen
     infoMore: 'Plus d’explications', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'À propos de ces conseils', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Pas de son, ou une mauvaise voix ? Ouvre les paramètres du téléphone, cherche « synthèse vocale » et télécharge ta langue.', // nieuw, nalezen
     tipsNotChecked: 'Un expert n’a pas encore vérifié cette explication.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Source', // nieuw, nalezen
+    sourceUpdated: 'Page mise à jour : {date}', // nieuw, nalezen
+    sourceChecked: 'Vérifiée par nous : {date}', // nieuw, nalezen
     lawStale: 'Date de cette explication : {month}. Pour les règles les plus récentes, consulte le Juridisch Loket ou Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Date de cette explication : {month}. Pour les règles les plus récentes, consulte le justitiehuis ou werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'En savoir plus sur Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

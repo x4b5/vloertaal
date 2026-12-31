@@ -1,5 +1,8 @@
+import { oliebollen, vuurwerk } from '../echt/streng';
+import { koningsdag } from '../echt/werkspul';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /** A white dove flying to the right (the body at x, y): a grey shade under the body and on the far
  *  wing, so the white bird also reads on the white card. `twig` puts a green olive twig in its beak. */
@@ -47,56 +50,10 @@ function CalBlock({ x, y, w, h, head = 10 }: { x: number; y: number; w: number; 
   );
 }
 
-/** A firework burst: rays from the centre with a dot at each end. */
-function Burst({ cx, cy, r, n = 12, color, tip }: { cx: number; cy: number; r: number; n?: number; color: string; tip: string }) {
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const a = (i / n) * Math.PI * 2;
-        const c = Math.cos(a);
-        const s = Math.sin(a);
-        return (
-          <g key={i}>
-            <path d={`M${cx + c * r * 0.3} ${cy + s * r * 0.3}L${cx + c * r * 0.78} ${cy + s * r * 0.78}`} stroke={color} strokeWidth="2.8" strokeLinecap="round" />
-            <circle cx={cx + c * r} cy={cy + s * r} r="2" fill={tip} />
-          </g>
-        );
-      })}
-      <circle cx={cx} cy={cy} r="2.4" fill={tip} />
-    </g>
-  );
-}
-
 export default {
   // "Koningsdag": King's Day — a big orange crown with three balls on its points and red, white and blue
   // jewels on its band, under the Dutch flag on a pole with the long orange pennant above it.
-  'w.koningsdag': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={70} cy={104} rx={36} ry={4} />
-      {/* Flag pole with the flag and the orange pennant */}
-      <rect x="16" y="12" width="4" height="92" rx="1" fill={PAL.steelDark} />
-      <circle cx="18" cy="11" r="3.4" fill={PAL.brass} />
-      <path d="M20 14H62V22H20Z" fill={PAL.red} />
-      <path d="M20 22H62V30H20Z" fill={PAL.paper} />
-      <path d="M20 30H62V38H20Z" fill={PAL.blue} />
-      <path d="M20 39H78L20 46Z" fill={PAL.orange} />
-      {/* The crown */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[108, 78, 16, 40]}>
-        <path d="M38 94L32 60L52 76L70 52L88 76L108 60L102 94Z" fill={PAL.orange} />
-      </Shade>
-      <circle cx="32" cy="58" r="5" fill={PAL.orangeLight} />
-      <circle cx="70" cy="50" r="5.5" fill={PAL.orangeLight} />
-      <circle cx="108" cy="58" r="5" fill={PAL.orangeShade} />
-      <rect x="36" y="89" width="68" height="14" rx="2" fill={PAL.orangeShade} />
-      <circle cx="52" cy="96" r="3.6" fill={PAL.red} />
-      <circle cx="70" cy="96" r="3.6" fill={PAL.paper} />
-      <circle cx="88" cy="96" r="3.6" fill={PAL.blue} />
-      <Shine d="M40 85L37 69" color={PAL.yellowShine} width={3} opacity={0.6} />
-    </g>
-  ),
-
-  // "Pasen": Easter — a woven basket with a handle, full of painted eggs (red, blue, yellow, purple, with a
-  // light band on each), and a yellow daffodil standing up out of it.
+  'w.koningsdag': () => koningsdag(),
   'w.pasen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={104} rx={40} ry={4} />
@@ -141,14 +98,7 @@ export default {
       <Ground cx={60} cy={104} rx={46} ry={4} />
       {/* Tree */}
       <rect x="86" y="66" width="6" height="38" rx="1" fill={PAL.woodShade} />
-      <Shade color={PAL.leafShade} opacity={1} at={[108, 60, 14, 30]}>
-        <g fill={PAL.leaf}>
-          <circle cx="89" cy="46" r="17" />
-          <circle cx="78" cy="58" r="11" />
-          <circle cx="100" cy="60" r="10" />
-        </g>
-      </Shade>
-      <Shine d="M78 40Q81 34 87 32" color={PAL.lime} width={3} opacity={0.9} />
+      <Kruin bollen={[[89, 46, 16], [78, 58, 11], [100, 60, 10]]} />
       {/* Calendar */}
       <CalBlock x={14} y={58} w={60} h={44} head={11} />
       {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
@@ -220,30 +170,9 @@ export default {
   // "oud en nieuw": New Year's Eve — fireworks bursting in a dark night sky over the rooftops of a street,
   // and in front an oliebol with powdered sugar on a plate.
   'w.oudennieuw': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* Night sky with a lighter rim, so it reads on the dark tile too */}
-      <rect x="10" y="10" width="100" height="80" rx="6" fill={PAL.navyRim} />
-      <rect x="12" y="12" width="96" height="76" rx="5" fill={PAL.navy} />
-      <Burst cx={38} cy={34} r={17} color={PAL.yellow} tip={PAL.yellowShine} />
-      <Burst cx={80} cy={28} r={14} color={PAL.red} tip={PAL.redLight} n={10} />
-      <Burst cx={66} cy={56} r={9} color={PAL.ice} tip={PAL.white} n={8} />
-      {/* Rooftops */}
-      <path d="M12 88V70L22 60L32 70V66H40V58L50 48L60 58V70L70 62L80 70V60L90 52L100 60V66H108V88Z" fill={PAL.slateDark} />
-      <g fill={PAL.yellowLight}>
-        <rect x="18" y="74" width="5" height="6" rx="1" />
-        <rect x="46" y="66" width="5" height="6" rx="1" />
-        <rect x="86" y="70" width="5" height="6" rx="1" />
-      </g>
-      {/* Plate and oliebol */}
-      <ellipse cx="62" cy="102" rx="30" ry="6" fill={PAL.paperShade} />
-      <ellipse cx="62" cy="100" rx="30" ry="5.5" fill={PAL.paper} />
-      <Shade color={PAL.cardDark} opacity={1} at={[78, 96, 12, 18]}>
-        <circle cx="62" cy="86" r="14" fill={PAL.cardShade} />
-      </Shade>
-      <path d="M50 81Q53 72 62 72Q72 72 74 80Q68 77 64 80Q58 76 54 81Q52 79 50 81Z" fill={PAL.white} />
-      <circle cx="56" cy="88" r="1.3" fill={PAL.brown} />
-      <circle cx="66" cy="92" r="1.3" fill={PAL.brown} />
-      <circle cx="70" cy="85" r="1.3" fill={PAL.brown} />
+    <g>
+      {vuurwerk()}
+      {oliebollen()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -22,7 +22,7 @@ describe('the places counted in the feedback of "Zet het vooraan"', () => {
   });
   it('"one place" only with more than one word put first ("Morgen" alone needs no line more)', () => {
     expect(player).toContain('const frontGroup = verbAt > 1;');
-    expect(player).toMatch(/\{verbAt >= 0 && frontGroup && \(\s*<p className="feedback-verb">\s*<NlPair nlFirst nl="Woorden die bij elkaar horen, tellen samen als één plek\."/);
+    expect(player).toContain('{verbAt >= 0 && frontGroup && <VerbLine nl="Woorden die bij elkaar horen, tellen samen als één plek."');
   });
   it('the line in English and in every help language', () => {
     expect(ui('verbPlaceGroup').en).toBe('Words that belong together count as one place.');

@@ -1,5 +1,9 @@
+import { pakt } from '../mens/meet';
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { Blazer } from '../echt/snijden';
+import { PAL, r1 } from '../kit';
+import { Film } from '../film';
 
 /** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right), with its midrib. */
 const leaf = (x: number, y: number, len: number, deg: number, c: string, rib: string) => (
@@ -9,30 +13,31 @@ const leaf = (x: number, y: number, len: number, deg: number, c: string, rib: st
   </g>
 );
 
+/** His hand over the handle of the blower: we see its back. */
+const BLAAS = pakt('bram', 'rug', [25, -49], 180);
+
 export default {
-  // "de bladblazer": the leaf blower — an orange motor body with a dark handle on top, a long dark blow
-  // tube down to the left, and autumn leaves flying out of its end with lines of air.
+  // "de bladblazer": the leaf blower — a hand holds an orange motor body by its dark handle, a long dark blow tube
+  // down to the left, and autumn leaves flying out of its end with lines of air.
   // On the intro card the leaves are blown out of the tube (three rounds: the machine at work).
   'w.bladblazer': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <ellipse cx="60" cy="105" rx="48" ry="3.4" fill="#000" opacity=".14" />
-      {/* The blow tube */}
-      <path d="M72 58L40 82" stroke={PAL.slate} strokeWidth="12" />
-      <path d="M44 79L36 85" stroke={PAL.slateDark} strokeWidth="13" strokeLinecap="butt" />
-      {/* The orange motor body, the handle on top and the dark air intake */}
-      <path d="M70 34Q72 18 88 18Q102 18 102 32" fill="none" stroke={PAL.slateDark} strokeWidth="7" />
-      <Shade color={PAL.orangeShade} opacity={1} at={[110, 52, 12, 26]}>
-        <rect x="62" y="30" width="46" height="38" rx="12" fill={PAL.orange} />
-      </Shade>
-      <circle cx="90" cy="50" r="9" fill={PAL.slate} />
-      <path d="M85 50H95M90 45V55" stroke={PAL.slateDark} strokeWidth="2.4" />
-      <Shine d="M68 40Q70 35 76 35" width={3.4} opacity={0.6} />
+      <g transform="translate(17.500 51.500) scale(.52)">{Blazer()}</g>
+      <Figure who="bram" x={84} y={106} s={0.95} step={0.4} left expr="neutral" gaze={[1, 0.8]} hand={false} near={[[15, -58], BLAAS.pols]}>{BLAAS.hand}</Figure>
       {/* The air and the leaves blown out of the tube */}
-      <path d="M26 86L14 94M30 94L20 102" stroke={PAL.ice} strokeWidth="3.4" />
-      {/* Each leaf flies out from the mouth of the tube (36, 85) to where it is */}
-      <Move kind="from" dx={24} dy={15}>{leaf(12, 70, 16, -150, PAL.orange, PAL.orangeShade)}</Move>
-      <Move kind="from" dx={22} dy={-15}>{leaf(14, 100, 15, 160, PAL.yellow, PAL.yellowShade)}</Move>
-      <Move kind="from" dx={10} dy={27}>{leaf(26, 58, 14, -120, PAL.clay, PAL.clayShade)}</Move>
+      <Film ms={3800} draw={(t) => (
+        <>
+          <path d="M27 94L16 91M28 101L15 104" stroke={PAL.ice} strokeWidth="3.4" strokeDasharray={t < 1 ? '6 5' : undefined} strokeDashoffset={r1(-99 * t)} />
+          {/* Each leaf is blown up out of the mouth of the tube (33, 99), tumbling, twice */}
+          {([[12, 70, 16, -150, PAL.orange, PAL.orangeShade], [14, 97, 15, 160, PAL.yellow, PAL.yellowShade], [26, 58, 14, -120, PAL.clay, PAL.clayShade]] as const).map(([x, y, l, h, a, b], i) => {
+            const q = t >= 1 ? 1 : (t * 2 + [0, 0.34, 0.6][i]) % 1;
+            const ver = t > 0.5 + (1 - [0, 0.34, 0.6][i]) / 2 - 0.001 && i ? 1 : q;
+            const u = 1 - (1 - ver) ** 1.7;
+            return <g key={x} opacity={ver < 0.06 ? 0 : 1} transform={`translate(${r1((33 - x) * (1 - u))} ${r1((97 - y) * (1 - u * u))}) rotate(${r1(-200 * (1 - u))} ${x} ${y})`}>{leaf(x, y, l, h, a, b)}</g>;
+          })}
+        </>
+      )} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

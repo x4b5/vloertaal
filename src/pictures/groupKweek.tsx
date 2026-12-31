@@ -7,7 +7,6 @@ import zaaibak from './kweek/zaaibak';
 import stek from './kweek/stek';
 import potgrond from './kweek/potgrond';
 import kweekpot from './kweek/kweekpot';
-import gieter from './kweek/gieter';
 import tros from './kweek/tros';
 import bakje from './kweek/bakje';
 import sorteermachine from './kweek/sorteermachine';
@@ -33,7 +32,6 @@ export default {
   ...stek,
   ...potgrond,
   ...kweekpot,
-  ...gieter,
   ...tros,
   ...bakje,
   ...sorteermachine,

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {
@@ -9,20 +10,24 @@ export default {
   // the gloss says the meaning.
   'w.afmelden': () => (
     <g>
-      <Bust who="henk" x={86} y={124} scale={0.56} flip bold expr="pleased" />
-      <Bust
-        who="bram"
-        x={38}
-        y={124}
-        scale={0.56}
-        bold
-        talk
-        expr="pleased"
-        reach={[{ side: 'l', x: 19, y: 76, rotate: -8, scale: 0.5, fore: 18 }]}
-      />
-      <Bubble x={38} y={8} w={50} h={38} tail="left">
-        <Tick x={63} y={26} r={13} />
-      </Bubble>
+      <g transform="translate(-15 -28) scale(1.25)">
+        <Bust who="henk" x={92} y={124} scale={0.56} flip bold expr="pleased" />
+        <Bust
+          who="bram"
+          x={43.5}
+          y={124}
+          scale={0.56}
+          bold
+          talk
+          expr="pleased"
+          reach={[{ side: 'l', mirror: true, x: 20.5, y: 97, rotate: -4, scale: 0.46, elbow: [17, 111] }]}
+        />
+      </g>
+      <g transform="translate(19 -2) scale(0.85)">
+        <Bubble x={38} y={8} w={50} h={38} naar={[41.6, 99.4, 56.4]} zak={7}>
+          <Tick x={63} y={26} r={13} />
+        </Bubble>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

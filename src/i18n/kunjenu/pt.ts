@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Consigo dizer que a pressão está alta demais.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Consigo contar na passagem de turno o que aconteceu.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Consigo pedir a alguém para mostrar outra vez.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Consigo dizer que me tratam de forma diferente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Consigo pedir um plano de pagamentos.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Consigo dizer que não conduzo um empilhador retrátil sem formação.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -244,6 +243,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Consigo mudar uma marcação na câmara municipal.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Consigo dizer em que setor procuro trabalho.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Consigo dizer de onde venho e onde moro.", // nieuw, nalezen
+    'kjn.u.family.2': "Consigo contar alguma coisa sobre a minha família.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Consigo perguntar numa loja onde está alguma coisa.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Consigo pedir outro tamanho.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Consigo dizer que horas são.", // nieuw, nalezen
+    'kjn.u.clock.2': "Consigo perceber uma data com o dia e o mês.", // nieuw, nalezen
+    'kjn.u.clock.3': "Consigo perceber números até mil.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Sei dizer quem é alguém.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Sei dizer onde me dói.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Sei dizer quando trabalho: de dia, à tarde ou à noite.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Sei contar o que gosto de fazer nos tempos livres.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Consigo dizer ao médico o que tenho.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Consigo marcar uma consulta com o médico.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Consigo dizer o que está avariado na minha casa.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Consigo perguntar se posso pagar em prestações.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Consigo dizer que o meu rendimento mudou.", // nieuw, nalezen
+    'kjn.u.digid.2': "Consigo dizer que não partilho o meu código.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Consigo dizer que preciso de ajuda.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Consigo perguntar se uma conversa é secreta.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Consigo perguntar o que diz um aviso.", // nieuw, nalezen
+    'kjn.u.alert.2': "Consigo dizer o que há num kit de emergência.", // nieuw, nalezen
   },
 };
 

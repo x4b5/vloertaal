@@ -123,6 +123,7 @@ export const buildUnit: RuleUnit = {
             'Kijk vlak voor je begint: wat kan er misgaan?',
             'Loop nooit onder een hangende last.',
             'Boven 2,5 meter moet er bescherming tegen vallen zijn.',
+            'Kun je op een lagere plek gevaarlijk vallen? Dan daar ook.',
             'Zie je gevaar? Begin niet, en meld het.',
           ],
           rule: 'geschreven',
@@ -138,14 +139,15 @@ export const buildUnit: RuleUnit = {
           ],
           why: 'Een hangende last kan vallen of zwaaien.', whyMore: 'Loop er nooit onder. Een paar minuten omlopen is altijd beter.',
         },
-        // ⚖️ check: Boven 2,5 meter ⚖️ is er valgevaar.
+        // ⚖️ check: Boven 2,5 meter ⚖️ is er valgevaar. Lager ook, als er een risico is om te vallen
+        //   (arboportaal.nl "Werken op hoogte", gelezen op 25-12-2026).
         // ⚖️ check: Dan moet je werkgever zorgen voor bescherming ⚖️.
         {
           kind: 'truefalse',
           id: 'r.l.build.2.tf1',
           statement: 'Werk je hoger dan 2,5 meter? Dan moet er bescherming tegen vallen zijn.',
           answer: true,
-          why: 'Boven 2,5 meter is er valgevaar. Dan moet je werkgever zorgen voor bescherming.', whyMore: 'Bijvoorbeeld een leuning of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.',
+          why: 'Boven 2,5 meter is er valgevaar. Dan moet je werkgever zorgen voor bescherming.', whyMore: 'Kun je lager ook gevaarlijk vallen? Dan moet er daar ook bescherming zijn. Bijvoorbeeld een leuning of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.',
         },
         {
           kind: 'whatdo',
@@ -451,7 +453,7 @@ export const horecaUnit: RuleUnit = {
           ],
         },
         // ⚖️ check: Een restaurant moet weten welke allergenen in het eten zitten ⚖️.
-        // ⚖️ check: Fooi telt niet mee voor je minimumloon ⚖️.
+        // ⚖️ check: Fooi telt alleen mee voor je minimumloon als je dat hebt afgesproken ⚖️ (rijksoverheid.nl, "Wat telt mee voor mijn minimumloon?").
         {
           kind: 'rule',
           id: 'r.l.horeca.2.ru1',
@@ -460,7 +462,7 @@ export const horecaUnit: RuleUnit = {
           body: [
             'Een restaurant moet weten welke allergenen in het eten zitten.',
             'Raad nooit. Vraag het na in de keuken.',
-            'Fooi telt niet mee voor je minimumloon.',
+            'Fooi telt alleen mee voor je minimumloon als je dat hebt afgesproken.',
             'Vraag hoe de fooi wordt verdeeld.',
           ],
           rule: 'geschreven',
@@ -479,13 +481,13 @@ export const horecaUnit: RuleUnit = {
           why: 'Sommige mensen worden heel ziek van noten, melk of gluten. Raad dus nooit.', whyMore: 'Dat heet een allergie. Een restaurant moet weten welke allergenen in het eten zitten. Het gaat om 14 allergenen. Vraag het na.',
         },
         // ⚖️ check: Je werkgever betaalt je gewoon minstens het minimumloon ⚖️.
-        // ⚖️ check: Fooi mag hij daar niet bij optellen ⚖️.
+        // ⚖️ check: Fooi mag hij daar alleen bij optellen als dat is afgesproken ⚖️.
         {
           kind: 'truefalse',
           id: 'r.l.horeca.2.tf1',
-          statement: 'Fooi telt mee voor je minimumloon.',
+          statement: 'Fooi telt altijd mee voor je minimumloon.',
           answer: false,
-          why: 'Fooi is extra. Je werkgever mag fooi niet bij je minimumloon optellen.', whyMore: 'Fooi komt van de gasten. Je werkgever betaalt je gewoon minstens het minimumloon. Vraag hoe de fooi in jullie team wordt verdeeld.',
+          why: 'Fooi telt alleen mee als je dat met je werkgever hebt afgesproken.', whyMore: 'Fooi komt van de gasten. Staat er niets over in je contract? Dan betaalt je werkgever minstens het minimumloon, zonder de fooi. Vraag hoe de fooi in jullie team wordt verdeeld.',
         },
         {
           kind: 'whatdo',

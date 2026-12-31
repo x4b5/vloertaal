@@ -1,5 +1,7 @@
+import { blaaspistool } from '../echt/apparaten';
+import { Rook } from '../echt/rook';
 import { useId, type JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Ground, Move, PAL, r1, Hand, SKIN } from '../kit';
 
 /** The depth axis of the slanted view (as in group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -21,7 +23,6 @@ const W = (u: number, v: number): P => [
 /** The nozzle tip and the end of the grip (where the hose comes in), in the gun's frame. */
 const NOZ = -54;
 const TIP = W(NOZ, 0);
-const GRIP: [P, P] = [[6, 5], [-8, 33]];
 const GRIP_END = W(-9, 40);
 
 /** The flat steel plate the dust is blown off: front x PX..PX+PW, top edge PY, bottom PB, depth PD. */
@@ -68,7 +69,6 @@ export default {
   // down to a flat steel plate and blow a tan puff of dust and chips off its left end.
   'w.persluchtpistool': () => {
     const c = coil();
-    const g = (a: P, b: P) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;
     const id = `pl-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
     return (
       <g strokeLinejoin="round">
@@ -81,22 +81,10 @@ export default {
         <path d={c.back} fill="none" stroke={PAL.greenShade} strokeWidth="3.6" strokeLinecap="round" />
         {/* The gun in its own frame */}
         <g transform={`translate(${T[0]} ${T[1]}) rotate(${ANGLE})`}>
-          {/* The grip, its far side in shade, and the steel inlet at its end */}
-          <path d={g(GRIP[0], GRIP[1])} stroke={PAL.orangeShade} strokeWidth="15" strokeLinecap="round" transform="translate(2 1)" />
-          <path d={g(GRIP[0], GRIP[1])} stroke={PAL.orange} strokeWidth="13" strokeLinecap="round" />
-          <rect x="-14" y="37" width="10" height="7" rx="2" fill={PAL.steel} transform="rotate(27 -9 40)" />
-          {/* The trigger lever in front of the grip, hinged under the nose */}
-          <path d="M-8 6Q-11 16 -19 25" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-          {/* The body: a slim rounded head, its underside in shade */}
-          <rect x="-12" y="-6" width="32" height="13.5" rx="6.5" fill={PAL.orangeShade} />
-          <rect x="-12" y="-7" width="31" height="12" rx="6" fill={PAL.orange} />
-          {/* The long thin nozzle, its dark tip, and the collar */}
-          <rect x={NOZ} y="-2.3" width={-NOZ - 10} height="4.6" rx="2.3" fill={PAL.steel} />
-          <rect x={NOZ + 2} y="-2.3" width={-NOZ - 14} height="1.7" rx=".8" fill={PAL.mist} />
-          <rect x={NOZ} y="-2.3" width="5" height="4.6" rx="2" fill={PAL.slate} />
-          <rect x="-20" y="-5" width="9" height="10" rx="2" fill={PAL.slate} />
-          <Shine d="M-5 -3.5H13" color={PAL.white} width={2.6} opacity={0.55} />
+          {blaaspistool()}
         </g>
+        {/* The hand round the grip, the fingers on the trigger */}
+        <Hand pose="grip" x={110} y={56} rotate={-104} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
         {/* The front halves of the hose loops */}
         <path d={c.front} fill="none" stroke={PAL.green} strokeWidth="3.6" strokeLinecap="round" />
         {/* The air going from the nozzle to the plate (Move: it streams out of the nozzle tip; clipped
@@ -112,10 +100,7 @@ export default {
         {/* (The dust starts on the plate and is blown up off its end.) */}
         <Move kind="from" dx={14} dy={12}>
         {/* The puff of dust lifting off the plate's left end, and chips flying off */}
-        <circle cx="25" cy="81" r="7" fill={PAL.cardShade} />
-        <circle cx="15" cy="83" r="6" fill={PAL.card} />
-        <circle cx="17" cy="72" r="6.5" fill={PAL.card} />
-        <circle cx="27" cy="71" r="4.5" fill={PAL.card} />
+        <Rook x={30} y={86} h={40} soort="stof" links />
         <rect x="11" y="54" width="5" height="5" rx="1" fill={PAL.cardDark} transform="rotate(25 13.5 56.5)" />
         <rect x="24" y="53" width="4.5" height="4.5" rx="1" fill={PAL.cardDark} transform="rotate(-20 26 55)" />
         </Move>

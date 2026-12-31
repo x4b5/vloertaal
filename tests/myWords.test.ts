@@ -39,7 +39,7 @@ describe('Mijn woorden', () => {
     const tr = getHelpLanguage('tr');
     const html = renderToStaticMarkup(createElement(MyWords, { completed: done(2), lang: tr, onBack: () => {} }));
     const words = myWords(done(2)).flatMap((t) => t.words);
-    expect(html.match(/class="mw-row"/g)).toHaveLength(words.length);
+    expect(html.match(/class="mw-row ?"/g)).toHaveLength(words.length);
     expect(html).toContain('Mijn woorden');
     expect(html).toContain(words[0].word.nl);
     const empty = renderToStaticMarkup(createElement(MyWords, { completed: {}, lang: tr, onBack: () => {} }));

@@ -62,12 +62,12 @@ describe('workTryLine', () => {
   const lessonIds = units.flatMap((u) => u.lessons.map((l) => l.id));
 
   it('gives the lesson\'s own "Zeg het zo" sentence, when short enough (and without a name)', async () => {
-    const { hasName, workTryLine, WORK_TRY_MAX_WORDS } = await load();
+    const { hasName, TODAY, workTryLine, WORK_TRY_MAX_WORDS } = await load();
     const short = cultureTips.filter((t) => t.phrase.nl.trim().split(/\s+/).length <= WORK_TRY_MAX_WORDS && !hasName(t.phrase.nl));
     expect(short.length).toBeGreaterThan(0);
     for (const tip of short) {
       const when = tip.situation.ask === 'which' ? {} : { when: { id: tip.situation.id, en: tip.situation.en } };
-      expect(workTryLine(tip.lessonId)).toEqual({ id: tip.phrase.id, nl: tip.phrase.nl, en: tip.phrase.en, ...when });
+      expect(workTryLine(tip.lessonId)).toEqual({ id: tip.phrase.id, nl: tip.phrase.nl, en: tip.phrase.en, ...when, ...(TODAY.has(tip.lessonId) ? { today: true } : {}) });
     }
   });
 
@@ -214,6 +214,50 @@ describe('"Probeer het vandaag" never has a name in it (4 November 2026)', () =>
   });
 });
 
+describe('"today" or "Onthoud deze zin" (23 December 2026)', () => {
+  it('"today" only for a sentence of an ordinary working day', async () => {
+    const { workTryLine } = await load();
+    await import('../src/i18n/packs/nl');
+    for (const id of ['l.understand', 'l.fillempty', 'l.shophelp', 'r.l.winkel.2']) expect(workTryLine(id)?.today, id).toBe(true);
+    // The end of a job (the owner's screenshot), sick, 112, the doctor, a passport kept by the boss.
+    for (const id of ['l.jobends', 'l.sick', 'l.callhelp', 'l.doctor', 'r.l.ziek.3', 'r.l.rechten.3']) {
+      expect(workTryLine(id), id).toBeDefined();
+      expect(workTryLine(id)?.today, id).toBeUndefined();
+    }
+  });
+
+  it('names only lessons that exist and have a sentence', async () => {
+    vi.resetModules();
+    await (await import('../src/lib/tips')).loadTips();
+    await (await import('../src/content/lessonTexts')).loadLessonTexts();
+    await import('./regionLoaded');
+    await import('../src/i18n/packs/nl');
+    const { setRegionsOn } = await import('../src/content/regio');
+    const { TODAY, workTryLine } = await import('../src/lib/workTry');
+    setRegionsOn(true);
+    try {
+      for (const id of TODAY) expect(workTryLine(id)?.today, id).toBe(true);
+    } finally {
+      setRegionsOn(null);
+    }
+  });
+
+  it('a sentence to remember is not asked about the next day, and keeps an earlier question', async () => {
+    const m = await load();
+    expect(m.workTryFor('l.jobends', true, '2026-12-23')?.nl).toBe('Wanneer krijg ik mijn eindafrekening?');
+    expect(m.geluktDue('2026-12-24')).toBeUndefined();
+    m.workTryFor('l.understand', true, '2026-12-24');
+    m.workTryFor('l.jobends', true, '2026-12-25');
+    expect(m.geluktDue('2026-12-26')?.nl).toContain('begrijp ik niet');
+  });
+
+  it('drops a question kept from before, about a sentence that is not for today', async () => {
+    store.set('vloertaal:work-try-ask', JSON.stringify({ lesson: 'l.jobends', day: '2026-12-22' }));
+    const m = await load();
+    expect(m.geluktDue('2026-12-23')).toBeUndefined();
+  });
+});
+
 describe('workTryFor', () => {
   const lesson = 'l.hello';
   const other = 'l.people';
@@ -250,7 +294,7 @@ describe('workTryFor', () => {
 });
 
 describe('Gelukt? (a day after "Probeer het vandaag op je werk")', () => {
-  const lessonWithLine = () => cultureTips.find((t) => t.phrase && t.phrase.nl.trim().split(/\s+/).length <= 12)!.lessonId;
+  const lessonWithLine = () => 'l.understand';
 
   it('asks on a later day, not the same day, and only once', async () => {
     const m = await load();

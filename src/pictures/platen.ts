@@ -1,0 +1,62 @@
+import { lees, platen as eerste } from './platenEerste';
+
+/**
+ * Depth for the flat things (the owner, 24 December 2026: "alle objecten met 3D-effect, dus niet van de platte
+ * zijkant"): a phone, a sheet, a clock, a cupboard turns a little away from us and gets a side. Which shape
+ * of the drawing is the slab: its place among the filled shapes, then the way the depth goes when the
+ * shape is turned itself, then the pictures. A `d` in front: a deep thing (a cupboard, a building).
+ * The pictures of the first topics are in ./platenEerste.ts.
+ */
+const PLATEN: Record<string, string> = {
+  '0': 'e.doelwit e.geheim e.nepnieuws e.tekstballon w.aankruisen w.abonnement w.account w.afgelast w.aflopen w.afwijzing w.anoniem w.app w.bacterie w.bankafschrift w.bbl w.bedrijfsregels w.bericht w.betaaldag w.bewijs w.binnenkort w.bonnetje w.brandslang w.bruto w.certificaat w.checklist w.cijfer w.controleren w.datum w.deurklink w.doorgaan w.duizend w.elkedag w.energierekening w.euro w.feestdag w.formulier w.fout w.fulltime w.gasleiding w.gebeld w.gebruikersnaam w.gecontroleerd w.gegevens w.gemisteoproep w.handtekening w.heftruckcertificaat w.hemelvaartsdag w.hittegolf w.honderd w.inhouding w.inspectie w.installeren w.jaaropgave w.kamerlijst w.kl.maan w.kwartaal w.laatstewerkdag w.lijst w.loonstrook w.lotnummer w.maand w.maandag w.meldpunt w.morgen w.morgenvroeg w.naambordje w.nalezen w.navigatie w.negentig w.nietstoren w.onbekend w.onderwerp w.onlinezetten w.ontruimingsplan w.ophaaldag w.order w.overmorgen w.overslaan w.parttime w.plan w.plattegrond w.postcode w.proefdag w.raam w.ramadan w.reageren w.route w.scheur w.screenshot w.sleutelkluis w.sms w.soms w.sticker w.tekening w.termijn w.terugbellen w.thermostaat w.totaal w.totenmet w.uitschrijven w.update w.urenlijst w.vaak w.vakantiedagen w.vakje w.vastelasten w.veertig w.veiligheidsblad w.verbeteren w.verjaardagskalender w.verlengen w.verplichtveld w.vertaalapp w.vertaling w.verzetten w.vijftig w.vog w.voicemail w.volgendemaand w.volgendeweek w.vorigeweek w.vrachtbrief w.vreemdvoorwerp w.waarschuwingslampje w.wachtdag w.wachtlijst w.week w.weekenddienst w.weerapp w.werkvergunningveilig w.wijziging w.wissen w.zaterdag w.zestig w.zorgplan zg.waagt',
+  '1': 'e.halfacht e.hengel e.regelboek e.rekenmachine e.wijziging w.achterdeur w.activeringscode w.ai w.allergenenlijst w.band w.beltegoed w.berichtenbox w.betalen w.bijhouden w.brief w.brutoloon w.digid w.halfacht w.halfuur w.kapot w.kl.muur w.klokrond w.kwartier w.kwartover w.kwartvoor w.leerdoel w.mail w.menu w.nieuwsbrief w.opgeruimd w.piep w.plaatje w.planning w.postkamer w.powerbank w.reisplanner w.rolluik w.stempas w.stroom w.tijdstip w.uur w.uurloon w.versturen w.vertraging w.vochtlijst w.werkbon zg.oefening',
+  '2': 'w.chatbot w.duren w.filmpje w.huisregels w.inloggen w.nlalert w.opladen w.schakelaar w.stopcontact w.telefoonnummer w.tht w.uitloggen w.uitnodiging w.uren w.virus w.weerbericht w.werktijd',
+  '3': 'w.alarmmelding w.echo w.gevarendriehoek w.meterkast w.sollicitatiebrief w.vangplaat',
+  '4': 'w.babyfoon w.kl.pak w.klok w.scanner w.scherm w.systeem w.werkinstructie',
+  '5': 'w.beeldscherm w.bestand w.laskap w.pinapparaat w.vuilniszak w.whiteboard zg.batterij',
+  '7': 'w.portofoon w.wijzigen',
+  '8': 'w.zorgdossier',
+  '9': 'w.meterstand',
+  '10': 'w.opnieuw',
+  '12': 'w.tijdslot',
+  '13': 'w.voorschot',
+  '27': 'w.delen',
+  '179': 'w.dag w.middag',
+  '0,0.99,-0.32': 'be.w.doorbetalen w.aanmaning w.boete w.herkansing w.notitieboekje w.verdacht',
+  '1,1.01,-0.25': 'e.kaartje',
+  '0,0.98,-0.34': 'w.advertentie w.picklijst',
+  'd3': 'w.aed w.kast w.postvak',
+  '0,1.01,-0.25': 'w.afvalpas w.bankrekening w.kaartje',
+  'd0': 'w.automatisch w.sleutelkast',
+  '243,0.9,-0.4': 'w.avond',
+  '102,1.02,0.2': 'w.bandenprofiel',
+  '0,0.6,-0.17': 'w.bankpas',
+  '0,1.01,-0.45': 'w.bedrag',
+  'd2': 'w.bewaren w.cvketel w.droger w.koelvak w.oplegger w.wasmachine',
+  '0,0.98,-0.35': 'w.bezoekerspasje w.boodschappenlijstje w.ontvangstbewijs w.recept zg.zwartwit',
+  'd1': 'w.bibliotheek w.minibar w.zekering',
+  '0,0.92,-0.49': 'w.bijlage w.contract w.lening',
+  '0,1,-0.28': 'w.envelop w.roosterapp w.zorgverzekering',
+  '0,0.86,-0.58': 'w.foto',
+  '3,0.76,-0.34': 'w.foutmelding',
+  '3,0.91,-0.5': 'w.herinnering',
+  '0,0.97,-0.37': 'w.huurcontract w.urenbriefje w.vacature',
+  'd4': 'w.kilo w.oven w.veiligheidskast',
+  '1,0.84,-0.61': 'w.kl.duur',
+  'd21': 'w.kleurcode',
+  'd6': 'w.kluis w.taalschool',
+  '1,1,-0.28': 'w.korting',
+  '0,1.02,-0.18': 'w.medicijn',
+  '281,1.05,-0.46': 'w.nacht',
+  '206,1.48,-0.65': 'w.ochtend',
+  '29,2.64,-1.17': 'w.openstaan',
+  '0,0.9,-0.29': 'w.paspoort',
+  '0,0.91,-0.5': 'w.rapport',
+  '1,0.88,-0.55': 'w.rekening',
+  '1,0.9,-0.52': 'w.schoolapp',
+  '0,0.99,-0.3': 'w.tegoedbon',
+  '0,0.9,-0.52': 'w.verslag',
+  '1,0.92,-0.49': 'w.werkorder',
+};
+
+export const platen = new Map([...eerste, ...lees(PLATEN)]);

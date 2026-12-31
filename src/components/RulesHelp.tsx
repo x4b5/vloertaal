@@ -2,7 +2,8 @@ import { KEYS } from '../lib/storageKeys';
 import { useEffect, useRef, useState } from 'react';
 import { courseUnits, ruleCards } from '../content/courses';
 import { withRegion } from '../content/regio';
-import { RULES_BE_NOTE, RULES_COUNTRY, RULES_DISCLAIMER, RULES_DISCLAIMER_BE, RULES_NOTICE, RULES_NOTICE_BE, RULES_PATH_NOTE, RULES_PATH_NOTE_BE, RULES_PATH_NOTE_BE_OWN, RULES_PATH_NOTE_BE_PART, ruleAdviceLine, rulesStaleLine, ruleStaleLine } from '../content/regels/disclaimer';
+import { crossBorder } from '../content/country';
+import { RULES_BE_NOTE, RULES_COUNTRY, RULES_DISCLAIMER, RULES_DISCLAIMER_BE, RULES_NOTICE, RULES_NOTICE_BE, RULES_PATH_NOTE, RULES_PATH_NOTE_BE, RULES_PATH_NOTE_BE_OWN, RULES_PATH_NOTE_BE_PART, RULES_PATH_NOTE_BORDER, ruleAdviceLine, rulesStaleLine, ruleStaleLine } from '../content/regels/disclaimer';
 import { isBeId } from '../content/regels/be/ids';
 import { rulesCountry } from '../content/rulesCourse';
 import { helpRowsFor, helpRowText, helpShow, type HelpRow } from '../content/regels/help';
@@ -35,7 +36,7 @@ import { WordPicture } from '../pictures';
  * your own vertrouwenspersoon) has one speaker instead, which is not counted, and is hidden when
  * nothing can say it. Outside the list: the one link to the shelf.
  */
-export function RulesHelp({ lang, country, onShelf, onCoach, onBack, after }: {
+export function RulesHelp({ lang, country, onShelf, onCoach, after }: {
   lang?: HelpLanguage;
   /** Works in Belgium ('be'): a note that the rules are the Netherlands', and the Belgian rows. */
   country?: 'nl' | 'be';
@@ -45,15 +46,12 @@ export function RulesHelp({ lang, country, onShelf, onCoach, onBack, after }: {
   onCoach?: () => void;
   /** One more link below it (the region's Sociale kaart, src/components/SocialMap.tsx). */
   after?: React.ReactNode;
-  /** Opened from the first lesson's result (not the tab): a back arrow. */
-  onBack?: () => void;
 }) {
   // The Belgian course plays (src/content/rulesCourse.ts): its own lines, no "the rules are Dutch" note.
   const beCourse = country === 'be' && rulesCountry() === 'be';
   return (
     <div className="screen rules-help" lang="nl">
       <div className="screen-head">
-        {onBack && <ChromeBack lang={lang} onBack={onBack} />}
         <h1>Hulp</h1>
       </div>
       {/* "Wie bel je?" first: who opens Hulp in trouble looks for a number (112 is the first row),
@@ -136,6 +134,7 @@ export function RulesPathNote({ lang, country }: { lang?: HelpLanguage; country?
  * units are still the Dutch ones (BE_TODO), that it is not all Belgian yet.
  */
 export function rulesPathNote(country?: 'nl' | 'be'): string {
+  if (crossBorder() && courseUnits('regels').some((u) => isBeId(u.id))) return RULES_PATH_NOTE_BORDER[country ?? 'nl'];
   if (country !== 'be') return RULES_PATH_NOTE;
   if (rulesCountry() !== 'be') return RULES_PATH_NOTE_BE;
   return courseUnits('regels').every((u) => isBeId(u.id)) ? RULES_PATH_NOTE_BE_OWN : RULES_PATH_NOTE_BE_PART;

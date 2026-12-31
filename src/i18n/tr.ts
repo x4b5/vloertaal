@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Kod doğru değil. Tekrar dene.',
     unlock: 'Aç',
     sector: 'İşin',
-    chooseSector: 'Nerede çalışıyorsun?',
+    chooseSector: 'Hangi sektörde çalışıyorsun?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'Hangi ülkede çalışıyorsun?',
     countryHint: 'O ülkenin kelimelerini ve ipuçlarını görürsün.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Bugünün tekrarı',
     reviewTodayN: 'Tekrar edilecek kelimeler: {n} · birkaç dakika',
     notSureYet: 'Henüz bilmiyorum',
+    lifeChoice: 'Günlük hayat için öğreniyorum', // nieuw, nalezen
+    homeTitle: 'Nerede yaşıyorsun?',
+    homeHint: 'O yer için ev, sağlık ve para derslerini görürsün.', // nieuw, nalezen
+    borderNote: 'Yaşadığın ülke ile çalıştığın ülke farklı. Bu senin için farklı olabilir. GrensInfoPunt’tan ücretsiz tavsiye iste.', // nieuw, nalezen
     sectorLogistics: 'Lojistik',
     sectorConstruction: 'İnşaat',
     sectorProduction: 'Üretim',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Evet, Werkregels’e geç', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Temaya göre',
     inOrder: 'Sırayla',
-    searchTopics: 'Konu ara', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Kelime veya konu ara', // nieuw, nalezen
     searchNone: 'Bu kelimeyle konu yok.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'ders',
     lessonsUnitOne: 'ders',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'Yeni bir kelimede: bakmak, dinlemek ve kendin söylemek için ne kadar süre?', // nieuw, nalezen
     wordTimeLots: 'Çok zaman', // nieuw, nalezen
     wordTimeMore: 'Daha fazla zaman', // nieuw, nalezen
+    watchAgain: 'Tekrar izle', // nieuw, nalezen
+    fromEarlier: 'Önceki bir dersten', // nieuw, nalezen
     wordTimeLess: 'Daha az zaman', // nieuw, nalezen
     wordTimeLittle: 'Az zaman', // nieuw, nalezen
     wordTimeSee: 'Kelime görünür', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Aferin! Rolleri değiştirip bir kez daha yapmak ister misiniz?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     samenSwap: 'Rolleri değiştirin', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Bitti', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Bir konuşma', // nieuw, nalezen
+    gesprekIntro: 'Karşındaki kişiyi duyarsın. Sonra kendi cümleni yüksek sesle söyle.', // nieuw, nalezen
+    gesprekAgain: 'Bir kez daha, ezberden', // nieuw, nalezen
+    gesprekEnd: 'Baştan sona Hollandaca bir konuşma yaptın!', // nieuw, nalezen
     checkStart: 'Bunu biliyorum: kısa kontrol', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Bunu zaten biliyorsun. Bu konuyu işaretlemek ister misin?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'O zaman henüz sertifika yok. Sertifikayı derslerden sonra alırsın.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Kendi telefonunda kısa dersler, kendi dilinde yardımla. Hesap yok.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Telefonunda aç:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Bugün işte dene', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Bu cümleyi gerektiğinde kullanmak için aklında tut', // nieuw, nalezen
     briefjeCoach: 'Soruların mı var? Danışmanına sor:', // nieuw, nalezen
     workTryWhen: 'Şu durumda:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: 'O zaman şunu söyle:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Bir ders ya da bugünün tekrarı', // nieuw, nalezen
     infoMore: 'Daha fazla açıklama', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Bu ipuçları hakkında', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Ses yok mu, yoksa ses yanlış mı? Telefonunun ayarlarını aç, “metin okuma” diye ara ve dilini indir.', // nieuw, nalezen
     tipsNotChecked: 'Bu açıklama henüz bir uzman tarafından kontrol edilmedi.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Kaynak', // nieuw, nalezen
+    sourceUpdated: 'Sayfanın güncellenme tarihi: {date}', // nieuw, nalezen
+    sourceChecked: 'Kontrol ettiğimiz tarih: {date}', // nieuw, nalezen
     lawStale: 'Bu açıklamanın tarihi: {month}. En yeni kurallar için: Juridisch Loket veya Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Bu açıklamanın tarihi: {month}. En yeni kurallar için: justitiehuis veya werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Vloertaal hakkında daha fazla', // nieuw, nalezen // nagelezen AI 28 nov

@@ -2,6 +2,8 @@
 
 *Bij [`werkregels-curriculum.md`](werkregels-curriculum.md). Stand: 15 oktober 2026.*
 
+Welke officiële pagina's de leerling ziet onder "Bron", staat in [`bronnen.md`](bronnen.md).
+
 Dit document is voor de deskundige die het lespad nakijkt. Het noemt per unit:
 
 - de officiële bronnen en wetsartikelen om te checken;
@@ -48,7 +50,7 @@ proefdagen · Juridisch Loket.
 | Les | Bewering | Te checken in |
 |---|---|---|
 | 1.1 | Een uitzendbureau mag de werkzoekende geen geld vragen voor bemiddeling. | WAADI (verbod op vergoeding van de werkzoekende) |
-| 1.3 | Werkgever mag niet vragen naar zwangerschap, kinderwens, geloof, burgerlijke staat of gezondheid. | AWGB; WGB m/v; Wet op de medische keuringen; oordelen College voor de Rechten van de Mens |
+| 1.3 | Werkgever mag niet vragen naar zwangerschap, kinderwens, geloof, burgerlijke staat of gezondheid. Wel zelf melden als je door je gezondheid een deel van het werk niet kunt doen ⚖️ (Rijksoverheid, 23 december 2025). | AWGB; WGB m/v; Wet op de medische keuringen; oordelen College voor de Rechten van de Mens |
 | 1.4 | Proefdag: meekijken is vaak onbetaald; echt meewerken geeft vaak recht op loon ⚖️. | Geen wettelijke regel; toets arbeid–gezag–loon (BW 7:610). FNV-pagina "Proefdagen op je werk" |
 | 1.4 | Juridisch Loket: 0800-8020, gratis ⚖️. | juridischloket.nl; rijksoverheid.nl |
 
@@ -98,7 +100,7 @@ Arbeidsinspectie (onderbetaling) · SNCU.
 | 4.1 | Jeugdloon onder 21 ⚖️; vanaf 21 ⚖️ het volle minimumloon; bedrag per uur op rijksoverheid.nl. | WML; rijksoverheid.nl "Minimumloon" |
 | 4.1 | Loonheffingskorting bij één werkgever tegelijk. | Belastingdienst |
 | 4.2 | Loonstrook bij eerste betaling ⚖️ en bij elke wijziging van het bedrag ⚖️. | BW 7:626 |
-| 4.2 | Inhoudingen alleen met schriftelijke instemming ⚖️ en binnen grenzen ⚖️ (ook voor huisvesting). | BW 7:632; WML art. 13 (inhouding huisvesting op het minimumloon) |
+| 4.2 | Inhoudingen alleen met schriftelijke instemming ⚖️ en binnen grenzen ⚖️ (ook voor huisvesting: keurmerk of woningcorporatie, zie 4.4). | BW 7:632; WML art. 13 (inhouding huisvesting op het minimumloon) |
 | 4.3 | Vakantiegeld minstens 8 procent ⚖️ van het bruto loon; meestal in mei of juni ⚖️. | WML art. 15–17 |
 | 4.3 | ORT, ploegentoeslag en overwerktoeslag staan in de cao, niet in de wet ⚖️. | cao's per sector |
 | 4.3 | Elk gewerkt uur moet betaald worden, minstens het minimumloon ⚖️. | WML (minimumuurloon sinds 2024) |
@@ -133,7 +135,7 @@ spreekuur) · Autoriteit Persoonsgegevens (wat de werkgever mag vragen) · UWV (
 | 6.1 | Je hoeft je ziekte niet te noemen; werkgever mag vragen naar duur en bereikbaarheid. | Autoriteit Persoonsgegevens; AVG; Rijksoverheid |
 | 6.2 | 70 procent ⚖️, max. 104 weken (2 jaar) ⚖️; 1e jaar minstens minimumloon ⚖️; max. 2 wachtdagen ⚖️ als contract/cao dat zegt. | BW 7:629 |
 | 6.2 | Ziek op vakantie → dagen tellen meestal niet als vakantie ⚖️. | BW 7:637 |
-| 6.2 | Tijdelijk contract: loon stopt op de einddatum ⚖️. Uitzendkracht (met uitzendbeding: contract kan stoppen bij ziekte ⚖️) of geen werkgever meer: Ziektewet via UWV. | BW 7:629, 7:691 lid 2; UWV |
+| 6.2 | Tijdelijk contract: loon stopt op de einddatum ⚖️. Uitzendkracht: een bureau van de ABU of NBBU mag het contract niet stoppen bij ziekte ⚖️; bij een ander bureau kan het met een uitzendbeding wel ⚖️. Geen werkgever meer: Ziektewet via UWV. | BW 7:629, 7:691 lid 2; UWV, "Uitzendkracht en ziek" (30 juni 2025); Cao voor Uitzendkrachten 2026-2028, art. 18 |
 | 6.3 | Bedrijfsarts heeft beroepsgeheim; werknemer kan zelf naar de bedrijfsarts ⚖️. | Arbowet art. 14 (open spreekuur); KNMG |
 | 6.3 | Meewerken aan re-integratie verplicht ⚖️; anders kan loon stoppen ⚖️; deskundigenoordeel UWV ⚖️. | BW 7:629 lid 3, 7:660a, 7:629a |
 

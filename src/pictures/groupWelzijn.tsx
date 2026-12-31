@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, PAL, SKIN, Shade, Shine } from './kit';
+import { Clock } from './kitMeer';
+import { LyingHead, SideBed } from './bed';
 import { Bust } from './bust';
 import { ChildBust } from './child';
 
@@ -24,28 +26,19 @@ export default {
   // clock says three o'clock, the moon is out.
   'w.wakkerliggen': () => (
     <g>
-      <Ground cy={106} rx={50} ry={3.5} />
-      <rect x="10" y="92" width="100" height="12" rx="4" fill={PAL.wood} />
-      <rect x="14" y="74" width="44" height="22" rx="11" fill={PAL.paperShade} />
-      <rect x="14" y="72" width="44" height="20" rx="10" fill={PAL.white} />
-      <g transform="translate(20 66) rotate(-90)">
-        <Bust who="amina" x={0} y={44} scale={0.56} emotion="worried" bold />
-      </g>
-      <path d="M50 62Q50 54 58 54H104Q110 54 110 60V94H50Z" fill={PAL.purpleLight} />
-      <path d="M50 62Q50 54 58 54H64V94H50Z" fill={PAL.white} opacity=".35" />
-      <path d="M88 54H104Q110 54 110 60V94H88Z" fill={PAL.purple} opacity=".35" />
-      <Clock cx={84} cy={30} r={17} hour={3} minute={0} />
-      <path d="M30 12A11 11 0 1 0 40 30A8.6 8.6 0 1 1 30 12Z" fill={PAL.yellow} />
+      <SideBed blanket={[PAL.white, PAL.purpleLight, PAL.purple]} head={<LyingHead who="amina" emotion="worried" />} />
+      <Clock cx={84} cy={28} r={17} hour={3} minute={0} />
+      <path d="M36 8A11 11 0 1 0 46 26A8.6 8.6 0 1 1 36 8Z" fill={PAL.yellow} />
     </g>
   ),
 
   // "de familie": the family — two parents and their child, close together under a red heart.
   'w.familie': () => (
     <g>
-      <Bust who="jada" x={36.5} y={128} scale={0.58} expr="pleased" bold />
-      <Bust who="henk" x={83.5} y={128} scale={0.58} expr="pleased" bold />
+      <Bust who="jada" x={31} y={130} scale={0.72} expr="pleased" bold />
+      <Bust who="henk" x={89} y={130} scale={0.72} expr="pleased" bold />
       {/* Their child (child.tsx) in front, between them */}
-      <ChildBust x={60} y={128} scale={0.5} skin={SKIN.amina} hair="tails" tone="dark" expr="pleased" shirt={[PAL.leaf, PAL.leafShade]} />
+      <ChildBust x={60} y={130} scale={0.62} skin={SKIN.amina} hair="tails" tone="dark" expr="pleased" shirt={[PAL.leaf, PAL.leafShade]} />
       <g transform="translate(60 26) scale(0.62) translate(-60 -28)">
         <Shade color={PAL.redShade} opacity={1} at={[78, 30, 8, 22]}>
           <path d="M60 46C54 40 40 33 40 22C40 15 45 11 50.5 11C55 11 58.4 14 60 17.4C61.6 14 65 11 69.5 11C75 11 80 15 80 22C80 33 66 40 60 46Z" fill={PAL.red} />

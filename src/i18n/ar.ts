@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: { m: 'الرمز غير صحيح. حاول مرة أخرى.', f: 'الرمز غير صحيح. حاولي مرة أخرى.', x: 'الرمز غير صحيح. يُرجى المحاولة مرة أخرى.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     unlock: { m: 'افتح', f: 'افتحي', x: 'فتح' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     sector: 'عملك',
-    chooseSector: { m: 'أين تعمل؟', f: 'أين تعملين؟', x: 'مجال عملك' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: { m: 'في أي قطاع تعمل؟', f: 'في أي قطاع تعملين؟', x: 'قطاع عملك' }, // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: { m: 'في أي بلد تعمل؟', f: 'في أي بلد تعملين؟', x: 'بلد العمل' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     countryHint: { m: 'ستحصل على كلمات ونصائح هذا البلد.', f: 'ستحصلين على كلمات ونصائح هذا البلد.', x: 'اختيار بلد العمل يعطي كلمات ونصائح هذا البلد.' }, // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'مراجعة اليوم',
     reviewTodayN: 'كلمات للتمرين مرة أخرى: {n} · بضع دقائق',
     notSureYet: { m: 'لست متأكداً بعد', f: 'لست متأكدة بعد', x: 'لا أعرف بعد' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    lifeChoice: 'أتعلّم للحياة اليومية', // nieuw, nalezen
+    homeTitle: { m: 'أين تسكن؟', f: 'أين تسكنين؟', x: 'مكان السكن' },
+    homeHint: { m: 'ستحصل على دروس السكن والرعاية والمال لهذا المكان.', f: 'ستحصلين على دروس السكن والرعاية والمال لهذا المكان.', x: 'تكون دروس السكن والرعاية والمال عن هذا المكان.' }, // nieuw, nalezen
+    borderNote: 'بلد السكن وبلد العمل مختلفان. قد يكون هذا الأمر مختلفاً في هذه الحالة. النصيحة مجانية لدى GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'الخدمات اللوجستية',
     sectorConstruction: 'البناء',
     sectorProduction: 'الإنتاج',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'نعم، إلى Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'حسب الأقسام',
     inOrder: 'بالترتيب',
-    searchTopics: 'البحث عن موضوع', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'البحث عن كلمة أو موضوع', // nieuw, nalezen
     searchNone: 'لا يوجد موضوع بهذه الكلمة.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { zero: 'درس', one: 'درس', two: 'درسان', few: 'دروس', many: 'درساً', other: 'درس' },
     lessonsUnitOne: 'درس',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'لكل كلمة جديدة: كم من الوقت للنظر والاستماع ونطقها بنفسك؟', // nieuw, nalezen
     wordTimeLots: 'وقت كثير', // nieuw, nalezen
     wordTimeMore: 'وقت أكثر', // nieuw, nalezen
+    watchAgain: { m: 'شاهد مرة أخرى', f: 'شاهدي مرة أخرى', x: 'المشاهدة مرة أخرى' }, // nieuw, nalezen
+    fromEarlier: 'من درس سابق', // nieuw, nalezen
     wordTimeLess: 'وقت أقل', // nieuw, nalezen
     wordTimeLittle: 'وقت قليل', // nieuw, nalezen
     wordTimeSee: 'تظهر الكلمة', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'أحسنتما! بدّلا الأدوار وأعيدا مرة أخرى؟', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'بدّلا الأدوار', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'إنهاء', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'محادثة', // nieuw, nalezen
+    gesprekIntro: { m: 'تسمع الشخص الآخر. ثم قل جملتك بصوت عالٍ.', f: 'تسمعين الشخص الآخر. ثم قولي جملتك بصوت عالٍ.', x: 'أولًا كلام الشخص الآخر، ثم قول جملتك بصوت عالٍ.' }, // nieuw, nalezen
+    gesprekAgain: 'مرة أخرى، من الذاكرة', // nieuw, nalezen
+    gesprekEnd: 'محادثة كاملة بالهولندية، أحسنت!', // nieuw, nalezen
     checkStart: 'أعرف هذا: اختبار قصير', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: { m: 'أنت تعرف هذا. هل تريد اعتبار هذا الموضوع منتهياً؟', f: 'أنتِ تعرفين هذا. هل تريدين اعتبار هذا الموضوع منتهياً؟', x: 'هذا معروف لك. اعتبار هذا الموضوع منتهياً؟' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'عندها لا توجد شهادة بعد. الشهادة تأتي بعد الدروس.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -508,6 +518,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'دروس قصيرة على هاتفك، مع شرح بلغتك. بدون حساب.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: { m: 'افتح الرابط على هاتفك:', f: 'افتحي الرابط على هاتفك:', x: 'يُرجى فتح الرابط على الهاتف:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'جرّبها اليوم في عملك', f: 'جرّبيها اليوم في عملك', x: 'للتجربة اليوم في العمل' }, // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: { m: 'تذكّر هذه الجملة لوقت الحاجة', f: 'تذكّري هذه الجملة لوقت الحاجة', x: 'جملة للتذكّر عند الحاجة' }, // nieuw, nalezen
     briefjeCoach: 'لديك سؤال؟ اسأل المرشد:', // nieuw, nalezen
     workTryWhen: 'عندما:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: { m: 'قُل حينها:', f: 'قولي حينها:', x: 'يُقال حينها:' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -558,7 +569,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'درس واحد أو مراجعة اليوم', // nieuw, nalezen
     infoMore: 'مزيد من الشرح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'عن هذه النصائح', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'لا يوجد صوت، أو الصوت غير صحيح؟ في إعدادات الهاتف يمكن البحث عن «تحويل النص إلى كلام» وتنزيل اللغة العربية.', // nieuw, nalezen
     tipsNotChecked: 'لم يراجع خبيرٌ هذا الشرح بعد.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'المصدر', // nieuw, nalezen
+    sourceUpdated: 'آخر تحديث للصفحة: {date}', // nieuw, nalezen
+    sourceChecked: 'راجعناها نحن: {date}', // nieuw, nalezen
     lawStale: 'تاريخ هذا الشرح: {month}. أحدث القواعد موجودة لدى Juridisch Loket أو Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'تاريخ هذا الشرح: {month}. أحدث القواعد موجودة لدى justitiehuis أو على werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'قراءة المزيد عن Vloertaal', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

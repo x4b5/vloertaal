@@ -1,31 +1,29 @@
 import type { JSX } from 'react';
-import { BUST_SLEEVE, Calendar, Hand, PAL, SKIN } from '../kit';
+import { BedBust, BedHead, Lap } from '../bed';
 import { Bust } from '../bust';
-
-/**
- * The leave family (memory pictures, 'hook'): the calendar of "het verlof" (green, a day marked) top
- * left, and beside it the one thing you take the leave for. Only that thing changes between
- * calamiteitenverlof, ouderschapsverlof, zorgverlof and geboorteverlof.
- */
-const LeaveCalendar = () => (
-  <g transform="translate(8 14) scale(0.68)">
-    <Calendar x={0} y={0} mark={5} header={PAL.green} headerShade={PAL.greenShade} />
-  </g>
-);
+import { soepdienblad } from '../echt/drieendertigste';
+import { LeaveCalendar } from '../gedeeld';
 
 export default {
-  // "het zorgverlof": the care leave — the leave calendar, and Henk, ill (heavy eyes, the red lines of
-  // a fever), with someone's hand (from off the card, Amina's green sleeve) laid on his hot forehead:
-  // you stay home to care for a sick family member.
+  // "het zorgverlof": the care leave — Henk lies ill at home in his bed and Amina, in her own clothes, brings
+  // him soup and tea on a tray; above the bed the leave calendar. You stay home to care for a sick family
+  // member. Before 28 December 2026 her hand lay on his forehead (the owner: "vreemd om zorgverlof uit te beelden").
   'w.zorgverlof': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <LeaveCalendar />
-      <Bust who="henk" x={68} y={128} scale={0.72} emotion="sick" bold />
-      {/* A drop of sweat: he has a fever */}
-      <path d="M90 76Q95 84 95 87.6A5 5 0 0 1 85 87.6Q85 84 90 76Z" fill={PAL.ice} />
-      <path d="M90 76Q95 84 95 87.6A5 5 0 0 1 90 92.6Q93 88 90 76Z" fill={PAL.sky} opacity=".5" />
-      {/* The caring hand on his forehead */}
-      <Hand pose="side" x={100} y={66} rotate={-84} mirror scale={0.6} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={30} />
+      <g transform="translate(0 -4) scale(.66)">
+        <LeaveCalendar />
+      </g>
+      {/* Henk, ill in bed */}
+      <g transform="translate(0 28.6) scale(.74)">
+        <BedHead x={2} w={84} />
+        <BedBust who="henk" x={42} y={97} scale={0.6} emotion="sick" look="r" tilt={-6} bold />
+        <Lap x={2} w={84} />
+      </g>
+      {/* Amina with the tray */}
+      <Bust who="amina" bare trui={['#e9b44c', '#b9822a']} x={87} y={126} scale={0.7} look="l" bold expr="pleased" reach={[
+        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 113, y: 113, rotate: -50, scale: 0.42, elbow: [112, 131] },
+        { side: 'l', pose: 'pinch', samen: true, x: 61, y: 113, rotate: 50, scale: 0.42, elbow: [62, 131], keep: true, hold: <g transform="translate(59 80) scale(.47)">{soepdienblad()}</g> },
+      ]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

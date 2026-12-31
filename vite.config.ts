@@ -1,7 +1,7 @@
 /// <reference types="vitest/config" />
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin, type Rolldown } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -16,11 +16,13 @@ import { INTRO_QUESTIONS } from './src/content/intro';
 import { introPage } from './src/lib/introPage';
 import { THEME_BAR } from './src/lib/theme';
 import { hreflangLinks, LANG_PAGES, langPage } from './src/lib/langPages';
+import { LEARN_PAGES, learnPage, WORD_PAGES, wordsPage } from './src/lib/learnPages';
 import { askPage, coachPage } from './src/lib/coachPage';
 import { rulesPage, SECTOR_PAGES, sectorPage } from './src/lib/sectorPages';
 import { notFoundPage, siteLinks } from './src/lib/siteLinks';
 import { belgiumPage, faqScript, llmsTxt } from './src/lib/geoPages';
 import { privacyPage } from './src/lib/privacyPage';
+import { PRIVACY_SHORT_PAGES, privacyShortPage } from './src/lib/privacyShortPage';
 import { SITE_CSS } from './src/lib/plainPage';
 import { groepPage } from './src/lib/groepPage';
 import { briefjeFiles } from './src/lib/briefjePage';
@@ -28,7 +30,10 @@ import { RULES_TOPIC_PAGES, rulesTopicPage } from './src/lib/rulesPages';
 import { sitemap } from './src/lib/sitemap';
 import { TIP_PAGES, tipPage, tipsIndexPage } from './src/lib/tipPages';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from './src/lib/topicPages';
+import { TRAINING_PAGES, trainingPage, trainingSectorPage } from './src/lib/trainingPages';
 import { packVoices } from './src/lib/voicesIndex';
+import { packTimes } from './src/lib/clipWordTimes';
+import { SAY_JS_FILE, useRecordings } from './src/lib/wordMedia';
 import { langTag, languageMeta, NL_META } from './src/i18n/meta';
 import { uiEn, type LangCode } from './src/i18n/types';
 import { packText } from './src/lib/pageTexts';
@@ -119,7 +124,13 @@ function lazyScreenLinks(): Plugin {
       order: 'post',
       handler: (html, ctx) => {
         if (!ctx.bundle) return html;
-        const links = screenChunkFiles(ctx.bundle).map((f) => `<link rel="vloertaal-screen" href="./${f}">`).join('');
+        // With their own stylesheets (e.g. src/fit.css): without its sheet a file does not load offline.
+        const files = screenChunkFiles(ctx.bundle);
+        const sheets = files.flatMap((f) => {
+          const c = ctx.bundle![f] as { viteMetadata?: { importedCss?: Set<string> } } | undefined;
+          return [...(c?.viteMetadata?.importedCss ?? [])];
+        });
+        const links = [...new Set([...files, ...sheets])].map((f) => `<link rel="vloertaal-screen" href="./${f}">`).join('');
         // And what a returning learner's first screen needs, asked for right away (bootPreloadScript).
         return html.replace('</head>', `${links}${bootPreloadScript(ctx.bundle)}</head>`);
       },
@@ -130,21 +141,22 @@ function lazyScreenLinks(): Plugin {
 /**
  * A returning learner's first screen waits for their help language's file and the word pictures
  * (src/main.tsx), which the app only asks for once its main file has loaded and run. A few lines
- * in index.html ask for those two right away instead, next to the main file (modulepreload), when
+ * in index.html ask for those right away instead, next to the main file (modulepreload), when
  * this phone's progress says which language: one wait instead of two in a row on a slow
  * connection. The lesson texts of the work and sector units (src/content/lessonTexts.ts) for every
  * visitor: every screen waits for them. The names come from this build.
  */
 export function bootPreloadScript(bundle: Record<string, { type: string; fileName: string; facadeModuleId?: string | null }>): string {
   const packs: Record<string, string> = {};
-  let pictures = '';
+  const pictures: string[] = [];
   // The lesson texts (src/content/lessonTexts.ts): every screen waits for them, a new visitor's too.
   let texts = '';
   for (const c of Object.values(bundle)) {
     if (c.type !== 'chunk' || !c.facadeModuleId) continue;
     const pack = c.facadeModuleId.match(/[\\/]src[\\/]i18n[\\/]packs[\\/]([a-z]+)\.ts$/);
     if (pack) packs[pack[1]] = `./${c.fileName}`;
-    if (/[\\/]src[\\/]pictures[\\/]words\.tsx?$/.test(c.facadeModuleId)) pictures = `./${c.fileName}`;
+    // The first topics' pictures (wordsFirst.ts) and all the others (wordsRest.ts).
+    if (/[\\/]src[\\/]pictures[\\/]words(First|Rest)\.tsx?$/.test(c.facadeModuleId)) pictures.push(`./${c.fileName}`);
     if (/[\\/]src[\\/]content[\\/]work\.ts$/.test(c.facadeModuleId)) texts = `./${c.fileName}`;
   }
   // Also the learner's look and text size, before the first paint (src/lib/theme.ts and
@@ -153,7 +165,7 @@ export function bootPreloadScript(bundle: Record<string, { type: string; fileNam
   // The saved colour (Zand = light unless the save says otherwise); before themeVersion 3 only
   // dark survives, and "follow the phone" only when chosen since light became the default.
   const look = `var d=document.documentElement,q=p||{},B=${JSON.stringify(THEME_BAR)},v=q.themeVersion===3,t=v&&q.theme==='auto'?'auto':v&&B.hasOwnProperty(q.theme)?q.theme:q.theme==='dark'?'dark':'light';if(t==='auto'){delete d.dataset.theme}else{d.dataset.theme=t;document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.setAttribute('content',B[t])})}if(q.textSize==='large'||q.textSize==='xl')d.dataset.text=q.textSize`;
-  return `<script>try{var p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null'),f=${JSON.stringify(packs)},a=function(h){if(!h)return;var l=document.createElement('link');l.rel='modulepreload';l.href=h;document.head.appendChild(l)};${look};a(${JSON.stringify(texts)});if(p&&p.onboarded){a(f[p.helpLang]);a(${JSON.stringify(pictures)})}}catch(e){}</script>`;
+  return `<script>try{var p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null'),f=${JSON.stringify(packs)},a=function(h){if(!h)return;var l=document.createElement('link');l.rel='modulepreload';l.href=h;document.head.appendChild(l)};${look};a(${JSON.stringify(texts)});if(p&&p.onboarded){a(f[p.helpLang]);${JSON.stringify(pictures)}.forEach(a)}}catch(e){}</script>`;
 }
 
 /** vloertaal.nl/nieuw: "Wat is er nieuw?" ("Binnenkort" first), a plain page made from src/content/updates.ts. */
@@ -181,7 +193,8 @@ function introPagePlugin(): Plugin {
 /**
  * vloertaal.nl/pl, /ar, /uk … /en: what Vloertaal is, in each help language (src/lib/langPages.ts);
  * /bouw, /logistiek … and /werkregels in Dutch (src/lib/sectorPages.ts); /onderwerpen and a page per
- * topic (src/lib/topicPages.ts); the workplace tips per language, /pl/tip/… (src/lib/tipPages.ts); /voor-begeleiders and its /groep (src/lib/groepPage.ts); /belgie and /llms.txt (src/lib/geoPages.ts);
+ * topic (src/lib/topicPages.ts); the workplace tips per language, /pl/tip/… (src/lib/tipPages.ts);
+ * learning Dutch and word lists per language, /nederlands-leren and /pl/learn-dutch/… (src/lib/learnPages.ts); /voor-begeleiders and its /groep (src/lib/groepPage.ts); /belgie and /llms.txt (src/lib/geoPages.ts);
  * a 404 page; and the sitemap that lists them all (src/lib/sitemap.ts).
  */
 function langPagesPlugin(): Plugin {
@@ -191,16 +204,23 @@ function langPagesPlugin(): Plugin {
     generateBundle() {
       // The plain pages' shared stylesheet (src/lib/plainPage.ts SITE_CSS).
       this.emitFile({ type: 'asset', fileName: SITE_CSS.fileName, source: SITE_CSS.source });
+      this.emitFile({ type: 'asset', fileName: SAY_JS_FILE.fileName, source: SAY_JS_FILE.source });
+      // (The word lists play the app's recordings.)
+      useRecordings(JSON.parse(readFileSync(resolve(import.meta.dirname, 'public/audio-el/voices.json'), 'utf8')));
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/index.html`, source: langPage(p.code) });
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/tip/index.html`, source: tipsIndexPage(p.code) });
       for (const t of TIP_PAGES) this.emitFile({ type: 'asset', fileName: `${t.path.slice(1)}index.html`, source: tipPage(t.code, t.tip) });
+      for (const p of LEARN_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: learnPage(p.code) });
+      for (const p of WORD_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: wordsPage(p.code, p.topic) });
       for (const p of SECTOR_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: sectorPage(p.id) });
       this.emitFile({ type: 'asset', fileName: 'werkregels/index.html', source: rulesPage() });
       this.emitFile({ type: 'asset', fileName: 'belgie/index.html', source: belgiumPage() });
       this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt() });
       this.emitFile({ type: 'asset', fileName: 'privacy/index.html', source: privacyPage() });
+      for (const p of PRIVACY_SHORT_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: privacyShortPage(p.code) });
       for (const p of RULES_TOPIC_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: rulesTopicPage(p) });
       this.emitFile({ type: 'asset', fileName: 'voor-begeleiders/index.html', source: coachPage() });
+      for (const p of TRAINING_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: p.id ? trainingSectorPage(p.id) : trainingPage() });
       this.emitFile({ type: 'asset', fileName: 'meekijken/index.html', source: askPage() });
       this.emitFile({ type: 'asset', fileName: 'groep/index.html', source: groepPage() });
       for (const f of briefjeFiles()) this.emitFile({ type: 'asset', ...f });
@@ -261,6 +281,26 @@ function voicesIndexFile(): Plugin {
   };
 }
 
+/** The measured word times of each voice in their short form (src/lib/clipWordTimes.ts); public/ keeps the long one. */
+function wordTimesFile(): Plugin {
+  let outDir = 'dist';
+  return {
+    name: 'vloertaal-word-times',
+    apply: 'build',
+    configResolved(c) { outDir = resolve(c.root, c.build.outDir); },
+    closeBundle() {
+      const dir = resolve(outDir, 'audio-el');
+      if (!existsSync(dir)) return;
+      for (const voice of readdirSync(dir)) {
+        const file = resolve(dir, voice, 'word-times.json');
+        if (!existsSync(file)) continue;
+        const long = JSON.parse(readFileSync(file, 'utf8')) as Record<string, [number, number][]>;
+        writeFileSync(file, JSON.stringify(Object.fromEntries(Object.entries(long).map(([id, v]) => [id, packTimes(v)]))));
+      }
+    },
+  };
+}
+
 /**
  * Files of public/ that are there for the scripts and tests only, so no page asks for them: out of
  * dist after the public folder is copied (as voicesIndexFile does with the long voice index). The
@@ -270,7 +310,7 @@ function voicesIndexFile(): Plugin {
  * icons (scripts/icons/make-icons.cjs; the pages and the manifest name icon.svg and the PNGs).
  * 29 November 2026.
  */
-export const NOT_IN_DIST = ['audio/clips.json', 'audio-help/clips.json', 'icon-full.svg', 'icon-maskable.svg'];
+export const NOT_IN_DIST = ['audio/clips.json', 'audio-help/clips.json', 'icon-maskable.svg'];
 
 function notInDist(): Plugin {
   let outDir = 'dist';
@@ -370,7 +410,7 @@ export function buildVersion(
  * deploy (often several a day). A test (tests/stableChunk.test.ts) and two builds in a row show the
  * file keeps its name. The owner's request, 4 November 2026.
  */
-export const STABLE_CHUNK = /[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]|[\\/]src[\\/]pictures[\\/]kit\.tsx$/;
+export const STABLE_CHUNK = /[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]|[\\/]src[\\/]pictures[\\/](kit|hand)\.tsx$/;
 
 /**
  * A build warning about a dynamic import fails the build. Such an import that does not split (the
@@ -414,7 +454,7 @@ export default defineConfig({
   // hookTimeout the same (5 December 2026): a beforeAll that loads every picture (tests/motionPictures.test.ts)
   // took over the default 10 s next to tests/pictures.test.ts on a busy machine, and its file failed.
   test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, hookTimeout: 60000, setupFiles: ['tests/setup.locale.ts', 'tests/setup.tips.ts'] },
-  plugins: [react(), beInventoryLean(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
+  plugins: [react(), beInventoryLean(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile(), wordTimesFile()],
   build: {
     // Old, cheap phones (Android 7–10 with an old Chrome or Samsung Internet, iPhones on iOS 13–15):
     // Vite's own default is 'baseline-widely-available' (Chrome 111, iOS 16.4), whose ?. ?? ??= and

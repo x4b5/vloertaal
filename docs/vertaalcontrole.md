@@ -1556,7 +1556,7 @@ Graag nakijken:
 ## Nieuw 17 oktober 2026 (avond): na de kritische ronde "eerste week"
 
 - `bramRested` (Bram op het beginscherm): "Gisteren was je vrije dag. Je reeks gaat door." Eerst werd een vrije dag zonder woord gebruikt.
-- `remindEvent`: de herinnering in de agenda krijgt achter de Nederlandse titel ook de hulptaal: "Tijd voor je Nederlands (10 minuten)".
+- `remindEvent`: de titel van de herinnering in de agenda, na "Vloertaal: " (sinds 24 december 2026 zonder de Nederlandse titel ervoor): "Tijd voor je Nederlands (10 minuten)".
 - Dari: "code" stond op de codepagina op twee manieren (کد en کود). Nu overal کد, zoals in de oudere teksten.
 
 ## 17 oktober 2026: na de NT2-taalcontrole
@@ -3963,3 +3963,7 @@ dertien hulptalen, gemarkeerd `// nieuw, nalezen`.
 - "le pouce levé", "le geste, le signe", "entendre" (verstaan), "sérieux (un air sérieux)", "cariste";
   c.bodylang.o3 "Rends-lui un regard fâché" en d.handsigns.q "Vous utilisez quels gestes ici ?"
   (spreektaal) nalezen.
+
+## Sieraden bij een machine (25 december 2026)
+
+- `c.gear.b`: een zin erbij in alle talen ("Take off rings, necklaces and earrings before you work at a machine: they can get caught."). Met AI vertaald, nog niet door een moedertaalspreker nagekeken. Let op het woord voor "blijven haken" en, in het Tigrinya, op de woorden voor ketting en oorbel.

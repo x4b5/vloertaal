@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Ground, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { KastKnop } from '../echt/loods';
+import { Hand, Ground, Move, PAL, SKIN, Shade } from '../kit';
 
 export default {
   // "opstarten": to start up — a steel control box with a big green start button (a white "play" triangle);
@@ -21,16 +22,12 @@ export default {
           <path d="M68 26A21 21 0 0 1 84 9.5M110 34A21 21 0 0 1 94 50.5" fill="none" stroke={PAL.leaf} strokeWidth="4.4" />
           <path d="M84 9.5l-7 -1.5M84 9.5l-3 6.5M94 50.5l7 1.5M94 50.5l3 -6.5" stroke={PAL.leaf} strokeWidth="4.4" />
         </Move>
-        {/* The control box: side, front */}
-        <path d="M74 50L82 44V98L74 104Z" fill={PAL.slate} />
-        <rect x="12" y="50" width="62" height="54" rx="4" fill={PAL.steel} />
-        <Shine d="M17 56V96" width={2.6} opacity={0.5} />
+        <g transform="translate(2 31) scale(.76 .72)">{KastKnop()}</g>
         {/* The green start button in its dark collar */}
         <circle cx="44" cy="68" r="17" fill={PAL.slateDark} />
         <circle cx="44" cy="69.5" r="13" fill={PAL.greenShade} />
         <circle cx="44" cy="67" r="13" fill={PAL.green} />
         <path d="M39.5 60.5L51 67L39.5 73.5Z" fill={PAL.white} stroke={PAL.white} strokeWidth="2.5" />
-        <path d="M26 94H62" stroke={PAL.mist} strokeWidth="3" />
         {/* The index finger pressing it, seen from the side (5 December 2026, pose "press") */}
         <Move kind="from" dx={20} dy={24} once>
           <Hand pose="press" x={66.2} y={98.7} rotate={-36} scale={0.82} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={36} mirror />

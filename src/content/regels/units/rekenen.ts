@@ -159,7 +159,8 @@ export const rekenenUnit: RuleUnit = {
       // Wie kan je helpen: de loonadministratie · rijksoverheid.nl (minimumloon).
       help: ['hr'],
       steps: [
-        // Redactie: 15 euro is een rekenvoorbeeld, niet het minimumloon. Noem het minimumloon niet. ⚖️
+        // Redactie: 20 euro is een rekenvoorbeeld, ruim boven het minimumloon (14,99 euro; vanaf
+        //   1 januari 2027 15,29 euro). Blijf daar altijd boven. Noem het minimumloon niet. ⚖️
         {
           kind: 'scene',
           id: 'r.l.rekenen.2.sc1',
@@ -167,7 +168,7 @@ export const rekenenUnit: RuleUnit = {
           lines: [
             'Mohammed werkt in een magazijn.',
             'Deze week werkte hij 20 uur.',
-            'In dit voorbeeld krijgt hij 15 euro bruto per uur.',
+            'In dit voorbeeld krijgt hij 20 euro bruto per uur.',
             'Hij wil weten wat hij deze week verdient.',
           ],
         },
@@ -195,17 +196,17 @@ export const rekenenUnit: RuleUnit = {
             sub: 'Deze week',
             rows: [
               { label: 'Gewerkte uren', value: '20 uur', hit: true },
-              { label: 'Bruto per uur', value: '15 euro', hit: true },
-              { label: 'Bruto loon', value: '?', answer: '300 euro' },
+              { label: 'Bruto per uur', value: '20 euro', hit: true },
+              { label: 'Bruto loon', value: '?', answer: '400 euro' },
             ],
           },
           question: 'Hoeveel verdient Mohammed deze week bruto?',
           options: [
-            { id: 'a', text: '300 euro', best: true, feedback: 'Goed. Dat klopt.' },
-            { id: 'b', text: '35 euro', best: false, feedback: 'Je telde op. Hier moet je keer doen.' },
-            { id: 'c', text: '200 euro', best: false, feedback: 'Kijk nog een keer: 20 keer 15.' },
+            { id: 'a', text: '400 euro', best: true, feedback: 'Goed. Dat klopt.' },
+            { id: 'b', text: '40 euro', best: false, feedback: 'Je telde op. Hier moet je keer doen.' },
+            { id: 'c', text: '200 euro', best: false, feedback: 'Kijk nog een keer: 20 keer 20.' },
           ],
-          sum: ['20 × 15 = 300 euro.', '(10 × 15 = 150, en dat 2 keer.)'],
+          sum: ['20 × 20 = 400 euro.', '(10 × 20 = 200, en dat 2 keer.)'],
           why: 'Uren keer uurloon is je bruto loon. Netto krijg je minder, vooral door de loonheffing.', whyMore: 'Hoeveel het minimumloon is, staat op rijksoverheid.nl.',
         },
         // ⚖️ check: Vakantiegeld is minstens 8 procent van je bruto loon ⚖️.
@@ -236,7 +237,8 @@ export const rekenenUnit: RuleUnit = {
           why: 'Procent betekent: van elke 100. Vakantiegeld is minstens 8 procent van je bruto loon.', whyMore: 'Zo kun je checken of het klopt.',
         },
         // 70 procent bij ziekte (rapport hiaten, voorstel 3): de tweede vraag naast r.l.ziek.2.
-        //   Een rekenvoorbeeld zonder wachtdag; 100 euro per dag is verzonnen.
+        //   Een rekenvoorbeeld zonder wachtdag; 200 euro per dag is verzonnen. Ook 70 procent
+        //   daarvan ligt boven het minimumloon voor een dag van 8 uur.
         // ⚖️ check: Je werkgever betaalt minstens 70 procent ⚖️ van je loon door. In het eerste jaar
         //   krijg je minstens het minimumloon ⚖️ (art. 7:629 BW). Soms zijn er wachtdagen ⚖️.
         {
@@ -247,21 +249,21 @@ export const rekenenUnit: RuleUnit = {
             title: 'Loonstrook',
             sub: 'Ziek, in dit voorbeeld',
             rows: [
-              { label: 'Loon per dag', value: '100 euro bruto', hit: true },
+              { label: 'Loon per dag', value: '200 euro bruto', hit: true },
               { label: 'Ziek', value: '3 dagen', hit: true },
               { label: 'Doorbetaald', value: '70 procent', hit: true },
-              { label: 'Loon voor die dagen', value: '?', answer: '210 euro' },
+              { label: 'Loon voor die dagen', value: '?', answer: '420 euro' },
             ],
           },
           question: 'In dit voorbeeld is Mohammed 3 dagen ziek. Hij krijgt 70 procent van zijn loon. Hoeveel krijgt hij voor die dagen?',
           options: [
-            { id: 'a', text: '300 euro', best: false, feedback: 'Dat is zijn hele loon. Hij krijgt hier 70 procent.' },
-            { id: 'b', text: '70 euro', best: false, feedback: 'Dat is voor 1 dag. Hij was 3 dagen ziek.' },
-            { id: 'c', text: '210 euro', best: true, feedback: 'Goed. Dat klopt.' },
+            { id: 'a', text: '600 euro', best: false, feedback: 'Dat is zijn hele loon. Hij krijgt hier 70 procent.' },
+            { id: 'b', text: '140 euro', best: false, feedback: 'Dat is voor 1 dag. Hij was 3 dagen ziek.' },
+            { id: 'c', text: '420 euro', best: true, feedback: 'Goed. Dat klopt.' },
           ],
           sum: [
-            '3 × 100 = 300 euro.',
-            'Van elke 100 euro krijgt hij 70 euro. 3 × 70 = 210 euro.',
+            '3 × 200 = 600 euro.',
+            'Van elke 100 euro krijgt hij 70 euro. 6 × 70 = 420 euro.',
           ],
           why: 'Ben je ziek? Dan betaalt je werkgever minstens 70 procent van je loon door.', whyMore: 'In het eerste jaar krijg je minstens het minimumloon. Een cao geeft vaak meer. Soms zijn de eerste dagen wachtdagen, zonder loon. Kijk in je contract of cao.',
         },
@@ -284,7 +286,7 @@ export const rekenenUnit: RuleUnit = {
           ],
           why: 'De loonadministratie maakt je loonstrook. Reken het na, en vraag het daar.', whyMore: 'Het minimumloon staat op rijksoverheid.nl.',
         },
-        { kind: 'model', id: 'r.l.rekenen.2.mo1', context: 'Je rekent je loon van deze week na.', nl: 'Ik heb 20 uur gewerkt. Dan krijg ik 300 euro bruto, toch?' },
+        { kind: 'model', id: 'r.l.rekenen.2.mo1', context: 'Je rekent je loon van deze week na.', nl: 'Ik heb 20 uur gewerkt. Dan krijg ik 400 euro bruto, toch?' },
       ],
     },
     {

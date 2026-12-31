@@ -1,3 +1,4 @@
+import { fabriek } from '../echt/plekken';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 
@@ -13,16 +14,7 @@ export default {
       {/* The plot: one green plane, its front edge */}
       <path d="M6 100L22 62H98L114 100Z" fill={PAL.leaf} />
       <path d="M6 100H114V104H6Z" fill={PAL.leafShade} />
-      {/* The building at the back, in the middle */}
-      <path d="M36 72V36H76V72Z" fill={PAL.paper} />
-      <path d="M76 72V36L90 30V66Z" fill={PAL.mist} />
-      <path d="M34 36H76L90 30H48Z" fill={PAL.slate} />
-      <g fill={PAL.sky}>
-        <rect x="41" y="42" width="9" height="8" rx="1" />
-        <rect x="62" y="42" width="9" height="8" rx="1" />
-        <rect x="41" y="56" width="9" height="8" rx="1" />
-      </g>
-      <rect x="56" y="56" width="10" height="16" rx="1" fill={PAL.cardDark} />
+      <g transform="translate(29 12) scale(0.52)">{fabriek()}</g>
       {/* The fence round the plot: the back and side wires, then the front with its open gate */}
       <path d="M22 62H98M22 54H98" stroke={PAL.steel} strokeWidth="1.6" />
       {[22, 40, 80, 98].map((x) => post(x, 63, 11))}

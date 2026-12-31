@@ -1,10 +1,13 @@
 import { ShowHow } from './ShowHow';
+import { BreatherCard, BreatherChoices } from './Breather';
+import { breatherIn } from '../lib/breather';
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { goKnown, markGoKnown } from '../lib/goKnown';
 import { stillMotion } from '../lib/calm';
 import { BeNote } from './BeNote';
 import { lessonNlOnly } from '../content/taalBe';
-import type { Lesson, Sentence } from '../content/types';
+import { borderLesson } from '../content/country';
+import type { Lesson, Sentence, Word } from '../content/types';
 import type { SectorChoice } from '../content/sectors';
 import { gloss, joinUi, said, saidLang, ui, withoutN, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiKey } from '../i18n/types';
@@ -13,6 +16,7 @@ import { playing, pointsFor } from '../lib/play';
 import { getSpeakSpeed, resetSpeakSpeed } from '../lib/speakSpeed';
 import { GO_DELAY_MS, goClass, goHeld, goHoldId, goHoldMaxMs, goOpenedKey, shouldHoldGo, startGoHold, type GoHold } from '../lib/goHold';
 import { GoFill } from './GoFill';
+import { readMs } from '../lib/wordTime';
 import { realPaceReplay } from '../lib/tempo';
 import { unitOfLesson } from '../content/courses';
 import { prepareLessonSound } from '../lib/lessonClips';
@@ -27,16 +31,18 @@ export const cantBeHeard = (e: Exercise) => unheard(e, (text) => !surelySilent(t
 import { useVoices } from './useVoices';
 import { tileDiff } from '../lib/answers';
 import { breakable } from '../lib/dutch';
-import { buildLesson, comesBack, forRetry, isGraded, isRuleExercise, needsAudio, readBackAt, unheard, wordsInSentence, type Exercise, type RuleKind } from '../lib/exercises';
+import { buildLesson, comesBack, forRetry, isGraded, isReadPage, isRuleExercise, needsAudio, readBackAt, unheard, warmUpLength, wordsInSentence, type Exercise, type RuleKind } from '../lib/exercises';
 import { ChromeBack } from './ChromeBack';
+import { useFitScreen } from './useFitScreen';
 import { feedbackMeaningKey, feedbackTitle } from '../lib/feedbackTitle';
 import { offerSkipSound } from '../lib/skipSound';
 import { deviceLabel, firstReportHint, reportAsks, reportMail } from '../lib/report';
 import { dutchUi } from '../lib/track';
 import { CoachNl } from './CoachNl';
 import { sayingQuestion } from '../content/sayings';
-import { chatWhy } from '../lib/tips';
+import { chatWhy, cutDutch } from '../lib/tips';
 import { barParts, nextMisses, nextRun, runStampFor } from '../lib/lessonRun';
+import { type WarmBoxes, warmUpLesson } from '../lib/warmup';
 import { clearSave, loadSave, makeSave, restoreSave, writeSave } from '../lib/resume';
 import { learnerCharacter, learnerVoice, voiceFor } from '../lib/voices';
 import { nonLatinHelp, pickInsteadOfTyping, typeAsPick, writingInput } from '../lib/writing';
@@ -44,7 +50,7 @@ import { castFor, colleaguesOf, sentenceCast, snapColleague, tipCast, type Chara
 import { Bi, CoachLine, HelpText } from './Bi';
 import { PlayName } from './SpeakButton';
 import { NlPair } from './NlPair';
-import { HelpSay } from './HelpSay';
+import { HelpSay, SayToggle } from './HelpSay';
 import { FlameIcon } from './StreakArt';
 import {
   BlocksIcon, BubblesIcon, BulbIcon, CheckIcon, ChevronDownIcon, ChevronIcon, CloseIcon, EarIcon, FlagIcon, KeyboardIcon, ListIcon, PairIcon,
@@ -97,6 +103,8 @@ export interface LessonResult {
   /** Words wrong only in writing (a dictation written wrong, every other question on them right):
    *  from box 3 on they go one box down, not back to box 1 (lib/spaced.ts wrongCard). */
   written?: string[];
+  /** The cards of the warm-up (src/lib/warmup.ts): their answers in `words` move as in today's review. */
+  warm?: string[];
   /** "Spelmodus" (src/lib/play.ts): the points of this lesson. Only in the game mode. */
   points?: number;
 }
@@ -317,21 +325,38 @@ function RunLabel({ n, lang }: { n: number; lang?: HelpLanguage }) {
 }
 
 /** The square block at the end of the main button: a check before answering, an arrow after. */
-function ButtonBlock({ icon }: { icon: 'check' | 'next' }) {
+function ButtonBlock({ icon }: { icon: 'check' | 'next' | 'listen' }) {
   return (
     <span className="btn-block" aria-hidden>
-      {icon === 'check' ? <CheckIcon size={26} /> : <ChevronIcon size={26} />}
+      {icon === 'check' ? <CheckIcon size={26} /> : icon === 'listen' ? <SpeakerIcon size={26} /> : <ChevronIcon size={26} />}
     </span>
   );
 }
 
+/** The words asked in these steps, each once, in the order they came. */
+function wordsOf(steps: readonly Exercise[]): Word[] {
+  const words = steps.flatMap((e) => (e.kind === 'meaning' || e.kind === 'dutch' || e.kind === 'listen' || e.kind === 'type' ? [e.word] : []));
+  return words.filter((w, i) => words.findIndex((x) => x.id === w.id) === i);
+}
+
 type PlayerProps = Parameters<typeof LessonRun>[0];
+
+/** A line on where the verb stands, under a sentence: the rule in Dutch and in the help language, with its listen button. */
+function VerbLine({ nl, text, lang }: { nl: string; text: Bilingual; lang?: HelpLanguage }) {
+  return (
+    <p className="feedback-verb">
+      <NlPair nlFirst nl={nl} nlClass="feedback-verb-nl" text={text} />
+      <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ words: ['heb', 'ben', 'gaan', 'komen', 'beginnen'] })} />
+    </p>
+  );
+}
 
 /**
  * The why on the feedback label (a situation; a chat after a wrong pick): the help language large,
  * the English small. It is the longest help-language text after the answer (about rights and
  * manners), so it can be heard in the help language too, as the situation above it (HelpSay; the
- * UX evaluation, 4 November 2026): hidden when there is no recording and no phone voice for it.
+ * UX evaluation, 4 November 2026), in English too for who chose no help language (the owner, 23
+ * December 2026): hidden when there is no recording and no phone voice for it.
  */
 export function WhyLine({ why, lang, rtl }: { why: Bilingual; lang?: HelpLanguage; rtl: boolean }) {
   return (
@@ -342,7 +367,7 @@ export function WhyLine({ why, lang, rtl }: { why: Bilingual; lang?: HelpLanguag
         {/* The coach's Dutch line (the "NL" button in a lesson). */}
         {why.lang?.code !== 'nl' && <CoachLine nl={why.nl} />}
       </div>
-      <HelpSay text={why.help} lang={lang} />
+      <HelpSay text={why.help} en={why.en} lang={lang} cut={cutDutch()} />
     </div>
   );
 }
@@ -370,7 +395,7 @@ export function LessonPlayer(props: PlayerProps) {
   return <LessonRun {...props} />;
 }
 
-function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false }: {
+function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false, breather: mayRest = false, warm }: {
   lesson: Lesson;
   review: boolean;
   /** Fixed exercise list (used by the screenshot harness); normally built from the lesson. */
@@ -399,6 +424,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
    * answer (a mis-tap on "Start again" followed by Stop loses nothing).
    */
   fresh?: boolean;
+  /** "Herhaal vandaag" of the language course: a rest after the words, to go on or be done for today (src/lib/breather.ts). */
+  breather?: boolean;
+  /** The warm-up before this lesson, if any (src/lib/warmup.ts warmUpFor). */
+  warm?: WarmBoxes;
   /** The learner's sector: later exercise kinds follow the place on their own path. */
   sector?: SectorChoice;
   /** The first lesson of "Uitdrukkingen en gezegden" is done: a lesson with a saying of its own shows it. */
@@ -451,6 +480,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   }, [paceKey, realReplay]);
   // The lesson is planned once, with the setting it started with; switching sound off midway
   // skips the listening exercises that are left instead (see audioOff).
+  // The warm-up as the lesson started: a stopped lesson goes on with its own (or without one).
+  const [warmAtStart] = useState(() => (saved ? saved.warm : warm));
+  const [warmLesson] = useState(() => (warmAtStart ? warmUpLesson(warmAtStart) : undefined));
+  const warmN = exercises ? 0 : warmUpLength(warmLesson);
   const [quietAtStart] = useState(() => saved?.quiet ?? quiet);
   // Speaking practice (Settings switch, on by default). A save made with the other setting no
   // longer matches the built list (its kinds differ), so that lesson simply starts fresh.
@@ -476,14 +509,19 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const initial = useMemo(
     // A learner who reads only another script gets picture cards (or cards with speakers) where
     // a review would show Latin-only text cards (lib/exercises.ts readableDutch).
-    () => exercises ?? buildLesson(lesson, { review, seed, quiet: quietAtStart, speak: speakAtStart, nonLatin: nonLatinAtStart, sector, sayings: sayingsAtStart, ...paceAtStart, recorded: recordedAtStart, snapFits: snapFitsAtStart, readAloud: readAloudAtStart }),
-    [exercises, lesson, review, seed, quietAtStart, speakAtStart, nonLatinAtStart, sector, sayingsAtStart, paceAtStart, recordedAtStart, snapFitsAtStart, readAloudAtStart],
+    () => exercises ?? buildLesson(lesson, { review, seed, quiet: quietAtStart, speak: speakAtStart, nonLatin: nonLatinAtStart, sector, sayings: sayingsAtStart, ...paceAtStart, recorded: recordedAtStart, snapFits: snapFitsAtStart, readAloud: readAloudAtStart, warm: warmLesson }),
+    [exercises, lesson, review, seed, quietAtStart, speakAtStart, nonLatinAtStart, sector, sayingsAtStart, paceAtStart, recordedAtStart, snapFitsAtStart, readAloudAtStart, warmLesson],
   );
   // The saved place in that list, with the mistakes queued then (null: start from the top).
   // A mistake comes back in a new form made from its place in the queue (forRetry, as check() does).
   const [resumed] = useState(() => (saved ? restoreSave(saved, initial, (e, at) => forRetry(e, lesson, seed + at)) : null));
   const [queue, setQueue] = useState<Exercise[]>(() => resumed?.queue ?? [...initial, ...(repeats ?? [])]);
   const [index, setIndex] = useState(() => resumed?.index ?? startAt);
+  /** Where today's review rests (null: nowhere), and whether it rests now, with `index` already on the step after it. */
+  const [rest] = useState(() => (mayRest ? breatherIn(initial) : null));
+  const [resting, setResting] = useState(() => rest !== null && startAt === rest.at);
+  /** The rest comes once: when the words are done. */
+  const rested = useRef(resting);
   /** For each exercise queued after the built list: the built exercise it came back from (-1: given
    *  from outside, `repeats`), so the place can be saved (lib/resume.ts makeSave). */
   const retryFrom = useRef<number[]>(resumed ? [...saved!.repeats] : (repeats ?? []).map(() => -1));
@@ -633,10 +671,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     const save = makeSave({
       lessonId: lesson.id, review, quiet: quietAtStart, seed, initial, queue: s.queue, index: at, from: retryFrom.current,
       right: graded.current.right, total: graded.current.total, words: wordResults.current,
-      run: s.run, misses: s.misses, now: Date.now(),
+      run: s.run, misses: s.misses, now: Date.now(), warm: warmAtStart,
     });
     if (save) writeSave(save);
-  }, [persist, fresh, lesson.id, review, quietAtStart, seed, initial]);
+  }, [persist, fresh, lesson.id, review, quietAtStart, seed, initial, warmAtStart]);
   useEffect(() => { writeNow(); }, [writeNow, index, checked, queue.length]);
   useEffect(() => {
     if (!persist) return;
@@ -809,17 +847,17 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // A new exercise starts at the top (the last one may have been scrolled to show its feedback).
   useEffect(() => {
     if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'auto' });
-  }, [index]);
+  }, [index, resting]);
   // A new exercise: focus its question, so a screen reader starts there (typing keeps the input).
   useEffect(() => {
-    if (queue[index]?.kind === 'type' && document.activeElement?.tagName === 'INPUT') return;
+    if (!resting && queue[index]?.kind === 'type' && document.activeElement?.tagName === 'INPUT') return;
     // A card without a question (a saying) marks its heading with data-prompt.
     const h = slideRef.current?.querySelector<HTMLElement>('.prompt, [data-prompt]');
     if (!h) return;
     h.tabIndex = -1;
     h.focus({ preventScroll: true });
-    // Only the index matters: the queue grows when a mistake is queued, on the same exercise.
-  }, [index]); // eslint-disable-line react-hooks/exhaustive-deps
+    // Only the index (and the rest) matters: the queue grows when a mistake is queued, on the same exercise.
+  }, [index, resting]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** The exercise on screen comes back once at the end, in a new form (lib/exercises.ts forRetry). */
   function queueRetry() {
@@ -832,8 +870,11 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     if (!answer || checked) return;
     if (!isGraded(ex)) return next();
     if (index < initial.length) {
-      graded.current.total += 1;
-      if (answer.correct) graded.current.right += 1;
+      // (The warm-up does not count in the lesson's result: src/lib/warmup.ts.)
+      if (index >= warmN) {
+        graded.current.total += 1;
+        if (answer.correct) graded.current.right += 1;
+      }
       if (ex.kind === 'meaning' || ex.kind === 'dutch' || ex.kind === 'listen' || ex.kind === 'type') {
         wordResults.current[ex.word.id] = (wordResults.current[ex.word.id] ?? true) && answer.correct;
       }
@@ -853,7 +894,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       // to the first box of the review cards too (one stray tap is forgiven, as in the grading).
       if (!answer.correct && answer.missed?.length) {
         const ids = ex.kind === 'match' ? answer.missed
-          : ex.kind === 'build' ? wordsInSentence(answer.missed, lesson.words).map((w) => w.id)
+          : ex.kind === 'build' ? wordsInSentence(answer.missed, index < warmN ? warmLesson!.words : lesson.words).map((w) => w.id)
           : [];
         for (const id of ids) { wordResults.current[id] = false; otherWrong.current.add(id); }
       }
@@ -941,7 +982,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     const canMake = !soundOff && !pickInsteadOfTyping(lang);
     // (A lesson resumed from a save has lost which words those were: the old rule for them, box 1.)
     const written = [...writtenWrong.current].filter((id) => !otherWrong.current.has(id));
-    onFinish({ accuracy: total ? right / total : 1, review, right, total, words: wordResults.current, skipped: skipped.current, ...(canMake ? { made: [...made.current] } : {}), ...(almostIds.current.size ? { almost: [...almostIds.current] } : {}), ...(written.length ? { written } : {}), ...(play ? { points: points.current } : {}) });
+    onFinish({ accuracy: total ? right / total : 1, review, right, total, words: wordResults.current, skipped: skipped.current, ...(canMake ? { made: [...made.current] } : {}), ...(almostIds.current.size ? { almost: [...almostIds.current] } : {}), ...(written.length ? { written } : {}), ...(warmN ? { warm: Object.keys(warmAtStart!) } : {}), ...(play ? { points: points.current } : {}) });
   }
 
   function reset() {
@@ -990,21 +1031,24 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     } else {
       leave();
       setIndex(i);
+      if (rest && !rested.current && i >= rest.at && i < initial.length) { rested.current = true; setResting(true); }
     }
   }
+  /** On after the rest: the step that waited. */
+  const goOn = () => { reset(); leave(); setResting(false); };
 
   // Offline, a listening step on screen whose clip turned out not to be on the phone (the lesson
   // was opened again on it, or the connection went while it waited): left out like the next ones,
   // as "Without sound" does (counted as skipped). The line "Geen internet" says why.
   useEffect(() => {
-    if (!onPhone || checked || audioOff || !needsAudio(ex) || !cantBeHeard(ex)) return;
+    if (!onPhone || resting || checked || audioOff || !needsAudio(ex) || !cantBeHeard(ex)) return;
     reset();
     if (index < initial.length) skipped.current += 1;
     moveOn(index + 1);
-  }, [onPhone]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [onPhone, resting]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** The read page this question goes with (lib/exercises.ts readBackAt), while it is unanswered. */
-  const backTo = checked ? null : readBackAt(queue, index, initial.length);
+  const backTo = checked || resting ? null : readBackAt(queue, index, initial.length);
   /** Back to that page to read it again: nothing is graded there, so nothing is lost; its
    *  Continue comes back to this question. */
   function readBack() {
@@ -1051,14 +1095,30 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   }
   const verdict: 'right' | 'wrong' | undefined = checked && answer && isGraded(ex) ? (answer.correct ? 'right' : 'wrong') : undefined;
   const props = { lang, locked: checked, onAnswer, verdict, run, misses };
-  const key = `${index}`;
-  // Continue comes once "Zeg het hardop" is done on a card that asks it (src/lib/goHold.ts): grey until
-  // then, then filling in half a second; only the first time the card comes by.
-  const holdId = goHoldId(ex, lang);
+  const key = resting ? 'rest' : `${index}`;
+  // Continue comes once "Zeg het hardop" is done on a card that asks it (src/lib/goHold.ts): on a new
+  // word out of sight until then, else grey and then filling; only the first time the card comes by.
+  const sayId = resting ? undefined : goHoldId(ex, lang);
+  // A new word in steps (Xavier, 28 December 2026): first the picture and its meaning, and this button
+  // says "Luister"; a tap brings the Dutch word and its voice, and the same button is Continue again.
+  const [wordKey, setWordKey] = useState('');
+  const asks = ex.kind === 'intro' && sayId !== undefined && shouldHoldGo(sayId) && wordKey !== key;
+  // Then the word is there to be read, and said after readMs. The button is gone right after the tap, no
+  // bar (Xavier, 29 December 2026), until the word was said twice.
+  const [readKey, setReadKey] = useState('');
+  const toSay = ex.kind === 'intro' && !soundOff && !surelySilent(ex.word.nl) ? ex.word.nl : '';
+  const reading = wordKey === key && readKey !== key && toSay !== '';
+  useEffect(() => {
+    if (!reading) return undefined;
+    const t = setTimeout(() => setReadKey(key), readMs(toSay));
+    return () => clearTimeout(t);
+  }, [reading, key, toSay]);
+  const holdId = asks || reading ? undefined : sayId;
   const [goOpened, setGoOpened] = useState('');
   const [sayTick, setSayTick] = useState(0);
   const goHold = useRef<GoHold | null>(null);
   const held = goHeld(holdId, key, goOpened);
+  const goLook = reading ? 'btn-filling btn-waiting' : goClass(holdId, key, goOpened);
   useEffect(() => {
     if (holdId === undefined || !shouldHoldGo(holdId)) return undefined;
     const h = startGoHold(holdId, () => setGoOpened(goOpenedKey(key, holdId)));
@@ -1085,14 +1145,20 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       return;
     }
     if (performance.now() - footChanged.current < 300) return;
+    if (reading) return;
+    if (asks) { footChanged.current = performance.now(); setWordKey(key); return; }
+    if (turnPage(1)) return;
     if (checked || autoContinue) { if (!knowsGo) { markGoKnown(); setKnowsGo(true); } }
     if (checked) next();
     else check();
   };
+  /** "Klaar voor vandaag" comes where Continue was: a second, quick tap meant for Continue must not
+   *  end the review. */
+  const restTap = (go: () => void) => { if (performance.now() - footChanged.current >= 600) go(); };
   let body: React.ReactNode;
   switch (ex.kind) {
     // "Zeg het hardop" under a new word's card asks to say it softly without sound (src/lib/sayAloud.ts).
-    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} />; break;
+    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} ask={asks} reading={reading} />; break;
     case 'meaning': body = <MeaningExercise key={key} ex={ex} {...props} />; break;
     case 'dutch': body = <DutchExercise key={key} ex={ex} {...props} />; break;
     case 'listen': body = <ListenExercise key={key} ex={ex} {...props} />; break;
@@ -1108,7 +1174,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     // "Laat de telefoon luisteren (proef)": the Dutch course only (never Werkregels); src/lib/listen.ts.
     // "Toen en nu" (src/lib/firstVoice.ts): the lessons keep a sentence's first recording on the phone.
     // "Zeg het samen" and Bram's "Fouten mogen" (src/lib/chorus.ts): when the lesson says so.
-    case 'speak': body = <SpeakExercise key={key} ex={ex} lang={lang} onAnswer={onAnswer} onRating={setSpeakRating} listen={!dutchUi(lang) && listenOn()} together={speakTogether} brave={speakBrave} onSpeak={onSpeak} thenNow />; break;
+    case 'speak': body = <SpeakExercise key={key} ex={ex} lang={lang} onAnswer={onAnswer} onRating={setSpeakRating} listen={!dutchUi(lang) && listenOn()} together={speakTogether} brave={speakBrave} onSpeak={onSpeak} startHelp thenNow />; break;
     case 'scene': body = <SceneCard key={key} ex={ex} {...props} />; break;
     case 'rule': body = <RuleCard key={key} ex={ex} {...props} />; break;
     case 'truefalse': body = <TrueFalse key={key} ex={ex} {...props} />; break;
@@ -1219,23 +1285,14 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       {/* A built sentence's meaning is in the bubble right above (the task): not again here. */}
       {ex.kind !== 'build' && pairHelp && lang && <HelpText className="pair-gloss" text={pairHelp} lang={lang} />}
       {ex.kind !== 'build' && <span className={`pair-en ${pairHelp && lang ? 'en-support' : ''}`} lang="en" dir={rtl ? 'ltr' : undefined}>{pair.meaning.en}</span>}
-      {verbAt >= 0 && frontGroup && (
-        <p className="feedback-verb">
-          <NlPair nlFirst nl="Woorden die bij elkaar horen, tellen samen als één plek." nlClass="feedback-verb-nl" text={ui('verbPlaceGroup', lang)} />
-          <HelpSay text={lang?.ui.verbPlaceGroup} lang={lang} />
-        </p>
-      )}
-      {verbAt >= 0 && (
-        <p className="feedback-verb">
-          <NlPair nlFirst nl="Het werkwoord staat op plek 2." nlClass="feedback-verb-nl" text={ui('verbSecond', lang)} />
-          <HelpSay text={lang?.ui.verbSecond} lang={lang} />
-        </p>
-      )}
+      {verbAt >= 0 && frontGroup && <VerbLine nl="Woorden die bij elkaar horen, tellen samen als één plek." text={ui('verbPlaceGroup', lang)} lang={lang} />}
+      {verbAt >= 0 && <VerbLine nl="Het werkwoord staat op plek 2." text={ui('verbSecond', lang)} lang={lang} />}
       {clampAt.length > 0 && (
-        <p className="feedback-verb">
-          <NlPair nlFirst nl={withBen ? 'Klaar: heb of ben op plek 2, het werkwoord aan het eind. Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.' : 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.'} nlClass="feedback-verb-nl" text={withBen ? joinUi(ui('pastRule', lang), ui('pastRuleBen', lang)) : ui('pastRule', lang)} />
-          <HelpSay text={lang ? (withBen ? `${lang.ui.pastRule} ${lang.ui.pastRuleBen}` : lang.ui.pastRule) : undefined} lang={lang} />
-        </p>
+        <VerbLine
+          nl={`Klaar: heb of ben op plek 2, het werkwoord aan het eind.${withBen ? ' Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.' : ''}`}
+          text={withBen ? joinUi(ui('pastRule', lang), ui('pastRuleBen', lang)) : ui('pastRule', lang)}
+          lang={lang}
+        />
       )}
     </div>
   ) : pair && (
@@ -1260,6 +1317,17 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const chatReason = ex.kind === 'chat' && !ex.reverse && feedback && !answer.correct ? chatWhy(ex.dialogue.reply.id) : undefined;
   const why = ex.kind === 'situation' ? gloss(ex.tip.why.id, ex.tip.why.en, lang) : chatReason ? gloss(chatReason.id, chatReason.en, lang) : null;
   const whyLine = why && <WhyLine why={why} lang={lang} rtl={rtl} />;
+  // Everything of an exercise on one screen (src/components/useFitScreen.ts); a long page that is
+  // only read comes in pages.
+  const readPages = useFitScreen({ player: playerRef, slide: slideRef, foot: footRef, exercise: key, checked, readPage: !resting && isReadPage(ex), off: footStatic });
+  const turnPage = (by: 1 | -1) => {
+    if (!readPages.turn(by)) return false;
+    footChanged.current = performance.now();
+    stopSpeech();
+    // The title (it stays on every page) again, so a screen reader reads on from the new lines.
+    slideRef.current?.querySelector<HTMLElement>('.prompt')?.focus({ preventScroll: true });
+    return true;
+  };
   const autoContinue = ex.kind === 'intro' || ex.kind === 'match' || ex.kind === 'tip' || ex.kind === 'saying' || ex.kind === 'speak' || ex.kind === 'klank' || (isRuleExercise(ex) && !isGraded(ex));
   // One bar: ink for done, yellow for where you are, a kraft tail for mistakes that come back.
   const bar = barParts(index, checked, initial.length, queue.length);
@@ -1273,9 +1341,11 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const typing = ex.kind === 'type' && !typePick && writingInput(lang) === 'keys';
 
   /** The footer button: Continue after an answer, Check while typing (nothing before a tap). */
-  const showGo = !speakRating && Boolean(checked || answer || typing);
+  const showGo = !resting && !speakRating && Boolean(checked || answer || typing);
   /** The footer button is Continue (not Check): after the answer, or on a step that only goes on. */
-  const goIsContinue = (checked && swapped) || autoContinue;
+  /** On a new word: it says "Luister" and brings the word (without sound it is Continue's own button). */
+  const saysListen = (asks && toSay !== '') || reading;
+  const goIsContinue = ((checked && swapped) || autoContinue) && !saysListen;
   // A plain right answer where the screen already shows the Dutch and its meaning (the word in
   // the bubble or the prompt, the meaning in the green option): no label that says it all again
   // ("Vloertaal rustiger": say it once). The green, the check and the sound say "right"; the
@@ -1370,6 +1440,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         <span className="lesson-name" aria-hidden>
           <Bi text={gloss(lesson.titleId ?? lesson.id, lesson.title, lang)} />
         </span>
+        <SayToggle lang={lang} />
         {/* "NL", for the coach who reads along: the Dutch under every question and button
             (src/lib/coachDutch.ts). Not in the work-rules track: its screens are Dutch already. */}
         {!dutchUi(lang) && <CoachNl langCode={lang?.code} onLoaded={() => setCoachNl((n) => n + 1)} />}
@@ -1416,18 +1487,23 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       <div className="player-body" ref={bodyRef} inert={askQuit || askReport}>
         <div className="ex-ghost" ref={ghostRef} aria-hidden />
         {/* The first time a kind of exercise comes: a hand shows where to tap, once (ShowHow). */}
-        <ShowHow key={`how-${key}`} kind={!isCheck && (ex.kind === 'build' || ex.kind === 'match' || ex.kind === 'type') ? ex.kind : null} root={bodyRef} />
+        <ShowHow key={`how-${key}`} kind={!isCheck && !resting && (ex.kind === 'build' || ex.kind === 'match' || ex.kind === 'type') ? ex.kind : null} root={bodyRef} />
         <div className={`ex-slide ${entering ? 'ex-enter' : ''}`} key={key} ref={slideRef}>
         {/* A question in parts on more pages: the back arrow to the page before, to read it again. */}
-        {backTo !== null && <div className="ex-back"><ChromeBack lang={lang} onBack={readBack} /></div>}
+        {/* On a later page of a long tip or rule: back to the page before (shown by src/fit.css). */}
+        {(backTo !== null || readPages.pages > 1) && <div className={`ex-back ${backTo === null ? 'ex-back-page' : ''}`}><ChromeBack lang={lang} onBack={() => { if (!turnPage(-1)) readBack(); }} /></div>}
         {/* The Belgian course: a lesson that is still the Dutch one says so, on its first step. */}
-        {index === 0 && lesson.rule?.note && <p className="rule-country-note" role="note" lang="nl">{lesson.rule.note}</p>}
+        {index === warmN && lesson.rule?.note && <p className="rule-country-note" role="note" lang="nl">{lesson.rule.note}</p>}
         {/* The language course in Belgium: a Dutch lesson that differs there says so (docs/taal-belgie.md). */}
-        {index === 0 && !lesson.steps?.length && lessonNlOnly(lesson.id) && <BeNote lang={lang} className="rule-country-note" />}
+        {index === warmN && !lesson.steps?.length && lessonNlOnly(lesson.id) && <BeNote lang={lang} className="rule-country-note" />}
+        {/* Lives in one country, works in the other: insurance, tax and benefits can be different. */}
+        {index === warmN && borderLesson(lesson.id) && <BeNote lang={lang} kind="border" className="rule-country-note" />}
+        {/* The warm-up: words and a sentence of earlier lessons (src/lib/warmup.ts). */}
+        {index < warmN && <p className="build-earlier"><NlPair nl="Uit een eerdere les" nlClass="build-earlier-nl" text={ui('fromEarlier', lang)} /></p>}
         {/* The kind of exercise is not labelled ("BETEKENIS"): the question says it ("Vloertaal
             rustiger", docs/rustiger.md). Only what tells something stays: the mistakes still to
             come back, and a work-rules card's own task ("Reken het uit"). */}
-        {(repeatsLeft > 0 || ex.kind === 'card') && <div className="ex-tag">
+        {!resting && (repeatsLeft > 0 || ex.kind === 'card') && <div className="ex-tag">
           {repeatsLeft > 0 ? (
             <>
               {/* Retry phase: the mistakes come back, and the learner sees how many are left. */}
@@ -1440,9 +1516,9 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             <KindTag kind={typePick ? 'listen' : ex.kind} lang={lang} nlLabel={ex.kind === 'card' ? cardTag(ex.step) : undefined} />
           )}
         </div>}
-        {body}
+        {resting && rest ? <BreatherCard words={wordsOf(initial.slice(0, rest.at))} right={wordResults.current} lang={lang} /> : body}
         {/* The pause sheet's "Zonder geluid", right where it is needed (src/lib/skipSound.ts). */}
-        {offerSkipSound(ex, { checked, soundOff }) && (
+        {!resting && offerSkipSound(ex, { checked, soundOff }) && (
           <button type="button" className="skip-sound" onClick={skipSoundThisLesson}>
             <SpeakerOffIcon size={18} />
             <Bi text={ui('cantListen', lang)} />
@@ -1454,8 +1530,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       </ReadAloudMode.Provider>
       {/* With nothing in it yet (an answer is a tap on an option), the footer takes no room, so it
           never covers the last option; a still chevron (not a button) then says there is more. */}
-      <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit || askReport}>
-        {moreBelow && !checked && !showGo && (
+      <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback && !resting ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit || askReport}>
+        {moreBelow && !checked && !showGo && !resting && (
           <span className="foot-more-hint" aria-hidden><ChevronDownIcon size={22} /></span>
         )}
         {/* More of the exercise underneath: a visible "more" chevron (the shadow alone is easy to miss). */}
@@ -1470,6 +1546,12 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
           >
             <ChevronDownIcon size={22} />
           </button>
+        )}
+        {/* A long tip or rule in pages: which one this is. */}
+        {readPages.pages > 1 && (
+          <span className="page-dots" role="img" aria-label={`${readPages.page + 1} / ${readPages.pages}`}>
+            {Array.from({ length: readPages.pages }, (_, i) => <span key={i} className={i === readPages.page ? 'is-now' : ''} />)}
+          </span>
         )}
         <div className="foot-inner">
           {/* Always present, so screen readers hear what is put in it one tick after Check. */}
@@ -1512,7 +1594,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               {fbMore && <span className="feedback-more" aria-hidden><ChevronDownIcon size={20} /></span>}
             </div>
           )}
-          <div className="foot-actions">
+          {resting && rest ? <BreatherChoices minutes={rest.minutes} lang={lang} onGo={() => restTap(goOn)} onDone={() => restTap(finish)} /> : <div className="foot-actions">
             {/* One button per exercise. A tap on an option is the answer, so before it there is no
                 button at all; only typing has Check (disabled until something is typed). After
                 the answer it keeps focus and becomes Continue in the outcome's colour. While a
@@ -1520,10 +1602,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             {showGo && <button
               key={key}
               type="button"
-              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${goClass(holdId, key, goOpened)}`}
+              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${goLook}`}
               dir={rtl ? 'rtl' : undefined}
               disabled={!answer}
-              aria-disabled={held || undefined}
+              aria-disabled={held || reading || undefined}
               onClick={footTap}
               ref={goRef}
               aria-label={goIsContinue && knowsGo ? said(ui('continue', lang)) : undefined}
@@ -1531,12 +1613,12 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             >
               {/* The help language large, the English small under it (just English without one).
                   Continue: its word only until it was used once; then the arrow alone. */}
-              {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(goIsContinue ? 'continue' : 'check', lang)} />}
-              <ButtonBlock icon={(checked && swapped) || autoContinue ? 'next' : 'check'} />
-              {/* Held: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
-              {held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
+              {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(saysListen ? 'tagListen' : goIsContinue ? 'continue' : 'check', lang)} />}
+              <ButtonBlock icon={saysListen ? 'listen' : goIsContinue ? 'next' : 'check'} />
+              {/* Held, not on a new word: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
+              {goLook === 'btn-filling' && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
-          </div>
+          </div>}
         </div>
       </footer>
       {askReport && <ReportSheet lang={lang} href={reportHref} onBack={() => setAskReport(false)} />}

@@ -1,3 +1,4 @@
+import { Rook } from '../echt/rook';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine } from '../kit';
 
@@ -10,9 +11,7 @@ export default {
       <Ground cx={92} cy={105} rx={18} ry={3} />
       {/* The chimney with its smoke */}
       <Move kind="rise" dy={14}>
-        <circle cx="96" cy="36" r="6" fill={PAL.mist} />
-        <circle cx="102" cy="26" r="7.5" fill={PAL.mist} />
-        <circle cx="96" cy="16" r="5" fill={PAL.mist} />
+        <Rook x={95} y={46} h={42} recht />
       </Move>
       <path d="M86 104L89 46H103L106 104Z" fill={PAL.clay} />
       <path d="M98 46H103L106 104H100Z" fill={PAL.clayShade} />

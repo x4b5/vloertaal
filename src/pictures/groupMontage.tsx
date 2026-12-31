@@ -9,13 +9,8 @@ import mal from './montage/mal';
 import rolbaan from './montage/rolbaan';
 import montagetafel from './montage/montagetafel';
 import voetpedaal from './montage/voetpedaal';
-import schroefmachine from './montage/schroefmachine';
-import momentsleutel from './montage/momentsleutel';
-import tiewrap from './montage/tiewrap';
 import sluitring from './montage/sluitring';
 import klinknagel from './montage/klinknagel';
-import popnageltang from './montage/popnageltang';
-import takel from './montage/takel';
 import hijshaak from './montage/hijshaak';
 import tilhulp from './montage/tilhulp';
 import onderdelenkar from './montage/onderdelenkar';
@@ -35,13 +30,8 @@ export default {
   ...rolbaan,
   ...montagetafel,
   ...voetpedaal,
-  ...schroefmachine,
-  ...momentsleutel,
-  ...tiewrap,
   ...sluitring,
   ...klinknagel,
-  ...popnageltang,
-  ...takel,
   ...hijshaak,
   ...tilhulp,
   ...onderdelenkar,

@@ -20,8 +20,8 @@ describe('the test after today\'s review', () => {
 
   it('a finished review remembers the due test; the end of the screens after it offers it', () => {
     expect(app).toMatch(/toetsAfterReview\.current = daily \? toetsOffer\(played\?\.next \?\? next, now\) : null;/);
-    // Only while it is still due (not answered meanwhile) and no "Welkom terug" waits.
-    expect(app).toMatch(/if \(toets && stopped === null && toetsOffer\(progress, new Date\(\)\) === toets\) \{ replace\(\{ name: 'toets-offer', moment: toets \}\); return; \}/);
+    // Only while it is still due (not answered meanwhile), no other question was answered today and no "Welkom terug" waits.
+    expect(app).toMatch(/if \(toets && stopped === null && !askedToday\(dayKey\(new Date\(\)\)\) && toetsOffer\(progress, new Date\(\)\) === toets\) \{ replace\(\{ name: 'toets-offer', moment: toets \}\); return; \}/);
     // Left another way (the phone's Back to the home): forgotten.
     expect(app).toMatch(/toRoute\.current = false; toetsAfterReview\.current = null;/);
   });

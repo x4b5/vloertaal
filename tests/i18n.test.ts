@@ -14,6 +14,7 @@ import { regionIds } from '../src/content/regio';
 import { kunGlossIds } from '../src/content/kunJeNu';
 import { pastIds } from '../src/content/patterns';
 import { beTaalIds } from '../src/content/taalBe';
+import { verhaalIds } from '../src/content/verhaal';
 import { klankIds } from '../src/content/klankMond';
 import { translationPending } from '../src/content/translationPending';
 // The region's own file (in the app loaded only for a learner of the region): its units, tips and map.
@@ -54,6 +55,8 @@ const contentIds = [
   ...beTaalIds(),
   // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
   ...klankIds(),
+  // "Het verhaal" (src/content/verhaal.ts): its parts and its screens' few texts (a file of their own per language).
+  ...verhaalIds(),
 ];
 
 describe('content and translations', () => {

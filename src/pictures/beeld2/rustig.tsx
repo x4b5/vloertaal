@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {
@@ -9,11 +10,13 @@ export default {
   // A memory picture ('hook'): the gloss says the meaning.
   'w.rustig': () => (
     <g>
-      <Bust who="henk" x={85.6} y={124} scale={0.54} flip bold expr="pleased" />
-      <Bust who="bram" x={34.4} y={124} scale={0.54} bold talk expr="pleased" />
-      <Bubble x={6} y={8} w={80} h={40} tail="left">
-        <path d="M18 28Q27.5 21.5 37 28T56 28T75 28" fill="none" stroke={PAL.sky} strokeWidth="4.4" strokeLinecap="round" />
-      </Bubble>
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold expr="pleased" />
+      <Bust who="bram" x={27} y={134} scale={0.7} bold talk expr="pleased" />
+      <g transform="translate(6 0) scale(0.85)">
+        <Bubble x={6} y={3} w={80} h={38} naar={[39.8, 107.6, 54.6]} zak={12}>
+          <path d="M18 22Q27.5 15.5 37 22T56 22T75 22" fill="none" stroke={PAL.sky} strokeWidth="4.4" strokeLinecap="round" />
+        </Bubble>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

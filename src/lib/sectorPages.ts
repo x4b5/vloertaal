@@ -5,7 +5,8 @@ import type { RuleUnit } from '../content/regels/types';
 import { type SectorId, sectorGroups, sectors } from '../content/sectors';
 import type { Unit } from '../content/types';
 import { languageNav } from './langPages';
-import { appLink, COACH_PATH, RULES_PATH } from './paths';
+import { wordAlternates } from './learnPages';
+import { appLink, COACH_PATH, RULES_PATH, TRAINING_SECTOR_PATHS } from './paths';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { unitSections } from './unitContent';
 import { rulesTopicPath } from './rulesPages';
@@ -58,7 +59,7 @@ const rulesUnit = (id: string): RuleUnit => {
   return u;
 };
 
-const HELP_LANGS = 'Arabisch, Tigrinya, Perzisch, Dari, Oekraïens, Turks, Pools, Roemeens, Bulgaars, Spaans, Portugees, Frans en Duits';
+const HELP_LANGS = 'Arabisch, Tigrinya, Perzisch, Dari, Somalisch, Oekraïens, Turks, Pools, Roemeens, Bulgaars, Spaans, Portugees, Frans en Duits';
 
 /** The other sector pages and /werkregels: one tap to the neighbour pages. */
 export function sectorNav(current?: string, label = "Sectorpagina's"): string {
@@ -105,14 +106,14 @@ export function sectorPage(id: SectorId): string {
     breadcrumbs({ name: page.name, path: page.path }),
   ];
   return plainPage(
-    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', data },
+    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', links: wordAlternates(page.path), data },
     `<h1>Nederlands leren voor ${esc(page.phrase)}</h1>
 <p class="lead">Vloertaal is een gratis app om Nederlands te leren voor je werk. Voor ${esc(page.phrase)} is er een apart onderwerp, ${names}, met de woorden en zinnen die je daar elke dag hoort. Met uitleg in je eigen taal (${HELP_LANGS}), of in eenvoudig Engels.</p>
 <a class="cta" href="${appLink(own[0].id)}">Oefen ${names} in Vloertaal →</a>
 ${unitSections(own)}
 <section aria-labelledby="path"><h2 id="path">Wat komt er eerst?</h2>
 <p>Kies je in de app bij de vraag waar je werkt voor ‘${esc(group.nl)}’ en dan ‘${esc(page.name)}’? Dan staat ${names} al vroeg in je lespad, meteen na de eerste basisonderwerpen. Ook ${esc(focus.map((f) => `‘${f}’`).join(' en '))} komen eerder aan de beurt. Alle andere onderwerpen blijven open: je kiest zelf.</p>
-<p>Leidinggevende of werkgever in ${esc(page.short)}? Stuur je nieuwe collega’s de link naar deze pagina, of naar de pagina in hun eigen taal (hieronder). Meer tips staan bij <a href="${COACH_PATH}">Voor begeleiders en werkgevers</a>.</p></section>
+<p>Leidinggevende of werkgever in ${esc(page.short)}? Stuur je nieuwe collega’s de link naar deze pagina, of naar de pagina in hun eigen taal (hieronder). ${id in TRAINING_SECTOR_PATHS ? `Een plan voor vier weken staat bij <a href="${TRAINING_SECTOR_PATHS[id as keyof typeof TRAINING_SECTOR_PATHS]}">Taaltraining voor ${esc(page.phrase)}</a>. ` : ''}Meer tips staan bij <a href="${COACH_PATH}">Voor begeleiders en werkgevers</a>.</p></section>
 ${rules.length ? `<section aria-labelledby="rules"><h2 id="rules">Werkregels voor ${esc(page.phrase)}</h2>
 <p>Spreek je al Nederlands? Kies dan in de app “Ik spreek al wat Nederlands”. Dan leer je de regels op het werk, ook voor ${esc(page.phrase)}:</p>
 ${rules.map((l) => `<h3>${esc(l.title)}</h3><p>${esc(l.goal)}</p><p class="remember">Onthoud: ${esc(l.remember)}</p>`).join('\n')}

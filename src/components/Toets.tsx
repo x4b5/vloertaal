@@ -13,17 +13,17 @@ import {
 import { DURF_ANSWERS, TOETS_DURF, type DurfAnswer, type DurfItem } from '../content/toets';
 import type { ToetsRun as Run } from '../lib/toetsState';
 import { loadVoice } from '../lib/toetsVoice';
-import { dutchUi } from '../lib/track';
 import { voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
 import { Bi } from './Bi';
 import { sentenceCast } from './Characters';
 import { ChromeBack } from './ChromeBack';
 import { type Answer, BuildExercise, ChatExercise, ChoiceGrid, TypeExercise } from './Exercises';
-import { HelpSay } from './HelpSay';
+import { HelpSay, SayToggle } from './HelpSay';
 import { ArrowIcon, BubblesIcon, ChevronIcon, CloseIcon, EarIcon, HourglassIcon, PictureIcon, SpeakerIcon } from './Icons';
 import { NlPair } from './NlPair';
 import { SpeakExercise } from './Speaking';
+import { BarsGlyph } from './ToetsHomeLine';
 import { PauseSheet } from './LessonPlayer';
 import { PlayName, SpeakButton } from './SpeakButton';
 import { useMoreBelow } from './useMoreBelow';
@@ -48,34 +48,7 @@ const PART: Record<ToetsPart, { nl: string; key: UiKey; Icon: (p: { size?: numbe
 
 const still = () => stillMotion();
 
-/* ------------------------------------------------------------------ the card on the home */
-
-/**
- * "Wat ken je al?" on the home since 4 November 2026 (verbeterplan fase 2): one small line under
- * the next lesson, not a card in its place (src/components/Route.tsx `lines`). After the first
- * lesson the yellow card is lesson 1.2; the line leads to ToetsOfferPage with the explanation,
- * [Doe de toets] and [Later]. Only while the home has room for it (at most 3 things to tap).
- */
-export function ToetsHomeLine({ moment, lang, onOpen }: { moment: ToetsMoment; lang?: HelpLanguage; onOpen: () => void }) {
-  const rtl = lang?.dir === 'rtl';
-  const title = ui('toetsTitle', lang);
-  return (
-    <button
-      type="button"
-      className={`home-line toets-line-home toets-line-${moment}`}
-      onClick={onOpen}
-      dir={rtl ? 'rtl' : undefined}
-      aria-label={`${dutchUi(lang) ? '' : 'Wat ken je al? · '}${said(title)} · 10 min`}
-    >
-      <span className="home-line-icon" aria-hidden><BarsGlyph size={22} /></span>
-      <span className="home-line-text" aria-hidden>
-        {/* "10 min" beside the small Dutch, so the help language keeps the whole width. */}
-        <NlPair nlFirst nl={<>Wat ken je al? <span className="toets-time home-line-time"><HourglassIcon size={14} /><bdi dir="ltr">10 min</bdi></span></>} nlClass="home-line-nl home-line-nl-row" className="home-line-help" text={title} />
-      </span>
-      <ChevronIcon size={20} className="home-line-go" />
-    </button>
-  );
-}
+/* ------------------------------------------------------------------ the offer */
 
 /**
  * The page the home's line opens: ToetsOffer ([Doe de toets], [Later]) under a back arrow (chrome,
@@ -128,15 +101,6 @@ export function ToetsOffer({ moment, lang, onDo, onLater }: { moment: ToetsMomen
         </button>
       </div>
     </section>
-  );
-}
-
-/** Three bars of different height: the test (also its row in Settings). */
-export function BarsGlyph({ size = 24 }: { size?: number }) {
-  return (
-    <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
-      <path d="M5 20v-6M12 20V5M19 20v-9" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" />
-    </svg>
   );
 }
 
@@ -433,6 +397,7 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
           </div>
         </div>
         <h1 className="sr-only"><NlPair nlFirst nl="Wat ken je al?" text={ui('toetsTitle', lang)} /></h1>
+        <SayToggle lang={lang} />
       </header>
       <div className="player-body" inert={askQuit}>
         <div className="ex-slide" key={step} ref={slide}>

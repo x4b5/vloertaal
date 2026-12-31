@@ -4,13 +4,15 @@ import { lessonStep, openAsLearner } from './helpers';
 /**
  * Until the service worker runs this page and keeps every app file it loaded (its help
  * language's file too, src/lib/offline.ts warmLanguageCache): then the app opens offline.
+ * A lesson also needs the files that come behind the first screen: the sectors' texts and the other
+ * word pictures (src/lib/workNeed.ts, src/pictures/wordsRest.ts). So it waits for those to be asked.
  */
 async function appKept(page: Page): Promise<void> {
   await expect.poll(() => page.evaluate(async () => {
     if (!navigator.serviceWorker?.controller) return false;
     const files = performance.getEntriesByType('resource').map((e) => e.name).filter((u) => /\/assets\/[^/]+\.js$/.test(u));
     for (const u of files) if (!(await caches.match(u))) return false;
-    return files.length > 0;
+    return files.some((u) => u.includes('/wordsRest-')) && files.some((u) => /\/tr-care-/.test(u));
   }), { timeout: 30_000 }).toBe(true);
 }
 

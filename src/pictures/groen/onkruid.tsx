@@ -1,5 +1,6 @@
+import { stoeptegels } from '../echt/tiende';
 import type { JSX } from 'react';
-import { Ground, PAL, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
 
 /** A jagged weed leaf (a dandelion leaf) from its base (0, 0) pointing up: L long, W wide, teeth hooked back. */
 const leaf = (L: number, W: number) => {
@@ -15,18 +16,11 @@ const leaf = (L: number, W: number) => {
 };
 
 export default {
-  // "het onkruid": the weeds (plants that must go) — a weed with jagged leaves and a yellow flower, growing
-  // up out of the crack between two grey paving tiles, where nobody planted it.
+  // "het onkruid": the weeds — a weed with jagged leaves and a yellow flower, growing up out of the sand
+  // in the joint between two grey paving stones, where nobody planted it.
   'w.onkruid': () => (
     <g strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={50} ry={4.5} />
-      {/* Two paving tiles in the slanted view, a dark crack between them */}
-      <path d="M10 92L24 74H58L52 92Z" fill={PAL.mist} />
-      <path d="M10 92H52V99H10Z" fill={PAL.steel} />
-      <path d="M62 92L68 74H110L102 92Z" fill={PAL.mist} />
-      <path d="M62 92H102V99H62Z" fill={PAL.steel} />
-      <path d="M102 92L110 74V81L102 99Z" fill={PAL.line} />
-      <path d="M52 92L58 74H68L62 92Z" fill={PAL.slate} />
+      {stoeptegels()}
       {/* The flower stalk and its yellow flower head */}
       <path d="M60 84Q66 60 70 34" fill="none" stroke={PAL.leafShade} strokeWidth="4" strokeLinecap="round" />
       <g fill={PAL.yellow}>

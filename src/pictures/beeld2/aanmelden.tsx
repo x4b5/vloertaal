@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { CurveArrow, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 import group25 from '../group25';
 

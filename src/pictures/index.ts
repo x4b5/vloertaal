@@ -1,37 +1,64 @@
 import { createElement, isValidElement, useSyncExternalStore, type CSSProperties, type JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Bust, Figure } from './bust';
+import { CAST_SIZE } from './bustBody';
 import units from './units';
 import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
+import { SIGNS } from './borden';
+import { lightDrawing, turned } from './licht';
+import type { Plaat } from './platenEerste';
 
 /**
  * Original word pictures (flat vector, in the cast's style; see docs/tekenstijl.md).
  * Each picture is a function returning the inside of a 120 x 120 <svg>; WordPicture wraps it.
  *
- * They are about a third of the app's code, so they come in a file of their own (./words.ts),
- * loaded right after the start (loadPictures, from src/main.tsx) while the learner picks a
- * language. The app waits for them before any screen with pictures (App.tsx), and a picture
- * drawn before then is an empty square of its size, never a different picture.
+ * They are about a third of the app's code, so they come in files of their own, loaded right after
+ * the start (src/main.tsx) while the learner picks a language: first the small file of the first
+ * topics (./wordsFirst.ts), then all the others (./wordsRest.ts). The app waits for the first file
+ * before any screen with pictures, and for all of them where others are needed (App.tsx). A picture
+ * drawn before its file is here is an empty square of its size, never a different picture.
  */
 export let pictures: Record<string, () => JSX.Element> = {};
-let picturesUrl: string | undefined;
+/** What is here: nothing, the first topics' pictures, or all of them. */
+export type PicturesHere = 'none' | 'first' | 'all';
+let here: PicturesHere = 'none';
+let platen: ReadonlyMap<string, Plaat> = new Map();
+const urls = new Set<string>();
+let loadingFirst: Promise<void> | undefined;
 let loading: Promise<void> | undefined;
 const waiting = new Set<() => void>();
 
-export function picturesLoaded(): boolean {
-  return picturesUrl !== undefined;
+function arrived(m: { default: typeof pictures; url: string }, now: PicturesHere): void {
+  urls.add(m.url);
+  pictures = { ...pictures, ...m.default };
+  here = now;
+  waiting.forEach((fn) => fn());
 }
 
-/** Loads the word pictures (once; again after a failure). */
-export function loadPictures(): Promise<void> {
-  if (picturesUrl !== undefined) return Promise.resolve();
-  loading ??= import('./words').then(
+export const picturesHere = (): PicturesHere => here;
+
+/** Loads the pictures of the first topics (once; again after a failure). */
+export function loadFirstPictures(): Promise<void> {
+  loadingFirst ??= import('./wordsFirst').then(
     (m) => {
-      pictures = m.default;
-      picturesUrl = m.url;
-      waiting.forEach((fn) => fn());
+      platen = m.platen;
+      arrived(m, 'first');
+    },
+    (e) => {
+      loadingFirst = undefined;
+      throw e;
+    },
+  );
+  return loadingFirst;
+}
+
+/** Loads every word picture (once; again after a failure). */
+export function loadPictures(): Promise<void> {
+  loading ??= Promise.all([import('./wordsRest'), loadFirstPictures()]).then(
+    ([m]) => {
+      platen = m.platen;
+      arrived(m, 'all');
     },
     (e) => {
       loading = undefined;
@@ -41,9 +68,9 @@ export function loadPictures(): Promise<void> {
   return loading;
 }
 
-/** The pictures' file, when loaded on this visit (saved with the app for offline use). */
-export function loadedPicturesUrl(): string | undefined {
-  return picturesUrl && /^https?:/.test(picturesUrl) ? picturesUrl : undefined;
+/** The pictures' files loaded on this visit (saved with the app for offline use). */
+export function loadedPictureUrls(): string[] {
+  return [...urls].filter((u) => /^https?:/.test(u));
 }
 
 const subscribe = (fn: () => void) => {
@@ -51,9 +78,9 @@ const subscribe = (fn: () => void) => {
   return () => { waiting.delete(fn); };
 };
 
-/** Re-renders when the pictures arrive. */
-export function usePicturesLoaded(): boolean {
-  return useSyncExternalStore(subscribe, picturesLoaded, picturesLoaded);
+/** Re-renders when pictures arrive. */
+export function usePicturesHere(): PicturesHere {
+  return useSyncExternalStore(subscribe, picturesHere, picturesHere);
 }
 
 /** Own unit icons for abstract topics (i.*), next to the word pictures in WordPicture. */
@@ -75,9 +102,13 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   size?: number;
   className?: string;
 }): JSX.Element {
-  const ready = usePicturesLoaded();
-  // A Belgian word that keeps its Dutch twin's drawing ("de refter": src/content/taalBe/ids.ts).
+  const ready = usePicturesHere() === 'all';
   const art = emoji ? emojiIconId(emoji) : '';
+  const key = id && pictures[pictureIdOf(id)] ? pictureIdOf(id) : id && iconPictures[id] ? id : art;
+  // "Echt licht" (docs/tekenstijl.md): soft light on the drawing, and depth for a flat thing.
+  const licht = !SIGNS.has(key);
+  const slab = platen.get(key);
+  // A Belgian word that keeps its Dutch twin's drawing ("de refter": src/content/taalBe/ids.ts).
   const draw = (id ? pictures[pictureIdOf(id)] ?? iconPictures[id] : undefined) ?? (art ? pictures[art] ?? iconPictures[art] : undefined);
   if (!draw && !ready) {
     // Not here yet: an empty square of the same size (no emoji that would then change).
@@ -91,15 +122,17 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   return createElement(
     'svg',
     {
+      // Another picture is another drawing: nothing of the last one stays (light, pencil: ./potlood.ts)
+      key,
       // Fine detail (class pic-fine: knuckle creases, nails ...) is hidden at icon size (styles.css).
-      className: `word-pic${size <= 64 ? ' word-pic-small' : ''} ${className ?? ''}`,
+      className: `word-pic${size <= 64 ? ' word-pic-small' : ''}${licht ? ' word-pic-licht' : ''} ${className ?? ''}`,
       viewBox: '0 0 120 120',
       width: size,
       height: size,
       'aria-hidden': true,
       focusable: 'false',
     },
-    createElement(draw),
+    licht ? createElement('g', { ref: (g: SVGGElement | null) => lightDrawing(g, slab), transform: slab && turned(slab) }, createElement(draw)) : createElement(draw),
   );
 }
 
@@ -117,9 +150,11 @@ export function pictureCast(id: string): CharacterId | undefined {
     if (Array.isArray(node)) { node.forEach(walk); return; }
     if (!isValidElement(node)) return;
     const props = node.props as { who?: CharacterId | 'stranger'; scale?: number; s?: number; children?: unknown };
-    // A whole figure (Figure, style B) counts as a bust of about half its scale: the same person.
-    const scale = node.type === Bust ? props.scale ?? 0.7 : node.type === Figure ? (props.s ?? 1) / 2 : 0;
+    const scale = CAST_SIZE.get(node.type)?.(props) ?? 0;
     if (scale && props.who && props.who !== 'stranger' && (!best || scale > best.scale)) best = { who: props.who, scale };
+    // A film (./film.tsx): its last moment
+    const { draw: film } = node.props as { draw?: unknown };
+    if (typeof film === 'function') walk(film(1));
     walk(props.children);
   };
   try {

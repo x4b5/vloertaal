@@ -1,7 +1,12 @@
+import { sleutel } from './echt/sleutel';
+import { onbekende } from './echt/lijfdingen';
+import { horlogeArm } from './echt/horloge';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
-import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, limb } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN } from './kit';
+import { Bubble, Clock } from './kitMeer';
 
 /**
  * Word pictures, group 51 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -40,7 +45,7 @@ function Pin({ x, y, s }: { x: number; y: number; s: number }) {
       <path d={d} fill={PAL.redShade} transform="translate(1.5 2)" />
       <path d={d} fill={PAL.red} />
       <circle cx="60" cy="26" r="6" fill={PAL.white} />
-      <path d="M50 24A10.500 10.500 0 0 1 56 16.500" fill="none" stroke={PAL.redLight} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M50 24A10.5 10.5 0 0 1 56 16.5" fill="none" stroke={PAL.redLight} strokeWidth="2.4" strokeLinecap="round" />
     </g>
   );
 }
@@ -60,7 +65,7 @@ function Thought({ who, children, ...face }: { who: 'bram' | 'jada'; children: R
   return (
     <g>
       <Bust who={who} x={42} y={124} scale={0.68} bold {...face} />
-      <Bubble x={60} y={8} w={52} h={42} tail="left">
+      <Bubble x={60} y={8} w={52} h={42} naar={[54.6, 82.7, 70]} zak={21.5}>
         {children}
       </Bubble>
     </g>
@@ -89,21 +94,14 @@ export default {
   // "makkelijk": easy (round 7, 5 December 2026) — Jada, pleased, holds a box up high on one flat
   // hand, as if it weighs nothing: no effort at all. Before, a green line in a bubble, which said
   // nothing. ("moeilijk" is Bram with the knot in his bubble.)
-  'w.makkelijk': () => {
-    const [skin, skinShade] = SKIN.jada;
-    return (
-      <g>
-        <Bust who="jada" x={40} y={124} scale={0.7} expr="pleased" bold />
-        {/* Her arm: the yellow sleeve to the elbow, the bare forearm up to the flat hand */}
-        <path d={limb([64, 104], [94, 100], 11, 9)} fill={PAL.yellowShade} />
-        <path d={limb([94, 100], [94, 66], 9, 7)} fill={skin} />
-        <path d="M97.4 98L97 70" stroke={skinShade} strokeWidth="2.4" strokeLinecap="round" />
-        <Box x={64} y={40} w={28} h={22} depth={9} />
-        <Hand pose="side" x={95} y={66} rotate={-90} scale={0.62} skin={SKIN.jada} />
-      </g>
-    );
-  },
-
+  'w.makkelijk': () => (
+    <g>
+      {/* One arm from the shoulder, the elbow low and bent, the box light on the flat hand */}
+      <Bust who="jada" x={42} y={122} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'palm', x: 80, y: 82, rotate: 74, mirror: true, scale: 0.6, elbow: [73, 109],
+        hold: <Box x={76} y={48} w={30} h={25} depth={9} />, keep: true }]} />
+      <Motion x={94} y={34} dir={-90} spread={60} n={3} len={6} gap={2} />
+    </g>
+  ),
 
   /* ---------------------------------------------------------------------------------------
    * l.mayask: may I ask something?
@@ -113,40 +111,31 @@ export default {
   // turned to him.
   'w.vragen': () => (
     <g>
-      <Bust who="henk" x={85.6} y={124} scale={0.54} flip bold />
-      <Bust who="bram" x={34.4} y={124} scale={0.54} talk bold />
-      <Bubble x={34} y={6} w={46} h={40} tail="left">
-        <QuestionMark x={57} y={26} size={30} color={PAL.sky} />
-      </Bubble>
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={134} scale={0.7} talk bold />
+      <g transform="translate(8 0) scale(0.85)">
+        <Bubble x={34} y={6} w={46} h={40} naar={[37.4, 107.6, 52.2]} zak={15.5}>
+          <QuestionMark x={57} y={26} size={30} color={PAL.sky} />
+        </Bubble>
+      </g>
     </g>
   ),
 
   // "wie": who — a grey figure without a face: a question mark where the face is.
   'w.wie': () => (
     <g>
-      <Shade color={PAL.slate} opacity={0.55} at={[104, 70, 30, 60]}>
-        <g fill={PAL.steel}>
-          <circle cx="60" cy="42" r="27" />
-          <path d="M16 110Q16 80 42 75H78Q104 80 104 110Z" />
-        </g>
-      </Shade>
-      <QuestionMark x={60} y={43} size={36} color={PAL.white} />
-      <Shine d="M38 36A24 24 0 0 1 50 21" opacity={0.4} />
+      {onbekende()}
+      <QuestionMark x={60} y={36} size={32} color={PAL.white} />
     </g>
   ),
 
   // "de tijd": the time — a watch on a wrist (the time you have; no wall clock, no time of day).
   'w.tijd': () => (
     <g>
-      <Shade color={SKIN.amina[1]} opacity={1} at={[60, 96, 80, 16]}>
-        <rect x="-6" y="46" width="132" height="40" fill={SKIN.amina[0]} />
-      </Shade>
-      <rect x="-6" y="42" width="30" height="48" rx="3" fill={PAL.blue} />
-      <rect x="18" y="41" width="8" height="50" rx="2" fill={PAL.blueShade} />
-      <rect x="48" y="40" width="30" height="52" rx="4" fill={PAL.slate} />
-      <rect x="68" y="40" width="10" height="52" rx="4" fill={PAL.slateDark} />
-      <rect x="86" y="62" width="7" height="8" rx="2" fill={PAL.yellowShade} />
-      <Clock cx={63} cy={66} r={27} hour={10} minute={10} rim={PAL.yellow} rimShade={PAL.yellowShade} />
+      <g transform="translate(60 60) scale(1.25) translate(-64 -67.5)">
+        {horlogeArm()}
+        <Clock cx={63} cy={67.5} r={16.6} hour={10} minute={10} rim="#b7c2c9" rimShade="#6d7a82" />
+      </g>
     </g>
   ),
 
@@ -158,14 +147,9 @@ export default {
   'w.storen': () => (
     <g>
       {/* The phone at his ear, his fingers round its back (pose "hold"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'hold', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114], hold: (
-        <g transform="rotate(4 101 74)">
-          <rect x="95" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
-          <rect x="95" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
-        </g>
-      ) }]} />
+      <Bust who="henk" look="l" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'bel', x: 96, y: 90, rotate: 0, scale: 0.6, elbow: [110, 114] }]} />
       {/* Bram's flat hand on Henk's shoulder, palm down, his arm from his own shoulder */}
-      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 44, y: 101, rotate: 76, scale: 0.44, elbow: [40, 120], move: { kind: 'from', dx: -8, dy: 6 } }]} />
+      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 51, y: 104, rotate: 66, scale: 0.44, elbow: [35, 114], move: { kind: 'from', dx: -8, dy: 6 } }]} />
       <Move kind="show">
         <Motion x={60} y={92} dir={-90} spread={70} n={3} len={7} gap={6} color={PAL.orange} width={3.4} />
       </Move>
@@ -198,12 +182,8 @@ export default {
   // "kwijt": lost — the dashed outline of a key (it is not there) and a question mark.
   'w.kwijt': () => (
     <g>
-      <g fill="none" stroke={PAL.steel} strokeWidth="4.4" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="7 7">
-        <circle cx="38" cy="50" r="19" />
-        <path d="M52 64L88 100M74 86L82 78M84 96L91 89" />
-      </g>
-      <circle cx="38" cy="50" r="6" fill={PAL.mist} />
-      <QuestionMark x={88} y={38} size={46} color={PAL.sky} />
+      <g opacity=".34" transform="translate(-6 22) scale(.84)">{sleutel()}</g>
+      <QuestionMark x={96} y={28} size={42} color={PAL.sky} />
     </g>
   ),
 
@@ -243,18 +223,10 @@ export default {
   // rack, "boven/beneden") and no bracket (it read as a handle); no arrow down ("neerzetten", "beneden"),
   // no ring ("aanwijzen"), no arrow sideways ("daar").
   'w.naast': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={100} rx={54} ry={4} />
-      {/* The one meant: the yellow glow behind the crate */}
-      <ellipse cx={86} cy={74} rx={30} ry={32} fill={PAL.yellowLight} opacity=".85" />
-      {/* The big box on the left */}
-      <Box x={10} y={46} w={50} h={54} depth={13} />
-      {/* The blue crate right against it */}
-      <Shade color={PAL.blueShade} opacity={1} at={[104, 80, 10, 36]}>
-        <rect x="62" y="64" width="44" height="36" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="62" y="64" width="44" height="5" rx="1.6" fill={PAL.blueLight} />
-      <rect x="75" y="76" width="18" height="6" rx="2" fill={PAL.blueShade} />
+    <g>
+      <Box x={8} y={52} w={42} h={48} depth={11} />
+      <g transform="translate(66 0)"><Box x={0} y={66} w={40} h={34} depth={9} /></g>
+      <Arrow from={[90, 24]} to={[90, 50]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,7 +1,18 @@
-import type { JSX, ReactNode } from 'react';
+import { Schrijft } from './reikt';
+import { Reikt } from './reikt';
+import { likeje } from './echt/negenentwintigste';
+import { baretdiploma, fototoestel } from './echt/drieentwintigste';
+import { Telefoon } from './echt/vast';
+import { roodBoek } from './echt/boek';
+import { telefoon } from './echt/alledag';
+import { ShakeHands } from './schudden';
+import type { JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
+import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
+import { WritingHand } from './handwerk';
 
 /** Word pictures, group 12 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -13,21 +24,6 @@ const onBust = (x: number, y: number, s: number, px: number, py: number, flip = 
   r1(x + (flip ? -1 : 1) * s * (px - 60)),
   r1(y + s * (py - 134)),
 ];
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, screen = SCREEN, children }: {
-  x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode;
-}) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** A small landscape photo (sky, sun, hills) filling the box. */
 function MiniPhoto({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -75,19 +71,6 @@ function Waves({ x, y, dir = 1, n = 2, color = PAL.sky, r0 = 6, gap = 6, width =
   return <path d={d} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" />;
 }
 
-/** A heart ("like"), centred on (cx, cy), about 2r wide. */
-function Heart({ cx, cy, r, color = PAL.red, shade = PAL.redShade }: { cx: number; cy: number; r: number; color?: string; shade?: string }) {
-  const d = (dy: number) =>
-    `M${cx} ${r1(cy + r * 0.95 + dy)}C${r1(cx - r * 1.7)} ${r1(cy - r * 0.05 + dy)} ${r1(cx - r * 0.95)} ${r1(cy - r * 1.35 + dy)} ${cx} ${r1(cy - r * 0.45 + dy)}` +
-    `C${r1(cx + r * 0.95)} ${r1(cy - r * 1.35 + dy)} ${r1(cx + r * 1.7)} ${r1(cy - r * 0.05 + dy)} ${cx} ${r1(cy + r * 0.95 + dy)}Z`;
-  return (
-    <g>
-      <path d={d(r * 0.16)} fill={shade} />
-      <path d={d(0)} fill={color} />
-    </g>
-  );
-}
-
 /** A light bulb (an idea), centred on the glass at (cx, cy). */
 function Bulb({ cx, cy, r = 12 }: { cx: number; cy: number; r?: number }) {
   return (
@@ -103,46 +86,19 @@ function Bulb({ cx, cy, r = 12 }: { cx: number; cy: number; r?: number }) {
   );
 }
 
-/** A pen: tip at (x, y), lying at `angle` degrees (0 = body to the right of the tip). */
-function Pen({ x, y, angle = -45, len = 40, color = PAL.blue, shade = PAL.blueShade }: {
-  x: number; y: number; angle?: number; len?: number; color?: string; shade?: string;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      <path d="M0 0L9 -4V4Z" fill={PAL.card} stroke={PAL.card} strokeWidth="1.5" strokeLinejoin="round" />
-      <path d="M0 0L3.4 -1.5V1.5Z" fill={PAL.ink} />
-      <rect x="8" y="-4.5" width={len - 8} height="9" rx="3" fill={color} />
-      <rect x="8" y="0.5" width={len - 8} height="4" rx="2" fill={shade} />
-      <rect x={len - 10} y="-5" width="10" height="10" rx="3" fill={PAL.slate} />
-    </g>
-  );
-}
-
 export default {
   // "de camera": the camera — a compact camera with a big lens, a flash and a shutter button.
   'w.camera': () => (
     <g>
-      <Ground cy={102} rx={44} ry={4.5} />
-      <rect x={26} y={26} width={30} height={16} rx="5" fill={PAL.slateDark} />
-      <rect x={28} y={30} width={14} height={8} rx="3" fill={PAL.red} />
-      <Shade color={PAL.slateDark} opacity={1} at={[118, 66, 16, 44]}>
-        <rect x={12} y={36} width={96} height={62} rx="11" fill={PAL.slate} />
-      </Shade>
-      <rect x={12} y={54} width={96} height={30} fill={PAL.slateDark} opacity=".45" />
-      <rect x={84} y={42} width={16} height={9} rx="2.5" fill={PAL.paper} />
-      <circle cx={60} cy={67} r={27} fill={PAL.mist} />
-      <circle cx={60} cy={67} r={22} fill={PAL.slateDark} />
-      <circle cx={60} cy={67} r={15} fill={PAL.navy} />
-      <circle cx={60} cy={67} r={8} fill={PAL.blue} />
-      <circle cx={54} cy={61} r={4} fill={PAL.white} opacity=".75" />
-      <Shine d="M18 52Q19 44 26 42" width={3.5} opacity={0.45} />
-      <Motion x={92} y={46} dir={-60} spread={70} n={3} len={7} gap={10} color={PAL.yellowShade} width={3.4} />
+      {fototoestel()}
+      <Motion x={97} y={36} dir={-60} spread={70} n={3} len={7} gap={10} color={PAL.yellowShade} width={3.4} />
     </g>
   ),
 
   // "het briefje": the note — a small handwritten slip of paper held between the fingers.
   'w.briefje': () => (
     <g>
+      <Hand pose="vel" x={59.7} y={102} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <g transform="rotate(-8 60 50)">
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.paperShade} transform="translate(2 4)" />
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.white} />
@@ -151,8 +107,8 @@ export default {
         <WaveScript x={32} y={40} w={36} color={PAL.navy} width={3.2} />
         <WaveScript x={32} y={58} w={44} color={PAL.navy} width={3.2} />
       </g>
-      {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
-      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "vel") */}
+      <Hand pose="velduim" x={59.7} y={102} rotate={-4} scale={0.92} skin={SKIN.henk} />
     </g>
   ),
 
@@ -187,83 +143,24 @@ export default {
 
   // "luisteren": to listen — Henk cups his hand behind his ear; sound waves come in.
   // On the intro card the sound waves come in from the left to his ear.
-  'w.luisteren': () => {
-    const [ex, ey] = onBust(68, 122, 0.74, 39.6, 61);
-    return (
-      <g>
-        {/* His flat hand seen from the side, palm forward behind his ear (pose "side") */}
-        <Hand pose="side" x={ex - 8} y={ey + 22} rotate={8} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
-        <Bust who="henk" x={68} y={122} scale={0.74} expr="thinking" />
-        <Move kind="from" dx={-20}>
-          <Waves x={4} y={ey - 6} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
-        </Move>
-      </g>
-    );
-  },
-
-  // "de opleiding": the education, the training — a graduation cap on a rolled-up diploma.
-  'w.opleiding': () => (
+  'w.luisteren': () => (
     <g>
-      <Ground cy={104} rx={40} ry={4.5} />
-      {/* Diploma roll with a red ribbon */}
-      <rect x={18} y={80} width={84} height={20} rx="10" fill={PAL.paperShade} transform="translate(0 2)" />
-      <rect x={18} y={80} width={84} height={20} rx="10" fill={PAL.paper} />
-      <ellipse cx={98} cy={90} rx={5} ry={10} fill={PAL.paperShade} />
-      <ellipse cx={98} cy={90} rx={2} ry={4} fill={PAL.mist} />
-      <rect x={54} y={79} width={10} height={22} rx="2" fill={PAL.red} />
-      <path d="M57 100L52 110M61 100L66 110" stroke={PAL.redShade} strokeWidth="4" strokeLinecap="round" />
-      {/* Cap */}
-      <path d="M36 44V60Q60 72 84 60V44Z" fill={PAL.navyShade} />
-      <path d="M60 14L106 34L60 54L14 34Z" fill={PAL.navy} stroke={PAL.navy} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M60 54L106 34L84 24Z" fill={PAL.navyShade} opacity=".5" />
-      <circle cx={60} cy={34} r={4} fill={PAL.yellow} />
-      <path d="M60 34L92 44V62" fill="none" stroke={PAL.yellow} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x={88} y={60} width={8} height={12} rx="3" fill={PAL.yellowShade} />
-      <Shine d="M30 34L52 24" width={3} opacity={0.4} />
+      {/* His hand behind his ear, the arm from his own shoulder */}
+      <Reikt ms={1500} momenten={[[0, { x: 56, y: 114, rotate: 34, elbow: [39, 126] }], [0.4, { x: 44, y: 98, rotate: 8, elbow: [35, 120] }]]} who="henk" look="r" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 52, y: 85, rotate: -14, scale: 0.56, elbow: [34, 112] }]} />
+      <Move kind="from" dx={-20}>
+        <Waves x={4} y={62} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
+      </Move>
     </g>
   ),
+
+  // "de opleiding": the education, the training — a graduation cap on a rolled-up diploma.
+  'w.opleiding': baretdiploma,
 
   // "begroeten": to greet — Amina and Henk shake hands.
   // On the intro card their hands come up and meet in the middle.
   // On the intro card it plays once and slowly (it happens once: one handshake).
-  'w.begroeten': () => (
-    <g>
-      {/* Their arms from the shoulders, the elbows down, into the clasped hands in the middle (6 December
-          2026, like w.zand): only the hands and wrists of the kit's handshake, over their own forearms */}
-      <Bust who="amina" x={34} y={120} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 46, y: 99, rotate: 60, scale: 0.36, elbow: [49, 118] }]} />
-      <Bust who="henk" x={86} y={120} scale={0.56} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 74, y: 99, rotate: -60, scale: 0.36, mirror: true, elbow: [71, 118], over: (
-        <>
-          <defs>
-            <clipPath id="begroeten-hands"><rect x="45.4" y="76" width="29.2" height="40" /></clipPath>
-          </defs>
-          <g clipPath="url(#begroeten-hands)">
-            <Move kind="from" dy={6} once>
-              <Handshake x={60} y={94} s={0.62} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navy]} />
-            </Move>
-          </g>
-        </>
-      ) }]} />
-    </g>
-  ),
+  'w.begroeten': () => <ShakeHands left="amina" right="henk" once />,
 
-
-  // "een vraag stellen": to ask a question — Jada raises her hand and asks: a question mark
-  // in her speech bubble. Drawing review 20 December 2026: the raised hand was mirrored, so its thumb
-  // pointed outward; an open hand with the palm to us has its thumb on the side of the head (as in
-  // "je hand opsteken" and "hallo"), so the hand is no longer mirrored.
-  // On the intro card her hand goes up, then the bubble with the question mark appears.
-  // On the intro card it plays once and slowly (it happens once: one question is asked).
-  'w.vraagstellen': () => (
-    <g>
-      {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
-      <Move kind="show">
-        <Bubble x={8} y={6} w={42} h={34} tail="right">
-          <QuestionMark x={29} y={23} size={26} color={PAL.sky} />
-        </Bubble>
-      </Move>
-    </g>
-  ),
 
   // "tekenen": to sign — a hand with a pen finishes a signature on the signature line.
   // On the intro card the pen writes the signature: the hand goes along the line, the signature grows.
@@ -274,21 +171,11 @@ export default {
       <rect x={6} y={44} width={104} height={64} rx="5" fill={PAL.white} />
       <path d="M16 56H70M16 66H58" stroke={PAL.mist} strokeWidth="3.2" strokeLinecap="round" />
       <path d="M16 96H100" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
-      <Move kind="grow" grow={0.1} once>
-        <path
-          d="M18 92C22 74 30 68 30 78S24 96 34 88 42 74 46 82 48 92 54 86 60 80 64 86"
-          fill="none"
-          stroke={PAL.navy}
-          strokeWidth="3.6"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </Move>
-      <Move kind="from" dx={-42}>
-        <Pen x={64} y={86} angle={-62} len={50} />
-        {/* The pen between thumb and index finger (pose "pinch") */}
-        <Hand pose="pinch" x={101.3} y={59.1} rotate={-124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      </Move>
+      <Schrijft
+        d="M18 92C22 74 30 68 30 78S24 96 34 88 42 74 46 82 48 92 54 86 60 80 64 86"
+        lijn={<path fill="none" stroke={PAL.navy} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<WritingHand x={64} y={86} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />}
+      />
     </g>
   ),
 
@@ -312,18 +199,7 @@ export default {
   ),
 
   // "de telefoon": the phone — a plain smartphone, screen on, nothing on it.
-  'w.telefoon': () => (
-    <g>
-      <Ground cy={108} rx={30} ry={4} />
-      <rect x={92} y={30} width={4} height={14} rx="2" fill={PAL.slateDark} />
-      <rect x={92} y={50} width={4} height={20} rx="2" fill={PAL.slateDark} />
-      <Phone x={30} y={8} w={62} h={98} screen={PAL.sky}>
-        <path d="M34 15H68L34 60Z" fill={PAL.white} opacity=".18" />
-        <path d="M34 72L88 34V48L34 86Z" fill={PAL.white} opacity=".1" />
-        <rect x={51} y={96} width={20} height="3" rx="1.5" fill={PAL.white} opacity=".6" />
-      </Phone>
-    </g>
-  ),
+  'w.telefoon': telefoon,
 
   // "uitzetten": to switch off — a finger presses the side button; the screen goes black and
   // shows the power symbol. On the intro card (docs/tekenstijl.md "Beweging", second round, 5
@@ -334,17 +210,13 @@ export default {
   // dark card (docs/tekenstijl.md, 5 December 2026).
   'w.uitzetten': () => (
     <g>
-      <g fill="none" stroke={PAL.steelDark} strokeWidth="4.4">
-        <rect x={20.5} y={13} width={60} height={98} rx="8" />
-        <rect x={18} y={10} width={60} height={98} rx="8" />
-      </g>
-      <Phone x={18} y={10} w={60} h={98} screen={PAL.sky}>
+      <Telefoon x={18} y={10} w={60} h={98} screen={PAL.sky}>
         <Move kind="show" once>
-          <rect x={22} y={17} width={52} height={84} rx="4" fill={PAL.slateDark} />
+          <rect x={21} y={13} width={54} height={92} rx="6" fill={PAL.slateDark} />
           <path d="M38.8 46A15 15 0 1 0 57.2 46" fill="none" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
           <path d="M48 38V58" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
         </Move>
-      </Phone>
+      </Telefoon>
       <rect x={78} y={28} width={6} height={18} rx="2.5" fill={PAL.red} />
       <Move kind="from" dx={26}>
         {/* The index finger on the side button (pose "press") */}
@@ -361,13 +233,17 @@ export default {
   // a little apart and further back, does not hear it: they talk about her.
   'w.roddelen': () => (
     <g>
-      <Bust who="amina" x={94} y={116} scale={0.44} expr="neutral" />
-      <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
-      {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
-      <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
-        <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
-      </Bubble>
+      <g transform="translate(-15 -28) scale(1.25)">
+        <Bust who="amina" x={96} y={122} scale={0.48} expr="neutral" />
+        <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
+        {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
+        <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" talk reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
+      </g>
+      <g transform="translate(9 6) scale(0.9)">
+        <Bubble x={8} y={12} w={40} h={24} fill={PAL.paper} depth={PAL.mist} naar={[27.3, 92.9, 37.6]} zak={10}>
+          <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -378,9 +254,9 @@ export default {
     <g>
       {/* The phone on its own (5 December 2026: the holding hand left out, the word is the post) */}
       <Ground cx={38} cy={110} rx={22} ry={3.5} />
-      <Phone x={14} y={40} w={46} h={66}>
+      <Telefoon x={14} y={40} w={46} h={66}>
         <rect x={20} y={50} width={34} height={6} rx="3" fill={PAL.mist} />
-      </Phone>
+      </Telefoon>
       <Arrow from={[38, 70]} to={[56, 40]} color={PAL.sky} width={7} head={11} />
       <Move kind="from" dx={-30} dy={30} once>
         <g transform="rotate(8 82 34)">
@@ -391,9 +267,9 @@ export default {
         </g>
       </Move>
       <Move kind="show">
-        <Heart cx={96} cy={72} r={8} />
-        <Heart cx={80} cy={86} r={6} />
-        <Heart cx={100} cy={96} r={5} />
+        <g transform="translate(96 72) scale(0.8)">{likeje()}</g>
+        <g transform="translate(80 86) scale(0.6)">{likeje()}</g>
+        <g transform="translate(100 96) scale(0.5)">{likeje()}</g>
       </Move>
     </g>
   ),
@@ -414,7 +290,7 @@ export default {
     );
     return (
       <g>
-        <Phone x={24} y={6} w={72} h={108}>
+        <Telefoon x={24} y={6} w={72} h={108}>
           <rect x={28} y={13} width={64} height={20} rx="4" fill={PAL.green} />
           <circle cx={44} cy={23} r={6} fill={PAL.orange} />
           <circle cx={54} cy={23} r={6} fill={PAL.purple} />
@@ -427,7 +303,7 @@ export default {
           {avatar(38, 86, 'henk', PAL.blueLight, 'g12-ga-3')}
           <Msg x={50} y={80} w={34} h={11} />
           <Msg x={58} y={97} w={28} h={8} sent />
-        </Phone>
+        </Telefoon>
       </g>
     );
   },
@@ -440,14 +316,14 @@ export default {
       {/* The three phones first: on the intro card they come out from behind the first one */}
       {([[94, 14], [100, 50], [94, 86]] as Pt[]).map(([x, y], i) => (
         <Move key={i} kind="from" dx={-52} dy={(50 - y) * 0.7} once>
-          <rect x={x - 11} y={y - 1} width={22} height={34} rx="4" fill={PAL.slateDark} />
-          <rect x={x - 12} y={y - 3} width={22} height={34} rx="4" fill={PAL.slate} />
-          <MiniPhoto x={x - 9} y={y + 4} w={16} h={14} />
+          <Telefoon x={x - 11} y={y - 5} w={21} h={38}>
+            <MiniPhoto x={x - 9.4} y={y + 4} w={18} h={15} />
+          </Telefoon>
         </Move>
       ))}
-      <Phone x={10} y={30} w={40} h={68}>
+      <Telefoon x={10} y={30} w={40} h={68}>
         <MiniPhoto x={16} y={44} w={28} h={24} />
-      </Phone>
+      </Telefoon>
       <Arrow from={[54, 50]} to={[76, 30]} color={PAL.sky} width={6} head={10} />
       <Arrow from={[56, 64]} to={[82, 64]} color={PAL.sky} width={6} head={10} />
       <Arrow from={[54, 78]} to={[76, 98]} color={PAL.sky} width={6} head={10} />
@@ -458,12 +334,12 @@ export default {
   // and the small copy of the screen drops into the corner.
   'w.screenshot': () => (
     <g>
-      <Phone x={30} y={10} w={60} h={100}>
+      <Telefoon x={30} y={10} w={60} h={100}>
         <Msg x={38} y={24} w={30} h={10} />
         <Msg x={50} y={40} w={32} h={10} sent />
         <Msg x={38} y={56} w={26} h={10} />
         <rect x={34} y={17} width={52} height={86} rx="4" fill={PAL.white} opacity=".35" />
-      </Phone>
+      </Telefoon>
       <path
         d="M24 26V14Q24 8 30 8H40M80 8H90Q96 8 96 14V26M96 92V106Q96 112 90 112H80M40 112H30Q24 112 24 106V92"
         fill="none"
@@ -500,12 +376,14 @@ export default {
   // exclamation mark and a line; Amina, who hears it, does not like it.
   'w.opmerking': () => (
     <g>
-      <Bust who="bram" x={32} y={124} scale={0.56} expr="neutral" talk />
-      <Bust who="amina" x={90} y={124} scale={0.5} expr="disappointed" flip />
-      <Bubble x={36} y={8} w={58} h={40} tail="left">
-        <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
-        <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
-      </Bubble>
+      <Bust who="bram" x={24} y={134} scale={0.73} expr="neutral" talk />
+      <Bust who="amina" x={99} y={134} scale={0.65} expr="disappointed" flip />
+      <g transform="translate(9 0) scale(0.85)">
+        <Bubble x={36} y={8} w={58} h={40} naar={[33.2, 105.6, 48.6]} zak={24}>
+          <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
+          <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -514,7 +392,7 @@ export default {
   'w.getuige': () => (
     <g>
       <Bust who="jada" x={39.4} y={124} scale={0.64} expr="thinking" />
-      <Bubble x={50} y={6} w={62} h={46} tail="left">
+      <Bubble x={50} y={6} w={62} h={46} naar={[51.5, 85.1, 63]} zak={6}>
         <path d="M58 29Q76 9 94 29Q76 49 58 29Z" fill={PAL.white} />
         <path d="M58 29Q76 9 94 29" fill="none" stroke={PAL.skyShade} strokeWidth="3.6" strokeLinecap="round" />
         <circle cx={76} cy={29} r={9} fill={PAL.sky} />
@@ -546,19 +424,23 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it ends done, with the tick).
   'w.uitleggen': () => (
     <g>
-      <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
-      {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk reach={[{ side: 'r', x: 68, y: 106, rotate: 24, scale: 0.5, mirror: true, elbow: [63, 124] }]} />
-      <Bubble x={40} y={6} w={72} h={40} tail="left">
-        <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
-        <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
-        <Move kind="grow" grow={0.15} once>
-          <Arrow from={[68, 24]} to={[84, 24]} color={PAL.orange} width={5} head={8} />
-        </Move>
-        <Move kind="show">
-          <Tick x={96} y={24} r={9} />
-        </Move>
-      </Bubble>
+      <g transform="translate(-13 -25) scale(1.22)">
+        <Bust who="jada" x={95} y={124} scale={0.44} expr="thinking" flip />
+        {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
+        <Reikt ms={3600} momenten={[[0, {}], [0.16, { zwenk: -16 }], [0.32, { zwenk: 5 }], [0.48, { zwenk: -14 }], [0.64, { zwenk: 4 }], [0.8, {}]]} who="henk" x={34} y={124} scale={0.56} expr="pleased" talk reach={[{ side: 'r', x: 65, y: 107, rotate: 6, scale: 0.42, elbow: [61, 126] }]} />
+      </g>
+      <g transform="translate(6 3) scale(0.9)">
+        <Bubble x={40} y={6} w={72} h={40} naar={[39, 91.7, 52.6]} zak={20.5}>
+          <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
+          <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
+          <Move kind="grow" grow={0.15} once>
+            <Arrow from={[68, 24]} to={[84, 24]} color={PAL.orange} width={5} head={8} />
+          </Move>
+          <Move kind="show">
+            <Tick x={96} y={24} r={9} />
+          </Move>
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -567,17 +449,13 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={128} scale={0.62} expr="pleased" />
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" emotion="leest" reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
+        <>
+      <g transform="translate(5.4 28.4) scale(.84)">{roodBoek()}</g>
+        </>
+      ) }]} />
       <Move kind="show" once>
-        <Bulb cx={94} cy={30} r={12} />
-      </Move>
-      {/* Open book held in front of her */}
-      <Move kind="from" dy={18}>
-        <path d="M22 92L56 98V122L22 116Z" fill={PAL.redShade} />
-        <path d="M90 92L56 98V122L90 116Z" fill={PAL.red} />
-        <path d="M25 88Q42 86 56 94V116Q42 108 25 110Z" fill={PAL.white} />
-        <path d="M87 88Q70 86 56 94V116Q70 108 87 110Z" fill={PAL.paperShade} />
-        <path d="M30 95Q42 93 51 98M30 102Q42 100 51 105M61 98Q70 93 82 95M61 105Q70 100 82 102" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+        <Bulb cx={94} cy={30} r={9} />
       </Move>
     </g>
   ),
@@ -589,9 +467,9 @@ export default {
   'w.neezeggen': () => (
     <g>
       {/* His hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, mirror: true, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
+      <Reikt ms={1600} momenten={[[0, { x: 67, y: 119, rotate: -62, elbow: [80, 128] }], [0.5, { x: 74, y: 100, rotate: -8, elbow: [82, 122] }]]} who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, elbow: [86, 116] }]} />
       <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
-      <Bubble x={64} y={8} w={46} h={38} tail="left" fill="#ffe1db" depth={PAL.redLight}>
+      <Bubble x={64} y={8} w={46} h={38} fill="#ffe1db" depth={PAL.redLight} naar={[56.3, 83.9, 74]} zak={7.5}>
         <Move kind="show" once>
           <Cross x={87} y={27} r={13} />
         </Move>

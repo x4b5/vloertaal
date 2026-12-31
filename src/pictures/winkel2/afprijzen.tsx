@@ -1,12 +1,10 @@
+import { EuroSign } from '../beeld2/lening';
 import type { JSX } from 'react';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
-  // "afprijzen": to mark down (to give a lower price) — round 8, 5 December 2026: in the shop a carton of
-  // juice stands on the shelf edge; its yellow price label (grey bars, no digits) is struck through with
-  // a red line, and a hand presses a round red sticker with a big white arrow pointing down over it: a
-  // lower price. Before, a meat tray: it read as a cake.
-  // On the intro card the hand brings the sticker down onto the carton: three rounds (pack after pack).
+  // "afprijzen": to mark down — a red sticker with a euro sign and an arrow down goes on the carton; the
+  // old price on its yellow label is struck through.
   'w.afprijzen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={56} cy={100} rx={50} ry={3} />
@@ -24,13 +22,15 @@ export default {
       <path d="M44 46Q48 40 52 44" fill="none" stroke={PAL.leaf} strokeWidth="2.6" />
       {/* The old price label, struck through */}
       <rect x="26" y="68" width="40" height="20" rx="2" fill={PAL.yellowLight} stroke={PAL.yellowShade} strokeWidth="1.6" />
-      <path d="M31 75H58M31 81H50" stroke={PAL.line} strokeWidth="2.6" />
+      <EuroSign cx={36} cy={78} s={4.6} width={1.7} color={PAL.ink} />
+      <path d="M46 78H60" stroke={PAL.ink} strokeWidth="5" />
       <path d="M24 88L68 66" stroke={PAL.red} strokeWidth="3.6" />
       {/* The red sticker with the down arrow, and the hand that puts it on */}
       <Move kind="from" dy={-30}>
         <circle cx="74" cy="58" r="15" fill={PAL.redShade} />
         <circle cx="74" cy="56" r="15" fill={PAL.red} />
-        <path d="M74 47V64M67 58L74 65L81 58" fill="none" stroke={PAL.white} strokeWidth="4.4" />
+        <EuroSign cx={67.500} cy={56} s={4.6} width={1.8} color={PAL.white} />
+        <path d="M79.500 49V62M75.500 58L79.500 62.500L83.500 58" fill="none" stroke={PAL.white} strokeWidth="3" />
         <Shine d="M63 51Q66 44 72 43" width={2.4} opacity={0.5} />
         <Hand pose="press" x={110} y={30} rotate={-125} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>

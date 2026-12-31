@@ -151,6 +151,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '😷': 'w.stofmasker',
   '🧣': 'w.blusdeken',
   '📁': 'w.vog',
+  // "Something broken: who pays?" (c.breaking): the umbrella over the broken television, not the one of health insurance.
+  '🌂': 'w.aansprakelijkheidsverzekering',
   // "Werken op hoogte" (l.height, 5 December 2026): the climber of "klimmen".
   '🧗': 'w.klimmen',
   // "Wat is er gebeurd?" (4 December 2026): the broken glass of l.happened.
@@ -291,6 +293,15 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🤗': 'w.welkomterug',
   // "Stay calm, also when it is hard" (c.calm, 5 November 2026): a slow breath out (group39).
   '😮‍💨': 'w.ademhalen',
+  // Daily life (23 December 2026): each from a word of the tip's own lesson.
+  '🎨': 'w.hobby',
+  '🥪': 'w.brood',
+  '🛒': 'w.zelfscankassa',
+  '👕': 'w.shirt',
+  '🕢': 'w.halfacht',
+  '🌷': 'w.april',
+  '🤰': 'w.zwangerschap',
+  '📳': 'w.nlalert',
 };
 
 const bare = (emoji: string): string => emoji.replace(/️/g, '');

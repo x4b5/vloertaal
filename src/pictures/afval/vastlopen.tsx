@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Ground, Motion, Move, PAL } from '../kit';
+import { Box, Motion, Ground, Move, PAL } from '../kit';
 
 export default {
   // "vastlopen": to get stuck, to jam — a conveyor belt: one box has turned across the belt and is stuck

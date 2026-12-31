@@ -191,6 +191,9 @@ export const zoekenUnit: RuleUnit = {
             'Dan vraagt ze: "Ben je getrouwd? Wil je kinderen?"',
           ],
         },
+        // ⚖️ check: "In bepaalde gevallen" moet je je gezondheid wel melden: als je daardoor het werk niet
+        //   (helemaal) kunt doen (rijksoverheid.nl, 23-12-2025, gelezen op 25-12-2026). Een zwangerschap
+        //   hoef je niet te melden.
         {
           kind: 'rule',
           id: 'r.l.zoeken.3.ru1',
@@ -199,6 +202,7 @@ export const zoekenUnit: RuleUnit = {
           body: [
             'Een werkgever mag niet vragen of je zwanger bent of kinderen wilt. Vragen over je geloof of gezondheid mogen ook niet.',
             'Je hoeft daar geen antwoord op te geven.',
+            'Kun je door je gezondheid een deel van dit werk niet doen? Dan moet je dat wel zeggen.',
             'Blijf rustig en beleefd.',
             'Je kunt het later melden als discriminatie (iemand oneerlijk behandelen).',
           ],
@@ -213,7 +217,7 @@ export const zoekenUnit: RuleUnit = {
             { id: 'b', text: 'Hij geeft toch antwoord, anders krijgt hij de baan niet.', best: false, feedback: 'Dat snap ik. Maar hij hoeft dit niet te vertellen.' },
             { id: 'c', text: 'Hij zegt snel "nee", ook als dat niet waar is.', best: false, feedback: 'Ik snap het. Maar dat hoeft niet. Hij mag gewoon niets zeggen.' },
           ],
-          why: 'Vragen over zwanger zijn, kinderen, geloof of gezondheid mogen niet. Je hoeft geen antwoord te geven.', whyMore: 'Een werkgever mag die vragen niet stellen. Je kunt het later melden als discriminatie.',
+          why: 'Vragen over zwanger zijn, kinderen, geloof of gezondheid mogen niet. Je hoeft geen antwoord te geven.', whyMore: 'Je kunt het later melden als discriminatie. Kun je door je gezondheid een deel van dit werk niet doen? Dan moet je dat wel zeggen.',
         },
         {
           kind: 'whatdo',

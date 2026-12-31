@@ -214,10 +214,10 @@ describe('Instellingen in the work-rules track', () => {
 
 describe('the reminder and Bram in the work-rules track', () => {
   const now = new Date(2026, 9, 8, 9, 30);
-  it('puts "Bram: tijd voor de werkregels (5 minuten)" in the calendar, 5 minutes long', () => {
-    expect(REMINDER_TITLE_RULES).toBe('Bram: tijd voor de werkregels (5 minuten)');
+  it('puts "Vloertaal: tijd voor de werkregels (5 minuten)" in the calendar, 5 minutes long', () => {
+    expect(REMINDER_TITLE_RULES).toBe('Vloertaal: tijd voor de werkregels (5 minuten)');
     const ics = reminderIcs('18:00', 'https://vloertaal.nl/', now, 'regels').replace(/\r\n /g, '');
-    expect(ics).toContain('SUMMARY:Bram: tijd voor de werkregels (5 minuten)');
+    expect(ics).toContain('SUMMARY:Vloertaal: tijd voor de werkregels (5 minuten)');
     expect(ics).toContain('DTSTART:20261008T180000');
     expect(ics).toContain('DTEND:20261008T180500');
     expect(ics).toContain('hoe het werk in Nederland gaat');

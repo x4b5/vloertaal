@@ -1,17 +1,9 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
+import { star } from '../gedeeld';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL } from '../kit';
-
-/** A five-pointed star centred on (cx, cy), outer radius r. */
-function star(cx: number, cy: number, r: number) {
-  const p: string[] = [];
-  for (let i = 0; i < 10; i++) {
-    const a = (Math.PI / 5) * i - Math.PI / 2;
-    const k = i % 2 ? r * 0.46 : r;
-    p.push(`${(cx + Math.cos(a) * k).toFixed(1)} ${(cy + Math.sin(a) * k).toFixed(1)}`);
-  }
-  return `M${p.join('L')}Z`;
-}
 
 /** The score sheet Henk holds up: three stars (two yellow) and lines under them. */
 const SHEET = (
@@ -31,16 +23,18 @@ export default {
   // judgement: he holds up the score sheet (stars, two of three yellow) towards Jada, and Jada listens
   // (no bubbles: one person judges, the other hears it). In "het functioneringsgesprek" both talk.
   'w.beoordelingsgesprek': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="jada" x={29} y={104} scale={0.52} expr="neutral" bold />
-      <Bust who="henk" x={91} y={104} scale={0.52} expr="neutral" talk bold flip reach={[
-        { side: 'l', pose: 'hold', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },
-      ]} />
-      {/* The table */}
-      <rect x="14" y="100" width="7" height="10" rx="2" fill={PAL.cardDark} />
-      <rect x="99" y="100" width="7" height="10" rx="2" fill={PAL.cardDark} />
-      <rect x="6" y="96" width="108" height="8" rx="3" fill={PAL.wood} />
-      <rect x="6" y="96" width="108" height="3" rx="1.5" fill={PAL.card} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={29} k={0.56}>
+        <Bust who="jada" x={29} y={84} scale={0.56} expr="neutral" bold />
+      </Plaats>
+      <Plaats who="henk" x={91} k={0.56}>
+        <Bust who="henk" x={91} y={84} scale={0.56} expr="neutral" talk bold flip reach={[
+          { side: 'l', pose: 'vel', x: 71, y: 72, rotate: -8, scale: 0.46, mirror: true, elbow: [71, 90], keep: true, hold: <g transform="translate(9 -2) scale(.86)">{SHEET}</g> },
+        ]} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="jada" x={29} k={0.56} />
+      <Armen who="henk" x={91} k={0.56} wat="r" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

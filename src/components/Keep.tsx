@@ -8,6 +8,7 @@ import type { HelpLanguage } from '../i18n/types';
 import { installWay, onInstallChange, promptInstall, type InstallWay } from '../lib/install';
 import { BACKUP_MAX_BYTES, backupFile, bestStreak, knownLessons, mergeAddsNothing, mergeBackup, parseBackup, replaceLoses, replaceWithBackup, type Progress } from '../lib/progress';
 import { OPEN_TO_ALL } from '../lib/access';
+import { keepNeverAgain, keepRefused } from '../lib/keepOffered';
 import { REMINDER_TIMES, forgetReminder, googleCalendarUrl, isAndroid, rememberReminder, reminderCancelIcs, reminderEvent, reminderIcs, saveFile } from '../lib/reminder';
 import { REMIND_DEFAULT, REMIND_OTHER_TIMES, REMIND_OWN, keepNext, ownTime, type KeepAction, type KeepStep } from '../lib/keep';
 import { canShareBackup, sendBackup } from '../lib/backupShare';
@@ -21,9 +22,12 @@ import { ChromeHead } from './ChromeBack';
 import { LogoMark } from './Logo';
 import { useFocusWhenLost } from './useFocusLost';
 
-/** The reminder's line in the help language (none in the work-rules track: its screens are Dutch). */
+/** The reminder's line in the learner's language: the help language, or English for who uses the
+ *  app with English only (none in the work-rules track: its screens are Dutch). */
 export function reminderHelp(lang?: HelpLanguage): string | undefined {
-  return dutchUi(lang) ? undefined : ui('remindEvent', lang).help;
+  if (dutchUi(lang)) return undefined;
+  const text = ui('remindEvent', lang);
+  return text.help ?? text.en;
 }
 
 /**
@@ -498,6 +502,7 @@ export function CalendarSteps({ time, lang, onOpen }: { time: string; lang?: Hel
 
 /** "Stop de herinnering": a file that cancels that one event (`time`: its last time). */
 export function stopReminder(time: string, lang?: HelpLanguage) {
+  keepNeverAgain();
   // Android: the event came from Google Calendar's own page (no UID), so a cancel file cannot
   // remove it; the learner deletes it there (remindStoppedAndroid).
   if (isAndroid()) { forgetReminder(); return; }
@@ -598,7 +603,7 @@ export function KeepFlow({ lang, onDone, start, head }: {
           </SayRow>
           {/* A card like the other two, with its own icon (not a small text link). */}
           <SayRow text={ui('remindNo', lang).help} lang={lang}>
-          <button type="button" className="btn btn-ghost keep3-btn keep-no" onClick={guard(() => go('no'))} dir={rtl ? 'rtl' : undefined}>
+          <button type="button" className="btn btn-ghost keep3-btn keep-no" onClick={guard(() => { keepRefused(); go('no'); })} dir={rtl ? 'rtl' : undefined}>
             <CloseIcon size={26} />
             <span className="keep3-btn-text">
               <NlPair nl="Nee, dank je" nlClass="keep3-btn-nl" dir="ltr" className="keep3-btn-gloss" text={ui('remindNo', lang)} />

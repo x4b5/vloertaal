@@ -27,13 +27,12 @@ niveau**, geen toets en geen bewijs van een niveau.
 De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland, Jouw sector
 (`src/i18n/kunjenu/`, gemarkeerd met "nieuw, nalezen"). Werkregels is alleen Nederlands.
 
-## Taal (91 onderwerpen, 205 zinnen)
+## Taal (101 onderwerpen, 225 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
 | Eerste werkdag | Ik kan mezelf voorstellen aan een collega. | A1 · gesprekken |
 |  | Ik kan vragen bij wie ik me moet melden. | A1 · spreken |
-|  | Ik kan vragen of iemand het opnieuw laat zien. | A1 · spreken |
 | Hulp vragen | Ik kan zeggen dat ik het niet begrijp. | A1 · gesprekken |
 |  | Ik kan vragen of iemand langzamer praat. | A1 · spreken |
 | (Herhaal) de basis | Ik kan de getallen tot twintig verstaan en zeggen. | A1 · luisteren |
@@ -179,6 +178,27 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vriendelijk nee zeggen tegen alcohol. | A1 · gesprekken |
 | De klantmanager | Ik kan een afspraak bij de gemeente verzetten. | op weg naar A2 · spreken |
 |  | Ik kan vertellen in welke branche ik werk zoek. | op weg naar A2 · gesprekken |
+| Jezelf en je familie | Ik kan mijn land en mijn woonplaats noemen. | A1 · spreken |
+|  | Ik kan iets vertellen over mijn familie. | A1 · gesprekken |
+| Boodschappen en kleren | Ik kan in de winkel vragen waar iets ligt. | A1 · spreken |
+|  | Ik kan vragen om een andere maat. | A1 · gesprekken |
+| Tijd, maanden en getallen | Ik kan zeggen hoe laat het is. | A1 · spreken |
+|  | Ik kan een datum met dag en maand verstaan. | A1 · luisteren |
+|  | Ik kan getallen tot duizend verstaan. | A1 · luisteren |
+| Mensen, gevoel en lichaam | Ik kan vertellen wie iemand is. | A1 · spreken |
+|  | Ik kan zeggen waar het pijn doet. | A1 · spreken |
+| Dag, stad en vrije tijd | Ik kan zeggen wanneer ik werk: dag, middag of nacht. | A1 · spreken |
+|  | Ik kan zeggen wat ik in mijn vrije tijd doe. | A1 · spreken |
+| Bij de dokter | Ik kan bij de dokter zeggen wat mijn klacht is. | op weg naar A2 · spreken |
+|  | Ik kan een afspraak met de huisarts maken. | op weg naar A2 · gesprekken |
+| Een huis zoeken en houden | Ik kan zeggen wat er kapot is in mijn woning. | op weg naar A2 · spreken |
+|  | Ik kan vragen of ik in delen mag betalen. | op weg naar A2 · gesprekken |
+| DigiD en toeslagen | Ik kan vertellen dat mijn inkomen is veranderd. | op weg naar A2 · spreken |
+|  | Ik kan zeggen dat ik mijn code niet deel. | op weg naar A2 · gesprekken |
+| Veilig thuis | Ik kan zeggen dat ik hulp nodig heb. | A1 · spreken |
+|  | Ik kan vragen of een gesprek geheim is. | op weg naar A2 · gesprekken |
+| Noodsituaties | Ik kan vragen wat er in een waarschuwing staat. | op weg naar A2 · spreken |
+|  | Ik kan zeggen wat er in een noodpakket zit. | op weg naar A2 · gesprekken |
 | Op de vrachtwagen | Ik kan zeggen dat mijn rijtijd op is. | A1 · spreken |
 |  | Ik kan zeggen waar ik met pech sta. | A1 · spreken |
 | Op het land | Ik kan vragen hoe ik het fruit moet plukken. | A1 · gesprekken |

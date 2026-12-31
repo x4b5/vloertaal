@@ -5,6 +5,7 @@ import { minTake, sayAs } from './sayAs';
 import { sentences } from './dutch';
 import { deviceRateFor, paceOf, recordedRateFor, type Pace, type Tempo } from './tempo';
 import { helpClipUrl } from './helpAudio';
+import type { HelpPart } from './helpParts';
 import { unpackVoices, type PackedVoices } from './voicesIndex';
 
 /** Dutch text-to-speech through the browser, plus small feedback sounds. */
@@ -515,6 +516,9 @@ export function sayingNow(text: string): SayingNow | undefined {
   return saying.get(text);
 }
 
+/** The line that started last and still sounds (the cast's mouths follow it: src/lib/mouthBeats.ts). */
+export const lastSaying = (): [string, SayingNow] | undefined => [...saying].pop();
+
 /** The lines that started and did not end yet: a stop ends them (a talking mouth, a speaker button). */
 const sounding = new Map<string, boolean>();
 function emitSpeech(text: string, speaking: boolean, slow: boolean, speed = 1, loading = false): void {
@@ -911,20 +915,31 @@ if (speechAvailable()) {
 
 let ctx: AudioContext | undefined;
 
-/** A short note with a soft attack and decay (no click at either end). */
-function note(c: AudioContext, freq: number, at: number, dur: number, peak: number, type: OscillatorType = 'sine'): void {
-  const osc = c.createOscillator();
-  const gain = c.createGain();
-  osc.type = type;
-  osc.frequency.value = freq;
-  gain.gain.setValueAtTime(0.0001, at);
-  gain.gain.exponentialRampToValueAtTime(peak, at + Math.min(0.012, dur / 3));
-  gain.gain.exponentialRampToValueAtTime(0.0001, at + dur);
-  // Two calls: the old prefixed Web Audio of iOS (before 14.5) returns nothing from connect().
-  osc.connect(gain);
-  gain.connect(c.destination);
-  osc.start(at);
-  osc.stop(at + dur + 0.02);
+/**
+ * A short, round note, struck like a wooden bar: a sine that fades from its first moment, with a
+ * little of its octave that is gone sooner (also what a small phone speaker gives of a low note).
+ * The welcome chord has the same colour (playWelcome).
+ */
+function note(c: AudioContext, freq: number, at: number, dur: number, peak: number): void {
+  for (const [f, len, top] of [[freq, dur, peak], [freq * 2, dur * 0.45, peak * 0.25]]) {
+    const osc = c.createOscillator();
+    const gain = c.createGain();
+    osc.frequency.value = f;
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.exponentialRampToValueAtTime(top, at + Math.min(0.012, len / 3));
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + len);
+    // Two calls: the old prefixed Web Audio of iOS (before 14.5) returns nothing from connect().
+    osc.connect(gain);
+    gain.connect(c.destination);
+    osc.start(at);
+    osc.stop(at + len + 0.02);
+  }
+}
+
+/** Notes one after the other, from now: frequency, start (s), length (s), peak. Silent in "Without sound". */
+function play(notes: number[][]): void {
+  const c = quietAudio ? undefined : audioCtx();
+  if (c) for (const [freq, at, dur, peak] of notes) note(c, freq, c.currentTime + at, dur, peak);
 }
 
 function audioCtx(): AudioContext | undefined {
@@ -939,155 +954,211 @@ function audioCtx(): AudioContext | undefined {
   }
 }
 
+/** A tap readies the effects: an iPhone lets a sound without a tap of its own (the hand's blob) play only then. */
+if (typeof window !== 'undefined') {
+  window.addEventListener?.('click', () => {
+    if (quietAudio) return;
+    const c = audioCtx();
+    if (c && c.state !== 'running') void c.resume?.()?.catch(() => {});
+  }, true);
+}
+
 /**
- * Effect sounds; all silent in "Without sound".
- *  - tap: a tiny 1800 Hz click when an option is picked.
- *  - correct: two soft notes, 660 then 880 Hz, 80 ms apart, always the same (a run is shown by
- *    the run label, not by a rising pitch).
- *  - wrong: a low sine sliding 196 → 165 Hz through a lowpass, so it sounds like "hmm", not a buzzer.
+ * Effect sounds; all silent in "Without sound". All in C major, like the welcome, and none above
+ * 1050 Hz: higher notes get sharp on a phone, and these are heard dozens of times a lesson.
+ *  - tap: a tiny soft knock when an option is picked.
+ *  - correct: two notes going up, C5 then G5, always the same (a run is shown by the run label,
+ *    not by a rising pitch).
+ *  - wrong: two quiet low notes going down, E4 then C4: "not quite", no buzzer, and softer than
+ *    correct. Over before the right answer is said (450 ms, LessonPlayer).
+ *  - done: the lesson is done, G4 then C5, no fanfare.
+ *  - blob: the pointing hand pops up (src/components/ShowHow.tsx): one short tone sliding up. Not over
+ *    a voice, and not kept for later when the phone does not let it sound yet.
  */
 export const sounds = {
-  tap: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (c) note(c, 1800, c.currentTime, 0.03, 0.04, 'triangle');
-  },
-  correct: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
+  tap: () => play([[523.25, 0, 0.05, 0.04]]),
+  correct: () => play([[523.25, 0, 0.2, 0.08], [783.99, 0.08, 0.3, 0.07]]),
+  wrong: () => play([[329.63, 0, 0.2, 0.06], [261.63, 0.12, 0.3, 0.06]]),
+  done: () => play([[392, 0, 0.3, 0.09], [523.25, 0.12, 0.5, 0.08]]),
+  blob: () => {
+    const c = quietAudio || sounding.size > 0 ? undefined : audioCtx();
+    if (!c || c.state !== 'running') return;
     const t = c.currentTime;
-    note(c, 660, t, 0.14, 0.09);
-    note(c, 880, t + 0.08, 0.18, 0.08);
-  },
-  wrong: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    try {
-      const t = c.currentTime;
-      const osc = c.createOscillator();
-      const filter = c.createBiquadFilter();
-      const gain = c.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(196, t);
-      osc.frequency.exponentialRampToValueAtTime(165, t + 0.26);
-      filter.type = 'lowpass';
-      filter.frequency.value = 900;
-      gain.gain.setValueAtTime(0.0001, t);
-      gain.gain.exponentialRampToValueAtTime(0.08, t + 0.03);
-      gain.gain.setValueAtTime(0.08, t + 0.16);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.26);
-      osc.connect(filter);
-      filter.connect(gain);
-      gain.connect(c.destination);
-      osc.start(t);
-      osc.stop(t + 0.28);
-    } catch {
-      // Ignore: the visual feedback says it all.
-    }
-  },
-  /** Lesson done: a short, soft two-note confirmation (G4 then C5), no fanfare. */
-  done: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
-    note(c, 392, t, 0.18, 0.09);
-    note(c, 523, t + 0.12, 0.26, 0.08);
+    const osc = c.createOscillator();
+    const gain = c.createGain();
+    osc.frequency.setValueAtTime(190, t);
+    osc.frequency.exponentialRampToValueAtTime(620, t + 0.11);
+    gain.gain.setValueAtTime(0.0001, t);
+    gain.gain.exponentialRampToValueAtTime(0.16, t + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.17);
+    osc.connect(gain);
+    gain.connect(c.destination);
+    osc.start(t);
+    osc.stop(t + 0.19);
   },
 };
 
-/** A major scale from C5, for the game mode's chime that climbs with the run. */
-const PLAY_STEPS = [523.25, 587.33, 659.25, 698.46, 783.99, 880, 987.77, 1046.5];
+/**
+ * A context that may sound before anyone touched the page (an installed app on Android or a
+ * computer, a site the browser knows well), else undefined. A context of its own, closed again: one
+ * made before a tap would stay silent on an iPhone, and the effect sounds with it.
+ */
+export async function soundBeforeTap(): Promise<AudioContext | undefined> {
+  try {
+    const c = new AudioContext();
+    // Blocked: resume() waits for a tap, so it gets a moment only.
+    if (c.state !== 'running') await Promise.race([c.resume(), new Promise((done) => window.setTimeout(done, 300))]);
+    if (c.state === 'running') {
+      window.setTimeout(() => { void c.close(); }, 5000);
+      return c;
+    }
+    void c.close();
+  } catch {
+    // No Web Audio: the first tap tries again.
+  }
+  return undefined;
+}
+
+/** The welcome that sounds now: its volume, to let it fade when a voice starts. */
+let welcomeOut: { c: AudioContext; gain: GainNode } | null = null;
 
 /**
- * The game mode's sounds ("Spelmodus", src/lib/play.ts): brighter than `sounds`, still short and
- * soft (no sound over 0.7 s, peaks below the voice). "Without sound" stops them, as every effect.
+ * The welcome (src/lib/welcome.ts): a warm chord that opens up, C G C E G, each note a round
+ * sine with a little of its octave through a lowpass, over in about 2.5 s. No recording: it costs no
+ * download and no voice credits. A voice that starts takes over: the chord fades at once.
+ * `own`: the context to use, when the browser already lets it sound before any tap.
+ */
+export function playWelcome(own?: AudioContext): void {
+  if (quietAudio || sounding.size > 0) return;
+  const c = own ?? audioCtx();
+  if (!c) return;
+  try {
+    // Two calls per connection: the old prefixed Web Audio returns nothing from connect().
+    const gain = c.createGain();
+    const filter = c.createBiquadFilter();
+    filter.type = 'lowpass';
+    filter.frequency.value = 1500;
+    filter.connect(gain);
+    gain.connect(c.destination);
+    const t = c.currentTime + 0.03;
+    const tone = (freq: number, at: number, dur: number, peak: number) => {
+      const osc = c.createOscillator();
+      const g = c.createGain();
+      osc.frequency.value = freq;
+      g.gain.setValueAtTime(0.0001, at);
+      g.gain.exponentialRampToValueAtTime(peak, at + 0.035);
+      g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+      osc.connect(g);
+      g.connect(filter);
+      osc.start(at);
+      osc.stop(at + dur + 0.02);
+    };
+    [130.81, 196, 261.63, 329.63, 392].forEach((freq, i) => {
+      const at = t + i * 0.13;
+      const dur = 2.4 - i * 0.13;
+      tone(freq, at, dur, i === 0 ? 0.08 : 0.065);
+      tone(freq * 2, at, dur * 0.45, 0.018);
+    });
+    const now = { c, gain };
+    welcomeOut = now;
+    window.setTimeout(() => { if (welcomeOut === now) welcomeOut = null; }, 2700);
+  } catch {
+    // No sound: the screen says welcome too.
+  }
+}
+
+/** A voice starts: the welcome makes room (0.15 s). */
+onSpeech((_text, speaking) => {
+  if (!speaking || !welcomeOut) return;
+  const { c, gain } = welcomeOut;
+  welcomeOut = null;
+  gain.gain.setTargetAtTime(0, c.currentTime, 0.05);
+});
+
+/** C major without its half steps, G4 to C6, for the game mode's chime that climbs with the run. */
+const PLAY_STEPS = [392, 440, 523.25, 587.33, 659.25, 783.99, 880, 1046.5];
+
+/**
+ * The game mode's sounds ("Spelmodus", src/lib/play.ts): livelier than `sounds`, in the same soft
+ * notes, below the voice. "Without sound" stops them, as every effect.
  */
 export const playSounds = {
   /** A right answer: two notes, one step higher with every answer in the run (from the run's start). */
   correct: (run: number) => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
     const i = Math.min(PLAY_STEPS.length - 2, Math.max(0, run - 1));
-    note(c, PLAY_STEPS[i], t, 0.12, 0.08, 'triangle');
-    note(c, PLAY_STEPS[i + 1] * 1.5, t + 0.07, 0.2, 0.07, 'triangle');
+    play([[PLAY_STEPS[i], 0, 0.18, 0.08], [PLAY_STEPS[i + 1], 0.07, 0.28, 0.07]]);
   },
-  /** 3, 5 or 8 in a row: a short rising fanfare (three notes, the last held). */
-  combo: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime + 0.18;
-    note(c, 659.25, t, 0.12, 0.07, 'triangle');
-    note(c, 783.99, t + 0.1, 0.12, 0.07, 'triangle');
-    note(c, 1046.5, t + 0.2, 0.36, 0.08, 'triangle');
-  },
-  /** A new level or the day's goal: a bigger fanfare, after the lesson's own (G C E G, the last one long). */
-  levelUp: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime + 0.95;
-    note(c, 783.99, t, 0.12, 0.07, 'triangle');
-    note(c, 1046.5, t + 0.11, 0.12, 0.07, 'triangle');
-    note(c, 1318.5, t + 0.22, 0.12, 0.07, 'triangle');
-    note(c, 1568, t + 0.33, 0.55, 0.08, 'triangle');
-  },
+  /** 3, 5 or 8 in a row: a short rising fanfare (E G C, the last held). */
+  combo: () => play([[659.25, 0.18, 0.16, 0.06], [783.99, 0.28, 0.16, 0.06], [1046.5, 0.38, 0.4, 0.06]]),
+  /** A new level or the day's goal: after the lesson's own fanfare, G C E up to a held G with the C below. */
+  levelUp: () => play([[392, 0.95, 0.2, 0.07], [523.25, 1.06, 0.2, 0.07], [659.25, 1.17, 0.2, 0.07], [783.99, 1.28, 0.7, 0.07], [523.25, 1.28, 0.7, 0.05]]),
   /** The lesson is done: a little fanfare (C E G C, the last one long). */
-  done: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
-    note(c, 523.25, t, 0.14, 0.08, 'triangle');
-    note(c, 659.25, t + 0.12, 0.14, 0.08, 'triangle');
-    note(c, 783.99, t + 0.24, 0.14, 0.08, 'triangle');
-    note(c, 1046.5, t + 0.36, 0.5, 0.09, 'triangle');
-  },
+  done: () => play([[523.25, 0, 0.2, 0.08], [659.25, 0.12, 0.2, 0.08], [783.99, 0.24, 0.2, 0.08], [1046.5, 0.36, 0.6, 0.07]]),
 };
 
+/** The three-letter codes Firefox on Android gives its voices ("pol-POL-f000"), per help language. */
+const VOICE_CODES: Record<string, readonly string[]> = {
+  en: ['eng'], ar: ['ara'], ti: ['tir'], fa: ['fas', 'per'], so: ['som'], uk: ['ukr'], tr: ['tur'], pl: ['pol'],
+  ro: ['ron', 'rum'], bg: ['bul'], es: ['spa'], pt: ['por'], fr: ['fra', 'fre'], de: ['deu', 'ger'],
+};
+/** The region whose accent the app's texts are written in, where a phone has more than one. */
+const VOICE_REGION: Record<string, RegExp> = { en: /gb/, es: /es/, pt: /pt|prt/, fr: /fr/, de: /de/ };
+/** Apple's joke and robot voices, which an iPhone lists between the real ones (Readium's lists of
+ *  voices to leave out): only when there is no other. */
+const ODD_VOICE = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Eddy|Flo|Fred|Grandma|Grandpa|Jacques|Junior|Kathy|Ralph|Reed|Rocko|Sandy|Shelley|eSpeak)\b/i;
+
 /**
- * The device's own voice for a help language (Tigrinya, Arabic, ...), or null when the phone has
- * none: then no "read aloud" button is shown. Dari may use a Persian voice. No recordings needed.
+ * The device's own voice for a help language (Tigrinya, Arabic, ...) or English ('en'), or null
+ * when the phone has none: then no "read aloud" button is shown. Dari may use a Persian voice.
+ * No recordings needed.
  */
 export function helpVoice(code: string): SpeechSynthesisVoice | null {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return null;
-  const want = code === 'prs' ? ['prs', 'fa'] : [code];
-  const voices = window.speechSynthesis.getVoices();
-  return voices.find((v) => want.some((w) => v.lang.toLowerCase().replace('_', '-').split('-')[0] === w)) ?? null;
+  const want = code === 'prs' ? ['prs', 'fa', ...VOICE_CODES.fa] : [code, ...(VOICE_CODES[code] ?? [])];
+  const parts = (v: SpeechSynthesisVoice) => v.lang.toLowerCase().replace(/_/g, '-').split('-');
+  const rank = (v: SpeechSynthesisVoice) => (ODD_VOICE.test(v.name) ? 2 : 0) + (VOICE_REGION[code] && !VOICE_REGION[code].test(parts(v)[1] ?? '') ? 1 : 0);
+  let best: SpeechSynthesisVoice | null = null;
+  for (const v of window.speechSynthesis.getVoices()) {
+    if (want.includes(parts(v)[0]) && (!best || rank(v) < rank(best))) best = v;
+  }
+  return best;
 }
+
+/** Cuts a help-language text at the Dutch in it (src/lib/tips.ts cutDutch); undefined: not known yet. */
+export type HelpCut = (text: string) => HelpPart[] | undefined;
 
 /**
  * Reads a help-language text aloud (a tap; plays even when quiet): its recording when there is one
  * (src/lib/helpAudio.ts, at its own speed), else the device's voice for that language. A recording
- * that does not play lets the device's voice say it, when the phone has one.
+ * that does not play lets the device's voice say it, when the phone has one. `cut`: finds the
+ * Dutch in it, which the phone's Dutch voice says.
  */
-export function speakHelp(text: string, code: string): void {
+export function speakHelp(text: string, code: string, cut?: HelpCut): void {
   const url = helpClipUrl(code, text);
   if (url) {
     playClip(url, text, false, 'en', 1, (noNet) => {
       if (noNet && !helpVoice(code)) soundNeedsInternet();
-      speakHelpDevice(text, code);
+      speakHelpDevice(text, code, cut);
     }, 'real');
     return;
   }
-  speakHelpDevice(text, code);
+  speakHelpDevice(text, code, cut);
 }
 
-function speakHelpDevice(text: string, code: string): void {
+function speakHelpDevice(text: string, code: string, cut?: HelpCut): void {
   const voice = helpVoice(code);
   // Also without a voice: a recording that failed is no longer "being said".
   stopAll();
   if (!voice) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.voice = voice;
-  u.lang = voice.lang;
-  u.rate = 0.95;
-  window.speechSynthesis.speak(u);
+  const dutch = cut ? dutchVoice(deviceUriFor(ownVoice())) : undefined;
+  // No Dutch voice on the phone: the whole text in the one voice, as before.
+  for (const part of (dutch && cut?.(text)) || [{ text, nl: false }]) {
+    const u = new SpeechSynthesisUtterance(part.nl ? sayAs(part.text) : part.text);
+    u.voice = part.nl ? dutch! : voice;
+    u.lang = part.nl ? 'nl-NL' : voice.lang;
+    u.rate = 0.95;
+    window.speechSynthesis.speak(u);
+  }
 }
 
 /** Nothing of ours is being said right now (no line started and not yet ended). */

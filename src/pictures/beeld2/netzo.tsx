@@ -8,12 +8,12 @@ export default {
   // bigger one. A memory picture ('hook').
   'w.netzo': () => (
     <g>
-      <ellipse cx={30} cy={74} rx={25} ry={38} fill={PAL.yellowLight} opacity=".6" />
-      <ellipse cx={90} cy={74} rx={25} ry={38} fill={PAL.yellowLight} opacity=".6" />
       <Ground cx={60} cy={105} rx={52} ry={3.6} />
-      <Box x={12} y={52} w={32} h={52} depth={10} />
-      <Box x={72} y={52} w={32} h={52} depth={10} />
-      <path d="M6 46H116" stroke={PAL.steel} strokeWidth="3" strokeDasharray="5 3.6" strokeLinecap="round" />
+      <Box x={6} y={58} w={32} h={46} depth={10} />
+      <Box x={74} y={58} w={32} h={46} depth={10} />
+      {/* The same: an equals sign between the two */}
+      <path d="M53.5 80H67.5M53.5 90H67.5" stroke={PAL.okShade} strokeWidth="6" strokeLinecap="round" transform="translate(0 1.5)" />
+      <path d="M53.5 80H67.5M53.5 90H67.5" stroke={PAL.ok} strokeWidth="6" strokeLinecap="round" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

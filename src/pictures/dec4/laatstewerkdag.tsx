@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 /** The calendar page: x, y the top-left corner, 4 x 3 days. */
 const X = 10;

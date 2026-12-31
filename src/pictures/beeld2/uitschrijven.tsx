@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL, Shade } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 /** A small person icon (head and shoulders, flat), as on the forms of group10; (x, y) = bottom middle. */
 function PersonIcon({ x, y, s = 1, color = PAL.navy }: { x: number; y: number; s?: number; color?: string }) {

@@ -1,32 +1,25 @@
 import type { JSX } from 'react';
-import { Motion, PAL, Shade, Shine } from '../kit';
+import { Motion, PAL, SKIN, Shade } from '../kit';
+import { MokInHanden } from '../handen';
 import { Bust } from '../bust';
 
 export default {
   // "de griep": the flu — Bram, tired and pale, sits wrapped in a thick purple blanket and shivers (blue
-  // shiver lines on both sides); a mug of hot tea steams in front of him.
+  // shiver lines on both sides); both his hands lie round a mug of hot tea before his chest, the forearms
+  // coming out from under the blanket (the owner, 24 December 2026: the mug was not held properly).
   'w.griep': () => (
     <g strokeLinejoin="round">
-      <Bust who="bram" x={56} y={128} scale={0.78} emotion="sick" bold />
-      {/* The blanket round his shoulders and over his arms, closed at the front (the sloping
-          shoulders, 6 December 2026) */}
-      <Shade color={PAL.purpleShade} opacity={1} at={[92, 108, 14, 34]}>
-        <path d="M22 128L20.4 108Q21 88 36 81Q45 90 56 90Q67 90 76 81Q91 88 91.6 108L90 128Z" fill={PAL.purple} />
+      <Bust who="bram" x={58} y={120} scale={0.8} emotion="sick" bare trui={[PAL.blue, PAL.blueShade]} />
+      {/* One blanket round his neck, shoulders and arms, open at the front where his hands come out */}
+      <Shade color={PAL.purpleShade} opacity={1} at={[98, 108, 12, 34]}>
+        <path d="M16 120Q14 94 34 86Q41 82 45 77Q50 90 58 91Q66 90 71 77Q75 82 82 86Q102 94 100 120H82L70 98Q58 104 46 98L34 120Z" fill={PAL.purple} />
       </Shade>
-      <path d="M36 81Q43 96 56 104M76 81Q69 96 56 104" fill="none" stroke={PAL.purpleShade} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M56 104V128" stroke={PAL.purpleShade} strokeWidth="2.4" />
-      <path d="M26 100H40M72 100H86" stroke={PAL.purpleLight} strokeWidth="3" strokeLinecap="round" opacity=".8" />
+      <path d="M45 77Q49 91 58 92Q67 91 71 77M46 98L34 119.4M70 98L82 119.4" fill="none" stroke={PAL.purpleShade} strokeWidth="2.6" strokeLinecap="round" />
+      <MokInHanden x={58} y={108} s={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} elbow={[28, 16]} />
+      
       {/* Shivering */}
-      <Motion x={20} y={56} dir={180} spread={60} n={3} len={7} gap={6} color={PAL.sky} width={3.2} />
-      <Motion x={92} y={56} dir={0} spread={60} n={3} len={7} gap={6} color={PAL.sky} width={3.2} />
-      {/* The mug of tea with its steam */}
-      <path d="M94 76Q90 70 94 64M102 76Q98 70 102 64" fill="none" stroke={PAL.mist} strokeWidth="2.6" strokeLinecap="round" />
-      <path d="M106 86Q114 86 114 92Q114 98 106 98" fill="none" stroke={PAL.redShade} strokeWidth="3.6" />
-      <Shade color={PAL.redShade} opacity={1} at={[108, 94, 5, 16]}>
-        <rect x="88" y="80" width="20" height="26" rx="4" fill={PAL.red} />
-      </Shade>
-      <ellipse cx="98" cy="81" rx="9" ry="2.4" fill={PAL.brown} />
-      <Shine d="M91 86V98" width={2.6} opacity={0.6} />
+      <Motion x={20} y={50} dir={180} spread={60} n={3} len={7} gap={6} color={PAL.sky} width={3.2} />
+      <Motion x={98} y={50} dir={0} spread={60} n={3} len={7} gap={6} color={PAL.sky} width={3.2} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

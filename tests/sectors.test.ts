@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { units } from '../src/content/curriculum';
-import { coursePlan, sectors, unitSector } from '../src/content/sectors';
+import { coursePlan, hasSector, LIFE_FIRST, sectors, unitSector } from '../src/content/sectors';
 import { isNextInCourse, isUnlocked } from '../src/lib/exercises';
+import { routeNextLesson } from '../src/lib/route';
 
 const unit = (id: string) => units.find((u) => u.id === id)!;
 
@@ -12,7 +13,7 @@ describe('sectors', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('puts the own sector unit in slot 08 (after Safety and Als het misgaat); everything in course order with none', () => {
+  it('puts the own sector unit in slot 08 (after Safety and Als het misgaat); with none the basis units only', () => {
     // Instructions is unit 03 for everyone, right after "Asking for help" (14 November 2026; the
     // sector slot was 06 before); Smart tools is unit 04.
     // owner's choice, 5 December 2026, after the didactics review: "Basis" (u.basis) is unit 03, so the sector slot is 08.
@@ -32,10 +33,22 @@ describe('sectors', () => {
     expect(coursePlan('logistics').main[7].id).toBe('u.warehouse');
     // Logistiek has two own units since 5 November 2026: "Vervoer en bezorging" right after the warehouse.
     expect(coursePlan('logistics').main[8].id).toBe('u.delivery');
-    for (const s of ['none', undefined] as const) {
-      expect(coursePlan(s).main).toEqual(units);
-      expect(coursePlan(s).other).toEqual([]);
-    }
+    // Before the choice: the whole course. "Weet ik nog niet": no sector's units in the path (23 December 2026).
+    expect(coursePlan(undefined)).toEqual({ main: units, other: [] });
+    expect(coursePlan('none')).toEqual({ main: units.filter((u) => !unitSector(u.id)), other: units.filter((u) => unitSector(u.id)) });
+  });
+
+  it('"Ik leer voor het dagelijks leven": the family, the shop and the doctor first, then the other basis units; every unit once', () => {
+    const { main, other } = coursePlan('life');
+    expect(main.slice(0, LIFE_FIRST.length).map((u) => u.id)).toEqual(LIFE_FIRST);
+    expect(main[0].id).toBe('u.family');
+    expect(main.some((u) => unitSector(u.id))).toBe(false);
+    expect(new Set([...main, ...other].map((u) => u.id)).size).toBe(units.length);
+    expect(main.length + other.length).toBe(units.length);
+    // The first lesson is the first of the path, and always open.
+    expect(routeNextLesson({ sector: 'life', completed: {} })?.id).toBe(main[0].lessons[0].id);
+    expect(hasSector('life') || hasSector('none') || hasSector(undefined)).toBe(false);
+    expect(hasSector('care')).toBe(true);
   });
 
   it('unlocks along the own path; another sector never blocks it and opens on its own', () => {

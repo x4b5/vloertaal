@@ -1,6 +1,7 @@
 import { linkRows } from './linkRows';
 import { PRIVACY_PATH } from './paths';
 import { breadcrumbs, esc, plainPage, SITE } from './plainPage';
+import { privacyLanguages } from './privacyShortPage';
 
 /**
  * vloertaal.nl/privacy: the privacy statement, in plain Dutch (A2 where it can). It says exactly
@@ -11,7 +12,7 @@ import { breadcrumbs, esc, plainPage, SITE } from './plainPage';
  */
 
 /** When this text last changed. A change also goes in the logbook (src/content/updates.ts). */
-export const PRIVACY_DATE = '2026-12-14';
+export const PRIVACY_DATE = '2026-12-24';
 
 export interface PrivacySection { id: string; title: string; paras: string[] }
 
@@ -49,8 +50,8 @@ export const PRIVACY: readonly PrivacySection[] = [
       'Per telling gaat alleen dit mee: wat er gebeurt (een les begint, stopt of is af; de toets begint of is af), welke les, in welk kwart je stopte, en ongeveer hoeveel minuten een les duurde. Niet de uitslag van de toets, en niet je antwoorden op “Durf je dit?”.',
       // The start, before lesson 1 (src/lib/count.ts countFirstOpen, countStartDone), the owner's
       // request, 4 November 2026. It comes before the switch can be found: say so, and what does stop it.
-      'Bij de start telt de app twee dingen, één keer per telefoon: dat de app voor het eerst opent, en dat je klaar bent met de vragen van de start (tot en met het land). Alleen dat het gebeurde. Niet wat je koos: geen taal, geen werk, geen land, geen kleur.',
-      'Het eerste openen telt de app meteen, dus voordat je het tellen kunt uitzetten. Wil je dat niet? Vraag je browser dan om niet gevolgd te worden (zie hieronder). Je telefoon onthoudt wat al geteld is.',
+      'Bij de start telt de app twee dingen, één keer per telefoon: dat je de app voor het eerst gebruikt, en dat je klaar bent met de vragen van de start (tot en met het land). Alleen dat het gebeurde. Niet wat je koos: geen taal, geen werk, geen land, geen kleur.',
+      'De app telt je eerste gebruik bij je eerste tik op het scherm, dus voordat je het tellen kunt uitzetten. Open je de app alleen, zonder te tikken? Dan telt hij dat niet. Wil je dat niet? Vraag je browser dan om niet gevolgd te worden (zie hieronder). Je telefoon onthoudt wat al geteld is.',
       'De app telt ook of mensen terugkomen. Dat gebeurt één keer per telefoon: op je 1e, 2e, 7e, 14e en 28e dag met een les. Alleen dat getal gaat mee, geen datum. Je telefoon onthoudt welke dagen al geteld zijn.',
       'Vraagt de app “Heb je dit op je werk gezegd?”? Dan telt hij alleen je antwoord: “ja” of “nog niet”. Niet welke zin, niet wie.',
       // Sending it on (src/lib/count.ts countShare, countArrival), the owner's request, 9 November 2026.
@@ -58,7 +59,9 @@ export const PRIVACY: readonly PrivacySection[] = [
       // "Wat vind je van Vloertaal?" (src/lib/feel.ts), the owner's request, 10 November 2026.
       'Na je 3e en je 15e les vraagt de app één keer wat je van Vloertaal vindt, met drie gezichtjes. Tik je er een aan? Dan telt de app alleen welk gezichtje, en of het na de 3e of de 15e les was. Geen tekst, geen naam. Je hoeft niets te kiezen: met “Verder” ga je gewoon door. Staat het tellen uit? Dan vraagt de app het niet.',
       'Geeft de app een fout? Dan telt hij ook dat: de soort fout, een korte code en een korte, opgeschoonde foutmelding uit de code. Geen tekst die jij hebt getypt, niet waar je was in de app. Hooguit drie fouten per bezoek.',
-      'Er gaat nooit iets mee over jou: geen naam, geen hulptaal, geen land, geen sector, geen nummer en geen antwoorden. GoatCounter ziet bij elke telling je IP-adres en je browser, zoals elke website. Wij zien alleen de aantallen.',
+      'De app stuurt nooit iets mee over jou: geen naam, geen hulptaal, geen sector, geen nummer, geen antwoorden, en niet het land dat je kiest.',
+      // What GoatCounter works out itself and shows on its dashboard (the owner's request, 24 December 2026).
+      'GoatCounter ziet bij elke telling wel je IP-adres en je browser, zoals elke website. Daaruit haalt GoatCounter in welk land je bent, welke browser je gebruikt en wat voor telefoon of computer je hebt. Wij zien daarvan alleen totalen. Bijvoorbeeld: zoveel tellingen uit Nederland, en zoveel met een iPhone. We zien niet wie je bent.',
       'Uitzetten kan bij Instellingen › “Anoniem meetellen”. Vraagt je browser om niet gevolgd te worden (Do Not Track of Global Privacy Control)? Dan telt de app niets.',
     ],
   },
@@ -136,6 +139,8 @@ export function privacyPage(): string {
     { path: PRIVACY_PATH, lang: 'nl', title, description, ogLocale: 'nl_NL', data },
     `<h1>Privacy</h1>
 <p class="lead">Vloertaal is gemaakt om Nederlands te leren, niet om jou te volgen. Hier staat precies wat de app doet.</p>
+<p>Kort, in je eigen taal:</p>
+${privacyLanguages()}
 ${PRIVACY.map((s) => `<section aria-labelledby="${s.id}"><h2 id="${s.id}">${esc(s.title)}</h2>
 ${s.paras.map((p) => `<p>${esc(p)}</p>`).join('\n')}</section>`).join('\n')}
 <p class="signed">Bijgewerkt op ${dutchDate(PRIVACY_DATE)}. Verandert er iets, dan staat het hier en bij <a href="/nieuw/">Wat is er nieuw?</a>. Vragen: <a href="mailto:hoi@vloertaal.nl">hoi@vloertaal.nl</a>.</p>

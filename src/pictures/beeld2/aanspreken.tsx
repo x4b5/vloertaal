@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Dots } from '../kit';
+import { Dots } from '../kitMeer';
+import { Bubble } from '../kitMeer';
 import { Bust, StrangerBust } from '../bust';
 
 export default {
@@ -8,11 +9,14 @@ export default {
   // has not said anything yet. A memory picture ('hook').
   'w.aanspreken': () => (
     <g>
-      <Bubble x={10} y={10} w={46} h={28} tail="left">
-        <Dots cx={33} cy={24} gap={11} r={4} />
-      </Bubble>
-      <Bust who="bram" x={34} y={126} scale={0.6} expr="pleased" talk bold reach={[{ side: 'r', pose: 'side', x: 58, y: 100, rotate: 70, mirror: true, scale: 0.44, elbow: [48, 112] }]} />
-      <StrangerBust x={92} y={126} scale={0.6} flip />
+      <g transform="translate(1 0) scale(0.85)">
+        <Bubble x={10} y={10} w={46} h={28} naar={[44.2, 97.3, 44.4]} zak={6}>
+          <Dots cx={33} cy={24} gap={11} r={4} />
+        </Bubble>
+      </g>
+      {/* His open hand between them: may I say something? */}
+      <StrangerBust x={95} y={124} scale={0.68} flip />
+      <Bust who="bram" x={26} y={124} scale={0.68} expr="pleased" talk bold reach={[{ side: 'r', pose: 'open', x: 60, y: 99, rotate: 10, scale: 0.44, elbow: [55, 119] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

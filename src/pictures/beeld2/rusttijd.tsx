@@ -1,26 +1,20 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Clock } from '../kitMeer';
 import { HardHat } from '../gear';
-import { Bust } from '../bust';
+import { LyingHead, SideBed } from '../bed';
 
 export default {
-  // "de rusttijd": the rest time between two shifts. Henk asleep in the bed of "slapen" (the same
-  // width, so the blanket lies flat); where "slapen" has the moon, the alarm clock set for the next
-  // shift, and his hard hat lies ready on the foot of the bed. A memory picture ('hook').
+  // "de rusttijd": the rest time between two shifts. Henk asleep in the bed of "slapen"; where
+  // "slapen" has the moon, the alarm clock set for the next shift, and his hard hat lies ready on the
+  // foot of the bed. A memory picture ('hook').
   'w.rusttijd': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={106} rx={50} ry={3.5} />
-      <rect x="10" y="92" width="100" height="12" rx="4" fill={PAL.wood} />
-      <rect x="14" y="74" width="44" height="22" rx="11" fill={PAL.paperShade} />
-      <rect x="14" y="72" width="44" height="20" rx="10" fill={PAL.white} />
-      <g transform="translate(20 66) rotate(-90)">
-        <Bust who="henk" x={0} y={44} scale={0.56} emotion="rest" />
-      </g>
-      <path d="M48 54Q48 45 56 45H104Q110 45 110 51V94H48Z" fill={PAL.blueLight} />
-      <path d="M48 54Q48 45 56 45H62V94H48Z" fill={PAL.ice} />
-      <path d="M88 45H104Q110 45 110 51V94H88Z" fill={PAL.blue} opacity=".35" />
-      <HardHat x={84} y={45} s={0.3} worn />
-      <Clock cx={96} cy={21} r={11} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
+    <g>
+      <SideBed head={<LyingHead who="henk" emotion="rest" />} />
+      {/* His helmet hangs on the wall: no work now */}
+      <path d="M92 17V24" stroke={PAL.woodShade} strokeWidth="4" strokeLinecap="round" />
+      <HardHat x={92} y={37} s={0.36} />
+      <Clock cx={52} cy={26} r={13} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

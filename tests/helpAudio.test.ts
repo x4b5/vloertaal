@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { getHelpLanguage, ui } from '../src/i18n/all';
 import { languageMeta } from '../src/i18n/meta';
+import { helpParts } from '../src/lib/helpParts';
 import type { HelpLanguage, LangCode } from '../src/i18n/types';
 import { FIRST_PAGES, HELP_CLIP_KEYS, helpClipList, helpClipsFor } from '../scripts/help-clips-list';
 // @ts-expect-error: a plain .mjs script without types
@@ -54,6 +55,7 @@ class FakeAudio {
 let helpAudio: typeof import('../src/lib/helpAudio');
 let audio: typeof import('../src/lib/audio');
 let HelpSay: typeof import('../src/components/HelpSay').HelpSay;
+let say: typeof import('../src/components/HelpSay');
 const ar = () => getHelpLanguage('ar')!;
 const ti = () => getHelpLanguage('ti')!;
 
@@ -63,7 +65,8 @@ beforeAll(async () => {
   vi.stubGlobal('Audio', FakeAudio);
   helpAudio = await import('../src/lib/helpAudio');
   audio = await import('../src/lib/audio');
-  ({ HelpSay } = await import('../src/components/HelpSay'));
+  say = await import('../src/components/HelpSay');
+  ({ HelpSay } = say);
 });
 afterAll(() => vi.unstubAllGlobals());
 beforeEach(() => {
@@ -75,6 +78,39 @@ beforeEach(() => {
 });
 
 const render = (text: string | undefined, lang: HelpLanguage) => renderToStaticMarkup(createElement(HelpSay, { text, lang }));
+
+describe('the button at the top that shows or hides the listen buttons (SayToggle)', () => {
+  const toggle = (lang?: HelpLanguage) => renderToStaticMarkup(createElement(say.SayToggle, { lang }));
+
+  it('is there only when the language can be heard on this phone, also in English only', () => {
+    expect(toggle(ar())).toBe('');
+    synth.voices = [{ lang: 'ar-SA', name: 'Maged', voiceURI: 'ar' }, { lang: 'en-US', name: 'Samantha', voiceURI: 'en' }];
+    expect(toggle(ar())).toContain('aria-pressed="true"');
+    expect(toggle()).toContain('aria-pressed="true"');
+    expect(toggle(ti())).toBe('');
+  });
+
+  it('is not on the work-rules track (all Dutch)', () => {
+    synth.voices = [{ lang: 'nl-NL', name: 'Xander', voiceURI: 'nl' }];
+    expect(toggle({ ...ar(), code: 'nl' as LangCode })).toBe('');
+  });
+
+  it('keeps the choice on this phone and marks the page, and turns back', () => {
+    synth.voices = [{ lang: 'ar-SA', name: 'Maged', voiceURI: 'ar' }];
+    const kept = new Map<string, string>();
+    const classes = new Set<string>();
+    vi.stubGlobal('localStorage', { setItem: (k: string, v: string) => kept.set(k, v), getItem: (k: string) => kept.get(k) ?? null });
+    vi.stubGlobal('document', { documentElement: { classList: { toggle: (c: string, on: boolean) => (on ? classes.add(c) : classes.delete(c)) } } });
+    say.setSayHidden(true);
+    expect(toggle(ar())).toContain('aria-pressed="false"');
+    expect(kept.get('vloertaal:say-off')).toBe('1');
+    expect(classes.has('no-help-say')).toBe(true);
+    say.setSayHidden(false);
+    expect(toggle(ar())).toContain('aria-pressed="true"');
+    expect(kept.get('vloertaal:say-off')).toBe('');
+    expect(classes.has('no-help-say')).toBe(false);
+  });
+});
 
 describe('the fallback order: recording, then the phone\'s voice, then nothing', () => {
   it('helpSource picks the recording first, the voice second, else null', () => {
@@ -134,6 +170,86 @@ describe('the fallback order: recording, then the phone\'s voice, then nothing',
   it('never on the work-rules track (Dutch has its own speaker), and never without a text', () => {
     helpAudio.setHelpIndex({ langs: { ar: { routeTitle: ar().ui.routeTitle! } } });
     expect(render(undefined, ar())).toBe('');
+  });
+});
+
+describe('the phone\'s voice for the tips (the owner, 23 December 2026)', () => {
+  const v = (lang: string, name = lang) => ({ lang, name, voiceURI: `${name}|${lang}` });
+  const say = (props: Parameters<typeof HelpSay>[0]) => renderToStaticMarkup(createElement(HelpSay, props));
+
+  it('English only: a tip\'s text gets the button too, where the English is passed on', () => {
+    synth.voices = [v('en-US'), v('nl-NL')];
+    expect(say({ en: 'Keep your payslips.' })).toContain('data-source="voice"');
+    expect(say({ en: 'Keep your payslips.' })).toContain('aria-label="Read aloud"');
+    expect(say({ text: undefined })).toBe('');
+    synth.voices = [v('nl-NL')];
+    expect(say({ en: 'Keep your payslips.' })).toBe('');
+  });
+
+  it('English only: the why after an answer and "uit een ander land" have the button too', async () => {
+    const { WhyLine } = await import('../src/components/LessonPlayer');
+    const { AbroadLine } = await import('../src/components/AbroadLine');
+    const { cultureTips } = await import('../src/content/culture');
+    const why = () => renderToStaticMarkup(createElement(WhyLine, { why: { en: cultureTips[0].why.en }, rtl: false }));
+    synth.voices = [v('en-GB'), v('nl-NL')];
+    expect(why()).toContain('data-source="voice"');
+    expect(renderToStaticMarkup(createElement(AbroadLine, { tip: cultureTips.find((t) => t.id === 'c.ww')! }))).toContain('data-source="voice"');
+    synth.voices = [];
+    expect(why()).not.toContain('help-say"');
+  });
+
+  it('with a help language the English never stands in for it', () => {
+    synth.voices = [v('en-US')];
+    expect(say({ text: ti().ui.tipsNote, en: 'These tips', lang: ti() })).toBe('');
+    expect(say({ en: 'These tips', lang: ti() })).toBe('');
+    expect(say({ text: 'Bewaar je loonstrook.', en: 'Keep it', lang: { ...ti(), code: 'nl' } })).toBe('');
+  });
+
+  it('knows the voice codes of Chrome (pl_PL) and Firefox (pol-POL-f000) on Android', () => {
+    synth.voices = [v('en_US'), v('pl_PL')];
+    expect(audio.helpVoice('pl')?.lang).toBe('pl_PL');
+    synth.voices = [v('eng-GBR-f000'), v('pol-POL-f000'), v('fas-IRN-f000')];
+    expect(audio.helpVoice('pl')?.lang).toBe('pol-POL-f000');
+    expect(audio.helpVoice('prs')?.lang).toBe('fas-IRN-f000');
+    expect(audio.helpVoice('ti')).toBeNull();
+  });
+
+  it('takes an ordinary voice before a joke voice, and the texts\' own region first', () => {
+    synth.voices = [v('en-US', 'Albert'), v('en-US', 'Samantha'), v('en-GB', 'Rocko (English (UK))'), v('en-GB', 'Daniel')];
+    expect(audio.helpVoice('en')?.name).toBe('Daniel');
+    synth.voices = [v('de-DE', 'Eddy (Deutsch)'), v('de-DE', 'Anna')];
+    expect(audio.helpVoice('de')?.name).toBe('Anna');
+    synth.voices = [v('pt-BR', 'Luciana'), v('pt-PT', 'Joana')];
+    expect(audio.helpVoice('pt')?.name).toBe('Joana');
+    synth.voices = [v('de-DE', 'Eddy (Deutsch)')];
+    expect(audio.helpVoice('de')?.name).toBe('Eddy (Deutsch)');
+  });
+
+  it('a Dutch key term is said by the Dutch voice, the rest by the help language\'s', () => {
+    synth.voices = [v('ar-001', 'Majed'), v('nl-NL', 'Xander')];
+    audio.speakHelp('اطلب مرجعاً (referentie). احتفظ بعقدك.', 'ar', (t) => helpParts(t, ['referentie']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['ar-001', 'اطلب مرجعاً'], ['nl-NL', 'referentie'], ['ar-001', 'احتفظ بعقدك.']]);
+  });
+
+  it('a Dutch sentence in quotes is said by the Dutch voice, a word like it outside quotes is not', () => {
+    synth.voices = [v('en-GB', 'Daniel'), v('nl-NL', 'Xander')];
+    audio.speakHelp('Your new supervisor says: "Zeg maar jij, hoor!" What does she mean?', 'en', (t) => helpParts(t, [], ['Zeg maar jij, hoor']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['en-GB', 'Your new supervisor says:'], ['nl-NL', 'Zeg maar jij, hoor!'], ['en-GB', 'What does she mean?']]);
+    synth.spoken = [];
+    audio.speakHelp('Do you want half? Say "half".', 'en', (t) => helpParts(t, [], ['half', 'want']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['en-GB', 'Do you want half? Say'], ['nl-NL', 'half']]);
+  });
+
+  it('a web address stays whole, and an Arabic article may stand against the Dutch', () => {
+    synth.voices = [v('ar-001', 'Majed'), v('nl-NL', 'Xander')];
+    audio.speakHelp('اطلب الـVCA على uwv.nl.', 'ar', (t) => helpParts(t, ['VCA', 'UWV']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['ar-001', 'اطلب الـ'], ['nl-NL', 'VCA'], ['ar-001', 'على uwv.nl.']]);
+  });
+
+  it('no Dutch voice on the phone: the whole text in one voice', () => {
+    synth.voices = [v('en-GB', 'Daniel')];
+    audio.speakHelp('Ask for a reference (referentie).', 'en', (t) => helpParts(t, ['referentie']));
+    expect(synth.spoken.map((u) => u.text)).toEqual(['Ask for a reference (referentie).']);
   });
 });
 

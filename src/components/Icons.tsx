@@ -390,6 +390,14 @@ export const TentIcon = (p: IconProps) => (
 );
 
 /** A question mark in a circle: "not sure yet". */
+/** A house: "Ik leer voor het dagelijks leven" (src/components/Sector.tsx). */
+export const HouseIcon = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M4 11.5 12 4.5l8 7" {...stroke} strokeWidth={2.2} />
+    <path d="M6.3 10v9.2h11.4V10" {...stroke} strokeWidth={2.2} />
+    <path d="M10 19v-5h4v5" {...stroke} strokeWidth={2} />
+  </Svg>
+);
 export const QuestionIcon = (p: IconProps) => (
   <Svg {...p}>
     <circle cx="12" cy="12" r="9" {...stroke} strokeWidth={2} />
@@ -613,5 +621,13 @@ export const PlayIcon = ({ size = 24, on = true }: { size?: number; on?: boolean
   <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
     <path d="M12 3.5l2.5 5.2 5.6.7-4.1 3.9 1 5.6L12 16.2l-5 2.7 1-5.6-4.1-3.9 5.6-.7z" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" />
     {on && <path d="M20.5 3v2.4M19.3 4.2h2.4M3.5 17.5v2.4M2.3 18.7h2.4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />}
+  </svg>
+);
+
+/** A map pin, for "Waar woon je?" (the region). */
+export const PinIcon = ({ size = 24 }: { size?: number }) => (
+  <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
+    <path d="M12 21.2s-6.6-6.1-6.6-11.2a6.6 6.6 0 0 1 13.2 0c0 5.1-6.6 11.2-6.6 11.2Z" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinejoin="round" />
+    <circle cx="12" cy="10" r="2.4" fill="currentColor" />
   </svg>
 );

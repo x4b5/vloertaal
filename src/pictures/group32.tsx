@@ -1,8 +1,16 @@
-import type { JSX, ReactNode } from 'react';
+import { heuvelland, megafoon } from './echt/achtentwintigste';
+import { busdeur } from './echt/zevenentwintigste';
+import { vlaamsstadhuis } from './echt/tweeentwintigste';
+import { Telefoon } from './echt/vast';
+import { eenPinda } from './echt/thuis';
+import { aktetas } from './echt/stoffen';
+import type { JSX } from 'react';
 import group25 from './group25';
-import { Bubble, Calendar, Dots, ExclaimMark, Ground, Hand, Motion, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Calendar, Dots, ExclaimMark } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
-import { CastHead } from '../components/Characters';
+import { Kop } from './leven/kop';
 
 /**
  * Pictures, group 32 (keyed by id): drawings for emoji that the app still showed as emoji
@@ -11,19 +19,6 @@ import { CastHead } from '../components/Characters';
  * under their own word id ("be.w.*"). The emoji-to-drawing table is
  * src/content/emojiArt/batch3.ts. See docs/tekenstijl.md and ./kit.tsx.
  */
-
-/** A smartphone: dark body, its screen, the speaker slot. */
-function Phone({ x, y, w, h, screen = PAL.sky, children }: { x: number; y: number; w: number; h: number; screen?: string; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 3} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 8} width={w - 8} height={h - 16} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 6} y={y + 3} width="12" height="2.6" rx="1.3" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** A simple bus seen from the side, in white, for on a ticket or a pass (about 30 x 18). */
 function BusMark({ x, y, k = 1, color = PAL.white, window = PAL.orangeShade }: { x: number; y: number; k?: number; color?: string; window?: string }) {
@@ -76,17 +71,7 @@ export default {
   // 📣 "melden" (report it, make it heard): a red megaphone, sound waves coming out.
   'e.megafoon': () => (
     <g transform="rotate(-12 60 60)">
-      {/* The handle under the horn */}
-      <rect x="40" y="62" width="11" height="30" rx="4" fill={PAL.slateDark} transform="rotate(10 45 62)" />
-      {/* The back and the horn */}
-      <rect x="12" y="47" width="18" height="26" rx="5" fill={PAL.slate} />
-      <Shade color={PAL.redShade} opacity={1} at={[60, 90, 50, 18]}>
-        <path d="M26 50L80 28V92L26 70Z" fill={PAL.red} strokeLinejoin="round" stroke={PAL.red} strokeWidth="4" />
-      </Shade>
-      <ellipse cx="80" cy="60" rx="9" ry="33" fill={PAL.redShade} />
-      <ellipse cx="81" cy="60" rx="5.5" ry="26" fill={PAL.slateDark} />
-      <rect x="44" y="45" width="6" height="30" rx="3" fill={PAL.white} opacity=".85" />
-      <Shine d="M34 50L64 38" width={3} opacity={0.55} />
+      {megafoon()}
       {/* The sound */}
       <path d="M96 46Q102 60 96 74" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
       <path d="M105 38Q114 60 105 82" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
@@ -118,7 +103,7 @@ export default {
     <g>
       <Bust who="jada" x={35.8} y={124} scale={0.56} expr="pleased" talk />
       <Bust who="henk" x={84.2} y={124} scale={0.56} expr="pleased" flip />
-      <Bubble x={10} y={8} w={50} h={26} tail="left">
+      <Bubble x={10} y={8} w={50} h={26} naar={[46.8, 89.8, 50]} zak={24}>
         <Dots cx={35} cy={21} gap={11} r={3.8} />
       </Bubble>
     </g>
@@ -146,21 +131,7 @@ export default {
   // 🥜 "de allergie" (the peanut, ask in the kitchen): a peanut in its shell, and a red warning.
   'e.pinda': () => (
     <g>
-      <Ground cx={56} cy={104} rx={34} ry={4.5} />
-      <g transform="rotate(-38 56 64)">
-        <Shade color={PAL.cardShade} opacity={1} at={[84, 64, 16, 50]}>
-          <g fill={PAL.card}>
-            <ellipse cx="56" cy="40" rx="21" ry="24" />
-            <ellipse cx="56" cy="88" rx="22" ry="25" />
-            <rect x="40" y="52" width="32" height="24" />
-          </g>
-        </Shade>
-        {/* The waist and the shell's net */}
-        <path d="M36 64Q56 70 76 64" fill="none" stroke={PAL.cardShade} strokeWidth="4" strokeLinecap="round" />
-        <path d="M44 30V50M56 24V52M68 30V50M44 80V100M56 76V106M68 80V100" stroke={PAL.cardDark} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-        <path d="M40 40H72M38 90H74" stroke={PAL.cardDark} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-        <Shine d="M40 30Q42 22 50 19" width={3.4} opacity={0.5} />
-      </g>
+      <g transform="translate(-6 0)">{eenPinda()}</g>
       {/* Careful: allergy */}
       <circle cx="94" cy="30" r="15" fill={PAL.redShade} />
       <circle cx="94" cy="28" r="15" fill={PAL.red} />
@@ -171,7 +142,7 @@ export default {
   // 📵 "je telefoon op het werk" (no phone at work): a phone with the round "not allowed" sign over it.
   'e.geentelefoon': () => (
     <g>
-      <Phone x={40} y={20} w={40} h={78} />
+      <Telefoon x={40} y={20} w={40} h={78} />
       <circle cx="60" cy="59" r="42" fill="none" stroke={PAL.redShade} strokeWidth="9" transform="translate(0 2.5)" />
       <circle cx="60" cy="59" r="42" fill="none" stroke={PAL.red} strokeWidth="9" />
       <path d="M31 30L89 88" stroke={PAL.red} strokeWidth="9" strokeLinecap="round" />
@@ -182,10 +153,10 @@ export default {
   // they treat each other with respect (no heart shape: that said love).
   'e.respect': () => (
     <g>
-      {/* Each hand on the heart is the arm on that side, from the shoulder, the elbow under the
-          card's edge (the hanging bust, 6 December 2026) */}
-      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" tilt={10} reach={[{ side: 'r', pose: 'side', x: 48, y: 124, rotate: -40, scale: 0.5, elbow: [56, 136] }]} />
-      <Bust who="bram" x={84.2} y={124} scale={0.56} expr="pleased" tilt={-10} flip reach={[{ side: 'l', pose: 'side', x: 72, y: 124, rotate: 40, scale: 0.5, mirror: true, elbow: [64, 136] }]} />
+      {/* Each hand on the heart is the arm on that side, from the shoulder, the bent elbow in sight
+          between them (27 December 2026) */}
+      <Bust who="amina" x={29} y={122} scale={0.62} expr="pleased" tilt={8} reach={[{ side: 'r', pose: 'side', x: 43, y: 113, rotate: -64, scale: 0.5, elbow: [54.500, 118] }]} />
+      <Bust who="bram" x={91} y={122} scale={0.62} expr="pleased" tilt={-8} flip reach={[{ side: 'l', pose: 'side', x: 77, y: 113, rotate: 64, scale: 0.5, mirror: true, elbow: [65.500, 118] }]} />
     </g>
   ),
 
@@ -193,22 +164,7 @@ export default {
   'e.kaartje': Ticket,
 
   // 💼 "werk vinden" (the theme): a work briefcase.
-  'e.aktetas': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={46} ry={5} />
-      {/* The handle */}
-      <path d="M44 38V30Q44 22 52 22H68Q76 22 76 30V38" fill="none" stroke={PAL.brown} strokeWidth="7" strokeLinecap="round" />
-      <rect x="14" y="40" width="92" height="60" rx="9" fill={PAL.cardDark} transform="translate(0 2)" />
-      <Shade color={PAL.cardDark} opacity={1} at={[112, 70, 18, 40]}>
-        <rect x="14" y="38" width="92" height="60" rx="9" fill={PAL.wood} />
-      </Shade>
-      {/* The flap edge and the clasp */}
-      <path d="M14 60H106" stroke={PAL.cardDark} strokeWidth="3.4" />
-      <rect x="51" y="54" width="18" height="14" rx="3" fill={PAL.yellow} />
-      <rect x="57" y="58" width="6" height="6" rx="1.5" fill={PAL.yellowShade} />
-      <Shine d="M22 48H40" width={3.4} opacity={0.45} />
-    </g>
-  ),
+  'e.aktetas': aktetas,
 
   // 👷 "Wie is Bram?": Bram himself, in his hard hat and hi-vis, glad to meet you.
   'e.bram': () => (
@@ -270,16 +226,7 @@ export default {
   // 🏞️ "de regio" (Zuid-Limburg, its hills): a landscape tile — hills, a river, the sun.
   'e.heuvels': () => (
     <g>
-      <rect x="12" y="20" width="96" height="84" rx="12" fill={PAL.greenShade} transform="translate(0 4)" />
-      <svg x="12" y="20" width="96" height="84" viewBox="12 20 96 84" overflow="hidden">
-        <rect x="12" y="20" width="96" height="84" rx="12" fill={PAL.ice} />
-        <circle cx="86" cy="40" r="10" fill={PAL.yellow} />
-        <path d="M0 74Q30 44 62 70Q86 52 120 64V110H0Z" fill={PAL.leaf} />
-        <path d="M0 86Q40 66 74 84Q96 72 120 80V110H0Z" fill={PAL.green} />
-        <path d="M58 104Q50 94 66 88Q80 82 70 76" fill="none" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" />
-        <circle cx="34" cy="64" r="6" fill={PAL.greenShade} />
-        <rect x="32.8" y="66" width="2.4" height="7" fill={PAL.brown} />
-      </svg>
+      {heuvelland()}
     </g>
   ),
 
@@ -297,12 +244,7 @@ export default {
   'be.w.inchecken': () => (
     <g>
       {/* The bus behind: its side with a window and the open door */}
-      <rect x="54" y="10" width="62" height="84" rx="3" fill={PAL.sky} />
-      <rect x="54" y="10" width="62" height="10" rx="3" fill={PAL.skyShade} />
-      <rect x="60" y="24" width="20" height="18" rx="1.5" fill={PAL.ice} />
-      <rect x="86" y="24" width="24" height="70" rx="1" fill={PAL.slate} />
-      <rect x="89" y="28" width="18" height="62" rx="1" fill={PAL.slateDark} />
-      <circle cx="70" cy="96" r="9" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" />
+      {busdeur()}
       {/* The ticket, held up */}
       <g transform="rotate(-12 44 50)">
         <rect x="16" y="34" width="56" height="34" rx="2" fill={PAL.orangeShade} transform="translate(0 3)" />
@@ -311,7 +253,7 @@ export default {
         <BusMark x={21} y={40} k={1.05} />
         <path d="M22 62H48" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".75" />
       </g>
-      <Hand pose="pinch" x={22} y={98} rotate={8} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
+      <Hand pose="pinch" x={22} y={98} rotate={8} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={45} />
     </g>
   ),
 
@@ -327,7 +269,7 @@ export default {
       {/* The photo of the holder */}
       <rect x="14" y="30" width="24" height="30" rx="1.5" fill={PAL.lime} />
       <g transform="translate(26 62) scale(0.27) translate(-60 -134)">
-        <CastHead who="jada" expr="neutral" gaze={[0, 0]} collar />
+        <Kop who="jada" expr="neutral" gaze={[0, 0]} collar />
       </g>
       <BusMark x={46} y={32} k={1.2} window={PAL.greenShade} />
       <path d="M46 62H70M46 70H62" stroke={PAL.white} strokeWidth="3.2" strokeLinecap="round" opacity=".7" />
@@ -337,34 +279,5 @@ export default {
 
   // "het gemeentehuis": the town hall — a Flemish town hall with stepped gables and its bell
   // tower with a clock (no flag).
-  'be.w.gemeentehuis': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      {/* The bell tower */}
-      <path d="M60 8L70 28H50Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="3" strokeLinejoin="round" />
-      <rect x="50" y="27" width="20" height="30" fill={PAL.card} />
-      <rect x="64" y="27" width="6" height="30" fill={PAL.cardShade} />
-      <circle cx="60" cy="40" r="6.4" fill={PAL.white} />
-      <path d="M60 40V36M60 40H63" stroke={PAL.ink} strokeWidth="1.6" strokeLinecap="round" />
-      {/* Two stepped gables and the hall between them */}
-      <Shade color={PAL.clayShade} opacity={1} at={[116, 80, 14, 40]}>
-        <g fill={PAL.clay}>
-          <path d="M12 104V56H16V50H21V44H29V50H34V56H38V104Z" />
-          <path d="M82 104V56H86V50H91V44H99V50H104V56H108V104Z" />
-          <rect x="36" y="56" width="48" height="48" />
-        </g>
-      </Shade>
-      <rect x="36" y="54" width="48" height="5" fill={PAL.clayShade} />
-      {[18, 88].map((x) => (
-        <g key={x}>
-          <rect x={x} y="62" width="14" height="12" rx="5" fill={PAL.sky} />
-          <rect x={x} y="82" width="14" height="12" rx="5" fill={PAL.sky} />
-        </g>
-      ))}
-      <rect x="42" y="64" width="9" height="12" rx="4.5" fill={PAL.sky} />
-      <rect x="69" y="64" width="9" height="12" rx="4.5" fill={PAL.sky} />
-      <path d="M52 104V88A8 8 0 0 1 68 88V104Z" fill={PAL.brown} />
-      <rect x="10" y="102" width="100" height="5" rx="2" fill={PAL.mist} />
-    </g>
-  ),
+  'be.w.gemeentehuis': vlaamsstadhuis,
 } as Record<string, () => JSX.Element>;

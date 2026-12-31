@@ -1,5 +1,7 @@
+import { MuntStapel } from '../echt/vast';
+export { Munt as Coin } from '../echt/vast';
 import type { JSX, ReactNode } from 'react';
-import { PAL, Shade, Shine, r1, type Pt } from '../kit';
+import { PAL, Shine, r1, type Pt } from '../kit';
 
 /*
  * The money helpers of the debt and money-each-month words (portie 7, geld): the gold coin and the
@@ -8,7 +10,7 @@ import { PAL, Shade, Shine, r1, type Pt } from '../kit';
  * the yellow glow of "what is meant". The other money words of this portion import them from here.
  */
 
-function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
+export function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
   const w = width ?? Math.max(2.4, s * 0.32);
   const ox = cx + s * 0.2;
   const a = (55 * Math.PI) / 180;
@@ -25,46 +27,11 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-/** A gold euro coin seen from the front, centred on (cx, cy) (the coin of "de huur", group34). */
-export function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
-  );
-}
-
 /** The coin that is not (yet) paid: the same coin as a dashed outline (the dashed outline of "not there"). */
 export function DashedCoin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
   return <circle cx={cx} cy={cy} r={r} fill="none" stroke={PAL.steel} strokeWidth={Math.max(2.2, r * 0.2)} strokeDasharray={`${r1(r * 0.5)} ${r1(r * 0.34)}`} />;
 }
 
-/** A stack of `n` coins seen from the side, bottom centred on (cx, base) (the stack of "de belasting", group34). */
-export function CoinStack({ cx, base, n = 4, rx = 13 }: { cx: number; base: number; n?: number; rx?: number }) {
-  const ry = rx * 0.38;
-  const h = 7;
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${y - h}V${y}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}Z`} fill={PAL.yellowShade} />
-            <path d={`M${cx + rx * 0.45} ${y + ry * 0.9}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}H${cx + rx * 0.45}Z`} fill="#c48f00" opacity=".6" />
-            <ellipse cx={cx} cy={y - h} rx={rx} ry={ry} fill={PAL.yellow} />
-            {/* The edge between two coins, so the stack reads as coins, not as a tube */}
-            {i > 0 && <path d={`M${cx - rx} ${y - h + 0.2}A${rx} ${ry} 0 0 0 ${cx + rx} ${y - h + 0.2}`} fill="none" stroke="#b07f00" strokeWidth="1.6" />}
-          </g>
-        );
-      })}
-    </g>
-  );
-}
 
 /** A month sheet (as "de maand", group27): red top, two rings, 5 weeks of 7 days, from (x, y) (beeld2/permaand.tsx). */
 export function MonthSheet({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -142,7 +109,7 @@ export default {
         <path d="M64 78H96" stroke={PAL.mist} strokeWidth="2.4" />
         <path d="M66 74Q68 62 72 70Q75 78 79 66Q82 58 84 70Q86 76 92 68" fill="none" stroke={PAL.navy} strokeWidth="2.6" />
       </g>
-      <CoinStack cx={36} base={106} n={5} rx={17} />
+      <MuntStapel cx={36} base={106} n={5} rx={17} />
       <DashArrow from={[26, 50]} to={[14, 16]} bend={-14} />
     </g>
   ),

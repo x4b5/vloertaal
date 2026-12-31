@@ -100,7 +100,7 @@ export const fasterOn = (p: { pace?: PaceState }): boolean => Boolean(p.pace?.fa
  * first, yellow choice and the next lesson the second (src/components/Route.tsx). The lesson never
  * locks: the learner may still start it.
  *
- * Why: a review takes at most DAILY_MAX (10) words and every lesson adds 6. At 3 sessions a week
+ * Why: a review took at most 10 words (DAILY_MAX, 8 since 25 December 2026) and every lesson adds 6. At 3 sessions a week
  * (docs/weekplan.md) a new lesson after every review makes the pile grow faster than it goes
  * down: in the simulation (tests/reviewFirst.test.ts, after the evaluation's
  * scratchpad/evaluatie/didactiek/scripts/sim.ts) 97 of 108 words were overdue after 8 weeks, a new

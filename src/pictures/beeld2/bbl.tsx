@@ -1,21 +1,11 @@
+import { KalenderBlad } from '../kitMeer';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { HardHat } from '../gear';
 import group25 from '../group25';
 
 /** The calendar sheet of the week strip (group27): white paper with a depth edge, a red top band and two rings. */
-function Sheet({ y, h }: { y: number; h: number }) {
-  return (
-    <g>
-      <rect x="8" y={y + 4} width="104" height={h} rx="9" fill={PAL.paperShade} />
-      <rect x="8" y={y} width="104" height={h} rx="9" fill={PAL.white} />
-      <path d={`M8 ${y + 9}A9 9 0 0 1 17 ${y}H103A9 9 0 0 1 112 ${y + 9}V${y + 12}H8Z`} fill={PAL.red} />
-      <path d={`M80 ${y}H103A9 9 0 0 1 112 ${y + 9}V${y + 12}H80Z`} fill={PAL.redShade} opacity=".6" />
-      <rect x="29" y={y - 6} width="6" height="13" rx="3" fill={PAL.slate} />
-      <rect x="85" y={y - 6} width="6" height="13" rx="3" fill={PAL.slate} />
-    </g>
-  );
-}
+const Sheet = ({ y, h }: { y: number; h: number }) => <KalenderBlad x={8} y={y} w={104} h={h} kop={12} cols={0} />;
 
 /** Five working days, Monday to Friday, as big cells. */
 const X0 = 12;

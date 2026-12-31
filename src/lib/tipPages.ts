@@ -1,5 +1,6 @@
 import { cultureTips, type CultureTip } from '../content/culture';
 import { units } from '../content/curriculum';
+import { LEARN } from '../content/learn';
 import { uiEn } from '../i18n/types';
 import { describe, firstSentence, LANG_PAGES, languageNav, type LangPage, type PageCode } from './langPages';
 import { packText } from './pageTexts';
@@ -86,6 +87,12 @@ function tipAlternates(t: CultureTip | undefined): string {
   ].join('\n');
 }
 
+/** For the search results: what the page is about, in the Netherlands, and the site's name where it fits. */
+function searchTitle(code: PageCode, what: string): string {
+  const title = `${what} – ${LEARN[code].hereNl}`;
+  return [...title].length <= 52 ? `${title} | Vloertaal` : title;
+}
+
 const nl = (s: string) => `<span lang="nl" dir="ltr">${esc(s)}</span>`;
 
 /** The small print under every tip page: the translation is not checked yet, and what the tips are (not legal advice). */
@@ -118,7 +125,7 @@ export function tipPage(code: PageCode, t: CultureTip): string {
     breadcrumbs({ name: p.nativeName, path: p.path }, { name: x.ui('cultureTips'), path: tipsIndexPath(code) }, { name: title, path }),
   ];
   return plainPage(
-    { path, lang: p.tag, dir: p.dir, title: `${title} – ${x.ui('cultureTips')} | Vloertaal`, description, ogLocale: p.ogLocale, ogAlt: `Vloertaal – ${title}`, links: tipAlternates(t), data },
+    { path, lang: p.tag, dir: p.dir, title: searchTitle(code, title), description, ogLocale: p.ogLocale, ogAlt: `Vloertaal – ${title}`, links: tipAlternates(t), data },
     `<p><a href="${tipsIndexPath(code)}">${esc(x.ui('cultureTips'))}</a></p>
 <h1>${t.emoji} ${esc(title)}</h1>
 <section><p>${esc(body)}</p></section>
@@ -157,7 +164,7 @@ export function tipsIndexPage(code: PageCode): string {
   ];
   const arrow = p.dir === 'rtl' ? '←' : '→';
   return plainPage(
-    { path, lang: p.tag, dir: p.dir, title: `${heading} | Vloertaal`, description, ogLocale: p.ogLocale, ogAlt: `Vloertaal – ${heading}`, links: tipAlternates(undefined), data },
+    { path, lang: p.tag, dir: p.dir, title: searchTitle(code, heading), description, ogLocale: p.ogLocale, ogAlt: `Vloertaal – ${heading}`, links: tipAlternates(undefined), data },
     `<h1>${esc(heading)}</h1>
 <p class="lead">${esc(description)}</p>
 <section><ul class="lines">${PAGE_TIPS.map((t) => `<li><a href="${tipPath(code, t)}">${t.emoji} ${esc(x.text(t.id, t.title))}</a></li>`).join('')}</ul></section>

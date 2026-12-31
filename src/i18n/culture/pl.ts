@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Przepraszasz za swój niderlandzki i zaczynasz pracę.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Tutaj przełożeni oczekują pytań. Lepiej zapytać dwa razy, niż popełnić błąd.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Zasady BHP są dla wszystkich',
-    'c.gear.b': 'Zasady dotyczące kasków, butów i rękawic to nie sugestia: przestrzegają ich wszyscy, także szef. Pracodawca musi dać ci potrzebny sprzęt ochronny za darmo. Niedopasowany sprzęt słabo chroni. Więc poproś o swój rozmiar: „Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Zasady dotyczące kasków, butów i rękawic to nie sugestia: przestrzegają ich wszyscy, także szef. Zdejmij pierścionki, łańcuszki i kolczyki, zanim zaczniesz pracę przy maszynie: maszyna może je wciągnąć. Pracodawca musi dać ci potrzebny sprzęt ochronny za darmo. Niedopasowany sprzęt słabo chroni. Więc poproś o swój rozmiar: „Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Moje rękawice są zniszczone. Gdzie dostanę nowe?',
     'c.gear.s': 'Twoje rękawice są podarte. Co robisz?',
     'c.gear.o1': 'Prosisz przełożonego o nowe rękawice.',
@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Najpierw bierzesz kurtkę i telefon z szafki.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'Dym szybko się rozprzestrzenia, więc wychodzisz od razu. Twoje rzeczy mogą poczekać. Na miejscu zbiórki liczą wszystkich: wtedy nikt nie musi cię szukać w środku.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Zgłaszaj każdy wypadek',
-    'c.accident.b': 'O każdym wypadku, nawet drobnym, powiedz przełożonemu albo BHV’er (osobie, która w firmie udziela pierwszej pomocy). Pracujesz przez agencję? Powiadom też agencję. W nagłym przypadku najpierw dzwoń pod 112. Poważny wypadek musi zgłosić do Nederlandse Arbeidsinspectie firma, w której do niego doszło (także jeśli pracujesz przez agencję): gdy ktoś ginie, odnosi trwałe obrażenia albo musi zostać w szpitalu. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
+    'c.accident.b': 'O każdym wypadku, nawet drobnym, powiedz przełożonemu albo BHV’er (osobie, która w firmie udziela pierwszej pomocy). Pracujesz przez agencję? Powiadom też agencję. W nagłym przypadku najpierw dzwoń pod 112. Poważny wypadek musi zgłosić do Nederlandse Arbeidsinspectie firma, w której do niego doszło (także jeśli pracujesz przez agencję): gdy ktoś ginie, odnosi trwałe obrażenia albo musi zostać w szpitalu, nawet tylko na kilka godzin. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.', // nieuw, nalezen
     'c.accident.p': 'Mój kolega jest ranny. Gdzie jest osoba od pierwszej pomocy?',
     'c.accident.s': 'Przy podnoszeniu nadwyrężasz sobie plecy. Boisz się, że stracisz pracę. Co robisz?',
     'c.accident.o1': 'Zgłaszasz to przełożonemu tego samego dnia.', // nagelezen (2e lezing) // nagelezen AI 22 nov

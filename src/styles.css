@@ -38,7 +38,6 @@
   /* Speaker buttons and icons: a calm work-trouser blue, still clearly "listen". White on it
      6.2:1, the icon 5:1 on its own tint (was #1179b6: 4.7 and 3.9). Dark keeps #1592db. */
   --blue: #2c6690;
-  --orange: #ff7a00;
 
   /* Semantic */
   --bg: var(--concrete);
@@ -81,14 +80,8 @@
   --disabled-bg: var(--concrete-2);
   --disabled-ink: var(--ink-3);
   --input-bg: var(--paper);
-  --pick-bg: var(--paper);
   --pick-ink: var(--ink);
-  --gold: var(--yellow);
   --gold-ink: #6b4a00;      /* yellow-family text on concrete */
-  --on-gold: var(--on-yellow);
-  --on-tone: var(--paper);
-  --on-accent: var(--paper);
-  --locked-shadow: #d6cbb9;
   /* Edge of an answer card: 3:1 or more against the floor. */
   --choice-edge: #8a7e6c;
   --repeat-bg: var(--kraft);
@@ -105,7 +98,6 @@
   --ease-in: cubic-bezier(.4, 0, 1, 1);
   /* Calm: the "pop" is a gentle ease-out too (no overshoot, nothing scales above 1.02). Motion
      confirms, it does not perform: 120–240 ms for UI, 400 ms at most for one movement. */
-  --ease-pop: cubic-bezier(.25, .8, .35, 1);
   /* Continue after Check, and the icon on the feedback label: white on these is 6.5:1 or more,
      in light and dark. */
   --go-right: #0f6a4a;
@@ -160,9 +152,6 @@
     --red-bg: #3a2420;
     --red-line: #6a3a30;
     --gold-ink: var(--yellow);
-    --on-tone: #16191c;
-    --on-accent: #16191c;
-    --locked-shadow: #23272b;
     --choice-edge: #6b7178;
     --repeat-bg: #e8c48f;
     /* Night shift: the signal yellow with near-black on it, and a quiet done fill. */
@@ -205,9 +194,6 @@
   --red-bg: #3a2420;
   --red-line: #6a3a30;
   --gold-ink: var(--yellow);
-  --on-tone: #16191c;
-  --on-accent: #16191c;
-  --locked-shadow: #23272b;
   --choice-edge: #6b7178;
   --repeat-bg: #e8c48f;
   /* Night shift: the signal yellow with near-black on it, and a quiet done fill. */
@@ -246,7 +232,6 @@
   --edge: #6a878d;
   --choice-edge: #6a878d;
   --tag-bg: #d6ecec;
-  --locked-shadow: #c3d4d6;
   --solid: #0f4c55;
   --gold-ink: #6b5300;
   color-scheme: light;
@@ -278,7 +263,6 @@
   --edge: #73839a;
   --choice-edge: #73839a;
   --tag-bg: #dfe6ee;
-  --locked-shadow: #c5cfdb;
   --solid: #1b3354;
   --gold-ink: #a84300;
   color-scheme: light;
@@ -408,6 +392,8 @@ h2 { font-size: 1.25rem; }
    the fade-in of a new Continue starting again. The content stays above the cover. */
 .btn.btn-filling { overflow: hidden; isolation: isolate; cursor: default; animation: none; transition: none; background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); }
 .btn.btn-filled { animation: none; }
+/* Continue on a new word, until the word was said twice (goHold.ts): out of sight, its place and focus kept. */
+.btn-waiting { opacity: 0; }
 .btn.btn-filling > :not(.go-fill) { z-index: 1; }
 .btn.btn-filling > :not(.go-fill):not(.btn-block) { position: relative; }
 .btn.btn-filling .btn-block { background: var(--line); color: var(--disabled-ink); }
@@ -448,7 +434,6 @@ h2 { font-size: 1.25rem; }
 .hero h1 { font-size: 2.4rem; color: var(--ink); margin: 0; letter-spacing: -0.02em; }
 .tagline { font-weight: 500; font-size: 1.05rem; color: var(--muted); margin: 6px 0 0; }
 .onboarding-title { margin: 36px 0 4px; font-size: 1.45rem; font-weight: 600; text-align: center; }
-@keyframes bob { 50% { transform: translateY(-2px); } }
 
 .lang-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
 .lang-btn {
@@ -533,7 +518,6 @@ h2 { font-size: 1.25rem; }
   padding: calc(10px + env(safe-area-inset-top)) 16px 10px; background: var(--bg);
 }
 .brand { display: inline-flex; align-items: center; gap: 8px; margin: 0; margin-inline-end: auto; font-weight: 600; color: var(--ink); font-size: 1.25rem; line-height: inherit; }
-.topbar-wordmark { display: none; }
 .stat { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--ink-2); white-space: nowrap; }
 .stat .icon { color: var(--ink-3); }
 .stat-num { font-size: 1.05rem; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -554,6 +538,8 @@ h2 { font-size: 1.25rem; }
 .mw-topic-nl { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
 .mw-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .mw-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto auto; align-items: center; gap: 10px; min-height: 56px; padding: 4px 8px; background: var(--card); border-radius: 10px; }
+.mw-row-3 { grid-template-columns: 48px minmax(0, 1fr) auto; }
+.topics-words { margin: 0 0 14px; }
 .mw-pic { display: grid; place-items: center; width: 48px; height: 48px; }
 .mw-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
 .mw-nl { font-size: 1.05rem; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
@@ -561,7 +547,6 @@ h2 { font-size: 1.25rem; }
 /* A 360-px phone keeps the units ("0 gün", "0 kelime"): a flame and a crate with a bare 0 tell a
    new learner nothing (the UX critic, 5 December 2026). Tighter gaps and a smaller unit instead. */
 @media (max-width: 400px) { .topbar { gap: 10px; padding-inline: 12px; } .stat { gap: 4px; } .stat-unit { font-size: 0.8rem; } }
-@media (min-width: 560px) { .topbar-wordmark { display: inline; } }
 
 /* Learning path: the warehouse aisle. Units are ink signs, lessons are bays along a track. */
 .path { padding: 8px 16px 80px; }
@@ -573,7 +558,6 @@ h2 { font-size: 1.25rem; }
 }
 .phrase-banner .bi { flex: 1; min-width: 0; font-size: 0.95rem; line-height: 1.25; }
 @media (hover: hover) { .phrase-banner:hover { background: color-mix(in srgb, var(--card) 70%, var(--concrete-2)); } }
-.entry-emoji { font-family: 'Apple Color Emoji', 'Noto Color Emoji', 'Segoe UI Emoji', sans-serif; font-size: 1.4rem; line-height: 1; }
 .phrase-banner > span:first-child { font-size: 1.6rem; }
 
 /* Opened from a coach link: the topic's block lights up for a moment (.rb-marked). */
@@ -655,9 +639,7 @@ h2 { font-size: 1.25rem; }
   .bay-char .ch { height: 96px; width: auto; }
   .bay-now .bay-title { font-size: 1.3rem; }
 }
-/* Below "Herhaal vandaag": the block without its picture and its done lessons, and a lower
-   current card, so Start is in view on a 360×640 phone (also with large text). */
-.rb-tight .rb-pic, .rb-tight .bay-done { display: none; }
+/* Below "Herhaal vandaag": a lower current card, so Start is in view on a 360×640 phone (also with large text). */
 .rb-tight .bay-now .bay-card { min-height: 0; padding-block: 14px 14px; }
 .rb-tight .bay-start { margin-top: 10px; }
 
@@ -698,6 +680,9 @@ h2 { font-size: 1.25rem; }
 @media (max-width: 430px) {
   .player-top:has(.lesson-nl) .lesson-report-label { display: none; }
   .player-top:has(.lesson-nl) .lesson-report { padding: 6px 8px; }
+  /* With the listen-buttons button (SayToggle) too: the progress bar goes under the buttons. */
+  .player-top:has(.lesson-nl + .lesson-nl) { flex-wrap: wrap; row-gap: 6px; }
+  .player-top:has(.lesson-nl + .lesson-nl) .bar-wrap { order: 5; flex-basis: 100%; }
 }
 .lesson-report-label { font-size: 0.85rem; font-weight: 600; line-height: 1; }
 /* Once: what "Melden" is for, a note under the header at the flag's end (not tappable). */
@@ -790,7 +775,7 @@ h2 { font-size: 1.25rem; }
 /* The question takes focus on a new exercise (for screen readers); it is not a control, so no ring. */
 .prompt:focus { outline: none; }
 /* A screen's heading gets the focus after a screen change (App.tsx): no ring around a heading. */
-h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head[tabindex="-1"]:focus { outline: none; }
+h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none; }
 
 /* Kraft tag above the question: what kind of exercise, and where you are in the lesson. */
 .ex-tag { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; }
@@ -915,6 +900,9 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .intro-nl.is-in { animation: intro-nl-in 0.25s var(--ease-out) both; }
 @keyframes intro-nl-in { from { opacity: 0; transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .intro-nl.is-in { animation: none; } }
+/* The hard sound in the word (src/lib/wordKlank.ts): its letters marked as on the cards of "Hoe zeg
+   je het?" (klank.css .klank-mark). */
+.intro-klank-mark { color: var(--right-ink); font-weight: inherit; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; text-decoration-skip-ink: none; }
 /* "Zeg het hardop" under a new word's card (src/lib/sayAloud.ts; the owner's request, 5 November
    2026): a calm line, not a button. Its place is kept while it waits for the word's sound
    (visibility, not display), so nothing below it moves when it appears. The lips speak and their
@@ -956,26 +944,28 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .say-icon.is-pulsing .say-icon-wave + .say-icon-wave { animation-delay: 0.9s; }
 @keyframes say-lips { 25%, 75% { transform: scaleY(1.22); } 50% { transform: scaleY(0.96); } }
 @keyframes say-wave { 0% { opacity: 0.2; } 45% { opacity: 1; color: var(--green); } }
-/* "Jouw beurt" (src/lib/sayAloud.ts turnMs): after the sound the line lights up as a soft yellow
-   label, and a thin bar under the text fills in about the time it takes to say it again (left to
+/* "Jouw beurt" (src/lib/sayAloud.ts turnMs): after the sound the line lights up as a full yellow
+   label (Xavier, 23 December 2026: more colour, so the eye goes there), and a thin bar under the text fills in about the time it takes to say it again (left to
    right; right to left in a right-to-left help language). Then the label fades back. Continue
    is in the footer all the time: the bar invites, it never holds the learner up. With less motion
    and "Rustig scherm" nothing moves (the global animation: none): the line stays as it is. */
 .say-aloud { position: relative; padding: 6px 12px 8px; border-radius: 14px; }
 .say-aloud.is-turn { animation: say-turn calc(var(--turn-ms, 2000ms) + 700ms) ease-out 1 both; }
-.say-aloud.is-turn > .icon { animation: say-turn-icon calc(var(--turn-ms, 2000ms) + 700ms) ease-out 1 both; }
+.say-aloud.is-turn .say-aloud-text { color: var(--ink); }
+.say-aloud.is-turn :is(.say-aloud-nl, .bi-help) { color: inherit; }
+.say-aloud.is-turn > :is(.icon, .say-aloud-text) { animation: say-turn-icon calc(var(--turn-ms, 2000ms) + 700ms) ease-out 1 both; }
 .say-aloud-bar {
   position: absolute; inset-inline: 12px; bottom: 2px; height: 3px; border-radius: 2px;
-  background: var(--ink-2); transform-origin: left center; transform: scaleX(0); opacity: 0;
+  background: var(--on-yellow); transform-origin: left center; transform: scaleX(0); opacity: 0;
   animation: say-bar var(--turn-ms, 2000ms) linear 0s 1 both, say-bar-out 0.5s ease-out calc(var(--turn-ms, 2000ms) + 0.2s) 1 forwards;
 }
 [dir='rtl'] .say-aloud-bar { transform-origin: right center; }
 @keyframes say-turn {
   0% { background: transparent; }
-  8%, 80% { background: color-mix(in srgb, var(--yellow) 30%, transparent); }
+  8%, 80% { background: var(--yellow); }
   100% { background: transparent; }
 }
-@keyframes say-turn-icon { 8%, 80% { color: var(--ink); } }
+@keyframes say-turn-icon { 8%, 80% { color: var(--on-yellow); } }
 @keyframes say-bar { from { transform: scaleX(0); opacity: 1; } to { transform: scaleX(1); opacity: 1; } }
 @keyframes say-bar-out { to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .say-aloud-bar { display: none; } }
@@ -1202,11 +1192,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .answer-line .stamp-word { font-size: 1.3rem; }
 .answer-line .stamp-wrong .stamp-word { font-size: 0.95rem; }
 .answer-line .stamp-sub { margin-top: 1px; }
-.answer-mark {
-  position: absolute; top: 14px; inset-inline-end: 12px; display: grid; place-items: center; width: 36px; height: 36px;
-  border-radius: 50%; color: var(--on-go); background: var(--go-right);
-  animation: stamp-in 0.16s var(--ease-out) 0.06s both;
-}
 /* The right sentence in the feedback label, as tiles; a word that was out of place or missing
    is underlined in red (thick, so it is not only a colour). */
 .pair-tiles { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
@@ -1271,7 +1256,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .stat-card:first-child { rotate: -0.8deg; }
 .stat-green { --tone-ink: var(--right-ink); animation-delay: 0.2s; }
 .stat-orange { --tone-ink: var(--kraft-dark); animation-delay: 0.2s; }
-@keyframes cel-card { from { transform: translateY(8px); opacity: 0; } }
 .stat-card-head { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; font-size: 0.85rem; font-weight: 500; color: var(--muted); line-height: 1.2; }
 .stat-card-head .bi { align-items: flex-start; }
 .stat-card-head .bi-help { --help-size: 0.9em; }
@@ -1370,6 +1354,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    light yellow, the colour of "your choice" in the app; not green, which means "right" here. */
 .chat-bubble-me, .chat-bubble-me::before { background: color-mix(in srgb, var(--yellow) 22%, var(--card)); }
 .chat-blank { display: block; width: 110px; height: 2px; margin-top: 22px; background: var(--ink-3); border-radius: 2px; }
+.chat-start { display: block; color: var(--ink-2); font-weight: 600; }
 .chat-bubble-me.right, .chat-bubble-me.right::before { border-color: var(--green); }
 .chat-bubble-me.right .chat-line { color: var(--right-ink); }
 .chat-bubble-me.wrong, .chat-bubble-me.wrong::before { border-color: var(--red); }
@@ -1417,7 +1402,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   .ex-enter > .ex-tag,
   .ex-enter .exercise > * { animation: rm-fade 0.15s linear var(--in, 0.12s) both !important; }
   .ex-leave { animation: rm-fade-out 0.12s linear both !important; }
-  .choice .stamp, .answer-line .stamp, .answer-mark { animation: rm-fade 0.15s linear 0.06s both !important; }
+  .choice .stamp, .answer-line .stamp { animation: rm-fade 0.15s linear 0.06s both !important; }
   .feedback { animation: rm-fade 0.15s linear 0.12s both !important; }
   .run-label { animation: rm-label 1.5s linear both !important; }
   .btn-go { animation: rm-fade 0.15s linear both !important; }
@@ -1465,7 +1450,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 }
 .speaker-char .ch, .chat-char .ch { display: block; height: 1em; width: auto; }
 
-.brand .ch { width: 32px; height: 32px; }
 
 /* Characters (src/components/Characters.tsx). Each one is a rig: body lean, head tilt, face turn
    and three joints per arm are `rotate`/`translate` values set from a pose, and transition
@@ -1547,10 +1531,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    Calm and professional: the colleagues stand on the floor (Bram with a thumb up), the scene
    fades up 8 px once (300 ms) and then only blinks. No confetti, bursts, leaps or loops. The
    settled scene is the base style, so with reduced motion it is complete. */
-@keyframes cel-title { from { transform: translateY(8px); opacity: 0; } }
 .cel-scene { position: relative; width: min(320px, 84vw); aspect-ratio: 320 / 260; margin: 4px 0 6px; }
+/* The hall behind them: scenery in one muted colour, as on the topics' signs (ThemeScene). */
+.cel-place { color: #568f9c; }
 .cel-svg, .streak-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.fig, .fig-arm, .fig-leg, .fig-hand, .fig-head, .lv-bram, .lv-jada, .lv-shadow, .sk-bram, .sk-jump, .sk-idle, .sk-flame { transform-box: view-box; }
+.fig, .fig-arm, .fig-leg, .fig-hand, .fig-head, .lv-bram, .lv-jada, .lv-shadow, .sk-bram, .sk-flame { transform-box: view-box; }
 .cel-svg, .streak-svg { animation: calm-up 0.3s var(--ease-out) both; }
 /* Blink: the eyes close for a beat every ~3 s. */
 .cel-scene .ch-eyes, .streak-hero .ch-eyes { animation: cel-blink var(--blink, 2.8s) 0.9s infinite; }
@@ -1683,6 +1668,28 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .hero-logo { display: inline-flex; align-items: center; gap: 12px; margin: 8px 0 0; direction: ltr; }
 .hero-logo .wordmark { font-size: 2.6rem; }
 
+/* The first screen: the splash's four colleagues behind the name on its kraft sign (Crew.tsx; the
+   crew's own styles are in index.html), a size smaller. The first time it slides up from where the
+   splash had it, and what is under it follows. */
+.crew-sign { width: 272px; max-width: 100%; margin: 0 auto; }
+.crew-sign .crew { width: 95%; margin: 0 auto -19px; }
+.hero h1.crew-board {
+  position: relative; display: flex; justify-content: center; padding: 8px 12px 11px; transform: rotate(-1deg);
+  background: #ebd6b5; border: 2px solid #1e2226; border-radius: 6px; font-size: 2.1rem; line-height: 1.1;
+}
+.crew-board .wordmark { color: #1e2226; }
+.crew-board .wordmark-dot { color: #c58a00; }
+.crew-board .wordmark-beta { color: #5b4a30; }
+.hero-crew .tagline { margin-top: 10px; }
+.hero-crew ~ .onboarding-title { margin-top: 14px; }
+.onb-lang-list:has(.hero-crew) { padding-top: calc(10px + env(safe-area-inset-top)); }
+.crew-sign-in { animation: crew-arrive 0.6s cubic-bezier(0.3, 0.8, 0.3, 1) both; }
+.crew-sign-in ~ .tagline, .hero-crew:has(.crew-sign-in) ~ * { animation: crew-follow 0.45s 0.2s ease-out both; }
+@keyframes crew-arrive { from { transform: translateY(calc(50vh - 20%)) scale(1.3); } }
+@keyframes crew-follow { from { opacity: 0; transform: translateY(18px); } }
+@media (prefers-reduced-motion: reduce) { .crew-sign-in, .crew-sign-in ~ .tagline, .hero-crew:has(.crew-sign-in) ~ * { animation: none; } }
+@media (max-height: 700px) { .crew-sign { width: 184px; } .crew-sign .crew { margin-bottom: -13px; } .hero h1.crew-board { font-size: 1.45rem; padding: 5px 10px 7px; } .onb-lang-list .crew-board .wordmark { font-size: inherit; } .onb-lang-list .hero-crew .tagline { margin-top: 7px; } .onb-lang-list .hero-crew ~ .onboarding-title { margin-top: 6px; } }
+
 /* "Zo werkt het hier" tip card */
 .tip-badge {
   display: flex; align-items: center; gap: 10px; margin-bottom: 6px; color: var(--ink);
@@ -1716,17 +1723,26 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .tip-bubble { flex: 1; min-width: 0; margin-bottom: 0; display: flex; align-items: flex-start; gap: 10px; padding-block: 10px; padding-inline: 14px 10px; }
 .tip-bubble::before { top: auto; bottom: 22px; }
 /* "Tap here first" (the owner, 12 December 2026): the app's pointing hand (ShowHow PointingHand)
-   under the speaker, its fingertip on the button's lower edge, tapping gently until the phrase is
-   played. Still with less motion or "Rustig scherm". */
+   under the speaker, its fingertip on the button's lower edge. It pops up after a moment (with a
+   "blob", HAND_DELAY_MS) and keeps tapping until the learner has listened (23 December 2026). Still with less motion or "Rustig scherm". */
 .tip-speak { position: relative; display: inline-flex; flex: none; }
-.tip-speak-hand {
+.tap-here {
   position: absolute; top: calc(100% - 8px); left: calc(50% - 8px); z-index: 1; pointer-events: none;
-  animation: tip-speak-tap 1.1s ease-in-out infinite alternate;
+  transform-origin: 8px 4px; animation: tap-here-pop 0.45s 1.2s ease-out backwards;
 }
-.tip-speak-hand svg { display: block; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18)); }
-@keyframes tip-speak-tap { to { transform: translateY(5px); } }
-@media (prefers-reduced-motion: reduce) { .tip-speak-hand { animation: none; } }
-:root[data-calm] .tip-speak-hand { animation: none; }
+.tap-here svg {
+  display: block; overflow: visible; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18));
+  transform-origin: 8px 4px; animation: tap-here-tap 1.3s 1.65s ease-in-out infinite;
+}
+.tap-here-ring {
+  position: absolute; left: -24px; top: -28px; width: 64px; height: 64px; border-radius: 50%;
+  border: 4px solid var(--blue); opacity: 0; animation: tap-here-ring 1.3s 1.65s ease-out infinite;
+}
+@keyframes tap-here-pop { 0% { opacity: 0; transform: scale(0); } 65% { opacity: 1; transform: scale(1.25); } 100% { opacity: 1; transform: none; } }
+@keyframes tap-here-tap { 0%, 100% { transform: none; } 35% { transform: translate(5px, 14px); } 60%, 68% { transform: scale(0.88); } }
+@keyframes tap-here-ring { 0%, 58% { opacity: 0; transform: scale(0.6); } 64% { opacity: 0.9; } 100% { opacity: 0; transform: scale(1.35); } }
+@media (prefers-reduced-motion: reduce) { .tap-here, .tap-here svg, .tap-here-ring { animation: none; } }
+:root[data-calm] :is(.tap-here, .tap-here svg, .tap-here-ring) { animation: none; }
 .tip-phrase { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .tip-phrase-nl { font-weight: 600; font-size: 1.2rem; }
 /* A saying (src/content/sayings.ts): on a new word's card, and the "Zo zeggen ze het" card. The
@@ -1794,6 +1810,8 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 /* Word pictures (src/pictures): still drawings, so the cast heads in them do not blink. */
 .word-pic { display: inline-block; flex: none; vertical-align: middle; }
 .word-pic-small .pic-fine { display: none; }
+/* "Echt licht" (src/pictures/licht.ts): the light is on the drawing itself, so no gloss on top. */
+.word-pic-licht .pic-shine { display: none; }
 .word-pic .ch-eyes { animation: none; }
 /* Moving word pictures (the owner's trial, 5 November 2026; docs/tekenstijl.md "Beweging"): a few
    pictures whose meaning is a movement (the foot slips, the card goes to the pole) move once on the
@@ -1833,6 +1851,9 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-turn { animation: mvB-turn 3.6s ease-in-out 0.4s 1 backwards; }
 .intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-grow { animation: mvB-grow 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
 .intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-sag { animation: mvB-sag 3.6s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 1 backwards; }
+/* A film (src/pictures/film.tsx): drawn anew for every moment; this animation is only its clock. */
+.intro-card .word-pic .mv-film { animation: mvF-clock var(--mv-ms, 3s) linear 0.4s 1 backwards; }
+@keyframes mvF-clock { 0% { opacity: 1; } 100% { opacity: 1; } }
 .intro-card .word-pic .mv-then { animation: mvB-then 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
 .intro-card .word-pic .mv-drop { animation: mvB-late 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
 .intro-card .word-pic .mv-tip { animation: mvB-late-turn 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
@@ -1899,6 +1920,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   62% { opacity: 1; }
   100% { transform: none; opacity: 1; }
 }
+/* The card is the frame, not the picture's own square (the owner, 23 December 2026: a waving hand
+   was cut off at the picture's edge): what moves may go outside the square, up to the card's edge;
+   at the bottom only as far as the text (the card's 12 px gap). */
+.intro-card { overflow: hidden; }
+.intro-card .word-pic:has([class*="mv-"]) { overflow: visible; clip-path: inset(-50vw -50vw -12px); pointer-events: none; }
 /* Until the word is said (IntroCard's pic-wait: the meaning comes first, the Dutch word a moment
    later), a moving picture waits at its start, so it moves once, with the word; it does not start
    on its own and then again with the word (the owner, 20 December 2026: "in het begin verspreidt
@@ -1907,22 +1933,10 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 /* Not !important (the reduced-motion rule must win): a selector stronger than every moving rule
    above ((0,6,0) against at most (0,5,0)), and after them. */
 .card.intro-card.pic-wait .word-pic:has([class*="mv-"]) [class*="mv-"] { animation-play-state: paused; }
+/* The word is said over a picture that stands still (IntroCard, "Luister"). */
+.card.intro-card.pic-still .word-pic:has([class*="mv-"]) [class*="mv-"] { animation: none; }
 .word-emoji { display: inline-flex; align-items: center; justify-content: center; }
 
-/* Dev page /?shot=pictures */
-.pics-page { padding: 16px; max-width: 1200px; margin: 0 auto; }
-.pics-unit { margin: 24px 0 8px; display: flex; align-items: center; gap: 12px; }
-.pics-banner { width: 72px; height: 72px; border-radius: 16px; display: grid; place-items: center; }
-.pics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
-.pics-cell { border: 2px solid var(--line); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.pics-row { display: flex; align-items: flex-end; gap: 10px; }
-.pics-nl { font-weight: 600; }
-.pics-id { font-size: 0.75rem; color: var(--muted); font-family: ui-monospace, monospace; }
-.pics-missing { opacity: 0.55; }
-/* Abstract words: no picture in the course; the stored emoji is shown greyed for reference. */
-.pics-abstract { background: var(--line); border-style: dashed; }
-.pics-abstract .pics-row { filter: grayscale(1); opacity: 0.35; }
-.pics-none { font-size: 0.85rem; font-weight: 600; color: var(--muted); letter-spacing: 0.01em; }
 /* Drawn word pictures scale with their slot */
 svg.pic-emoji { width: min(110px, 72%); height: auto; aspect-ratio: 1; }
 svg.emoji-xl { width: 140px; height: 140px; }
@@ -2147,9 +2161,6 @@ svg.emoji-xl { width: 140px; height: 140px; }
 }
 @media (max-width: 350px) { .sector-btn .lang-native { font-size: 1rem; } }
 /* Settings: the sector heading as on the first-run screen, Dutch first. */
-.settings-sector-title { display: flex; flex-direction: column; gap: 2px; }
-.settings-sector-title .bi-en { font-size: 0.95rem; font-weight: 500; color: var(--ink-2); }
-.settings-sector-title .bi-help { --help-size: 0.8rem; }
 
 /* Sound: "Without sound" (Settings, lesson header, the short note after switching). */
 .sound-note {
@@ -2239,13 +2250,12 @@ svg.emoji-xl { width: 140px; height: 140px; }
 
 /* Back on the path after a lesson: a short highlight. The done check fades in, then the next
    lesson's card swells once to 1.02 and back (400 ms, ease-in-out); nothing bounces. */
-.bay-arrived .bay-marker { animation: bay-stamp 0.24s 0.3s var(--ease-out) both; }
+.rb-bar-new { animation: bay-stamp 0.24s 0.3s var(--ease-out) both; }
 @keyframes bay-stamp { from { opacity: 0; } }
 .bay-pop .bay-card { animation: bay-pop 0.4s 0.6s ease-in-out both; }
-.bay-pop .bay-marker { animation: bay-stamp 0.24s 0.6s var(--ease-out) both; }
 @keyframes bay-pop { 50% { transform: scale(1.02); } }
 @media (prefers-reduced-motion: reduce) {
-  .bay-arrived .bay-marker, .bay-pop .bay-card, .bay-pop .bay-marker, .stat-streak .flame-icon-lit { animation: none; }
+  .rb-bar-new, .bay-pop .bay-card, .stat-streak .flame-icon-lit { animation: none; }
 }
 
 /* Result: Continue fades in after a moment (stray taps from the last exercise are ignored). */
@@ -2374,10 +2384,6 @@ svg.emoji-xl { width: 140px; height: 140px; }
 
 /* Streak stopped: calm. Bram, a grey flame, the number in grey, the record. */
 .stopped-hero { display: flex; align-items: flex-end; justify-content: center; gap: 4px; margin-top: 8px; }
-.stopped-flame { color: var(--ink-3); margin-bottom: 14px; }
-.stopped-count { rotate: 0deg; animation: none; box-shadow: 5px 5px 0 var(--line); }
-.stopped-count .streak-num { font-size: 4.5rem; color: var(--ink-3); }
-.stopped-count .streak-unit { font-size: 1.5rem; padding-bottom: 6px; }
 .streak-stopped .streak-line { font-size: 1.3rem; }
 
 /* Cards that keep the habit and the progress: printed labels, like the result's stat cards. */
@@ -2401,7 +2407,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .keep-btn { flex-direction: column; gap: 0; width: 100%; min-height: 58px; padding: 8px 12px; font-weight: 600; line-height: 1.2; }
 .keep-card .keep-btn .bi { align-items: center; }
 /* House rule: the help language large, the Dutch a small label (buttons, chips, "other time"). */
-.keep-btn > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.keep-btn > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .keep-btn-gloss { font-size: 1.05rem; font-weight: 600; }
 .keep-btn-gloss.bi-swap .bi-help { display: none; }
 .keep-link {
@@ -2416,15 +2422,10 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .keep-stack, .reset-actions { display: flex; flex-direction: column; gap: 10px; }
 .keep-btn-small, .reset-wipe { flex-direction: row; gap: 10px; min-height: 52px; font-size: 0.95rem; }
 .keep-btn-text, .reset-wipe-text { display: flex; flex-direction: column; align-items: center; }
-.keep-btn-text > span[lang='nl'], .reset-wipe-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.keep-btn-text > span[lang='nl'], .reset-wipe-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .reset-wipe-text > span[lang='nl'] { opacity: 1; }
 .keep-hint-code { color: var(--ink-2); font-weight: 600; }
 .reset-actions { margin-top: 18px; }
-/* "Naar Werkregels?" (Settings, page 'switch'): what changes, one line each with its icon. */
-.switch-lines { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
-.switch-lines li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 1.05rem; line-height: 1.4; }
-.switch-lines li > .icon { margin-top: 2px; color: var(--ink-2); }
-.switch-lines .switch-nl { display: block; margin-top: 2px; font-size: 0.9rem; color: var(--muted); }
 .reset-keep { min-height: 64px; }
 .set-remind-now { display: flex; align-items: center; gap: 8px; }
 
@@ -2599,6 +2600,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
   border: 2px dashed var(--ink-3); border-radius: 999px;
   background: var(--card); color: var(--ink-2);
 }
+:root.no-help-say .help-say { display: none; }
 .help-say:active { transform: translateY(1px); filter: brightness(0.94); }
 .help-say-row { display: flex; align-items: flex-start; gap: 8px; }
 .help-say-row > :not(.help-say) { flex: 1; min-width: 0; }
@@ -2716,7 +2718,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Path: one Start (the next lesson); other open lessons a chevron. Every card has its picture. */
 .bay-pic { flex: none; width: 48px; height: 48px; }
 .bay-open .bay-pic { opacity: 0.6; }
-.bay-locked .bay-pic { opacity: 0.32; filter: grayscale(1); }
+.bay-locked .bay-pic { opacity: 0.32; }
 .bay-chev { flex: none; color: var(--ink-3); }
 /* The next lesson: Bram is its picture, so the small word picture (often Bram too) is left out;
    it comes back where Bram is hidden (very narrow screens, the all-topics list). */
@@ -2927,21 +2929,16 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* The certificate screen: name (asked once), the sheet, Print / PDF and Share as picture. */
 .cert-screen .screen-head h1 { display: flex; flex-direction: column; }
 .cert-screen > .cert-frame { margin-top: 12px; }
-.cert-name-input {
-  width: 100%; min-height: 54px; padding: 10px 14px; font: inherit; font-size: 1.15rem; font-weight: 600;
-  color: var(--ink); background: var(--input-bg); border: 2px solid var(--edge); border-radius: 10px;
-}
 .cert-practice { display: flex; flex-direction: column; gap: 2px; margin: 18px 0 0; font-size: 0.9rem; line-height: 1.35; color: var(--muted); }
 .cert-practice > span[lang='nl'] { font-weight: 600; color: var(--ink-2); }
 .cert-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
 .cert-btn { justify-content: flex-start; gap: 12px; min-height: 66px; padding: 10px 14px; text-align: start; }
 .cert-btn > svg { flex: none; }
 .cert-btn-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
-.cert-btn-gloss { font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.cert-btn-gloss { font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .cert-btn-gloss.bi-swap .bi-help { display: none; }
 .btn-primary .cert-btn-gloss { opacity: 1; color: var(--on-yellow-soft); }
 .cert-saved { margin-top: 12px; }
-.cert-rename { display: flex; margin-top: 10px; }
 @media (max-width: 520px) {
   .cert-actions { grid-template-columns: minmax(0, 1fr); }
 }
@@ -3016,7 +3013,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   }
 }
 .cert-screen .screen-head h1 .bi { font-size: 0.62em; font-weight: 400; }
-.cert-rename .keep-link-gloss { font-size: 0.85em; font-weight: 500; }
 .cert-title { text-wrap: balance; }
 .cert-row-help { font-size: 1.0625rem; line-height: 1.3; color: var(--ink-2); }
 .count-row .keep-head { flex: 1; min-width: 0; }
@@ -3132,7 +3128,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .remind-add { flex-direction: row; justify-content: center; gap: 12px; min-height: 62px; }
 .remind-add > svg { flex: none; }
 .remind-add-text { display: flex; flex-direction: column; align-items: center; min-width: 0; }
-.remind-add-nl { font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.remind-add-nl { font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .remind-add-text .bi { align-items: center; }
 /* On the after-day-1 screen Continue is the main button: "add to calendar" is an outline one. */
 .btn-line { background: var(--card); color: var(--ink-strong); border: 2px solid var(--edge); }
@@ -3150,9 +3146,8 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Result and streak: the Continue button is there from the start (a tap guard in the code
    ignores taps for 700 ms). Both stat cards pop in together, so no card is ever alone. */
 .result-go { animation: none; }
-.result .stat-card, .result .stat-green, .result .stat-orange { animation-delay: 0.2s; }
+.result .stat-card { animation-delay: 0.2s; }
 .streak-unit-help { font-family: inherit; text-transform: none; font-size: 1.35rem; font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
-.stopped-count .streak-unit-help { font-size: 1.2rem; }
 /* The week without weekday names in the help language: a dot per day, today ringed. */
 .week-dot { display: block; width: 8px; height: 8px; margin: 4px 0 3px; border-radius: 50%; background: var(--ink-3); }
 .week-done .week-dot { background: var(--ink); }
@@ -3165,12 +3160,11 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .cert-screen .screen-head h1 .bi { order: 1; font-size: 1em; font-weight: 600; }
 .cert-screen .screen-head h1 .bi.bi-swap > .bi-help { --help-size: 0.55em; }
 .cert-screen .screen-head h1 .cert-screen-nl { order: 2; font-size: 0.55em; font-weight: 500; color: var(--muted); }
-.cert-btn-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.cert-btn-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .cert-btn-text > .cert-btn-gloss { order: 1; font-size: 1.08rem; font-weight: 600; opacity: 1; }
 .cert-btn-text > .cert-btn-gloss.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 1.1em; }
 .cert-later > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; }
 .cert-later > .cert-btn-gloss { order: 1; font-size: 1.05rem; font-weight: 600; opacity: 1; }
-.cert-rename { flex-direction: column; gap: 0; text-decoration: none; }
 
 /* "Laat zien hoe het gaat": the coach card (src/components/Certificate.tsx CoachCardScreen). The
    card is a picture made on the phone (src/lib/kaartCanvas.ts), in portrait: as wide as the screen
@@ -3205,12 +3199,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .kaart-legend-help { color: var(--ink-2); }
 .kaart-keep { display: flex; flex-direction: column; gap: 2px; margin: 14px 0 0; font-size: 0.9rem; line-height: 1.4; color: var(--muted); }
 .kaart-keep > .kaart-keep-nl { order: 2; font-size: 0.85rem; }
-.kaart-screen .cert-rename { margin-top: 16px; min-height: 44px; }
 @media print {
   .cert-screen.kaart-screen > .kaart-figure { display: block !important; }
 }
-.cert-rename > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; color: var(--muted); }
-.cert-rename .keep-link-gloss { order: 1; font-size: 1.02rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .cert-earned-line { display: flex; flex-direction: column; align-items: center; }
 .cert-earned-line .bi { order: 1; margin-top: 0; font-size: 1em; font-weight: 600; }
 .cert-earned-line .bi.bi-swap > .bi-help { --help-size: 0.6em; font-weight: 500; }
@@ -3231,9 +3222,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .lang-grid-compact .sector-btn .lang-names > .sector-names { font-size: 1rem; }
 .lang-grid-compact .sector-btn .lang-names > .lang-native { font-size: 0.78rem; }
 @media (max-width: 350px) { .sector-btn .lang-names > .lang-native { font-size: 0.78rem; } }
-.settings-sector-title > .bi { order: 1; }
-.settings-sector-title > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; color: var(--muted); }
-.settings-sector-title .bi-en { font-size: inherit; font-weight: inherit; color: inherit; }
 
 /* Settings: "beta" as a small chip, the meaning in the help language large. */
 .beta-note { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0 0; font-size: 0.95rem; color: var(--ink-2); }
@@ -3280,10 +3268,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 
 /* Streak board: the flame, the number and the unit come in together as one board (no empty
    board with a lone unit); then the number pops to the new day. */
-.milestone .streak-count:not(.stopped-count) { animation: calm-up 0.3s 0.2s var(--ease-out) both; }
+.milestone .streak-count { animation: calm-up 0.3s 0.2s var(--ease-out) both; }
 .milestone .streak-flame-wrap { animation-delay: 0.2s; animation-duration: 0.3s; }
 .milestone .streak-num:not(.streak-num-new) { animation: none; }
-@media (prefers-reduced-motion: reduce) { .milestone .streak-count:not(.stopped-count), .milestone .streak-flame-wrap { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .milestone .streak-count, .milestone .streak-flame-wrap { animation: none; } }
 
 /* ---- Gauntlet loop 4: letter tiles, lesson-only skip, toasts under the header, RTL player ---- */
 
@@ -3525,13 +3513,33 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 
 /* The current block's sign: picture, titles, and a thin "2 / 4 lessons" line. */
 .rb-block {
-  display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 10px; align-items: center;
-  padding: 14px; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; row-gap: 9px; align-items: center;
+  padding: 14px 14px 10px; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
 }
-.rb-pic {
-  flex: none; width: 72px; height: 72px; padding: 4px; border-radius: 50%;
-  background: var(--bg); border: 2px solid var(--line);
+/* The top of the sign is the topic's place (src/components/ThemeScene.tsx): the title on the left,
+   the topic's picture standing on the floor on the right, with the progress bar as the floor. */
+.rb-block > .rb-titles { grid-area: 1 / 1; z-index: 1; padding-bottom: 12px; }
+.rb-pic { flex: none; grid-area: 1 / 2; z-index: 1; align-self: end; width: 84px; height: 84px; margin-top: -6px; }
+.scene-back {
+  grid-area: 1 / 1 / 2 / -1; align-self: stretch; position: relative; min-width: 0; min-height: 76px;
+  margin: -14px -14px 0; overflow: hidden; border-radius: 14px 14px 0 0; pointer-events: none;
 }
+.scene-back::before { content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: currentColor; opacity: 0.2; }
+.scene-back svg {
+  position: absolute; right: 0; bottom: 0; height: 100%; width: auto; min-width: 100%;
+  /* It fades out towards the title, so no line runs through the words. */
+  -webkit-mask-image: linear-gradient(to left, #000 32%, transparent 54%); mask-image: linear-gradient(to left, #000 32%, transparent 54%);
+}
+[dir='rtl'] .scene-back svg { right: auto; left: 0; transform: scaleX(-1); }
+/* One muted colour per theme: scenery, never one of the four signal colours. */
+.scene-start { color: #568f9c; }
+.scene-safe { color: #c87446; }
+.scene-find { color: #6f7fa6; }
+.scene-job { color: #b1803f; }
+.scene-together { color: #b56b76; }
+.scene-rights { color: #8a739f; }
+.scene-life { color: #74965f; }
+.scene-sector { color: #66859a; }
 .rb-titles { display: flex; flex-direction: column; min-width: 0; }
 .rb-title { margin: 0; font-size: 1.35rem; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
 .rb-title .rb-main:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 1.08em; }
@@ -3540,9 +3548,11 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* On the coach link’s yellow light the faint grey (and in dark the muted ink) is under 4.5:1: the ink. */
 .rb-marked .rb-nl { color: var(--ink); }
 .rb-progress { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; }
-.rb-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
-.rb-bar-fill { display: block; height: 100%; border-radius: 3px; background: var(--right-ink); }
-/* A block-level fill starts at the inline start on its own: the right in RTL, like the lesson bar. */
+.rb-bar { flex: 1; display: flex; gap: 4px; height: 8px; }
+.rb-bar > span { flex: 1; border-radius: 4px; background: var(--track); }
+.rb-bar > .rb-bar-done { background: var(--right-ink); }
+.rb-bar > .rb-bar-now { background: var(--yellow); box-shadow: 0 0 0 1.5px var(--on-yellow); }
+/* A row of pieces starts at the inline start on its own: the right in RTL, like the lesson bar. */
 .rb-count { flex: none; display: inline-flex; align-items: baseline; gap: 5px; color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
 .rb-count-n { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
 /* A coach link: the block lights up for a moment (the existing unit-mark keyframes). */
@@ -3556,7 +3566,8 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .rb-lessons .bay-done .bay-title { font-size: 0.98rem; font-weight: 500; }
 .rb-lessons .bay-done .bay-marker { width: 30px; height: 30px; }
 .rb-lessons .bay-locked .bay-card { min-height: 44px; }
-.rb-lessons .bay-locked .bay-pic { width: 32px; height: 32px; opacity: 0.55; }
+/* What comes next, in its own colours: something to look forward to, not a switched-off row. */
+.rb-lessons .bay-locked .bay-pic { width: 36px; height: 36px; opacity: 0.9; margin-block: -4px; }
 .rb-lessons .bay-locked .bay-title { font-size: 0.95rem; }
 .rb-lessons .bay-locked .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; }
 
@@ -3680,24 +3691,11 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .say-play > .icon { grid-area: icon; color: var(--blue); }
 .say-play:active { transform: translateY(1px); }
 .say-play.is-playing { border-color: var(--blue); box-shadow: inset 0 0 0 2px var(--blue); }
-.say-face { grid-area: face; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--track); overflow: hidden; }
-.say-face-me { background: var(--kraft-light); color: var(--kraft-dark); }
 .say-who { grid-area: who; font-weight: 600; font-size: 1.05rem; text-align: center; }
 .say-who .bi-help { --help-size: 0.8em; font-weight: 400; color: var(--muted); }
 
 /* Rate yourself: no score, no stamp. "Sounds the same" goes on; "again" listens and tries again. */
-.say-rate { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
-.say-rate-btn {
-  display: flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 64px; padding: 8px 10px; border: 2px solid; border-radius: var(--radius);
-  font: inherit; font-weight: 600; text-align: center; cursor: pointer;
-}
-.say-rate-btn .icon { flex: none; }
-.say-rate-btn .bi { text-align: start; }
-.say-rate-btn .bi-help { --help-size: 0.75em; font-weight: 400; }
-.say-same { background: var(--green-bg); border-color: var(--green); color: var(--right-ink); }
 .say-again { background: var(--card); border-color: var(--choice-edge); color: var(--ink); }
-.say-rate-btn:active { transform: translateY(1px); }
 
 /* No microphone (refused, or none on this phone): a calm note, and the lesson goes on. */
 .say-off {
@@ -3715,7 +3713,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   .say-nl { font-size: 1.25rem; }
   .say-mic { width: 84px; height: 84px; }
   .say-mic-area { margin-top: 18px; }
-  .say-face { width: 46px; height: 46px; }
   .say-compare { margin-top: 12px; }
   .say-is-review .say-pic { width: 48px; height: 48px; }
 }
@@ -3731,8 +3728,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Long words may break rather than run off a narrow screen (320 px, the phone's own larger text):
    only a word that fits no line breaks, so the normal layout stays as it is. */
 :is(h1, h2, h3, p, li, button, label) { overflow-wrap: break-word; }
-/* Long words may break rather than run off a narrow screen at the larger sizes. */
-:root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label) { overflow-wrap: break-word; }
 /* Larger text in a narrow column: a long word is split with a hyphen where the language allows it
    (every text has its lang), not anywhere ("veiligheid / sschoenen"). */
 :root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label, .choice-nl, .chat-line, .rh-name, .pocket-nl, .say-nl, .max3-names, .coach-title, .tips-head, .tip-phrase-nl) {
@@ -3764,20 +3759,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   :root[data-text='xl'] .bay-with-char .bay-card { padding-inline: 12px; }
   /* Speaking: the word gets the card's width (the picture is on the card before it too). */
   :root[data-text='xl'] .say-card .say-pic { display: none; }
-  /* "The same" and "Say it again" one above the other: side by side a word would break. */
-  :root[data-text='xl'] .say-rate { grid-template-columns: minmax(0, 1fr); }
 }
 /* The colour of its tile (ink; dark ink on the yellow picked tile, also in dark mode). */
 .text-size-a { font-weight: 600; line-height: 1; color: inherit; }
-/* Settings > Weergave: each colour as a round swatch of its floor and its strong colour. Fixed
-   colours on purpose: a swatch shows that palette, whatever the current one is. */
-.theme-swatch { display: block; width: 40px; height: 40px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--edge); }
-/* Floor, ink and the colour's own "doe dit" colour (4 November 2026): the swatch shows what makes
-   each colour its own, not only light or dark. Keep in step with the tokens on :root. */
-.theme-swatch-light { background: linear-gradient(135deg, #eee1cc 50%, #2b2620 50% 72%, #eec46a 72%); }
-.theme-swatch-haven { background: linear-gradient(135deg, #d0e9e8 50%, #0f4c55 50% 72%, #ffd54f 72%); }
-.theme-swatch-werkjas { background: linear-gradient(135deg, #d9e4f3 50%, #1b3354 50% 72%, #ff9f4a 72%); }
-.theme-swatch-dark { background: linear-gradient(135deg, #1b1916 50%, #2f2a25 50% 72%, #ffc414 72%); }
 /* The first run's colour page: Continue pinned at the bottom of the screen, always in view, over
    the full width (the screen's own side padding taken back). */
 /* Fixed px, so the three A's keep their steps whatever the size now is. */
@@ -3798,15 +3782,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .unit-tool-label .bi-help { --help-size: 0.72rem; font-weight: 400; }
 .offline-saving, .offline-saved { flex: 1.5 1 0; }
 .unit-tool-label { hyphens: auto; overflow-wrap: anywhere; }
-.pocket-open:not(.cert-pocket) { flex: 1 1 0; padding-inline: 10px; }
-/* Saving: the chip fills with kraft from the start side, like tape being pulled. */
-.offline-saving { border-color: var(--kraft); }
-/* Saved: a calm green tick in a tray, the size, and a small cross to remove it again. */
-.offline-saved { border-color: color-mix(in srgb, var(--green) 45%, var(--line)); padding-inline-end: 2px; }
-.offline-error {
-  order: 3; flex: 1 1 100%; margin: 0; padding: 8px 12px; font-size: 0.88rem;
-  color: var(--warn-ink); background: var(--warn-bg); border-inline-start: 5px solid var(--kraft); border-radius: 6px;
-}
+.offline-error { order: 3; flex: 1 1 100%; }
 .offline-error .bi-help { --help-size: 0.78rem; }
 .pocket-open > .icon:first-child { color: var(--kraft-dark); }
 .cert-pocket { flex: none; width: 100%; margin-top: 14px; }
@@ -4155,6 +4131,28 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .home3 .rb-current .full-only-note { margin-top: 12px; }
 /* "Other topic": the one link to All topics, under the block or the suggestions. */
 .rb-other { margin-top: 18px; }
+/* The home's block (24 December 2026, "too busy"): the title with its bar, the yellow card over the
+   full width, and "6 lessons", which folds out into their titles. */
+.home3 .rb-block > .rb-titles { padding-bottom: 0; grid-column: 1 / -1; }
+.home3 .bay-now { margin-top: 14px; }
+.bay-head { display: flex; align-items: baseline; gap: 10px; }
+.bay-n { flex: none; font-family: var(--stencil); font-size: 1.5rem; font-weight: 600; line-height: 1; }
+.rb-more { margin-top: 18px; }
+.rb-more > summary {
+  display: flex; align-items: center; min-height: 48px; justify-content: center;
+  list-style: none; cursor: pointer; color: var(--muted); font-weight: 500;
+}
+.rb-more > summary::-webkit-details-marker { display: none; }
+.rb-more > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+.rb-more-label { display: inline-flex; align-items: center; gap: 6px; }
+.rb-more-label .icon { flex: none; color: var(--ink-3); rotate: 90deg; }
+.rb-more[open] .rb-more-label .icon { rotate: -90deg; }
+.rb-more-label .icon:dir(rtl) { rotate: -90deg; }
+.rb-more[open] .rb-more-label .icon:dir(rtl) { rotate: 90deg; }
+.rb-more .bay-done .bay-marker { background: var(--right-ink); color: var(--card); }
+.bay-here .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; background: var(--yellow); color: var(--on-yellow); }
+.bay-here .bay-card { min-height: 44px; padding-block: 6px; background: transparent; border-color: transparent; }
+.rb-lessons .bay-here .bay-pic { width: 36px; height: 36px; margin-block: -4px; }
 /* A lesson stopped halfway: "Start again" under its Continue card (the home's third choice). */
 .bay-restart {
   grid-column: 2; justify-self: stretch; justify-content: flex-start; gap: 10px; margin-top: 8px;
@@ -4166,6 +4164,14 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .bay-restart-label { font-size: 1.02rem; font-weight: 600; }
 .bay-restart-label .bi-help { --help-size: 0.8em; font-weight: 500; }
 .bay-restart-nl { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+/* On the home it is a small link, not a card: it is rarely needed. */
+.bay-now > .bay-restart {
+  display: flex; margin: 4px auto 0; min-height: 44px; padding: 6px 12px; gap: 8px;
+  background: none; border-color: transparent; color: var(--muted); box-shadow: none;
+}
+.bay-now > .bay-restart .icon { width: 18px; height: 18px; color: var(--ink-3); }
+.bay-now > .bay-restart .bay-restart-label { font-size: 0.95rem; font-weight: 500; }
+.bay-now > .bay-restart .bay-restart-nl { display: none; }
 /* "Start again" tapped: the question, then the same button once more and "Annuleren". */
 .bay-restart-ask { grid-column: 2; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
 .bay-restart-ask .bay-restart { margin-top: 0; width: 100%; }
@@ -4174,8 +4180,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* "Without sound" is on: a small muted speaker beside the logo (a sign, not a button). */
 .sound-off-mark { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; color: var(--ink-2); background: var(--concrete-2, var(--bg)); cursor: default; }
 /* The topic page's sign: picture and progress side by side (its name is in the head). */
-.topic-sign { display: flex; align-items: center; gap: 14px; }
-.topic-sign .rb-progress { flex: 1; min-width: 0; }
+.topic-sign .rb-progress, .topic-sign-side { grid-column: 1 / -1; min-width: 0; }
 
 /* All topics: one row per topic, one tap per row (the list exception). */
 .topics { padding: 8px 16px 0; }
@@ -4240,8 +4245,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   background: var(--solid); color: var(--on-solid-mark);
 }
 /* One sector of "Andere sectoren" (src/components/Themes.tsx SectorBlockRow): a row that opens and
-   closes its topics (the owner's choice, 6 December 2026). Lighter than a topic row (no card
-   until open), so the eye reads it as a heading that can be tapped, its topics indented under it. */
+   closes its topics (the owner's choice, 6 December 2026). The same card as a topic row, so it
+   looks like something to tap (the owner's wish, 24 December 2026); the chevron down says that it
+   opens here. Its topics are indented under it. */
 /* A kind of work ("soort werk") above its sectors ("Bouw en techniek"): plain and small, a step
    under the theme's header ("Andere sectoren"). */
 .work-kind-head { list-style: none; margin: 10px 0 0; padding: 0 4px; }
@@ -4254,11 +4260,12 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .sector-block { list-style: none; }
 .sector-row {
   width: 100%; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 12px;
-  text-align: start; color: var(--ink); background: transparent; border: 2px solid var(--line); border-radius: var(--radius);
-  transition: border-color 0.12s, background 0.12s;
+  text-align: start; color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
+  transition: border-color 0.12s, transform 0.12s var(--ease-out);
 }
 @media (hover: hover) { .sector-row:hover { border-color: var(--ink-3); } }
-.sector-block.is-open .sector-row { background: var(--card); border-color: var(--ink-3); }
+.sector-row:active { transform: translateY(1px); }
+.sector-block.is-open .sector-row { border-color: var(--ink-3); }
 .sector-pic { flex: none; width: 36px; height: 36px; }
 .sector-names { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; overflow-wrap: anywhere; }
 .sector-nl { font-size: 1rem; font-weight: 700; line-height: 1.2; }
@@ -4275,12 +4282,32 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .cert-list .theme-head:first-child { margin-top: 0; }
 .topics-screen .topics { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
 
-/* A topic page: the sign, the pocket card and the certificate side by side, then the lessons. */
+/* A topic page: the sign, its tools (start again, certificate), then the lessons. */
 .topic-page { padding-top: 8px; }
 .topic-tools { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 12px 0 2px; }
-.topic-tools .pocket-open { flex: 1 1 140px; }
 .topic-tools .cert-badge { flex: 1 1 140px; justify-content: center; min-height: 48px; }
 .topic-page .full-only-note { margin-top: 12px; }
+/* A low sign, the next lesson over the full width (its number in the card) and the other lessons
+   folded, as on the home; then the row to the other topics (the owner, 25 December 2026). */
+.topic-sign .rb-pic { width: 50px; height: 50px; margin-top: -10px; }
+.topic-sign .scene-back { min-height: 54px; }
+.topic-next { padding: 12px 0 0; }
+.topic-next::before { display: none; }
+.topic-next .bay { display: block; }
+.topic-next .bay-marker { display: none; }
+.topic-page .rb-more { margin-top: 14px; }
+.topic-all {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; margin-top: 10px; padding: 8px 14px;
+  background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); color: var(--ink);
+  font: inherit; font-size: 1.05rem; font-weight: 600; text-align: start; cursor: pointer;
+}
+@media (hover: hover) { .topic-all:hover { border-color: var(--ink-3); } }
+.topic-all-pics { flex: none; display: flex; gap: 4px; }
+.topic-all-pics > * { width: 36px; height: 36px; }
+.topic-all-text { flex: 1; min-width: 0; }
+.topic-all-go { flex: none; color: var(--ink-3); }
+[dir='rtl'] .topic-all-go { transform: scaleX(-1); }
+@media (max-width: 340px) { .topic-all-pics > :nth-child(3) { display: none; } }
 .topic-screen .rb-all-head h1 { min-width: 0; }
 .topic-screen .rb-all-head h1 .bi { overflow-wrap: anywhere; }
 
@@ -4356,20 +4383,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Certificate: one Save / share; the name on a page of its own. */
 .cert-actions-one { grid-template-columns: minmax(0, 1fr); }
 .cert-actions-one .cert-btn { justify-content: center; }
-.cert-name-page { display: flex; flex-direction: column; align-items: center; }
-.cert-name-form { display: flex; flex-direction: column; align-items: stretch; gap: 14px; width: 100%; max-width: 440px; margin-top: 24px; }
-.cert-name-icon {
-  align-self: center; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%;
-  color: var(--right-ink); background: var(--card); border: 2px solid var(--line);
-}
-.cert-name-head { align-items: center; text-align: center; }
-.cert-name-head .bi { align-items: center; }
-.cert-name-done { margin-top: 4px; min-height: 60px; }
-.cert-name-done .bi { align-items: center; }
-.cert-no-name { flex-direction: column; gap: 0; text-decoration: none; }
-.cert-no-name > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; color: var(--muted); }
-.cert-no-name .keep-link-gloss { order: 1; font-size: 1rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
-.cert-no-name .bi { align-items: center; }
 /* Right to left: a Dutch line keeps its own direction ("Vrouw of man?", not "?Vrouw of man"). */
 [dir='rtl'] .set-row-nl[lang='nl'], [dir='rtl'] .max3-nl[lang='nl'], [dir='rtl'] .max3-title-nl[lang='nl'], [dir='rtl'] .sector-title-nl[lang='nl'] { direction: ltr; unicode-bidi: isolate; }
 [dir='rtl'] .set-row-nl[lang='nl'], [dir='rtl'] .max3-nl[lang='nl'], [dir='rtl'] .max3-title-nl[lang='nl'] { text-align: right; }
@@ -4490,16 +4503,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 }
 /* The topic page: "Start again" for its next lesson, beside the pocket card. */
 .topic-tools .bay-restart { flex: 1 1 140px; margin: 0; grid-column: auto; }
-/* Settings → Help language, offline: a calm line above the list, the old language stays. */
-.lang-not-here {
-  display: flex; align-items: flex-start; gap: 10px; margin: 0 0 12px; padding: 12px 14px;
-  background: var(--card); border: 2px solid var(--edge); border-inline-start: 6px solid var(--yellow); border-radius: 12px; color: var(--ink);
-  scroll-margin-top: 88px;
-}
-.lang-not-here > .icon, .lang-not-here > svg { flex: none; margin-top: 2px; color: var(--ink-2); }
-.lang-not-here-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.lang-not-here-nl { font-size: 0.85rem; color: var(--muted); }
-.lang-not-here .bi-en { font-size: max(17px, 1.05rem); font-weight: 600; line-height: 1.35; }
 
 /* ---- G4 r4b ---- */
 /* The milestone's tier stamp ("3 OP RIJ"): a small line in the help language under the Dutch. */
@@ -4509,11 +4512,11 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   text-transform: none; white-space: normal; text-align: center; overflow-wrap: anywhere;
 }
 .tier-stamp-sub:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 0.8rem; }
-/* The first lesson's result, once: a row to the emergency phrases (as on the Hulp tab). */
-.result-phrases { width: 100%; max-width: 420px; min-height: 72px; margin: 18px 0 0; padding: 10px 12px; gap: 12px; }
-.result-phrases .hub-icon { width: 48px; height: 48px; color: var(--wrong-ink); }
-.result-phrases .hub-nl { font-size: 1rem; color: var(--muted); font-weight: 600; }
-.result-phrases .hub-text .bi { align-items: flex-start; text-align: start; color: var(--ink); font-weight: 600; font-size: 1.1rem; }
+/* A row on a lesson's result ("Oefen samen"), as on the Hulp tab. */
+.result-row { width: 100%; max-width: 420px; min-height: 72px; margin: 18px 0 0; padding: 10px 12px; gap: 12px; }
+.result-row .hub-icon { width: 48px; height: 48px; color: var(--wrong-ink); }
+.result-row .hub-nl { font-size: 1rem; color: var(--muted); font-weight: 600; }
+.result-row .hub-text .bi { align-items: flex-start; text-align: start; color: var(--ink); font-weight: 600; font-size: 1.1rem; }
 /* The reminder's "Kies zelf": a row like the two times, with the phone's own time field at its end. */
 .keep3-own { cursor: pointer; }
 .keep3-own-input {
@@ -4686,14 +4689,8 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .week-letter[lang='ti'] { white-space: nowrap; font-size: 1rem; letter-spacing: -0.02em; }
 
 /* ---- Bram logo & mascot ---- */
-/* The logo is Bram's head on ink (src/components/Logo.tsx). It never blinks (a logo stands still);
-   on a dark page a hairline ring keeps the ink tile from melting into the background. */
-.logo-mark .ch-eyes { animation: none; }
-:root { --logo-ring: transparent; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme]) { --logo-ring: #3b4249; } }
-:root[data-theme='dark'] { --logo-ring: #3b4249; }
-.logo-mark { box-shadow: 0 0 0 1.5px var(--logo-ring); }
-.boot-label .logo-mark { box-shadow: none; }
+/* The logo is a quiet portrait of Bram (src/components/Logo.tsx). A logo stands still: no blink, no wave. */
+.logo-mark * { animation: none !important; }
 /* The start that failed (src/components/Splash.tsx BootFailed): its words and two ways out under
    the name (the words' own style, .boot-failed, is in index.html with the splash's). */
 .boot-stuck { display: flex; flex-direction: column; align-items: stretch; gap: 12px; width: 100%; max-width: 340px; outline: none; }
@@ -5080,7 +5077,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .sm-wrong { margin: 4px 0 0; line-height: 1.45; color: var(--ink-2); }
 .sm-wrong a { color: inherit; font-weight: 600; text-underline-offset: 0.15em; overflow-wrap: anywhere; }
 .sm-wrong .bi { display: block; margin-top: 2px; color: var(--muted); }
-.region-places { margin-top: 10px; color: var(--muted); }
 /* A dialect word card (les ZL.4): the Limburgish word stands out from its Dutch meaning. */
 .dialect-word { font-weight: 600; font-style: italic; }
 /* Alle regels: the topic names as headings inside the one list. */
@@ -5233,14 +5229,12 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   .player-top > .report-hint { right: 12px; }
   .player-top > .report-hint::before { right: 28px; }
   .player-rtl .player-top > .report-hint, .player-rtl .player-top > .report-hint::before { right: auto; }
-  .answer-mark { right: 12px; }
   .stamp { right: -8px; }
   .choices:not(.choices-pics) .stamp, .choices-pics .stamp { right: 8px; }
   .answer-line .stamp { right: 0; }
   .choices:not(.choices-pics) .choice-wrap .choice > .stamp, .choices:not(.choices-pics) .stamp.stamp-wrong { right: 10px; }
   .answer-line .stamp.stamp-wrong { right: 9px; }
   .stamp.stamp-wrong .stamp-sub { right: -4px; }
-  .player-rtl .answer-mark { right: auto; left: 12px; }
   .player-rtl .stamp { right: auto; left: -8px; }
   .player-rtl .choices .stamp, .player-rtl .choices .stamp.stamp-wrong { right: auto; left: 8px; }
   .player-rtl .answer-line .stamp, .player-rtl .answer-line .stamp.stamp-wrong { right: auto; left: 4px; }
@@ -5426,7 +5420,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 :root:is([data-text='large'], [data-text='xl']) .chrome-head ~ .hero .hero-logo .wordmark { font-size: min(2rem, 8.5vw); }
 /* "Naam wijzigen" under a certificate or the coach card: at the start side in right-to-left too
    (a fit-content block in a page without dir). */
-.cert-rename[dir='rtl'] { margin-left: auto; margin-right: 0; }
 
 /* "Ik ken dit al: korte check" (src/lib/instapCheck.ts, src/components/Check.tsx). */
 .topic-tools .check-open, .topic-tools .check-undo { flex: 1 1 100%; }
@@ -5460,6 +5453,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Probeer het vandaag op je werk" (src/components/WorkTry.tsx): the "Onthoud" label of a rules
    result, with the meaning under the sentence and the speaker beside all three lines. */
 .result-worktry .worktry-label-nl { font-weight: 600; }
+/* "Onthoud deze zin voor als het nodig is" takes two lines: evenly, no word alone on the second. */
+.result-worktry .result-remember-label { text-wrap: balance; }
 /* Under the title now (above the cards): it comes in with them, not a second later. */
 .result-worktry { animation-delay: 0.2s; margin-top: 10px; }
 .result-worktry .worktry-gloss { grid-column: 1; --help-size: 0.9rem; color: var(--ink); }
@@ -5485,14 +5480,12 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .say-turn-chat .say-model-off { visibility: hidden; }
 .say-reveal { flex: 1 1 100%; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; }
 .say-turn-chat .chat-bubble-me:has(.chat-line) { flex-wrap: wrap; justify-content: flex-start; flex: 0 1 auto; }
-.say-turn .say-face-example { color: var(--blue); }
 /* "Wat zeg je?" on the sentence of "Probeer het vandaag" (`work`): "When:" small above the moment,
    as on the card; with no moment, the meaning on a card of its own. */
 .say-work-when { flex-direction: column; align-items: flex-start; gap: 4px; }
 .say-work-kicker { font-size: var(--fs-small); font-weight: 600; color: var(--muted); line-height: 1.25; }
 .say-work-meaning { padding: 14px 16px; margin-bottom: 12px; font-weight: 600; font-size: 1.0625rem; line-height: 1.4; }
 /* "Zeg het zo" on a page of its own (the tip's second page): the phrase big, the title small above it. */
-.tip-page-say .tip-title-small { font-size: 1.05rem; color: var(--muted); }
 .tip-say-page { margin-top: 12px; }
 .tip-say-page .tip-phrase-nl { font-size: 1.35rem; }
 /* The smallest phones (320 px): "vijfenveertig" or "gehoorbescherming" stayed wider than the bubble
@@ -5678,6 +5671,17 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .info-more-body { padding: 0 0 6px 26px; }
 .info-more-body > p { margin: 0; }
 .info-more .tips-note { margin: 0; }
+/* "Bron" under a tip or a rule card (src/components/SourceNote.tsx): the word, a tap shows the page. */
+.source-note { margin-top: 4px; }
+.source-note > .info-more-summary .icon { transition: rotate 0.15s; rotate: 90deg; }
+.source-note[open] > .info-more-summary .icon { rotate: -90deg; }
+/* The arrow is mirrored right to left (.icon-fwd), so it turns the other way. */
+.source-note > .info-more-summary .icon:dir(rtl) { rotate: -90deg; }
+.source-note[open] > .info-more-summary .icon:dir(rtl) { rotate: 90deg; }
+.source-list { margin: 0; padding: 0 2px 6px; list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.source-row { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.source-row > a { display: inline-block; padding: 6px 0; font-size: 1rem; line-height: 1.35; overflow-wrap: anywhere; color: var(--ink-2); }
+.source-date { font-size: 0.92rem; line-height: 1.35; color: var(--ink-3); }
 .about-more .info-more-body { padding-inline-start: 0; display: flex; flex-direction: column; gap: 4px; }
 .about-more > .info-more-summary { font-size: 1rem; color: var(--ink-2); }
 /* The day count and the words: smaller, one quiet line at the end of the top bar. */
@@ -5698,17 +5702,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   :root[data-calm] :is(.say-aloud, .say-aloud *) { animation: none !important; transition: none !important; }
 }
 :root[data-calm] .topbar .stat { display: none; }
-/* The example on its settings page: a piece of the home as it is now; it follows the choice at once. */
-.calm-preview {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 96px;
-  margin: 4px 0 14px; padding: 10px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-}
-.calm-preview-stats { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink); }
-.calm-preview-stats .icon { color: var(--ink-3); }
-:root[data-calm] .calm-preview-stats { visibility: hidden; }
-.calm-preview-figure { display: block; animation: calm-bob 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
-@keyframes calm-bob { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(-4deg); } }
-@media (prefers-reduced-motion: reduce) { .calm-preview-figure { animation: none; } }
 /* With the count gone, the top bar folds away (its heading stays for screen readers). */
 :root[data-calm] .topbar:not(:has(.sound-off-mark, .bram-greet)) { padding-block: env(safe-area-inset-top) 0; min-height: 0; }
 /* Continue after its first use: the arrow alone, in the middle of the bar (src/lib/goKnown.ts). */
@@ -5904,8 +5897,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .home-line-time { padding: 1px 8px; font-size: 0.8rem; }
 .home-line-go { flex: none; color: var(--ink-3); }
 /* Their pages: the card under a back arrow. */
-.toets-offer-page, .gelukt-page { padding: 0 16px 120px; }
-.toets-offer-page .toets-offer, .gelukt-page .gelukt-card { margin-top: 8px; }
+.toets-offer-page, .gelukt-page, .offer-page { padding: 0 16px 120px; }
+.toets-offer-page .toets-offer, .gelukt-page .gelukt-card, .offer-page .notice-card { margin-top: 8px; }
 /* After the first lesson: the first day's streak and the reminder's question on one screen
    (Milestone.tsx FirstDayHead in KeepFlow): the board smaller, no podium, no week. */
 .keep-streak { display: flex; flex-direction: column; align-items: center; }
@@ -6113,7 +6106,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   54% { transform: translateX(-5px) rotate(-0.8deg); }
   72% { transform: translateX(3px); }
 }
-@keyframes sq-press { 50% { transform: scale(1.08, 0.86); } }
 :root[data-play] .play-hit :is(.choice.right:not(.reveal), .match.match-hit, .answer-line) { animation: sq-jelly 0.6s cubic-bezier(0.3, 0.7, 0.4, 1) 1 both; }
 :root[data-play] .play-miss :is(.choice.wrong, .answer-line) { animation: sq-wobble 0.45s ease-out 1 both; }
 :root[data-play] .play-hit .stamp:not(.stamp-wrong) { animation: sq-slam 0.42s cubic-bezier(0.3, 0.7, 0.4, 1) 0.06s 1 both; }
@@ -6258,11 +6250,54 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Tijd per woord" on a new word's card (IntroCard): a turtle in the card's corner opens the slider
    under the card. Quiet until tapped (ink-2), blue while open. */
 .intro-card { position: relative; }
-.intro-time-btn { position: absolute; top: 6px; inset-inline-end: 6px; color: var(--ink-2); font-size: 1rem; }
-.intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
-.intro-time { margin-top: 12px; }
-/* A card without a picture starts with its meaning: room above it, so a long one never runs under the turtle. */
-.intro-word-only:has(> .intro-time-btn) { padding-top: 44px; }
+/* z-index: above an arm that a moving picture lifts out of its square. */
+.icon-btn.intro-time-btn {
+  z-index: 1; background: var(--card);
+  position: absolute; top: 8px; inset-inline-end: 8px; width: auto; height: auto; min-height: 44px; max-width: calc(100% - 16px);
+  display: flex; align-items: center; gap: 8px; padding: 4px 10px; border: 2px solid var(--line); border-radius: 12px;
+  color: var(--ink-2); font-size: 1rem; text-align: start;
+}
+.intro-time-btn > .icon { flex: none; }
+.intro-time-text { display: flex; flex-direction: column; line-height: 1.15; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+.intro-time-text .bi-help { --help-size: 1em; }
+.intro-time-nl { font-size: 0.78rem; font-weight: 400; color: var(--ink-2); }
+/* The button has its own row: the picture never runs under it. */
+.intro-card:has(> .intro-time-btn) { padding-top: 58px; }
+/* "Nog een keer" (Xavier, 28 December 2026): plays the moving picture again, without the sound. It stands
+   beside the picture's foot and takes no height of its own (the negative margin is its height and the
+   card's gap), so the card keeps its size. Only with a picture that moves, once it has moved. */
+.icon-btn.intro-again {
+  z-index: 1; align-self: flex-end; width: 44px; height: 44px; margin-block-start: calc(-44px - var(--card-gap, 12px)); margin-inline-end: -8px;
+  border: 2px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink-2);
+}
+.pic-wait .intro-again, .word-pic:not(:has([class*='mv-'])) + .intro-again { display: none; }
+/* Bram, small, under the picture at the start side, with "Zeg het hardop" beside him as what he says.
+   He stands in for the lips there, so the line has one sign.
+   Who has the turn stands in front (Xavier, 23 December 2026: "een stap terug"): he steps forward to
+   say the word; on the learner's turn he steps back and the line comes forward; then he steps
+   forward again and says it once more, and the line steps back. */
+.intro-say { position: relative; display: flex; align-items: center; gap: 10px; margin-top: 8px; padding-inline-start: 4px; }
+.intro-bram { flex: none; }
+.intro-say > .say-aloud { flex: 1 1 auto; margin: 0; max-width: none; justify-content: flex-start; border: 2px solid transparent; transition: scale 0.4s var(--ease-out), opacity 0.4s var(--ease-out), border-color 0.4s var(--ease-out); }
+.intro-say > .say-aloud > .icon { display: none; }
+.intro-say.is-mine > .intro-bram { transform: translateY(-8px) scale(0.7); }
+/* The word card is his speech balloon: a point to Bram, over the card's lower edge. It goes on the
+   learner's turn and is back when he says the word once more. */
+.intro-say::before { content: ''; position: absolute; inset-inline-start: 38px; bottom: 100%; width: 18px; height: 18px; border: solid var(--line); border-width: 0 2px 2px 0; background: var(--card); rotate: 45deg; transition: scale 0.4s var(--ease-out); }
+.intro-say.is-mine::before { scale: 0; }
+.intro-say.is-mine > .say-aloud { border-color: var(--yellow); background: var(--yellow); }
+.intro-say.is-mine .say-aloud-text { color: var(--on-yellow); }
+.intro-say:not(.is-mine) > .say-aloud { scale: 0.92; opacity: 0.75; }
+/* The colleague of "Zeg het zo" and "Wat zeg je?" takes the same step back on the learner's turn. */
+.intro-bram, :is(.tip-char, .say-turn-chat .chat-them .chat-char) > .ch { transform-origin: 50% 70%; transition: transform 0.4s var(--ease-out), filter 0.4s var(--ease-out); }
+:is(.tip-char, .say-turn-chat .chat-them .chat-char) > .ch-yourTurn { transform: translateY(-4px) scale(0.8); }
+/* A step back is also a step out of the spotlight: the figure gets darker. */
+.ch-yourTurn { filter: brightness(0.7); }
+.build-earlier { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0 0 4px; font-size: 0.95rem; font-weight: 600; color: var(--ink-2); }
+.build-earlier-nl { font-size: 0.82rem; font-weight: 400; }
+.icon-btn.intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
+/* scroll-margin: opened, it comes above the footer (Exercises.tsx). */
+.intro-time { margin-top: 6px; scroll-margin-bottom: 104px; }
 .wt-bar { display: flex; gap: 3px; height: 34px; margin: 6px 0 0; }
 .wt-seg { display: flex; align-items: center; justify-content: center; min-width: 26px; border-radius: 8px; transition: flex-grow 0.25s ease; }
 .wt-seg-see, .wt-part-see .wt-dot { background: var(--concrete); color: var(--ink); border: 2px solid var(--line); }
@@ -6279,3 +6314,92 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .wt-try .wt-try-help { font-size: 0.9rem; font-weight: 500; }
 .wt-demo { margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .wt-seg { transition: none; } }
+
+/* ---- "Herhaal vandaag": the rest after the words (src/components/Breather.tsx) ---- */
+.breather { display: flex; flex-direction: column; gap: 18px; padding-top: 8px; }
+.breather-top { display: flex; align-items: center; gap: 14px; }
+.breather-bram { flex: none; }
+.breather-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 0; font-size: 1.35rem; font-weight: 600; outline: none; }
+.breather-n { font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.breather-words { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.breather-word {
+  position: relative; display: grid; place-items: center; aspect-ratio: 1; padding: 4px;
+  background: var(--card); border: 2px solid var(--line); border-radius: 12px;
+}
+.breather-word > :first-child { max-width: 100%; height: auto; }
+.breather-check {
+  position: absolute; top: -7px; inset-inline-end: -5px; display: grid; place-items: center; width: 22px; height: 22px;
+  border-radius: 50%; background: var(--right-ink); color: var(--on-green);
+}
+.breather-actions { flex-direction: column; align-items: stretch; }
+.breather-actions .btn { flex: none; width: 100%; }
+.breather-go-text { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; line-height: 1.2; }
+.breather-time { font-size: 0.95rem; font-weight: 500; color: var(--on-yellow-soft); }
+.breather-done { min-height: 56px; gap: 10px; color: var(--ink); border-color: var(--edge); background: var(--card); }
+.daily-due-text { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.daily-due-text .daily-title { flex: none; }
+.daily-time { color: var(--muted); font-size: 0.92rem; line-height: 1.3; }
+
+/* "Het verhaal" (src/components/Verhaal.tsx): a part as a comic of a few pictures, one line a page. */
+.story-head { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: calc(8px + env(safe-area-inset-top)) 16px 0; width: 100%; max-width: 640px; margin: 0 auto; }
+.story-kicker { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 1.1rem; font-weight: 500; color: var(--ink-2); }
+.story-kicker-nl { font-weight: 600; color: var(--ink); }
+.story-body { gap: 16px; padding-top: 8px; }
+.story-body:focus { outline: none; }
+.story-stage { position: relative; display: flex; align-items: flex-end; justify-content: center; height: 208px; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; background: var(--card); }
+.story-stage .scene-back { position: absolute; top: 0; right: 0; bottom: 0; left: 0; margin: 0; min-height: 0; border-radius: 0; }
+.story-stage .scene-back svg { -webkit-mask-image: none; mask-image: none; }
+.story-stage-cast { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 2px; }
+.story-stage-cast .ch { display: block; margin-bottom: -4px; }
+.story-stage-small { height: 124px; }
+.story-note-pic { margin-bottom: 26px; transform: rotate(-4deg); }
+
+.story-cover, .story-line { display: flex; flex-direction: column; border: 2px solid var(--edge); border-radius: calc(var(--radius) + 2px); background: var(--card); }
+.story-cover-text { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 16px 16px; text-align: center; }
+.story-part { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 10px; font-size: 1rem; }
+.story-part-nl { font-weight: 600; }
+.story-part-help { color: var(--ink-2); }
+.story-title { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 1.75rem; font-weight: 600; line-height: 1.2; color: var(--ink-strong); overflow-wrap: anywhere; }
+.story-title-help { font-size: 1.1rem; font-weight: 400; color: var(--ink-2); }
+.story-dots { display: flex; gap: 7px; justify-content: center; }
+.story-dot { width: 11px; height: 11px; border: 2px solid var(--edge); border-radius: 50%; }
+.story-dot-on { background: var(--right-ink); border-color: var(--right-ink); }
+.story-before { padding: 12px 16px 14px; border-top: 2px solid var(--line); }
+.story-before-label { margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 0 8px; font-size: 0.95rem; color: var(--ink-2); }
+.story-before-line { display: flex; align-items: center; gap: 12px; }
+.story-before-line p { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+.story-before-nl { font-weight: 600; }
+
+.story-bubble, .story-paper { display: flex; flex-direction: column; gap: 4px; padding: 12px 16px 16px; border-top: 2px solid var(--edge); }
+.story-who { font-size: 0.95rem; font-weight: 600; color: var(--ink-2); }
+.story-say { margin: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.story-nl { font-size: 1.5rem; font-weight: 600; line-height: 1.3; color: var(--ink-strong); overflow-wrap: anywhere; min-width: 0; }
+.story-say .speak-glyph { flex: none; }
+.story-help { color: var(--ink-2); font-size: 1.1rem; line-height: 1.4; }
+/* The note itself: paper with lines, in every theme. */
+.story-paper { background: #fffdf4 repeating-linear-gradient(transparent 0 33px, #dfe6f2 33px 35px); border-radius: 0 0 var(--radius) var(--radius); }
+.story-paper .story-nl { color: #234a91; font-style: italic; }
+.story-paper .story-help { color: #4c4638; }
+.story-paper .speak-glyph { color: #234a91; }
+
+.story-ask { display: flex; flex-direction: column; gap: 10px; }
+.story-ask-title { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-size: 1.2rem; font-weight: 400; color: var(--ink-2); }
+.story-ask-nl { font-weight: 600; color: var(--ink); }
+.story-choices .choice-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; text-align: start; }
+.story-choice-help { font-size: 0.95rem; font-weight: 400; color: var(--ink-2); }
+.story-end { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 8px 0; text-align: center; }
+.story-end-text { font-size: 1.2rem; font-weight: 600; }
+.story-actions { flex-direction: column; align-items: stretch; }
+.story-actions .btn { flex: none; width: 100%; }
+.story-later { min-height: 52px; color: var(--ink); border-color: var(--edge); background: var(--card); }
+.story-list .hub-links { padding: 0; }
+.story-list-part { display: flex; flex-wrap: wrap; gap: 0 8px; }
+.story-list-n { font-size: 1.3rem; font-weight: 600; }
+.story-list .hub-card > svg:last-child { color: var(--right-ink); }
+@media (max-height: 640px) {
+  .story-stage { height: 150px; }
+  .story-stage-small { height: 88px; }
+  .story-body { gap: 12px; }
+}
+.story-stage-small .ch { height: 108px; width: auto; }
+@media (max-height: 640px) { .story-stage-small .ch { height: 80px; } .story-stage:not(.story-stage-small) .ch { height: 128px; width: auto; } }

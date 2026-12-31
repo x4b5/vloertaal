@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL } from '../kit';
 import opzeggen from './opzeggen';
 
 /** A month sheet (the red top and rings of "de maand", group27; beeld2/permaand.tsx), its weeks as

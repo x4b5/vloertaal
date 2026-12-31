@@ -1,3 +1,4 @@
+import { BREATHER_MINUTES, breatherLikely } from '../lib/breather';
 import { breakable } from '../lib/dutch';
 import { stillMotion } from '../lib/calm';
 import { LessonCelebration } from './Celebrate';
@@ -8,7 +9,7 @@ import { aboutRules, aboutSections, CONTACT_EMAIL, PRO_TITLE, STORY_DATE } from 
 import { dateLocale, updateDate } from '../content/updateDate';
 import { useUpdates } from '../content/updatesLive';
 import type { CultureTip } from '../content/tipTypes';
-import { taalTips } from '../lib/tips';
+import { taalTips, cutDutch } from '../lib/tips';
 import { taalBeActive, tipNlOnly } from '../content/taalBe';
 import { rightsTipNotes, tipBody } from '../lib/tipText';
 import { BeNote } from './BeNote';
@@ -31,6 +32,7 @@ import type { Access } from '../lib/access';
 import type { Progress } from '../lib/progress';
 import { Bi, HelpText, isolateLatin } from './Bi';
 import { InfoMore } from './InfoMore';
+import { SourceNote } from './SourceNote';
 import { LogoMark, Wordmark } from './Logo';
 import { WordPicture } from '../pictures';
 import { hasPicture } from '../lib/wordPicture';
@@ -66,12 +68,13 @@ import { FlameIcon } from './StreakArt';
 import { PhraseList } from './Phrases';
 import { KlankHubIcon } from './KlankScreens';
 import { ChromeBack, ChromeHead } from './ChromeBack';
+import { Crew } from './Crew';
 import { MissingLanguage } from './MissingLanguage';
 import { ScrollBox } from './ScrollBox';
 import { pushSubStep } from '../lib/onbHistory';
-import { HelpSay } from './HelpSay';
+import { HelpSay, SayToggle, useVoiceTip } from './HelpSay';
 import { emojiIconId } from '../content/tipIcons';
-import { PRIVACY_PATH } from '../lib/paths';
+import { PRIVACY_PATH, privacyShortPath } from '../lib/paths';
 import { AboutFooter } from './AboutFooter';
 import { aboutDutchRemembered, rememberAboutDutch } from '../lib/aboutDutch';
 import { WorkTry } from './WorkTry';
@@ -231,6 +234,24 @@ function LangMark({ code }: { code: UiCode | null }) {
   );
 }
 
+/** The first screen of this open has shown its way in (once: Back to it shows it standing). */
+let cameIn = false;
+
+/** The name on its sign with the four colleagues behind it, as on the splash (src/components/Splash.tsx),
+ *  which it takes over from: on the first screen it slides from the middle up to its place. */
+function CrewSign() {
+  const [first] = useState(!cameIn);
+  useEffect(() => { cameIn = true; }, []);
+  return (
+    // An empty onClick: an iPhone reports a tap on a drawing only when something there listens, and
+    // the welcome (src/lib/welcome.ts) waits for the first tap.
+    <div className={`crew-sign ${first ? 'crew-sign-in' : ''}`} onClick={() => {}}>
+      <Crew />
+      <h1 className="crew-board"><Wordmark /></h1>
+    </div>
+  );
+}
+
 /**
  * First run, before anything else: the language you get help in (the owner's choice, 1 November
  * 2026: without it the rest is not clear). The phone's own languages give a guess ("Polski?"
@@ -309,7 +330,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   // The guess page needs only its few strings (src/i18n/meta.ts): no pack to wait for.
   const gMeta = langMeta(guess);
   const g = gMeta ? getHelpLanguage(gMeta.code) ?? metaLanguage(gMeta) : undefined;
-  if (missing) return <MissingLanguage onBack={closeMissing} />;
+  if (missing) return <MissingLanguage onBack={closeMissing} onEnglish={() => onDone(null)} />;
   if (level) {
     return (
       <DutchLevel
@@ -327,8 +348,8 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
     return (
       <div className="screen onboarding max3-page onb-lang-list">
         {g && !listNow && <ChromeHead onBack={() => ((history.state as { langList?: number } | null)?.langList ? history.back() : setList(false))} />}
-        <div className="hero">
-          <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
+        <div className="hero hero-crew">
+          <CrewSign />
           <p className="tagline" lang="en">{ui('appTagline').en}</p>
         </div>
         <h2 className="onboarding-title" lang="en">{ui('chooseLanguage').en}</h2>
@@ -366,8 +387,8 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   const q = g.dir === 'rtl' ? '\u061f' : '?';
   return (
     <div className="screen onboarding max3-page lang-guess">
-      <div className="hero">
-        <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
+      <div className="hero hero-crew">
+        <CrewSign />
         {/* What the app is, in the guessed language (large), the English small under it. */}
         <p className="tagline onb-tagline"><Bi text={ui('appTagline', g)} /></p>
       </div>
@@ -392,6 +413,9 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
           { id: 'other', text: ui('langGuessOther', g), picture: <GlobeIcon size={30} />, next: true, extra: <HelpSay text={g.ui.langGuessOther} lang={g} /> },
         ]}
       />
+      {/* The privacy statement on the very first page, in the guessed language: one quiet line,
+          no pop-up (the owner's request, 24 December 2026). The list has the same link. */}
+      <p className="onb-pro-links" lang={langTag(g.code)} dir={g.dir}><a href={privacyShortPath(g.code)}>{langMeta(g.code)?.privacy}</a></p>
     </div>
   );
 }
@@ -626,7 +650,7 @@ function WorkContacts({ lang }: { lang?: HelpLanguage }) {
     <section className="work-contacts" aria-labelledby="work-contacts-title">
       <h2 id="work-contacts-title" className="rh-title"><Bi text={ui('whoToCall', lang)} /></h2>
       {/* Read aloud in the help language: what each place is for, after its Dutch name. */}
-      <HelpSay text={workContacts(learnerCountry()).map(({ when, row }) => `${row.name}: ${ui(when, lang).help ?? ''}`).join('. ')} lang={lang} />
+      <HelpSay text={workContacts(learnerCountry()).map(({ when, row }) => `${row.name}: ${ui(when, lang).help ?? ''}`).join('. ')} lang={lang} cut={cutDutch({ words: workContacts(learnerCountry()).map(({ row }) => row.name) })} />
       <ul className="rh-rows">
         {workContacts(learnerCountry()).map(({ id, when, row }) => {
           // 112 has no link: the number is shown, not dialled with one tap (src/content/regels/help.ts).
@@ -698,6 +722,8 @@ export function DailyReview({ card, lang, onDaily, lead = false }: { card: Daily
     );
   }
   if (card.state === 'due') {
+    // How short it is (the button's name says "a few minutes" already): the words, after which the review rests (src/lib/breather.ts). Not for the work rules.
+    const time = !dutchUi(lang) && breatherLikely(card.due) ? fillCount('nextMinutesN', BREATHER_MINUTES, lang) : null;
     return (
       <button
         type="button"
@@ -708,7 +734,10 @@ export function DailyReview({ card, lang, onDaily, lead = false }: { card: Daily
       >
         <span className="daily-icon" aria-hidden><CalendarIcon size={28} /></span>
         <span className="daily-n" aria-hidden>{card.due}</span>
-        <Bi className="daily-title" text={ui('reviewToday', lang)} />
+        <span className="daily-due-text">
+          <Bi className="daily-title" text={ui('reviewToday', lang)} />
+          {time && <Bi className="daily-time" text={time} />}
+        </span>
         <ChevronIcon size={26} className="daily-go" />
       </button>
     );
@@ -963,19 +992,6 @@ function lastUpdatedText(day: string, lang?: HelpLanguage): Bilingual {
   };
 }
 
-export function Phrasebook({ lang, onBack }: { lang?: HelpLanguage; onBack: () => void }) {
-  return (
-    <div className="screen">
-      <div className="screen-head">
-        <ChromeBack lang={lang} onBack={onBack} />
-        <h1><Bi text={ui('phrasebook', lang)} /></h1>
-      </div>
-      <p className="muted"><Bi text={ui('phrasebookHint', lang)} /></p>
-      <PhraseList lang={lang} />
-    </div>
-  );
-}
-
 export function StatCard({ tone, label, icon, value, final, done, foot }: {
   tone: 'gold' | 'green' | 'orange';
   label: Bilingual;
@@ -1012,7 +1028,7 @@ const FEEL_FACES: readonly [Face, string, 'feelBad' | 'feelOk' | 'feelGood'][] =
 /** From this many words still due after a review, the result says they come in the next days. */
 export const REVIEW_WAITING_MIN = 3;
 
-export function Result({ right, total, newWords, words, lang, onDone, repeated, stronger, kept, waiting = 0, next, skipped = 0, kind = 'lesson', onPhrases, remember, onSamen, onFaster, onFeel, feltShot, easier = false, workTry, play }: {
+export function Result({ right, total, newWords, words, lang, onDone, repeated, stronger, kept, waiting = 0, next, skipped = 0, kind = 'lesson', remember, onSamen, onFaster, onFeel, feltShot, easier = false, workTry, play }: {
   /** "Spelmodus" (src/lib/play.ts): the lesson's points, all points, and its moments (a perfect
    *  lesson, a new level, the day's goal, a new tool in the box); with them, confetti. */
   play?: PlayOutcome;
@@ -1026,8 +1042,7 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
    *  of the lesson, with a speaker. Not a button. */
   workTry?: WorkTryLine;
   /** After a lesson of the language track with chats: a calm row to "Oefen samen" (never
-   *  needed: Continue goes on as always). Hidden while "Wil je sneller?" asks and the row to the
-   *  emergency phrases is there too (Ja, Nee and two rows would be four things to tap). */
+   *  needed: Continue goes on as always). Hidden while "Wil je sneller?" asks. */
   onSamen?: () => void;
   /** "Wil je sneller?" (src/lib/pace.ts), once after 3 lessons in a row without a mistake: Ja and
    *  Nee take the place of Continue (each goes on), so the screen keeps two things to tap (three
@@ -1041,8 +1056,6 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
   /** After today's review: words still due (many after a long absence); a calm line says they
    *  come back in the next days. Not a button. */
   waiting?: number;
-  /** After the very first lesson, once: a row to the emergency phrases (Hulp → Noodzinnen). */
-  onPhrases?: () => void;
   /** 'daily': after today's review; 'review': after a mixed review or a lesson done again
    *  (words practised instead of new words, and a review title). */
   kind?: 'lesson' | 'daily' | 'review';
@@ -1111,7 +1124,7 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
   const nextPic = next?.id ? findLesson(next.id)?.lesson.words.find(hasPicture) : undefined;
   // Today's review is not the day's end (the next lesson waits): "Review finished!", not "Done for today".
   const title = kind === 'lesson' ? ui('lessonComplete', lang) : ui('reviewComplete', lang);
-  // More under the pinned Continue (the day's goal, the row to the emergency phrases): a shadow on
+  // More under the pinned Continue (the day's goal, "Oefen samen"): a shadow on
   // the footer's edge and a "more" chevron that scrolls, as in a lesson; at the end of the page
   // the footer sits under the last row, never over it.
   const moreBelow = useMoreBelow();
@@ -1199,10 +1212,8 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
           </p>
         )}
         {/* What comes next: an arrow, the lesson's picture and its title (no Dutch "Volgende:"). */}
-        {/* (Not while "Wil je sneller?" asks: the question needs the room. Not with the row to the
-            emergency phrases after the first lesson either: on a small phone that row went half
-            under Verder; the home shows the next lesson anyway.) */}
-        {next && !onFaster && !onPhrases && !onFeel && (
+        {/* (Not while "Wil je sneller?" asks: the question needs the room.) */}
+        {next && !onFaster && !onFeel && (
           <p className="result-line result-next" dir={rtl ? 'rtl' : undefined}>
             {/* Said, not shown (no aria-label on a <p>): "Next:" before the title. */}
             <span className="sr-only" lang={saidLang(ui('nextUp', lang))}>{`${said(ui('nextUp', lang))}: `}</span>
@@ -1222,27 +1233,11 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
             <NlPair nlFirst nlClass="result-pair-nl" nl="De volgende les is wat korter." text={ui('easierNext', lang)} />
           </p>
         )}
-        {/* Once, after the first lesson: where the emergency phrases are (the Hulp tab). */}
-        {onPhrases && (
-          <button
-            type="button"
-            className="hub-card result-phrases"
-            dir={rtl ? 'rtl' : undefined}
-            onClick={() => { if (ready.current) onPhrases(); }}
-            aria-label={dutchUi(lang) ? said(ui('phrasebook', lang)) : `Noodzinnen · ${said(ui('phrasebook', lang))}`}
-          >
-            <span className="hub-icon" aria-hidden>{dutchUi(lang) ? <CallIcon size={26} /> : <AlertIcon size={26} />}</span>
-            <span className="hub-text" aria-hidden>
-              <NlPair nlFirst nl="Noodzinnen" nlClass="hub-nl" text={ui('phrasebook', lang)} />
-            </span>
-            <ChevronIcon size={24} />
-          </button>
-        )}
         {/* After a lesson with chats: practise them with someone else, on this phone. */}
         {showSamen && (
           <button
             type="button"
-            className="hub-card result-phrases result-samen"
+            className="hub-card result-row result-samen"
             dir={rtl ? 'rtl' : undefined}
             onClick={() => { if (ready.current) onSamen?.(); }}
           >
@@ -1340,6 +1335,7 @@ function RightsTipNotes({ tip, lang }: { tip: CultureTip; lang?: HelpLanguage })
 /** All "Zo werkt het hier" tips, to read again. Tips of lessons not reached yet stay hidden. */
 export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Progress; lang?: HelpLanguage; onBack: () => void; access?: Access }) {
   const [open, setOpen] = useState<string | null>(null);
+  const voiceTip = useVoiceTip(lang);
   // A tip shows once its lesson is done, or when its lesson is the next one on the own course.
   // With the tips of the learner's region (src/content/regio), once their lesson is done.
   const visible = [...taalTips(), ...regionTips(progress.region)].filter((t) =>
@@ -1349,9 +1345,10 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
       <div className="screen-head">
         <ChromeBack lang={lang} onBack={onBack} />
         <h1><Bi text={ui('cultureTips', lang)} /></h1>
+        <SayToggle lang={lang} />
       </div>
-      <p className="muted"><Bi text={ui('cultureTipsHint', lang)} /><HelpSay text={ui('cultureTipsHint', lang).help} lang={lang} /></p>
-      <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}><p className="tips-note"><Bi text={ui('tipsNote', lang)} /><HelpSay text={ui('tipsNote', lang).help} lang={lang} /></p></InfoMore>
+      <p className="muted"><Bi text={ui('cultureTipsHint', lang)} /><HelpSay text={ui('cultureTipsHint', lang).help} en={ui('cultureTipsHint', lang).en} lang={lang} /></p>
+      <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}><p className="tips-note"><Bi text={ui('tipsNote', lang)} /><HelpSay text={ui('tipsNote', lang).help} en={ui('tipsNote', lang).en} lang={lang} /></p></InfoMore>
       {/* The Belgian course is a beta (docs/taal-belgie.md). */}
       {taalBeActive() && <BeNote lang={lang} kind="beta" />}
       <ul className="tips-list">
@@ -1366,9 +1363,11 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
               <div className="tips-body">
                 {tipNlOnly(t) && <BeNote lang={lang} />}
                 <p><Bi text={tipBody(t, lang)} /></p>
-                <HelpSay text={tipBody(t, lang).help} lang={lang} />
+                <HelpSay text={tipBody(t, lang).help} en={tipBody(t, lang).en} lang={lang} cut={cutDutch({ tip: t })} onSay={voiceTip.onSay} />
+                {voiceTip.line}
                 <AbroadLine tip={t} lang={lang} />
                 <RightsTipNotes tip={t} lang={lang} />
+                <SourceNote id={t.id} lang={lang} />
                 <div className="phrase">
                   <div className="phrase-text">
                     <NlPair content nlFirst nl={breakable(t.phrase.nl)} nlClass="phrase-nl" text={gloss(t.phrase.id, t.phrase.en, lang)} />

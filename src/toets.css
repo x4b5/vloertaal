@@ -1,5 +1,5 @@
 /* ---- "Wat ken je al?" (src/components/Toets.tsx) ----
-   The card on the home in the block's place, the calm test (a picked option keeps the lessons'
+   The card on its own page, the calm test (a picked option keeps the lessons'
    neutral "picked" look of before Check, never green or red), and the result's bars. Targets are
    44 px or more; nothing here moves, so reduced motion needs nothing extra. Built on styles.css
    (its tokens, .btn, .choice, .say-play), so it is the same in light and dark. */
@@ -34,7 +34,6 @@
 @media (hover: hover) { .toets-later:hover { background: var(--concrete-2); } }
 .toets-later .bi-help { --help-size: 0.8em; font-weight: 400; }
 .toets-do, .toets-later { width: 100%; }
-.home-offer .rb-other { margin-top: 18px; }
 
 /* The test. */
 .toets-count { margin-left: auto; color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }

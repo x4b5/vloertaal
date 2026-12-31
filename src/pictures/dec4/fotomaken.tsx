@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Sparkle } from '../kit';
+import { Sparkle, Hand, PAL, SKIN, Move } from '../kit';
 
 const SK = SKIN.henk;
 
@@ -7,6 +7,7 @@ export default {
   // "een foto maken": to take a photo — a phone held up; on its screen, framed by the viewfinder
   // corners, a box with a dented corner; a finger presses the round shutter button under it, and
   // the flash goes off at the top of the phone (hands of 5 December 2026: pose "press").
+  // On the intro card the finger comes to the button, then the flash (one fade).
   'w.fotomaken': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <g transform="rotate(-6 60 60)">
@@ -25,11 +26,13 @@ export default {
         {/* The shutter button */}
         <circle cx="57" cy="92" r="5.4" fill={PAL.white} stroke={PAL.steel} strokeWidth="1.8" />
         {/* The index finger on the shutter button, the arm in from the bottom right */}
-        <Hand pose="press" x={89.5} y={108.1} rotate={-70} scale={0.8} skin={SK} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
+        <Move kind="from" dx={10} dy={24} once><Hand pose="press" x={89.5} y={108.1} rotate={-70} scale={0.8} skin={SK} sleeve={[PAL.navyLight, PAL.navyShade]} mirror /></Move>
       </g>
       {/* The flash going off at the top corner */}
+      <Move kind="show" once>
       <Sparkle x={86} y={13} r={10} />
       <path d="M98 10L105 7M99 18L106 20" stroke={PAL.yellow} strokeWidth="3" />
+      </Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Ți se cere să începi într-un loc nou: da, și o întrebare despre oră.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Ți se spune că munca se oprește: bine, și ceri altă muncă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Ți se spune de o reținere: întrebi dacă e permisă și verifici.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Întrebarea e ce s-a întâmplat: spui sincer ce a căzut și că e stricat.", // nieuw, nalezen
     'c.agencyhome.a.why': "Ți se spune să pleci curând: e puțin timp, și ceri întâi un sfat.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Ți se spune că programul s-a schimbat: spui bine și întrebi ce zi.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -464,6 +465,47 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Te întreabă cum merge la școală: ce merge bine și ce e greu.", // nieuw, nalezen
     'c.towork.a.why': "Te întreabă în ce domeniu: cel tehnic, și ce meserie aveai înainte.", // nieuw, nalezen
     'c.passon.a.why': "Te întreabă dacă s-a schimbat ceva: da, acum lucrezi, și câte ore.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Te întreabă de unde ești: țara ta și unde locuiești acum.", // nieuw, nalezen
+    'c.myfamily.a.why': "Te întreabă dacă ai frați sau surori: da, și câți.", // nieuw, nalezen
+    'c.together.a.why': "Te întreabă ce faci în weekend: pe cine vizitezi și ce noutate este.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Te întreabă ce mănânci: spui și întrebi același lucru.", // nieuw, nalezen
+    'c.supermarket.a.why': "Te întreabă dacă vrei bonul: da, și ceri o pungă.", // nieuw, nalezen
+    'c.clothes.a.why': "Te întreabă dacă ai nevoie de ajutor: da, și ce cauți.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Te întreabă la ce oră începi: ora și cum vii.", // nieuw, nalezen
+    'c.months1.a.why': "Te întreabă de ziua ta: luna, și întrebi același lucru.", // nieuw, nalezen
+    'c.months2.a.why': "Te întreabă când ai concediu: luna și cât timp.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Te întreabă câte sunt: numărul, și că ai verificat.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Te întreabă cine este: ce este pentru tine și cum o cheamă.", // nieuw, nalezen
+    'c.feelings.a.why': "Vă întreabă de ce râdeți: spui motivul.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Te întreabă dacă este rupt: nu, dar spui că doare.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Te întreabă dacă este destul de gros: nu, și de ce.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Te întreabă de culoare: spui culoarea.", // nieuw, nalezen
+    'c.daynight.a.why': "Te întreabă de noapte: nu, și când lucrezi.", // nieuw, nalezen
+    'c.seasons.a.why': "Te întreabă de iarnă: da, și încă ceva.", // nieuw, nalezen
+    'c.intown.a.why': "Te întreabă unde: spui locul.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Te întreabă dacă vrei zahăr: nu, spus politicos.", // nieuw, nalezen
+    'c.freetime.a.why': "Te întreabă de sport: spui care este și mai adaugi ceva.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Te întreabă de când: câte zile, și că se agravează.", // nieuw, nalezen
+    'c.gpvisit.a.why': "Te întreabă dacă iei medicamente: da, câte și când.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Te întreabă când vine bebelușul: luna, și că este primul.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Te întreabă dacă ești pe listă: da, și de când.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Te întreabă care este problema: ce vezi și unde, cu fotografii.", // nieuw, nalezen
+    'c.energybill.a.why': "Te întreabă de ce factura este mare: spui motivul.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "Îți cer DigiD-ul: nu, pentru că este doar al tău.", // nieuw, nalezen
+    'c.childmoney.a.why': "Te întreabă de venitul tău: nu știi exact, deci estimezi.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Te întreabă cum este acasă: nu este bine, și vrei să vorbești.", // nieuw, nalezen
+    'c.safehelp.a.why': "Te întreabă dacă să meargă cineva cu tine: da, preferi să mergi cu cineva.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Te întreabă ce este zgomotul: un avertisment, și ce trebuie făcut.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Te întreabă de un pachet de urgență: da, și ce este în el.", // nieuw, nalezen
   },
 };
 

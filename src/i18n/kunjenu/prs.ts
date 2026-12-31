@@ -190,7 +190,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "می‌توانم بگویم که فشار خیلی بلند است.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "می‌توانم در وقت تسلیمی بگویم که چه شده است.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "می‌توانم از کسی بخواهم که آن را دوباره نشان بدهد.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "می‌توانم بگویم که با من رفتار متفاوت می‌شود.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "می‌توانم پرداخت قسطی بخواهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "می‌توانم بگویم که بدون آموزش با ریچ‌تراک کار نمی‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -245,6 +244,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "می‌توانم وقت ملاقات خود در شاروالی را تغییر بدهم.", // nieuw, nalezen
     'kjn.u.caseworker.2': "می‌توانم بگویم که در کدام رشتهٔ کاری دنبال کار هستم.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "گفته می‌توانم که از کجا هستم و کجا زندگی می‌کنم.", // nieuw, nalezen
+    'kjn.u.family.2': "دربارهٔ فامیلم چیزی گفته می‌توانم.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "در دکان پرسیده می‌توانم که یک چیز کجاست.", // nieuw, nalezen
+    'kjn.u.groceries.2': "یک سایز دیگر خواسته می‌توانم.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "گفته می‌توانم که ساعت چند است.", // nieuw, nalezen
+    'kjn.u.clock.2': "تاریخ با روز و ماه را فهمیده می‌توانم.", // nieuw, nalezen
+    'kjn.u.clock.3': "عددها را تا هزار فهمیده می‌توانم.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "می‌توانم بگویم کسی کی است.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "می‌توانم بگویم کجا درد می‌کند.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "می‌توانم بگویم چه وقت کار می‌کنم: روز، بعد از چاشت یا شب.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "می‌توانم قصه کنم در وقت آزادم چه کار را خوش دارم.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "به داکتر گفته می‌توانم که چه تکلیف دارم.", // nieuw, nalezen
+    'kjn.u.doctor.2': "از داکتر خانوادگی وقت گرفته می‌توانم.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "گفته می‌توانم که چه چیز در خانه‌ام خراب است.", // nieuw, nalezen
+    'kjn.u.findhome.2': "پرسیده می‌توانم که به قسط پرداخته می‌توانم یا نه.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "گفته می‌توانم که عایدم تغییر کرده است.", // nieuw, nalezen
+    'kjn.u.digid.2': "گفته می‌توانم که کد خود را به کسی نمی‌دهم.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "گفته می‌توانم که کمک ضرورت دارم.", // nieuw, nalezen
+    'kjn.u.safehome.2': "پرسیده می‌توانم که یک گپ محرم است یا نه.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "پرسیده می‌توانم که در هشدار چه نوشته است.", // nieuw, nalezen
+    'kjn.u.alert.2': "گفته می‌توانم که در بستهٔ عاجل چه است.", // nieuw, nalezen
   },
 };
 

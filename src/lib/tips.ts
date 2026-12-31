@@ -1,5 +1,8 @@
 import { useSyncExternalStore } from 'react';
+import type { Source } from '../content/sources';
+import type { DutchHints } from '../content/tipDutch';
 import type { CultureTip } from '../content/tipTypes';
+import type { HelpPart } from './helpParts';
 
 /**
  * The one place where the app asks for a "Zo werkt het hier" tip. The tips and their long texts
@@ -74,4 +77,15 @@ export function taalTips(): CultureTip[] {
  */
 export function chatWhy(replyId: string): { id: string; en: string } | undefined {
   return register?.chatWhy(replyId);
+}
+
+/** For HelpSay's `cut`: finds the Dutch in a tip's texts, so the Dutch voice says it (src/content/tipDutch.ts). */
+export const cutDutch = (hints?: DutchHints) => (text: string): HelpPart[] | undefined => register?.cutDutch(text, hints);
+
+/**
+ * The official pages behind a tip or a rule card (src/content/sources), for "Bron"
+ * (src/components/SourceNote.tsx). They come with the tips, which every lesson waits for.
+ */
+export function sourcesOf(id: string): Source[] {
+  return register?.sourcesHere(id) ?? [];
 }

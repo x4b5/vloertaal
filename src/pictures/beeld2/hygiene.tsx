@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, Shade, Shine, Sparkle } from '../kit';
+import { Sparkle, Ground, Hand, PAL, Shade, Shine } from '../kit';
 
 /** Blue disposable (nitrile) gloves: the kit's hand in glove colours [base, shade]. */
 const GLOVE: [string, string] = [PAL.blueLight, PAL.blue];

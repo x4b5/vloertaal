@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { PAL, Shine } from '../kit';
 
 export default {
@@ -23,8 +23,8 @@ export default {
       <path d="M30 57Q30 52 35 52H105Q110 52 110 57V62H30Z" fill={PAL.sky} />
       <rect x="36" y="67" width="26" height="31" rx="2.5" fill={PAL.ice} />
       <svg x="36" y="67" width="26" height="31" viewBox="0 0 26 31" overflow="hidden">
-        <g transform="translate(13 36) scale(0.3) translate(-60 -96)">
-          <CastHead who="amina" expr="neutral" gaze={[0, 0]} bold />
+        <g transform="translate(12.4 29.5) scale(0.3) translate(-60 -96)">
+          <Kop who="amina" expr="neutral" gaze={[0, 0]} />
         </g>
       </svg>
       <path d="M68 72H102M68 81H96M68 90H90" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" />

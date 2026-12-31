@@ -1,8 +1,16 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
+import { wachtruimte } from '../echt/figspul';
+import { kamerdeur } from '../echt/vakdingen';
 import type { JSX } from 'react';
-import type { CharacterId } from '../../components/Characters';
 import { Bust } from '../bust';
-import { Bubble, Clock, Dots, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from '../kit';
-import { PoseFrame, poseParts } from '../poses';
+import { Dots } from '../kitMeer';
+import { Ground, Hand, PAL, r1, Shade, Shine, SKIN } from '../kit';
+import { Bubble, Clock } from '../kitMeer';
+import { Pose } from '../poses';
+import { Zijstoel } from '../zitten';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** Amina from behind: her headscarf and shoulders, the middle of the bottom edge at (x, y); about 58 wide and 62 tall at s = 1. */
 const aminaBack = (x: number, y: number, s: number) => (
@@ -14,43 +22,6 @@ const aminaBack = (x: number, y: number, s: number) => (
     <path d="M-9 -50Q-7 -55.6 -2.6 -57" fill="none" stroke={PAL.purpleLight} strokeWidth="2.6" opacity=".7" />
   </g>
 );
-
-/** A chair of the waiting room from the front: a blue back and seat on steel legs, the middle of the seat's front edge at (x, y). */
-const chair = (x: number, y: number, floor: number) => (
-  <g>
-    <path d={`M${x - 9} ${y + 2}V${floor}M${x + 9} ${y + 2}V${floor}`} stroke={PAL.steelDark} strokeWidth="2.6" />
-    <rect x={x - 11} y={y - 25} width="22" height="19" rx="2" fill={PAL.blue} />
-    <path d={`M${x + 6} ${y - 25}H${x + 9}Q${x + 11} ${y - 25} ${x + 11} ${y - 23}V${y - 8}Q${x + 11} ${y - 6} ${x + 9} ${y - 6}H${x + 6}Z`} fill={PAL.blueShade} />
-    <rect x={x - 12} y={y - 4} width="24" height="7" rx="1.6" fill={PAL.blueLight} />
-    <path d={`M${x - 12} ${y + 1}H${x + 12}V${y + 1.6}Q${x + 12} ${y + 3} ${x + 10.4} ${y + 3}H${x - 10.4}Q${x - 12} ${y + 3} ${x - 12} ${y + 1.6}Z`} fill={PAL.blueShade} />
-  </g>
-);
-
-/** A cast member sitting on a chair, seen from the front, the hands in the lap: the hip at (x, y), the knees towards us. */
-const sitter = (who: CharacterId, x: number, y: number, s: number, legs: [string, string]) => {
-  const p = poseParts({ who, x: 0, y: 0, near: [[5, 3], [5.4, 23]], far: [[-5, 3], [-5.4, 23]], nearArm: [[13.4, -13], [6, -4]], farArm: [[-13.4, -13], [-6, -4]], gaze: [0, 0], expr: 'neutral' });
-  const leg = (k: number) => (
-    <g>
-      {/* The shin, in the shade under the knee */}
-      <path d={limb([k * 6.4, 8], [k * 6, 22], 8.6, 7)} fill={legs[1]} />
-      {/* The shoe from the front */}
-      <path d={`M${k * 6.2 - 5} 28Q${k * 6.2 - 5} 21 ${k * 6.2} 21Q${k * 6.2 + 5} 21 ${k * 6.2 + 5} 28Z`} fill={PAL.slate} />
-      {/* The thigh, foreshortened: it comes towards us and ends in the knee */}
-      <path d={limb([k * 5, 0], [k * 6.4, 7], 10.4, 10.4)} fill={legs[0]} stroke={legs[1]} strokeWidth="1" />
-    </g>
-  );
-  return (
-    <PoseFrame x={x} y={y} s={s}>
-      {p.farArm}
-      {p.body}
-      {leg(-1)}
-      {leg(1)}
-      {p.nearArm}
-      <path d={limb([-13.4, -13], [-5, -3.6], 6.2, 5)} fill={who === 'jada' ? SKIN.jada[0] : PAL.green} />
-      <circle cx="-3.4" cy="-2.8" r="2.8" fill={SKIN[who][0]} />
-    </PoseFrame>
-  );
-};
 
 /** The page of "de kopie": a red heading, a photo and lines, 40 wide and 50 tall, its top left at (x, y). */
 const page = (x: number, y: number) => (
@@ -71,13 +42,13 @@ export default {
   // not the job interview side by side on a bench.)
   'w.klantmanager': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={39} y={88} scale={0.68} expr="pleased" talk bold />
-      <Bubble x={68} y={12} w={42} h={24} tail="left"><Dots cx={89} cy={24} gap={10.5} r={3.4} color={PAL.sky} /></Bubble>
-      {/* The desk: the top, seen a little from above, and the closed front */}
-      <path d="M12 78H108L114 94H6Z" fill={PAL.card} />
-      <rect x="6" y="94" width="108" height="5" rx="1" fill={PAL.cardShade} />
-      <rect x="10" y="99" width="100" height="15" fill={PAL.cardDark} />
+      <Plaats who="henk" x={34} k={0.56}>
+        <Bust who="henk" x={34} y={84} scale={0.56} expr="pleased" talk bold />
+      </Plaats>
+      <Bubble x={56} y={4} w={38} h={22} naar={[47, 52, 64]}><Dots cx={75} cy={15} gap={9} r={3} color={PAL.sky} /></Bubble>
+      {tafelvlak()}
       {/* The open file with the papers */}
+      <g transform="translate(-4 26) scale(.92)">
       <path d="M17 77H40L41 74H52L53 77H64L68 92.6H13Z" fill={PAL.yellowShade} transform="translate(0 1.2)" />
       <path d="M17 77H40V92.6H13Z" fill={PAL.yellow} />
       <path d="M40 77L41 74H52L53 77H64L68 92.6H40Z" fill={PAL.yellowLight} />
@@ -86,8 +57,10 @@ export default {
       <path d="M43 78.6H60L62.6 90.6H43.6Z" fill={PAL.white} />
       <path d="M23 82H34M22 86.4H31M53 82H58M53.4 86.4H59.4" stroke={PAL.steel} strokeWidth="2" />
       <rect x="45.4" y="80.6" width="5.4" height="7" rx=".6" fill={PAL.sky} />
+      </g>
+      <Armen who="henk" x={34} k={0.56} dy={-3} />
       {/* The visitor on our side of the desk */}
-      {aminaBack(84, 118, 1.02)}
+      {aminaBack(90, 121, 1.02)}
     </g>
   ),
 
@@ -119,26 +92,29 @@ export default {
     </g>
   ),
 
-  // "de wachtkamer": the waiting room — a row of blue chairs against the wall, two people sit and
-  // wait, one chair is free; the clock above it and the closed door of the talk room.
+  // "de wachtkamer": the waiting room — two people on blue chairs sit and wait, facing
+  // each other, a low table with a magazine between them; the clock above it and the closed door of the talk room.
   'w.wachtkamer': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The wall and the floor */}
-      <rect x="4" y="8" width="112" height="90" rx="3" fill="#dcebe6" />
-      <path d="M4 90H116V104Q116 107 113 107H7Q4 107 4 104Z" fill={PAL.silverShade} />
+      {wachtruimte()}
       {/* The door */}
-      <rect x="87" y="28" width="25" height="64" rx="1.4" fill={PAL.woodShade} />
-      <rect x="89.6" y="30.6" width="19.8" height="61.4" fill={PAL.wood} />
-      <rect x="93" y="36" width="13" height="16" rx="1" fill={PAL.ice} />
-      <path d="M92.6 64H97.4" stroke={PAL.slateDark} strokeWidth="3" />
-      {/* The clock over the free chair */}
+      <g transform="translate(78.6 15.8) scale(.52 .72)">{kamerdeur()}</g>
+      {/* The clock */}
       <Clock cx={46} cy={27} r={14} hour={10} minute={10} rim={PAL.slate} rimShade={PAL.slateDark} />
-      {/* The chairs, and the two who wait */}
-      {chair(19, 76, 97)}
-      {chair(46, 76, 97)}
-      {chair(73, 76, 97)}
-      {sitter('amina', 19, 73, 0.94, [PAL.navyRim, PAL.navy])}
-      {sitter('jada', 73, 73, 0.94, [PAL.blue, PAL.blueShade])}
+      {/* The two who wait, facing each other */}
+      {/* The low table with a magazine */}
+      <path d="M42 90V97M54 90V97" stroke={PAL.woodShade} strokeWidth="2.6" />
+      <rect x="38" y="86" width="20" height="4.6" rx="1.2" fill={PAL.wood} />
+      <path d="M43 86L45 83.4H54L52 86Z" fill={PAL.red} />
+      <Zijstoel x={19} y={72.6} s={0.95} />
+      <Pose who="amina" x={19} y={72.6} s={0.95} expr="neutral" thighFront
+        near={[[17, 0.8], [18, 22]]} far={[[15, 1.4], [15.6, 22]]}
+        nearArm={[[2, -11.4], [10.5, -3.4]]} farArm={[[10, -13], [19.5, -4.6]]} />
+      <Zijstoel x={77} y={72.6} s={0.95} left />
+      <Pose who="jada" x={77} y={72.6} s={0.95} expr="neutral" thighFront left
+        near={[[17, 0.8], [18, 22]]} far={[[15, 1.4], [15.6, 22]]}
+        nearArm={[[2, -11.4], [10.5, -3.4]]} farArm={[[10, -13], [19.5, -4.6]]} />
     </g>
   ),
 
@@ -192,7 +168,7 @@ export default {
       <circle cx="28" cy="82" r="4.6" fill={PAL.leaf} />
       {/* The slot at the front, and the same page coming out of it */}
       <rect x="50" y="56" width="50" height="6" rx="1.4" fill={PAL.slateDark} />
-      {page(55, 59)}
+      <Film ms={3400} draw={(t) => <><clipPath id="kopie-uit"><path d="M46 59H104V116H46Z" /></clipPath><g clipPath="url(#kopie-uit)">{page(55, r1(59 - 53 * (1 - zacht(t, 0.16, 0.9))))}</g></>} />
     </g>
   ),
 
@@ -210,12 +186,7 @@ export default {
         <Clock cx={85} cy={51} r={16} hour={3} minute={0} />
         <path d="M70 36L100 66M100 36L70 66" stroke={PAL.red} strokeWidth="5" />
       </g>
-      <Bust who="jada" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'hold', x: 65, y: 90, rotate: 2, scale: 0.6, mirror: true, elbow: [76, 114], hold: (
-        <g transform="rotate(6 60 62)">
-          <rect x="53" y="44" width="14" height="34" rx="2.4" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2" />
-          <rect x="55.4" y="48" width="9.2" height="25" rx="1.2" fill={PAL.skyShade} />
-        </g>
-      ) }]} />
+      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'bel', x: 60, y: 89, rotate: 2, scale: 0.6, elbow: [76, 114] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

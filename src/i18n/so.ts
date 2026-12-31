@@ -97,7 +97,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: "Koodhkaasi sax ma aha. Mar kale isku day.", // nieuw, nalezen // nagelezen AI 28 nov
     unlock: "Fur", // nieuw, nalezen // nagelezen AI 28 nov
     sector: "Shaqadaada", // nieuw, nalezen // nagelezen AI 28 nov
-    chooseSector: "Xaggee ka shaqaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: 'Waaxdee ayaad ka shaqaysaa?', // nieuw, nalezen
     countryTitle: "Dalkee ayaad ka shaqaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     countryHint: 'Waxaad helaysaa erayada iyo talooyinka dalkaas.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
     onePhoneTitle: "Waxa aad baranayso waxay ku jiraan taleefankan oo keliya.", // nieuw, nalezen (één telefoon, 20 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: "Maanta ku celi", // nieuw, nalezen // nagelezen AI 28 nov
     reviewTodayN: { one: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo", other: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo" }, // nieuw, nalezen // nagelezen AI 28 nov
     notSureYet: "Weli ma hubo", // nieuw, nalezen // nagelezen AI 28 nov
+    lifeChoice: 'Waxaan u baranayaa nolol maalmeedka', // nieuw, nalezen
+    homeTitle: 'Xaggee ku nooshahay?',
+    homeHint: 'Waxaad helaysaa casharrada guriga, caafimaadka iyo lacagta ee meeshaas.', // nieuw, nalezen
+    borderNote: 'Dalka aad ku nooshahay iyo dalka aad ka shaqayso way kala duwan yihiin. Arrintani way kuu duwanaan kartaa. Talo bilaash ah weydii GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: "Saadka iyo bakhaarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Haa, u gudub Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: "Qaybo ahaan", // nieuw, nalezen // nagelezen AI 28 nov
     inOrder: "Siday isugu xigaan", // nieuw, nalezen // nagelezen AI 28 nov
-    searchTopics: "Raadi mawduuc", // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Raadi eray ama mawduuc', // nieuw, nalezen
     searchNone: "Mawduuc leh eraygan ma jiro.", // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: "cashar", other: "casharro" }, // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnitOne: "cashar", // nieuw, nalezen // nagelezen AI 28 nov
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: "Eray cusub: intee waqti ah ayaad u haysaa inaad eegto, dhegeysato oo adigu dhahdo?", // nieuw, nalezen
     wordTimeLots: "Waqti badan", // nieuw, nalezen
     wordTimeMore: "Waqti dheeraad ah", // nieuw, nalezen
+    watchAgain: "Mar kale daawo", // nieuw, nalezen
+    fromEarlier: 'Cashar hore ayay ka timid', // nieuw, nalezen
     wordTimeLess: "Waqti ka yar", // nieuw, nalezen
     wordTimeLittle: "Waqti yar", // nieuw, nalezen
     wordTimeSee: "Erayga ayaa soo baxa", // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: "Si fiican! Ma is-weydaarsanaysaan doorarka oo mar kale ma samaynaysaan?", // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: "Is-weydaarsada doorarka", // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: "Dhammaaday", // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Wada hadal', // nieuw, nalezen
+    gesprekIntro: 'Waxaad maqlaysaa qofka kale. Kadib jumladdaada cod dheer ku dheh.', // nieuw, nalezen
+    gesprekAgain: 'Mar kale, xusuusta ka dheh', // nieuw, nalezen
+    gesprekEnd: 'Waxaad wada hadal dhan ku samaysay af-Hollandiis!', // nieuw, nalezen
     checkStart: "Tan waan aqaan: hubin gaaban", // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: "Tan horey ayaad u taqaan. Mawduucan ma calaamadinaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: "Markaas weli shahaado ma jirto. Waxaad heli doontaa casharrada kadib.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: "Casharro gaagaaban oo taleefankaaga ku jira, iyo caawimaad luqaddaada ah. Akoon looma baahna.", // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: "Ku fur taleefankaaga:", // nieuw, nalezen // nagelezen AI 15 dec
     workTry: "Maanta shaqada ku tijaabi", // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: "Xusuuso weedhan marka aad u baahato", // nieuw, nalezen
     briefjeCoach: 'Su’aal ma qabtaa? Weydii lataliyahaaga:', // nieuw, nalezen
     workTryWhen: "Goorma:", // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: "Markaas dheh:", // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Hal cashar ama ku celinta maanta', // nieuw, nalezen
     infoMore: "Sharax dheeraad ah", // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: "Cod ma jiro, mise codku waa khalad? Fur dejinta taleefankaaga, raadi ‘text-to-speech’ oo soo deji luqaddaada.", // nieuw, nalezen
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Isha xogta', // nieuw, nalezen
+    sourceUpdated: 'Bogga la cusbooneysiiyey: {date}', // nieuw, nalezen
+    sourceChecked: 'Annagu waxaan hubinnay: {date}', // nieuw, nalezen
     lawStale: "Sharraxaaddan waxay ka timid {month}. Xeerarka ugu dambeeyay, eeg Juridisch Loket ama Work in NL.", // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: "Sharraxaaddan waxay ka timid {month}. Xeerarka ugu dambeeyay, eeg justitiehuis ama werk.belgie.be.", // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: "Wax badan ka akhri Vloertaal", // nieuw, nalezen // nagelezen AI 28 nov

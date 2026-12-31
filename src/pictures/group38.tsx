@@ -1,7 +1,11 @@
+import { halvedagblad } from './echt/slotronde3';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Pose } from './poses';
-import { Box, CurveArrow, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow } from './kitMeer';
+import { Box, Ground, Motion, Move, PAL, r1, Sparkle } from './kit';
+import { Doet } from './doet';
+import { Film } from './film';
+import { Reikt } from './reikt';
 
 /**
  * Word pictures, group 38 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -14,25 +18,15 @@ import { Box, CurveArrow, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } fro
  * that grow, and a week of days that are each half filled. "Herstellen" has no picture.
  */
 
-/** A rounded day cell of the week: the left half filled (worked), the right half free. */
-function HalfDay({ x, y, s = 22 }: { x: number; y: number; s?: number }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={s} height={s} rx="4" fill={PAL.mist} />
-      <path d={`M${x + 4} ${y}H${x + s / 2}V${y + s}H${x + 4}A4 4 0 0 1 ${x} ${y + s - 4}V${y + 4}A4 4 0 0 1 ${x + 4} ${y}Z`} fill={PAL.orange} />
-    </g>
-  );
-}
-
 export default {
   // "licht werk": light work — Amina, at ease, holds a small box up on one hand; short lines
   // above it say that it goes up easily. On the intro card the box goes up quickly, then the lines.
   'w.lichtwerk': () => (
     <g>
       {/* The light box lies on her hand; her arm from the shoulder lifts it with ease (6 December 2026) */}
-      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 90, y: 86, rotate: 4, scale: 0.6, elbow: [88, 113], move: { kind: 'turn', turn: 24 }, over: <Box x={76} y={52} w={26} h={20} depth={8} /> }]} />
+      <Reikt ms={3200} momenten={[[0, { x: 74, y: 100, rotate: 70, elbow: [66, 118] }], [0.18, { x: 74, y: 100, rotate: 70, elbow: [66, 118] }], [0.5, { x: 79, y: 78, elbow: [69, 105] }], [0.66, { x: 77, y: 85 }], [0.82, { x: 79, y: 79 }]]} who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'palm', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
       <Move kind="show">
-      <Motion x={92} y={36} dir={-90} spread={50} n={3} len={7} gap={6} color={PAL.sky} width={3.4} />
+      <Motion x={93} y={39} dir={-90} spread={50} n={3} len={7} gap={6} color={PAL.sky} width={3.4} />
       </Move>
     </g>
   ),
@@ -42,17 +36,22 @@ export default {
   'w.zwaarwerk': () => (
     <g>
       <Ground cx={56} cy={105} rx={34} ry={4} />
-      <Pose who="bram" x={48} y={64} s={0.98} lean={-8} emotion="pain" gaze={[1, 0]}
+      {/* He sinks under the box, comes up again and leans back against its weight */}
+      <Doet ms={3800} momenten={[[0, { y: 66.500, lean: -6 }], [0.24, { y: 63.500, lean: -13 }], [0.5, { y: 66.800, lean: -7 }], [0.76, { y: 63.500, lean: -13 }]]} who="bram" x={48} y={64} s={1.04} lean={-11} emotion="pain" gaze={[1, 0]}
         near={[[9, 19], [5, 40]]} far={[[-6, 19], [-9, 40]]}
-        nearArm={[[18, -10], [30, -6]]} farArm={[[14, -14], [26, -12]]}
+        nearArm={[[2, -15], [14.8, -7.4]]} farArm={[[12, -16], [19, -6.4]]}
       >
-        <rect x="12" y="-30" width="34" height="30" rx="1" fill={PAL.card} />
-        <rect x="38" y="-30" width="8" height="30" fill={PAL.cardShade} />
-        <rect x="25" y="-30" width="6" height="10" fill={PAL.tape} />
-      </Pose>
+        <rect x="5" y="-32.4" width="31" height="30" rx="1" fill={PAL.card} />
+        <rect x="29" y="-32.4" width="7" height="30" fill={PAL.cardShade} />
+        <rect x="15" y="-32.4" width="6" height="10" fill={PAL.tape} />
+      </Doet>
       {/* The sweat */}
-      <path d="M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12ZM16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z" fill={PAL.sky} />
-      <Motion x={60} y={104} dir={0} spread={30} n={2} len={6} gap={6} color={PAL.line} width={3} />
+      {[['M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12Z', 0], ['M16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z', 0.5]].map(([d, f]) => (
+        <Film key={d} ms={3800} draw={(t) => {
+          const q = ((3 * (t - 1) + 0.4 + Number(f)) % 1 + 1) % 1 - 0.4 - Number(f) + (Number(f) > 0.5 ? 1 : 0);
+          return <path d={`${d}`} fill={PAL.sky} transform={`translate(${r1(-6 * q)} ${r1(16 * q)})`} />;
+        }} />
+      ))}
     </g>
   ),
 
@@ -61,8 +60,8 @@ export default {
   'w.welkomterug': () => (
     <g>
       {/* He waves, his arm raised from the shoulder (6 December 2026, as "hallo") */}
-      <Bust who="henk" x={54} y={120} scale={0.7} expr="joy" squint reach={[{ side: 'r', x: 104, y: 62, rotate: 6, scale: 0.72, fore: 26, move: { kind: 'wave', turn: -14 } }]} />
-      <Motion x={108} y={26} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
+      <Bust who="henk" x={50} y={120} scale={0.7} expr="joy" squint reach={[{ side: 'r', x: 100, y: 62, rotate: 6, scale: 0.72, fore: 26, move: { kind: 'wave', turn: -14 } }]} />
+      <Motion x={103} y={26} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
       <CurveArrow from={[14, 14]} to={[12, 50]} bend={30} color={PAL.green} width={6} head={11} />
       <Sparkle x={76} y={16} r={6} />
     </g>
@@ -91,22 +90,5 @@ export default {
 
   // "halve dagen": half days — a wall calendar of one week: every day is only half filled in
   // (a memory picture: you work half of each day).
-  'w.halvedagen': () => (
-    <g>
-      <rect x="12" y="26" width="96" height="76" rx="9" fill={PAL.paperShade} />
-      <Shade color={PAL.paperShade} opacity={1} at={[116, 64, 14, 50]}>
-        <rect x="12" y="22" width="96" height="76" rx="9" fill={PAL.white} />
-      </Shade>
-      <path d="M12 31A9 9 0 0 1 21 22H99A9 9 0 0 1 108 31V40H12Z" fill={PAL.red} />
-      <path d="M80 22H99A9 9 0 0 1 108 31V40H80Z" fill={PAL.redShade} opacity=".6" />
-      <rect x="34" y="14" width="6" height="16" rx="3" fill={PAL.slate} />
-      <rect x="80" y="14" width="6" height="16" rx="3" fill={PAL.slate} />
-      <HalfDay x={22} y={48} />
-      <HalfDay x={49} y={48} />
-      <HalfDay x={76} y={48} />
-      <HalfDay x={35} y={74} />
-      <HalfDay x={63} y={74} />
-      <Shine d="M20 34Q20 28 26 28" width={3.5} opacity={0.6} />
-    </g>
-  ),
+  'w.halvedagen': () => halvedagblad(),
 } as Record<string, () => JSX.Element>;

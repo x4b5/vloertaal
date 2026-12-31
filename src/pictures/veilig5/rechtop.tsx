@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, Ground, Tick } from '../kit';
+import { Cross, Tick } from '../kitMeer';
+import { Ground } from '../kit';
 import { Figure } from '../bust';
 import { Pose } from '../poses';
 
@@ -16,12 +17,12 @@ export default {
       {/* Bent over: the back forward, the head down, the arms hanging to the floor */}
       <Pose who="jada" x={25} y={63} s={0.92} lean={50} tilt={8} expr="disappointed" gaze={[1, 0.6]}
         near={[[1.6, 20], [0.4, 39.8]]} far={[[-1.2, 20], [-2.4, 39.8]]}
-        nearArm={[[28.4, 0.6], [29.6, 12.6]]} farArm={[[17.4, -11], [19.6, 0.6]]}
+        nearArm={[[28.4, 0.6], [28, 7.4]]} farArm={[[17.4, -11], [19.6, 0.6]]}
       />
-      <Cross x={16} y={28} r={11.5} />
+      <Cross x={14} y={22} r={9.6} />
       {/* Upright: the back straight, the chin level */}
       <Figure who="jada" x={86} y={103} s={0.94} step={0.2} expr="pleased" />
-      <Tick x={104} y={26} r={11.5} />
+      <Tick x={109} y={15} r={9.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

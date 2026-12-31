@@ -39,7 +39,6 @@ import draaimolen from './hotel/draaimolen';
 import festival from './hotel/festival';
 import podium from './hotel/podium';
 import polsbandje from './hotel/polsbandje';
-import afbouwen from './hotel/afbouwen';
 import dranghek from './hotel/dranghek';
 import menigte from './hotel/menigte';
 import verdwaald from './hotel/verdwaald';
@@ -86,7 +85,6 @@ export default {
   ...festival,
   ...podium,
   ...polsbandje,
-  ...afbouwen,
   ...dranghek,
   ...menigte,
   ...verdwaald,

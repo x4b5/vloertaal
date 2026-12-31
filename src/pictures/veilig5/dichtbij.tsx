@@ -1,3 +1,4 @@
+import { halvloer } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { Box, PAL } from '../kit';
 import { Figure } from '../bust';
@@ -11,14 +12,13 @@ export default {
   'w.dichtbij': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The floor going back to the far wall */}
-      <path d="M0 56H120V120H0Z" fill={PAL.mist} />
-      <path d="M0 56H120" stroke={PAL.steel} strokeWidth="2" />
+      {halvloer()}
       {/* The far box, small at the back */}
-      <Box x={98} y={47} w={12} h={10} depth={4} tape={false} />
+      <Box x={98} y={52} w={12} h={10} depth={4} tape={false} />
       {/* The near box beside her, marked */}
       <ellipse cx="72" cy="104" rx="26" ry="6" fill="none" stroke={PAL.green} strokeWidth="3.4" />
-      <Box x={56} y={74} w={30} h={28} depth={10} />
-      <Figure who="amina" x={32} y={104} s={0.9} step={0.2} expr="pleased" gaze={[1, 0.4]} near={[[17, -54], [25.4, -38]]} />
+      <Box x={56} y={67} w={30} h={35} depth={10} />
+      <Figure who="amina" x={34} y={104} s={0.9} step={0.2} expr="pleased" gaze={[1, 0.4]} near={[[17, -54], [23, -46]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

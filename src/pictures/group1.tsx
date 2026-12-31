@@ -1,36 +1,25 @@
+import { Zon } from './echt/vast';
 import type { JSX } from 'react';
-import { CastHead } from '../components/Characters';
-import { Bubble, CalPage, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Kop } from './leven/kop';
+import { CalPage, Cross, CurveArrow, Tick } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Bubble } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust } from './bust';
+import { Bust, HelmOp } from './bust';
+import { Pose } from './poses';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
-/** A round sun with short rays, centred on (cx, cy). */
-function Sun({ cx = 60, cy = 60, r = 16 }: { cx?: number; cy?: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    return `M${cx + Math.cos(a) * (r + 5)} ${cy + Math.sin(a) * (r + 5)}L${cx + Math.cos(a) * (r + 12)} ${cy + Math.sin(a) * (r + 12)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${cx - r * 0.62} ${cy - r * 0.1}A${r * 0.66} ${r * 0.66} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.62}`} color={PAL.yellowShine} width={3.5} opacity={0.9} />
-    </g>
-  );
-}
-
+/** The brown leather of the boss's chair. */
+const LEATHER = ['#8a5632', PAL.brown];
 
 export default {
   // "hallo": Bram smiles and waves. On the intro card his hand waves to and fro around the wrist,
   // as a real wave (the owner, 30 November 2026: it used to snap back to the side between rounds).
   'w.hallo': () => (
     <g>
-      <Bust who="bram" x={48} y={112} scale={0.72} expr="joy" reach={[{ side: 'r', x: 101, y: 60, rotate: 6, scale: 0.74, fore: 27, move: { kind: 'wave', turn: -14 } }]} />
-      <Motion x={106} y={22} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
+      <Bust who="bram" x={44} y={112} scale={0.72} expr="joy" reach={[{ side: 'r', x: 97, y: 60, rotate: 6, scale: 0.74, fore: 27, move: { kind: 'wave', turn: -14 } }]} />
+      <Motion x={101} y={22} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
     </g>
   ),
 
@@ -39,11 +28,11 @@ export default {
   'w.goedemorgen': () => (
     <g>
       <Move kind="slow" dy={30} once>
-        <Sun cx={30} cy={36} r={15} />
+        <Zon cx={34} cy={38} r={18} />
       </Move>
       {/* She waves, her arm raised from the shoulder (6 December 2026, as "hallo") */}
-      <Bust who="amina" x={50} y={116} scale={0.7} expr="joy" reach={[{ side: 'r', x: 100, y: 58, rotate: 6, scale: 0.72, fore: 26 }]} />
-      <Motion x={106} y={22} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
+      <Bust who="amina" x={48} y={116} scale={0.7} expr="joy" reach={[{ side: 'r', x: 98, y: 58, rotate: 6, scale: 0.72, fore: 26 }]} />
+      <Motion x={103} y={22} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
     </g>
   ),
 
@@ -56,7 +45,7 @@ export default {
   'w.dankjewel': () => (
     <g>
       {/* Jada's hand on her heart, her arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} reach={[{ side: 'l', pose: 'side', x: 33, y: 113, rotate: 58, scale: 0.64, elbow: [13, 127] }]} />
+      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} reach={[{ side: 'l', pose: 'side', x: 33, y: 113, rotate: 58, mirror: true, scale: 0.64, elbow: [13, 127] }]} />
       {/* The coffee, small, held out by Bram's hand */}
       <g transform="translate(96 62) scale(0.56) translate(-86 -66)">
         <Move kind="rise" dy={12}>
@@ -65,17 +54,16 @@ export default {
         <Move kind="rise" dy={12} late>
           <path d="M92 40Q88 34 92 28Q96 22 92 18" fill="none" stroke={PAL.mist} strokeWidth="4.6" strokeLinecap="round" />
         </Move>
-        <path d="M74 58Q66 58 66 66Q66 74 74 74" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
+        <path d="M98 56Q108 55 107 65Q106 75 97 75" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
         <Shade color={PAL.skyShade} opacity={1} at={[102, 66, 9, 30]}>
           <path d="M72 46H100L97 84Q96 88 92 88H80Q76 88 75 84Z" fill={PAL.sky} />
         </Shade>
         <ellipse cx="86" cy="47" rx="13" ry="3" fill={PAL.brown} />
-        {/* Bram's fingers round the cup (the hold pose), his arm from the bottom right edge */}
-        <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={80} mirror />
+        {/* Bram's fist round the handle, his arm from the bottom right edge */}
+        <Hand pose="grip" x={117} y={74} rotate={-50} scale={0.72} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={140} mirror />
       </g>
     </g>
   ),
-
 
   // "ja": yes — Jada answers with a tick in her speech bubble, nodding (no thumbs-up: that
   // gesture is rude in some of the learners' cultures).
@@ -83,7 +71,7 @@ export default {
     <g>
       <Bust who="jada" x={44} y={124} scale={0.74} expr="pleased" bold />
       <path d="M14 40Q10 48 14 56M14 64Q10 72 14 80" fill="none" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" />
-      <Bubble x={64} y={10} w={48} h={42} tail="left">
+      <Bubble x={64} y={10} w={48} h={42} naar={[57.4, 79.2, 74]} zak={16}>
         <Tick x={88} y={31} r={15} />
       </Bubble>
     </g>
@@ -92,7 +80,7 @@ export default {
   // "nee": a flat hand says stop, with a red cross.
   'w.nee': () => (
     <g>
-      <Hand pose="open" x={46} y={108} scale={1.3} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="stop" x={46} y={108} scale={1.3} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
       <Cross x={86} y={36} r={22} />
     </g>
   ),
@@ -113,49 +101,60 @@ export default {
         <CurveArrow from={[47, 58]} to={[74, 58]} bend={18} color={PAL.orange} width={7} head={12} />
       </g>
       {/* He waves goodbye, his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={74} y={124} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 108, y: 74, rotate: 6, scale: 0.62, fore: 24, move: { kind: 'wave', turn: 14 } }]} />
-      <Motion x={112} y={44} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.4} />
+      <Bust who="bram" x={68} y={124} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 102, y: 74, rotate: 6, scale: 0.62, fore: 24, move: { kind: 'wave', turn: 14 } }]} />
+      <Motion x={104} y={44} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.4} />
     </g>
   ),
 
   // "de collega": two co-workers side by side, both in work clothes.
   'w.collega': () => (
     <g>
-      <Bust who="jada" x={84.2} y={114} scale={0.56} expr="pleased" flip />
-      <Bust who="bram" x={35.8} y={114} scale={0.56} expr="pleased" />
+      <Bust who="jada" x={93} y={125} scale={0.76} expr="pleased" flip />
+      <Bust who="bram" x={27} y={125} scale={0.76} expr="pleased" />
     </g>
   ),
 
   // "de baas": the boss in his office (drawing review, 20 December 2026: "de baas" and "de
-  // leidinggevende" were both Henk above his team, so in "which picture?" both were right). Henk in
-  // his tie sits in a high office chair behind a wooden desk with a screen, a window behind him; no
-  // workers, no work gear: the one who runs the firm from his office.
+  // leidinggevende" were both Henk above his team, so in "which picture?" both were right). Henk in a
+  // suit and tie sits in a leather office chair at his desk with a screen, a window behind him; no
+  // workers, no work gear: the one who runs the firm from his office. From the side, as in "gaan zitten"
+  // (24 December 2026, the owner: from the front the chair's back read as a television, and with the legs
+  // under the desk and the hands folded on it he still looked odd): one line from his back to his feet.
   'w.baas': () => (
-    <g>
-      {/* The window behind him, with its blinds half down */}
-      <rect x="4" y="10" width="30" height="40" rx="2" fill={PAL.ice} opacity=".7" />
-      <path d="M6 16H32M6 22H32M6 28H32" stroke={PAL.white} strokeWidth="3" />
-      <rect x="4" y="10" width="30" height="40" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
-      {/* The high back of his office chair */}
-      <rect x="26" y="6" width="68" height="84" rx="16" fill={PAL.steelDark} />
-      <Shine d="M32 24Q32 14 42 11" width={3} opacity={0.35} />
-      <Bust who="henk" x={60} y={95} scale={0.72} expr="pleased" bold />
-      {/* His tie, in the bust's box */}
-      <g transform="translate(60 95) scale(0.72) translate(-60 -134)">
-        <path d="M57 96H63L64.7 100.7L62 115.7H58L55.3 100.7Z" fill={PAL.red} />
-        <rect x="56.2" y="93.8" width="7.6" height="6.3" rx="2" fill={PAL.redShade} />
-      </g>
-      {/* The screen on the desk, seen from the side */}
-      <path d="M104 86V76" stroke={PAL.steelDark} strokeWidth="3" />
-      <rect x="90" y="56" width="28" height="22" rx="2.4" fill={PAL.slateDark} />
-      <rect x="93" y="59" width="22" height="16" rx="1.2" fill={PAL.sky} opacity=".55" />
-      {/* The desk */}
-      <rect x="18" y="94" width="8" height="24" rx="1.4" fill={PAL.woodShade} />
-      <rect x="94" y="94" width="8" height="24" rx="1.4" fill={PAL.woodShade} />
-      <path d="M6 88H114L110 82H10Z" fill={PAL.cardLight} />
-      <rect x="4" y="88" width="112" height="8" rx="1.6" fill={PAL.wood} />
-      <path d="M30 85H52" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".9" />
-      <Shine d="M16 85H28" width={2} opacity={0.5} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={107} rx={54} ry={3.8} />
+      {/* The window, with its blinds half down */}
+      <rect x="68" y="8" width="38" height="25" rx="2" fill={PAL.ice} />
+      <path d="M70 13H104M70 18H104M70 23H104" stroke={PAL.white} strokeWidth="2.4" />
+      <rect x="68" y="8" width="38" height="25" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
+      {/* The chair from the side: the star base with its wheels, the gas lift, the back, the seat */}
+      <path d="M44 97L28 102.6M44 97L60 102.6M44 97V102" stroke={PAL.slate} strokeWidth="4" />
+      {[27.4, 44, 60.6].map((x) => <circle key={x} cx={x} cy="104" r="3.2" fill={PAL.slateDark} />)}
+      <rect x="41.4" y="86" width="5.2" height="12" fill={PAL.steel} />
+      <path d="M22 33Q22.6 28 27.6 28.4Q32 29 32.4 34L35.4 62Q36.4 74 38 83H28.6Q25 70 24 58Z" fill={LEATHER[0]} />
+      <path d="M22 33Q22.6 28 27.6 28.4Q25.4 30 25.8 35L28 58Q29 71 32 83H28.6Q25 70 24 58Z" fill={LEATHER[1]} />
+      <path d="M28 81Q28 79 31 79H61Q65 79 65 83Q65 87.6 61 87.6H33Q28.6 87.6 28 81Z" fill={LEATHER[0]} />
+      <path d="M29 84.6H64.8Q64 87.6 61 87.6H33Q30 87.6 29 84.6Z" fill={LEATHER[1]} />
+      <Pose who="henk" x={43} y={74.6} s={1.15} expr="pleased" thighFront
+        clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, '#5d6a76', PAL.slate]}
+        wear={<>
+          <path d="M-1.6 -77.4L4 -60L8 -77.4Z" fill={PAL.white} />
+          <path d="M3 -76.6H5.8L6.6 -64L4.2 -60.4L2.2 -64.6Z" fill={PAL.red} />
+          <path d="M-1.6 -77.4L4 -60V-44" fill="none" stroke={PAL.navyRim} strokeWidth="1.5" />
+        </>}
+        near={[[21, 0.8], [22.4, 22]]} far={[[19, 1.4], [20, 22]]}
+        nearArm={[[6.4, -9.4], [20.6, -13.2]]} farArm={[[5, -10], [24.6, -13.4]]} />
+      {/* The desk: the top, the far side closed, a drawer, a leg by his knees */}
+      <rect x="86" y="69" width="26" height="36" rx="1.4" fill={PAL.wood} />
+      <path d="M104 69H112V103.6Q112 105 110.6 105H104Z" fill={PAL.woodShade} />
+      <path d="M89.6 80H101M89.6 92H101" stroke={PAL.woodShade} strokeWidth="2" />
+      <rect x="58" y="63" width="57" height="6.4" rx="1.4" fill={PAL.card} />
+      <rect x="58" y="67.2" width="57" height="2.2" rx="1" fill={PAL.cardShade} />
+      {/* The screen from its side, turned to him; the keyboard under his hands */}
+      <path d="M100 62V48M92 62.6H107" stroke={PAL.steelDark} strokeWidth="3" />
+      <path d="M94 35.6L97.4 36V57.4L92.6 57Z" fill={PAL.sky} />
+      <path d="M97 35H100.4Q102 35.4 102 37V54Q102 57 99.4 57.8H96Z" fill={PAL.slateDark} />
+      <path d="M64 63L66 61H82L83 63Z" fill={PAL.slate} />
     </g>
   ),
 
@@ -165,7 +164,10 @@ export default {
   // in his hand (unlike "de baas", Henk in his tie at his desk).
   'w.leidinggevende': () => (
     <g>
-      <g transform="translate(18 -12) scale(0.8)">
+      {/* His team behind him, on either side */}
+      <Bust who="bram" x={11} y={124} scale={0.5} expr="neutral" />
+      <Bust who="jada" x={107} y={124} scale={0.5} expr="neutral" flip />
+      <g transform="translate(4 5) scale(0.96)">
         {/* Hi-vis vest over the jacket; his fingers round the lower end of the radio (the hold pose),
             his arm from the shoulder (6 December 2026) */}
         <Bust who="henk" x={50} y={120} scale={0.7} expr="neutral"
@@ -175,19 +177,16 @@ export default {
             <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
             <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
           </>}
-          reach={[{ side: 'r', pose: 'hold', x: 95, y: 93, rotate: -6, scale: 0.6, elbow: [96, 119], hold: <>
+          reach={[{ side: 'r', pose: 'hold', x: 82, y: 104, rotate: 2, scale: 0.56, elbow: [90, 124], hold: <g transform="translate(-13 11) translate(95 74) scale(.7) translate(-95 -74)">
             <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
             <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
             <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
             <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
-          </> }]} />
+          </g> }]} />
         {/* White leader's helmet */}
-        <HardHat x={50} y={60.5} s={0.42} worn color="white" />
+        <HelmOp x={50} y={120} scale={0.7} wit />
       </g>
-      <Motion x={96} y={16} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
-      {/* His team on the floor, in front of him */}
-      <Bust who="bram" x={26} y={124} scale={0.44} expr="neutral" />
-      <Bust who="jada" x={94} y={124} scale={0.44} expr="neutral" flip />
+      <Motion x={86} y={46} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
     </g>
   ),
 
@@ -195,17 +194,25 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      {/* His fist round the handle (pose "grip"), the handle straight across the fist. A real elbow by
-          his side (before, the elbow sat in the shoulder and the whole arm turned from the chest:
-          owner, 6 December 2026); the forearm swings the hammer about it. */}
-      <Bust who="bram" x={42} y={116} scale={0.68} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 100, y: 92, scale: 0.62, elbow: [80, 104], move: { kind: 'turn', turn: 14 }, hold: (
-        <g transform="rotate(-31 108 87.2)">
-          <path d="M108 94V36" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
-          <rect x="90" y="24" width="36" height="15" rx="4" fill={PAL.slate} />
-          <rect x="90" y="24" width="12" height="15" rx="4" fill={PAL.steel} />
+      {/* He hammers a nail into a block of wood beside him, the hammer away from his body (23 December
+          2026, the owner: with the hammer over his shoulder he seemed to hit his own head). His fist
+          round the end of the handle (pose "grip"), the forearm turns about the elbow. */}
+      <Ground cx={92} cy={112} rx={24} ry={3.4} />
+      <rect x={74} y={100} width={36} height={12} rx="1.4" fill={PAL.wood} />
+      <rect x={74} y={107} width={36} height={5} rx="1.4" fill={PAL.woodShade} />
+      <path d="M97.4 95.4H104.6" stroke={PAL.steelDark} strokeWidth="3" strokeLinecap="round" />
+      <path d="M101 96V101" stroke={PAL.steelDark} strokeWidth="3" />
+      <Bust who="bram" x={30} y={116} scale={0.62} expr="neutral" reach={[{ side: 'r', pose: 'hold', x: 60, y: 90, rotate: 78, scale: 0.52, elbow: [47, 106], move: { kind: 'turn', turn: -34 }, keep: true, hold: (
+        <g transform="translate(66.6 87.2) rotate(-6)">
+          <path d="M-8 0H30" stroke={PAL.wood} strokeWidth="6" strokeLinecap="round" />
+          <path d="M-8 1.8H30" stroke={PAL.woodShade} strokeWidth="2" strokeLinecap="round" />
+          <g transform="rotate(6 34 0)">
+            <rect x="28" y="-12" width="12" height="20" rx="2" fill={PAL.slate} />
+            <rect x="26.6" y="7" width="14.8" height="8" rx="2" fill={PAL.steel} />
+          </g>
         </g>
       ) }]} />
-      <Motion x={70} y={28} dir={-150} spread={60} len={8} gap={8} color={PAL.sky} width={3.6} />
+      <Motion x={106} y={58} dir={-60} spread={60} len={7} gap={7} color={PAL.sky} width={3.4} />
     </g>
   ),
 
@@ -220,9 +227,26 @@ export default {
       <rect x="51" y="44" width="18" height="4" rx="2" fill={PAL.white} opacity=".9" />
       <rect x="28" y="58" width="32" height="36" rx="5" fill="#e3f5ff" />
       <g transform="translate(28 58) scale(0.3) translate(7 2)">
-        <CastHead who="amina" expr="pleased" />
+        <Kop who="amina" expr="pleased" />
       </g>
       <path d="M66 66H92M66 78H86M66 88H90" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
+    </g>
+  ),
+  'w.nieuw': () => (
+    <g>
+      <Ground cy={91} rx={38} />
+      <HardHat x={56} y={83.2} s={0.8} />
+      {/* Tag on a string */}
+      <path d="M86 86Q96 88 98 76" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <g transform="rotate(18 100 66)">
+        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.okShade} transform="translate(0 3)" />
+        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.ok} />
+        <circle cx={100} cy={59} r="2.4" fill={PAL.white} />
+        <path d="M96 68H104M96 74H102" stroke={PAL.lime} strokeWidth="2.2" strokeLinecap="round" />
+      </g>
+      <Sparkle x={20} y={34} r={12} />
+      <Sparkle x={58} y={18} r={8} />
+      <Sparkle x={86} y={28} r={6} color={PAL.yellowShade} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

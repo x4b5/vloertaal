@@ -1,3 +1,4 @@
+import { hangslot } from '../echt/elfde';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine } from '../kit';
 
@@ -42,11 +43,7 @@ export default {
       <rect x="106" y="22" width="5" height="80" fill={PAL.slateDark} />
       <rect x="95" y="17" width="18" height="7" rx="2.5" fill={PAL.slateDark} />
       <Shine d="M12 30V70" width={2.4} opacity={0.4} />
-      {/* The padlock where the leaves meet */}
-      <path d="M55 64V58Q55 52 60.5 52Q66 52 66 58V64" fill="none" stroke={PAL.steel} strokeWidth="3.4" />
-      <rect x="52" y="62" width="17" height="14" rx="3" fill={PAL.yellow} />
-      <rect x="62" y="62" width="7" height="14" rx="3" fill={PAL.yellowShade} />
-      <circle cx="59" cy="68" r="2" fill={PAL.slateDark} />
+      {hangslot()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

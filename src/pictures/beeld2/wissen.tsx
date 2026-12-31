@@ -1,39 +1,9 @@
-import type { JSX, ReactNode } from 'react';
-import { CurveArrow, PAL, Shade } from '../kit';
-
-const SCREEN = '#e3f5ff';
-
-/**
- * The smartphone of "het bericht" (group11); the screen is x+4..x+w-4, y+7..y+h-7. Its slate body has
- * a rim one step lighter (steelDark), so it reads on the dark card.
- */
-function Phone({ x, y, w = 44, h = 80, children }: { x: number; y: number; w?: number; h?: number; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={SCREEN} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
-
-/** The landscape photo of "de foto" (sun, hills) in a white print; (x, y) = top left. */
-function Photo({ x, y, w, h, rot = 0 }: { x: number; y: number; w: number; h: number; rot?: number }) {
-  const b = 3;
-  return (
-    <g transform={`rotate(${rot} ${x + w / 2} ${y + h / 2})`}>
-      <rect x={x + 1.5} y={y + 2.5} width={w} height={h} rx="2" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.white} />
-      <rect x={x + b} y={y + b} width={w - 2 * b} height={h - 2 * b} rx="1" fill={PAL.ice} />
-      <circle cx={x + w * 0.68} cy={y + h * 0.32} r={h * 0.13} fill={PAL.yellow} />
-      <path d={`M${x + b} ${y + h * 0.72}Q${x + w * 0.3} ${y + h * 0.42} ${x + w * 0.55} ${y + h * 0.66}Q${x + w * 0.75} ${y + h * 0.52} ${x + w - b} ${y + h * 0.64}V${y + h - b}H${x + b}Z`} fill={PAL.green} />
-    </g>
-  );
-}
+import { Photo } from '../gedeeld';
+import { Telefoon } from '../echt/vast';
+import type { JSX } from 'react';
+import { CurveArrow } from '../kitMeer';
+import { PAL, Shade } from '../kit';
+import { Langs } from '../film';
 
 /** A grey waste bin (the delete sign of a phone): a tapered body with grooves, and its lid lifted open. */
 function Bin({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -61,10 +31,11 @@ export default {
   // arrow. The pair differs only in where the arrow goes: up to the globe, or down into the bin.
   'w.wissen': () => (
     <g strokeLinejoin="round">
-      <Phone x={10} y={26} w={46} h={80}>
+      <Telefoon x={10} y={26} w={46} h={80}>
         <rect x={17} y={46} width={32} height={30} rx="2" fill="none" stroke={PAL.line} strokeWidth="2.4" strokeDasharray="5 4" />
-      </Phone>
-      <Photo x={72} y={54} w={26} h={24} rot={10} />
+      </Telefoon>
+      {/* Off the phone, along the arrow, into the bin */}
+      <Langs ms={2800} at={[85, 66]} weg={[[0, -52, -5, -10], [0.18, -52, -5, -10], [0.46, -26, -36, 0], [0.62, -8, -34, 6], [0.84, 0, 0]]}><Photo x={72} y={54} w={26} h={24} rot={10} /></Langs>
       <Bin x={66} y={72} w={36} h={34} />
       <CurveArrow from={[36, 42]} to={[79, 53]} bend={22} color={PAL.sky} width={7} head={12} />
     </g>

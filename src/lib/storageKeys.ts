@@ -26,6 +26,7 @@ export const KEYS = {
   topicsOrder: 'vloertaal:topicsOrder',
   aboutNl: 'vloertaal:aboutNl',
   coachNl: 'vloertaal:coach-nl',
+  sayOff: 'vloertaal:say-off',
   samenHelp: 'vloertaal:samen-help',
   reminderTime: 'vloertaal:reminder-time',
   offlineAuto: 'vloertaal:offline-auto',
@@ -34,9 +35,11 @@ export const KEYS = {
 
   // Seen or asked already.
   greeted: 'vloertaal:greeted',
+  welcomed: 'vloertaal:welkom',
   feel: 'vloertaal:gevoel',
   keepOffered: 'vloertaal.keepOffered',
   backupNudge: 'vloertaal:backup-nudge',
+  homeAsked: 'vloertaal:home-asked',
   workTry: 'vloertaal:work-try',
   workTryAsk: 'vloertaal:work-try-ask',
   firstTimes: 'vloertaal:first-times',

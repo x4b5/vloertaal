@@ -1,5 +1,18 @@
+import { brandplek } from './echt/zesentwintigste';
+import { afzuigkap, werkbank } from './echt/werktuig';
+import { bout } from './echt/metaal';
+import { schuifmaat } from './echt/werkplaats';
+import { passenVoor } from './echt/werkplaats';
+import { passenStuk } from './echt/werkplaats';
+import { passenBlok } from './echt/werkplaats';
+import { meetlintHoog } from './echt/werkplaats';
+import { staalblok } from './echt/werkplaats';
+import { Rook } from './echt/rook';
+import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, r1, twinkle, type Pt } from './kit';
+import { Arrow, CurveArrow, Tick } from './kitMeer';
+import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1, type Pt } from './kit';
+import { Film } from './film';
 
 /**
  * Word pictures, group 48 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -42,21 +55,6 @@ function Dim({ from, to, color, width, head }: { from: Pt; to: Pt; color: string
   );
 }
 
-/** A rising heat wave: a wavy line from (x, y) up over `h` units. */
-function Wave({ x, y, h, color, opacity = 1 }: { x: number; y: number; h: number; color: string; opacity?: number }) {
-  const q = h / 4;
-  return (
-    <path
-      d={`M${x} ${y}Q${x - 6} ${y - q} ${x} ${y - 2 * q}Q${x + 6} ${y - 3 * q} ${x} ${y - h}`}
-      fill="none"
-      stroke={color}
-      strokeWidth="4.5"
-      strokeLinecap="round"
-      opacity={opacity}
-    />
-  );
-}
-
 export default {
   // "de tekening": the technical drawing — a light-blue sheet with the outline of a part and thin
   // grey dimension lines with arrow ends above it and beside it (no digits).
@@ -78,49 +76,17 @@ export default {
   // dimension line above gives the whole length.
   'w.maat': () => (
     <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <Shade color={PAL.slate} opacity={0.5} at={[108, 90, 20, 30]}>
-        <rect x="22" y="70" width="84" height="32" rx="2" fill={PAL.steel} />
-      </Shade>
-      <Shine d="M28 96H52" width={2.6} opacity={0.5} />
-      {/* The tape along the top of the part */}
-      <rect x="20" y="64" width="88" height="8" rx="1" fill={PAL.yellow} />
-      <path d="M30 64V68M40 64V70M50 64V68M60 64V70M70 64V68M80 64V70M90 64V68M100 64V70" stroke={PAL.ink} strokeWidth="1.4" />
-      <rect x="104" y="62" width="4" height="12" rx="1" fill={PAL.steelDark} />
-      {/* The case */}
-      <rect x="6" y="52" width="24" height="26" rx="3" fill={PAL.yellowShade} />
-      <rect x="6" y="52" width="22" height="24" rx="3" fill={PAL.yellow} />
-      <circle cx="17" cy="64" r="6" fill={PAL.slate} />
-      {/* The measure: a red mark and the dimension line */}
-      <path d="M106 58V80" stroke={PAL.red} strokeWidth="3" strokeLinecap="round" />
-      <path d="M22 48V30M106 48V30" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-      <Dim from={[24, 38]} to={[104, 38]} color={PAL.sky} width={6} head={12} />
+      {staalblok()}
+      {meetlintHoog()}
+      <Dim from={[32, 34]} to={[111, 50]} color={PAL.sky} width={6} head={12} />
     </g>
   ),
 
   // "de schuifmaat": the caliper — a steel beam with marks, a fixed jaw and a sliding dark-blue jaw;
   // a small blue disc sits between the jaws.
   'w.schuifmaat': () => (
-    <g transform="translate(0 4)">
-      {/* The part that is measured */}
-      <Shade color={PAL.blueShade} opacity={1} at={[52, 72, 10, 22]}>
-        <circle cx="37.5" cy="70" r="13.5" fill={PAL.blue} />
-      </Shade>
-      <Shine d="M29 66Q30 60 36 59.5" width={2.6} opacity={0.6} />
-      {/* The fixed jaw and the beam */}
-      <path d="M10 32H24V90L15 80V48H10Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M14 32V20L23 32Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="10" y="32" width="100" height="15" rx="2" fill={PAL.mist} />
-      <rect x="10" y="42" width="100" height="5" rx="2" fill={PAL.steel} />
-      <path d="M30 33V39M38 33V37M46 33V39M86 33V39M94 33V37M102 33V39" stroke={PAL.slate} strokeWidth="1.8" strokeLinecap="round" />
-      {/* The sliding jaw: on the intro card it slides in and closes on the disc */}
-      <Move kind="from" dx={30}>
-        <path d="M51 46H61V80L51 90Z" fill={PAL.navy} stroke={PAL.navy} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M52 30V20L60 30Z" fill={PAL.navy} stroke={PAL.navy} strokeWidth="2" strokeLinejoin="round" />
-        <rect x="50" y="28" width="30" height="23" rx="3" fill={PAL.navy} />
-        <rect x="57" y="34" width="17" height="7" rx="1.5" fill={PAL.mist} />
-        <circle cx="73" cy="54" r="5" fill={PAL.navyShade} />
-      </Move>
+    <g>
+      {schuifmaat()}
     </g>
   ),
 
@@ -129,69 +95,21 @@ export default {
   // Once and slowly (it fits in: it happens once).
   'w.passen': () => (
     <g>
-      <Ground cx={60} cy={104} rx={46} ry={4} />
-      <Shade color={PAL.slate} opacity={0.5} at={[106, 80, 22, 40]}>
-        <path d="M16 62H42V88H78V62H104V102H16Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="3" strokeLinejoin="round" />
-      </Shade>
+      {passenBlok()}
       <Move kind="from" dy={-26} once>
-        <Shade color={PAL.yellowShade} opacity={1} at={[82, 62, 12, 40]}>
-          <rect x="44" y="40" width="32" height="40" rx="3" fill={PAL.yellow} />
-        </Shade>
-        <Shine d="M49 46V60" color={PAL.yellowShine} width={3} opacity={0.8} />
+        {passenStuk()}
       </Move>
-      <Arrow from={[60, 10]} to={[60, 34]} color={PAL.sky} width={7} head={11} />
+      {passenVoor()}
+      <Arrow from={[60, 6]} to={[60, 26]} color={PAL.sky} width={7} head={11} />
       <Move kind="show">
-        <Tick x={94} y={30} r={14} />
+        <Tick x={99} y={24} r={14} />
       </Move>
     </g>
   ),
 
   // "de bout": the bolt — a steel bolt lying slanted: a six-sided head, a smooth neck, thread and
   // a blunt end (not a point).
-  'w.bout': () => (
-    <g transform="rotate(-35 60 60)">
-      {/* The shank and its thread */}
-      <rect x="36" y="47" width="72" height="26" rx="3" fill={PAL.mist} />
-      <rect x="36" y="64" width="72" height="9" rx="3" fill={PAL.steel} />
-      <path d="M60 47L56 73M69 47L65 73M78 47L74 73M87 47L83 73M96 47L92 73M105 48L101 73" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M40 52H52" width={3} opacity={0.7} />
-      {/* The six-sided head, seen from the side: three faces */}
-      <rect x="12" y="36" width="24" height="48" rx="4" fill={PAL.steel} />
-      <rect x="12" y="50" width="24" height="18" fill={PAL.mist} />
-      <rect x="12" y="68" width="24" height="16" rx="4" fill={PAL.slate} />
-      <rect x="12" y="68" width="24" height="6" fill={PAL.slate} />
-      <rect x="34" y="41" width="6" height="38" rx="2" fill={PAL.slate} />
-    </g>
-  ),
-
-  // "lassen": to weld — a welding torch (red handle, bent neck) on the seam between two steel plates; a
-  // blue-white star of light and sparks where it touches. On the intro card the torch comes down
-  // to the seam, then the light and the sparks.
-  'w.lassen': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <path d="M17 78H58L54 102H10Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M62 78H103L110 102H58Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M57 94L56 101" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-      {/* The torch: a cable, a red handle, a bent steel neck and a nozzle at the seam */}
-      <Move kind="from" dx={8} dy={-22}>
-      <path d="M104 31Q112 34 108 46" fill="none" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M84 34Q68 36 66 62" fill="none" stroke={PAL.steel} strokeWidth="7.5" strokeLinecap="round" />
-      <path d="M66.5 58L65 70" stroke={PAL.slate} strokeWidth="12" strokeLinecap="round" />
-      <path d="M82 34L102 30" stroke={PAL.red} strokeWidth="16" strokeLinecap="round" />
-      <path d="M85 27L86.5 40" stroke={PAL.redShade} strokeWidth="4" strokeLinecap="round" />
-      <Shine d="M90 28L100 26" width={2.8} opacity={0.45} />
-      </Move>
-      {/* The light and the sparks */}
-      <Move kind="show">
-        <Motion x={60} y={80} dir={-160} spread={70} n={3} len={9} gap={22} color={PAL.orange} width={3.6} />
-        <circle cx="26" cy="50" r="3" fill={PAL.yellow} />
-        <circle cx="44" cy="38" r="2.6" fill={PAL.orange} />
-        <path d={twinkle(60, 80, 21)} fill={PAL.ice} />
-        <path d={twinkle(60, 80, 12)} fill={PAL.white} />
-      </Move>
-    </g>
-  ),
+  'w.bout': bout,
 
   // "de laskap": the welding helmet — a dark-blue shield for the whole face, with a small dark
   // green window to look through and a knob at each side. The navy rim for the dark card
@@ -219,19 +137,8 @@ export default {
   'w.rook': () => (
     <g>
       <Ground cx={60} cy={106} rx={24} ry={3.5} />
-      <circle cx="58" cy="87" r="7" fill={PAL.steel} />
       <Move kind="rise" dy={14}>
-      <circle cx="50" cy="73" r="10" fill={PAL.steel} />
-      <circle cx="63" cy="70" r="9" fill={PAL.steel} />
-      <Shade color={PAL.steel} opacity={1} at={[76, 62, 40, 16]}>
-        <g fill={PAL.line}>
-          <circle cx="42" cy="44" r="16" />
-          <circle cx="64" cy="32" r="21" />
-          <circle cx="86" cy="44" r="15" />
-          <circle cx="64" cy="50" r="16" />
-        </g>
-      </Shade>
-      <Shine d="M49 26Q54 18 63 17" color={PAL.paper} width={4} opacity={0.7} />
+        <Rook x={60} y={102} h={98} recht />
       </Move>
       <ellipse cx="60" cy="101" rx="17" ry="6" fill={PAL.slateDark} />
       <ellipse cx="56" cy="99" rx="8" ry="3" fill={PAL.orange} />
@@ -242,59 +149,33 @@ export default {
   // the work goes up into the hood, an arrow shows the way in.
   'w.afzuiging': () => (
     <g>
-      {/* The hose (with ribs) and the hood */}
-      <path d="M66 38C66 12 88 17 126 17" fill="none" stroke={PAL.yellow} strokeWidth="15" />
-      <path d="M66 38C66 12 88 17 126 17" fill="none" stroke={PAL.yellowShade} strokeWidth="15" strokeDasharray="2.6 5.4" />
-      <Shade color={PAL.slate} opacity={0.55} at={[98, 46, 16, 30]}>
-        <path d="M54 34H78L96 54V60H36V54Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      </Shade>
-      <rect x="33" y="55" width="66" height="7" rx="3" fill={PAL.slate} />
+      {afzuigkap()}
       {/* The smoke of the work: on the intro card it rises out of the work up to the hood (it is
           drawn first, so the bench and the work hide it at the start) */}
-      <Move kind="rise" dy={14}>
-        <circle cx="72" cy="83" r="5" fill={PAL.line} />
-        <circle cx="76" cy="73" r="6.5" fill={PAL.line} />
-        <circle cx="68" cy="68" r="5.5" fill={PAL.line} />
-      </Move>
-      {/* The workbench and the work */}
-      <rect x="10" y="96" width="100" height="10" rx="3" fill={PAL.wood} />
-      <path d="M14 98.5H106" stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
-      <rect x="56" y="89" width="30" height="7" rx="1.5" fill={PAL.steel} />
+      <Film ms={4200} draw={(t) => (
+        <>
+          {[0, 0.5].map((f) => {
+            const q = (((t - 1) * 3 + f + 0.5) % 1 + 1) % 1;
+            return (t < 1 || f === 0) && <g key={f} opacity={t >= 1 ? 1 : r1(Math.min(1, q * 4, (1 - q) * 4) * 10) / 10} transform={`translate(0 ${r1(t >= 1 ? 0 : 16 - 32 * q)})`}><Rook x={71} y={92} h={38} recht /></g>;
+          })}
+        </>
+      )} />
+      {werkbank()}
       <CurveArrow from={[26, 90]} to={[50, 66]} bend={-9} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 
   // "afkoelen": to cool down — a hot mug with the last thin wisps of steam, and beside it a thermometer
   // whose column has gone down from the red top to the blue bottom, a blue arrow down beside it.
-  'w.afkoelen': () => (
-    <g>
-      <Ground cx={40} cy={102} rx={30} ry={4} />
-      {/* The mug */}
-      <path d="M58 62H70Q80 62 80 74Q80 86 68 86" fill="none" stroke={PAL.mist} strokeWidth="6" />
-      <Shade color={PAL.paperShade} opacity={1} at={[64, 82, 10, 26]}>
-        <path d="M16 56H62L58 96Q57 101 52 101H26Q21 101 20 96Z" fill={PAL.paper} />
-      </Shade>
-      <path d="M16 56H62" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      <path d="M22 62H54" stroke={PAL.brown} strokeWidth="4" strokeLinecap="round" />
-      <Wave x={30} y={46} h={22} color={PAL.line} opacity={0.8} />
-      <Wave x={46} y={46} h={14} color={PAL.line} opacity={0.6} />
-      {/* The thermometer, the column low and blue */}
-      <rect x="84" y="12" width="12" height="76" rx="6" fill={PAL.paper} stroke={PAL.line} strokeWidth="2" />
-      <circle cx="90" cy="94" r="10" fill={PAL.sky} />
-      <rect x="87" y="60" width="6" height="30" rx="2" fill={PAL.sky} />
-      <rect x="87" y="18" width="6" height="14" rx="2" fill={PAL.redLight} />
-      <path d="M96 24H100M96 40H100M96 56H100M96 72H100" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <Arrow from={[108, 30]} to={[108, 82]} color={PAL.sky} width={6} head={11} />
-    </g>
-  ),
+  'w.afkoelen': afkoelen,
 
   // "de brandwond": the burn, a wound from heat — an open hand with a red patch on the palm and
   // short red lines next to it (it hurts). No blood, no blister.
   'w.brandwond': () => (
     <g>
       <Hand pose="open" x={52} y={100} scale={1.6} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      <ellipse cx="53" cy="76" rx="14" ry="12" fill={PAL.redLight} />
-      <path d="M44 76C44 69 50 67 55 69C61 68 64 73 62 78C62 83 56 85 51 83C47 83 44 80 44 76Z" fill={PAL.red} />
+      {/* Smaller and paler: a burn you recognise, not a raw wound (28 December 2026) */}
+      <g transform="translate(53 72) scale(.78) translate(-53 -72)" opacity=".8">{brandplek()}</g>
       <Motion x={53} y={76} dir={-25} spread={56} n={3} len={10} gap={30} color={PAL.red} width={4} />
     </g>
   ),

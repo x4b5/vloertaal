@@ -2,16 +2,12 @@ import type { JSX } from 'react';
 import { Box, PAL } from '../kit';
 import { Bust } from '../bust';
 
-/** A heart, centred near (x, y), `s` times 1 (the heart of "de vrijwilliger"). */
-const heart = (x: number, y: number, s: number) =>
-  `M${x} ${y - 4 * s}C${x} ${y - 12 * s} ${x - 14 * s} ${y - 12 * s} ${x - 14 * s} ${y - 2 * s}C${x - 14 * s} ${y + 6 * s} ${x} ${y + 12 * s} ${x} ${y + 14 * s}C${x} ${y + 12 * s} ${x + 14 * s} ${y + 6 * s} ${x + 14 * s} ${y - 2 * s}C${x + 14 * s} ${y - 12 * s} ${x} ${y - 12 * s} ${x} ${y - 4 * s}Z`;
-
-/** The lime volunteer's tabard of "de vrijwilliger", with its red heart, in the bust's box. */
+/** The lime volunteer's tabard of "de vrijwilliger", with its white band, in the bust's box. */
 const TABARD = (
   <g>
     <path d="M31 134L32 108Q34 97 46 94L54 94L60 112L66 94L74 94Q86 97 88 108L89 134Z" fill={PAL.lime} />
     <path d="M76 95Q86 98 88 108L89 134L78 134Z" fill={PAL.leaf} opacity=".7" />
-    <path d={heart(60, 119, 0.9)} fill={PAL.red} />
+    <path d="M33 119H89V126H33Z" fill={PAL.white} />
   </g>
 );
 
@@ -36,13 +32,14 @@ function FoodBox({ x, y }: { x: number; y: number }) {
 }
 
 export default {
-  // "het vrijwilligerswerk": the volunteer work — Jada in the lime tabard with the red heart of "de
+  // "het vrijwilligerswerk": the volunteer work — Jada in the lime tabard with the white band of "de
   // vrijwilliger", now at the work itself: she holds out a box of food (bread, apples), as at the
   // food bank. The tabard says "volunteer", the box says "the work". A memory picture ('hook').
   'w.vrijwilligerswerk': () => (
     <g strokeLinejoin="round">
-      <Bust who="jada" x={42} y={124} scale={0.82} expr="pleased" bold wear={TABARD} reach={[
-        { side: 'r', pose: 'side', x: 74, y: 90, rotate: 90, mirror: true, scale: 0.52, elbow: [64, 114], over: <FoodBox x={68} y={70} /> },
+      <Bust who="jada" x={50} y={112} scale={0.8} expr="pleased" bold wear={TABARD} reach={[
+        { side: 'l', pose: 'rand', mirror: true, x: 28, y: 120, rotate: 8, scale: 0.56, elbow: [20, 134], hold: <FoodBox x={30} y={99} /> },
+        { side: 'r', pose: 'rand', x: 81, y: 116, rotate: -10, scale: 0.56, elbow: [88, 132] },
       ]} />
     </g>
   ),

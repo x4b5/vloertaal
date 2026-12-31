@@ -288,6 +288,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "از شما خواسته‌اند در جای نو شروع کنید: بلی، و یک سوال دربارهٔ ساعت.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.phases.a.why': "گفته‌اند کار ختم می‌شود: خوب، و کار دیگر می‌خواهید.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.deductions.a.why': "از یک کسر خبر داده‌اند: می‌پرسید که اجازه است یا نی، و کنترول می‌کنید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.breaking.a.why': "می‌پرسند چه شده است: صادقانه می‌گویید چه افتاد، و اینکه خراب شده است.", // nieuw, nalezen
     'c.agencyhome.a.why': "گفته‌اند زود از خانه بروید: این زود است، و اول مشوره می‌گیرید.", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "گفته‌اند تقسیم اوقات تغییر کرده: خوب، و کدام روز.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -463,6 +464,47 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "پرسیده‌اند که درس چطور پیش می‌رود: چیزی که خوب است، و چیزی که مشکل است.", // nieuw, nalezen
     'c.towork.a.why': "پرسیده‌اند که در کدام رشتهٔ کاری: کار تخنیکی، و وظیفه‌ای که پیش از این داشتید.", // nieuw, nalezen
     'c.passon.a.why': "پرسیده‌اند که آیا چیزی تغییر کرده: بلی، حالا کار می‌کنید، و چند ساعت.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "می‌پرسند از کجا هستید: کشور شما، و حالا کجا زندگی می‌کنید.", // nieuw, nalezen
+    'c.myfamily.a.why': "از خواهر و برادر تان می‌پرسند: بلی، و چند نفر.", // nieuw, nalezen
+    'c.together.a.why': "از آخر هفتهٔ تان می‌پرسند: پیش کی می‌روید، و خبر نو.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "می‌پرسند چه می‌خورید: می‌گویید و همان را می‌پرسید.", // nieuw, nalezen
+    'c.supermarket.a.why': "می‌پرسند رسید می‌خواهید: بلی، و یک خریطه می‌خواهید.", // nieuw, nalezen
+    'c.clothes.a.why': "می‌پرسند کمک می‌خواهید: بلی، و چه می‌پالید.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "می‌پرسند ساعت چند شروع می‌کنید: ساعت، و چطور می‌آیید.", // nieuw, nalezen
+    'c.months1.a.why': "از سالگرهٔ تان می‌پرسند: ماه، و همان را می‌پرسید.", // nieuw, nalezen
+    'c.months2.a.why': "می‌پرسند رخصتی تان چه وقت است: ماه، و چقدر وقت.", // nieuw, nalezen
+    'c.bignumbers.a.why': "می‌پرسند چند تا است: عدد، و این که دوباره حساب کرده‌اید.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "می‌پرسند او کی است: با شما چه نسبت دارد، و نامش.", // nieuw, nalezen
+    'c.feelings.a.why': "می‌پرسند چرا خنده می‌کنید: دلیلش را می‌گویید.", // nieuw, nalezen
+    'c.headtotoe.a.why': "می‌پرسند شکسته است یا نه: نه، ولی می‌گویید درد می‌کند.", // nieuw, nalezen
+    'c.howitlooks.a.why': "می‌پرسند به اندازهٔ کافی دبل است: نه، و چرا.", // nieuw, nalezen
+    'c.whatcolour.a.why': "رنگ را می‌پرسند: رنگ را می‌گویید.", // nieuw, nalezen
+    'c.daynight.a.why': "دربارهٔ شب می‌پرسند: نه، و چه وقت کار می‌کنید.", // nieuw, nalezen
+    'c.seasons.a.why': "دربارهٔ زمستان می‌پرسند: بلی، و کمی بیشتر.", // nieuw, nalezen
+    'c.intown.a.why': "می‌پرسند کجا: جایش را می‌گویید.", // nieuw, nalezen
+    'c.lunchtime.a.why': "می‌پرسند بوره می‌خواهید: نه، با احترام.", // nieuw, nalezen
+    'c.freetime.a.why': "ورزش تان را می‌پرسند: آن را می‌گویید، و یک چیز دیگر هم.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "می‌پرسند از چه وقت: چند روز، و این که بدتر می‌شود.", // nieuw, nalezen
+    'c.gpvisit.a.why': "از دوا می‌پرسند: بلی، چند تا و چه وقت.", // nieuw, nalezen
+    'c.pregnancy.a.why': "می‌پرسند طفل چه وقت به دنیا می‌آید: ماه، و این که اولی است.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "می‌پرسند در لست هستید: بلی، و از چه وقت.", // nieuw, nalezen
+    'c.rentproblem.a.why': "می‌پرسند مشکل چیست: چه می‌بینید و کجا، با عکس.", // nieuw, nalezen
+    'c.energybill.a.why': "می‌پرسند چرا بل زیاد است: دلیلش را می‌گویید.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "DigiD شما را می‌خواهند: نه، چون تنها از خود شماست.", // nieuw, nalezen
+    'c.childmoney.a.why': "از عاید تان می‌پرسند: دقیق نمی‌دانید، پس تخمین می‌کنید.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "می‌پرسند وضع خانه چطور است: خوب نیست، و می‌خواهید گپ بزنید.", // nieuw, nalezen
+    'c.safehelp.a.why': "می‌پرسند کسی همرای تان برود: بلی، نمی‌خواهید تنها بروید.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "می‌پرسند این صدا چیست: هشدار، و حالا چه باید کرد.", // nieuw, nalezen
+    'c.emergencykit.a.why': "از بستهٔ عاجل می‌پرسند: بلی، و چه چیز در آن است.", // nieuw, nalezen
   },
 };
 

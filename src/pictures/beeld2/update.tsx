@@ -1,25 +1,6 @@
-import type { JSX, ReactNode } from 'react';
+import { Telefoon } from '../echt/vast';
+import type { JSX } from 'react';
 import { PAL, Shine, r1 } from '../kit';
-
-const SCREEN = '#e3f5ff';
-
-/**
- * The smartphone of "het bericht" (group11); the screen is x+4..x+w-4, y+7..y+h-7. Its slate body has
- * a rim one step lighter (steelDark), so it reads on the dark card.
- */
-function Phone({ x, y, w = 44, h = 80, children }: { x: number; y: number; w?: number; h?: number; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={SCREEN} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** The app of "de app" (group11): an orange tile with a white dot and its depth edge; (x, y) = top left. */
 function AppTile({ x, y, s }: { x: number; y: number; s: number }) {
@@ -73,11 +54,11 @@ export default {
   // and an arrow comes down into it.
   'w.update': () => (
     <g strokeLinejoin="round">
-      <Phone x={28} y={10} w={64} h={98}>
+      <Telefoon x={28} y={10} w={64} h={98}>
         <AppTile x={47} y={46} s={26} />
         <RoundArrows cx={60} cy={60} r={22} color={PAL.ok} />
         <Progress x={40} y={89} w={40} part={0.6} />
-      </Phone>
+      </Telefoon>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

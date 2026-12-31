@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Ground, PAL, Shade, Shine } from '../kit';
 import { DateLabel } from './parts';
 
 export default {

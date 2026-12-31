@@ -1,5 +1,11 @@
+import { Langs } from '../film';
+import { rotteAppel } from '../echt/stoffen';
+import { vlieg } from '../echt/voedsel';
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { HandRug } from '../handrug';
+import { aardbei, appel } from '../echt/eten';
+import { Kruin } from '../echt/groen';
 
 /**
  * Word pictures of "Picking fruit" (u.field, l.fruit). The six are shown side by side as answer
@@ -49,56 +55,23 @@ const tree = (x: number, y: number, s: number, far = false) => (
     <ellipse cx="0" cy="0" rx="13" ry="2.6" fill="#000" opacity=".14" />
     <path d="M-2.6 0L-2.2 -16H2.2L2.6 0Z" fill={far ? PAL.woodShade : PAL.wood} />
     <path d="M0 -14L-6 -22M0 -15L6 -23" stroke={far ? PAL.woodShade : PAL.wood} strokeWidth="2.6" strokeLinecap="round" />
-    <Shade color={far ? PAL.okShade : PAL.greenShade} opacity={1} at={[14, -26, 9, 18]}>
-      <circle cx="0" cy="-32" r="15" fill={far ? PAL.greenShade : PAL.green} />
-      <circle cx="-9" cy="-24" r="9" fill={far ? PAL.greenShade : PAL.green} />
-      <circle cx="9" cy="-24" r="9" fill={far ? PAL.greenShade : PAL.green} />
-    </Shade>
+    <Kruin bollen={[[0, -32, 14], [-9, -24, 9], [9, -24, 9]]} kleur={far ? '#2c6e38' : '#3a8a45'} />
     {[[-7, -36], [5, -40], [8, -27], [-6, -24], [0, -30]].map(([ax, ay]) => (
       <circle key={`${ax}${ay}`} cx={ax} cy={ay} r="3.3" fill={PAL.red} />
     ))}
   </g>
 );
 
+/** The hand comes up round the apple and twists it on its stalk. */
+const PLUKT: [number, number, number, number][] = [[0, 0, 24, 0], [0.4, 0, 0, 0], [0.55, 0, 0, 11], [0.7, 0, 0, -9], [0.85, 0, 0, 6]];
+
 export default {
   // "de aardbei": the strawberry — one big red berry, wide at the top and pointed at the bottom,
   // dotted with yellow seeds, under its green crown of pointed leaves and a short stalk.
-  'w.aardbei': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={105} rx={26} ry={4} />
-      <Shade color={PAL.redShade} opacity={1} at={[94, 64, 22, 46]}>
-        <path d="M60 104C44 98 22 76 22 54C22 38 38 32 60 36C82 32 98 38 98 54C98 76 76 98 60 104Z" fill={PAL.red} />
-      </Shade>
-      {/* The seeds, in rows that follow the berry */}
-      {[
-        [38, 52], [52, 50], [68, 50], [82, 52],
-        [32, 64], [46, 63], [60, 62], [74, 63], [88, 64],
-        [40, 76], [54, 75], [68, 75], [80, 76],
-        [48, 87], [60, 87], [72, 87], [60, 97],
-      ].map(([sx, sy]) => (
-        <ellipse key={`${sx}-${sy}`} cx={sx} cy={sy} rx="1.7" ry="2.7" fill={PAL.yellowLight} transform={`rotate(${(sx - 60) * 0.5} ${sx} ${sy})`} />
-      ))}
-      <Shine d="M30 56Q30 46 38 43" width={4} opacity={0.55} />
-      {/* The crown: pointed leaves spread over the top, and the stalk */}
-      <g fill={PAL.green}>
-        <path d="M60 40L30 38Q40 30 54 33Z" />
-        <path d="M60 40L90 38Q80 30 66 33Z" fill={PAL.greenShade} />
-        <path d="M60 41L40 52Q44 40 56 37Z" />
-        <path d="M60 41L80 52Q76 40 64 37Z" fill={PAL.greenShade} />
-        <path d="M60 42L56 30Q60 26 64 30Z" />
-        <path d="M60 42L50 28Q48 34 54 39Z" fill={PAL.leaf} />
-      </g>
-      <path d="M60 34Q60 22 66 14" fill="none" stroke={PAL.greenShade} strokeWidth="4.4" />
-    </g>
-  ),
+  'w.aardbei': aardbei,
 
   // "de appel": the apple — one big shiny red apple with its brown stalk and a green leaf.
-  'w.appel': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={104} rx={30} ry={4.5} />
-      <Apple x={60} y={66} r={38} leafy />
-    </g>
-  ),
+  'w.appel': appel,
 
   // "de boomgaard": the orchard — two rows of small apple trees, red apples in every crown, on a
   // strip of grass: the back row smaller and darker (further away), the front row large.
@@ -117,6 +90,7 @@ export default {
 
   // "plukken": to pick (fruit, by hand) — a hand closes round a red apple that still hangs by its
   // stalk on a leafy branch, to take it off.
+  // On the intro card the hand goes up to the apple.
   'w.plukken': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The branch across the top, with its leaves */}
@@ -128,10 +102,12 @@ export default {
       {leaf(98, 24, 20, 30, PAL.green, PAL.greenShade)}
       {leaf(48, 25, 18, -70, PAL.leaf, PAL.leafShade)}
       {/* The apple on its stalk, and the hand round it */}
-      <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
-      {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
-      <Apple x={60} y={62} r={23} stalk={false} />
-      <Hand pose="hold" x={64} y={96} rotate={4} scale={0.95} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={36} />
+      <Langs ms={3000} at={[62, 27]} weg={PLUKT.map(([t, , , d]) => [t, 0, 0, d])}>
+        <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
+        {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
+        <g transform="translate(32.9 26.8) scale(.46)">{appel()}</g>
+      </Langs>
+      <Langs ms={3000} at={[62, 27]} weg={PLUKT}><HandRug pose="om" x={63} y={94} rotate={-4} scale={1.08} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} /></Langs>
     </g>
   ),
 
@@ -175,33 +151,9 @@ export default {
   // "rot": rotten (bad, you cannot eat it) — a sunken, dull apple with a big brown rotten patch,
   // grey-white mould on it, a wilted brown leaf, and a fly circling over it.
   'w.rot': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={105} rx={32} ry={4.2} />
-      {/* The stalk and a wilted leaf */}
-      <path d="M54 48Q53 38 58 32" fill="none" stroke={PAL.brown} strokeWidth="3.4" />
-      <path d="M57 35Q70 30 76 40Q66 42 57 35Z" fill={PAL.cardShade} />
-      {/* The apple, low and a little slumped, dull red */}
-      <Shade color={PAL.redShade} opacity={1} at={[96, 84, 18, 34]}>
-        <path d="M54 52C40 44 18 48 18 72C18 92 34 104 52 102Q58 100 64 102C84 104 100 92 100 74C100 50 74 44 60 52Z" fill={PAL.clayShade} />
-      </Shade>
-      {/* The rotten patch: dark brown, wavy, with a lighter edge and rings of grey mould */}
-      <path d="M44 64Q50 56 60 60Q70 54 80 62Q92 64 90 76Q96 86 84 92Q78 100 66 96Q56 102 48 94Q36 90 40 80Q34 70 44 64Z" fill={PAL.cardDark} />
-      <path d="M50 68Q56 62 62 65Q70 60 78 67Q86 69 84 77Q88 85 80 88Q75 94 66 91Q58 95 52 89Q44 86 46 79Q42 72 50 68Z" fill={PAL.brown} />
-      {[[66, 77, 3.4], [58, 72, 2.4], [74, 71, 2.4], [80, 79, 2.4], [75, 87, 2.4], [64, 88, 2.4], [53, 82, 2.4]].map(([mx, my, mr]) => (
-        <circle key={`${mx}-${my}`} cx={mx} cy={my} r={mr} fill={PAL.mist} />
-      ))}
-      <path d="M28 66Q32 62 36 64M24 80Q28 78 32 80" fill="none" stroke={PAL.redShade} strokeWidth="2" />
-      <Shine d="M26 66Q30 56 40 54" width={3} opacity={0.35} />
-      {/* The fly, and its loop over the apple */}
-      <path d="M58 42Q66 22 84 28" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeDasharray="1 5.5" />
-      <g transform="translate(96 24) scale(1.45) rotate(-20) translate(-96 -24)">
-        <ellipse cx="92" cy="19" rx="6.5" ry="4" fill={PAL.ice} opacity=".9" transform="rotate(-30 92 19)" />
-        <ellipse cx="101" cy="19" rx="6.5" ry="4" fill={PAL.ice} opacity=".9" transform="rotate(30 101 19)" />
-        <ellipse cx="96.5" cy="27" rx="4.6" ry="6.4" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.2" />
-        <circle cx="96.5" cy="20" r="3.4" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.2" />
-        <circle cx="95.3" cy="19.5" r="1.1" fill={PAL.red} />
-        <circle cx="97.7" cy="19.5" r="1.1" fill={PAL.red} />
-      </g>
+    <g>
+      {rotteAppel()}
+      {vlieg()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

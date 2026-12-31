@@ -1,41 +1,26 @@
+import { Schrijft } from './reikt';
+import { Reikt } from './reikt';
+import { Plaats, Rusthand, Schrijfarm, Tafelarm } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
+import { klokBlauw } from './echt/dertigste';
+import { JAS, TRUI, VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
+import { CallButton } from './gedeeld';
+import { kamerdeur } from './echt/vakdingen';
+import { cursisten } from './echt/achter';
+import { Thermometer } from './echt/thermometer';
+import { Telefoon, Zon } from './echt/vast';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
+import { BUST_SLEEVE, Ground, Hand, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust } from './bust';
+import { Bust, StrangerBust } from './bust';
+import { BedBust, BedHead, Lap } from './bed';
+import { ThumbUp, WritingHand } from './handwerk';
+import { Film } from './film';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-const SCREEN = '#e3f5ff';
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, screen = SCREEN, children }: {
-  x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode;
-}) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
-
-/** The green call button with a white handset, centred on (cx, cy). */
-function CallButton({ cx, cy, r = 11, color = PAL.ok }: { cx: number; cy: number; r?: number; color?: string }) {
-  const s = r / 11;
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={color} />
-      <g transform={`translate(${cx} ${cy}) scale(${s}) rotate(-45)`}>
-        <path d="M-6 -3Q0 3 6 -3" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-        <rect x="-9" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(30 -6 -3)" />
-        <rect x="3.6" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(-30 6 -3)" />
-      </g>
-    </g>
-  );
-}
 
 /** A small chat message on a phone screen (white = received, lime = sent). */
 function Msg({ x, y, w, h = 10, sent = false }: { x: number; y: number; w: number; h?: number; sent?: boolean }) {
@@ -104,25 +89,6 @@ function Waves({ x, y, dir = 1, n = 2, color = PAL.sky, r0 = 6, gap = 6 }: { x: 
   return <path d={d} fill="none" stroke={color} strokeWidth="4" strokeLinecap="round" />;
 }
 
-/** A sun: yellow disc with orange rays, centred on (cx, cy). */
-function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    const o = r * 1.32;
-    const e = r * 1.72;
-    return `M${(cx + Math.cos(a) * o).toFixed(1)} ${(cy + Math.sin(a) * o).toFixed(1)}L${(cx + Math.cos(a) * e).toFixed(1)} ${(cy + Math.sin(a) * e).toFixed(1)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth={Math.max(3.4, r * 0.3)} strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${cx - r * 0.62} ${cy - r * 0.1}A${r * 0.66} ${r * 0.66} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.62}`} color={PAL.yellowShine} width={Math.max(2.6, r * 0.2)} opacity={0.9} />
-    </g>
-  );
-}
-
 /** A round germ (no face): a green blob with knobs, centred on (cx, cy). */
 function Germ({ cx, cy, r, color = PAL.leaf, shade = PAL.leafShade }: { cx: number; cy: number; r: number; color?: string; shade?: string }) {
   const knobs = Array.from({ length: 8 }, (_, k) => {
@@ -179,10 +145,10 @@ export default {
   // goes out and comes back to the phone.
   'w.terugbellen': () => (
     <g>
-      <Phone x={20} y={16} w={46} h={84}>
+      <Telefoon x={20} y={16} w={46} h={84}>
         <CallButton cx={43} cy={58} r={14} />
         <path d="M32 34H54M32 82H54" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      </Phone>
+      </Telefoon>
       <CurveArrow from={[70, 26]} to={[70, 82]} bend={36} color={PAL.sky} width={8} head={14} />
     </g>
   ),
@@ -191,16 +157,21 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={37.7} y={120} scale={0.6} expr="pleased" talk />
-      <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
-      <g transform="rotate(8 88 66)">
-        <Phone x={70} y={28} w={36} h={70}>
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'vel', x: 86, y: 108, rotate: 6, scale: 0.6, elbow: [96, 128], keep: true, hold: (
+        <>
+      <g transform="translate(35 32) scale(.62) rotate(8 88 66)">
+        <Telefoon x={70} y={28} w={36} h={70}>
           <rect x={76} y={40} width={24} height={20} rx="6" fill={PAL.white} />
           <path d="M80 50V50M84 46V54M88 43V57M92 47V53M96 49V51" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />
           <circle cx={88} cy={76} r={9} fill={PAL.red} />
           <rect x={85.5} y={69.5} width="5" height="9" rx="2.5" fill={PAL.white} />
           <path d="M83.5 76Q83.5 81 88 81Q92.5 81 92.5 76M88 81V83.5" fill="none" stroke={PAL.white} strokeWidth="1.6" strokeLinecap="round" />
-        </Phone>
+        </Telefoon>
+      </g>
+        </>
+      ) }]} />
+      <g transform="translate(8 -2)">
+        <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
       </g>
     </g>
   ),
@@ -211,13 +182,13 @@ export default {
   // On the intro card: the new message comes up into the chat (once: it arrives).
   'w.bericht': () => (
     <g>
-      <Phone x={32} y={10} w={56} h={92}>
+      <Telefoon x={32} y={10} w={56} h={92}>
         <Move kind="from" dy={30} once>
           <Bubble x={40} y={22} w={40} h={30} tail="left" fill={PAL.white} depth={PAL.mist}>
             <path d="M47 32H73M47 42H64" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
           </Bubble>
         </Move>
-      </Phone>
+      </Telefoon>
       <circle cx={85} cy={15} r={9} fill={PAL.redShade} />
       <circle cx={85} cy={13.5} r={9} fill={PAL.red} />
     </g>
@@ -233,7 +204,7 @@ export default {
     ];
     return (
       <g>
-        <Phone x={28} y={10} w={64} h={100}>
+        <Telefoon x={28} y={10} w={64} h={100}>
           {tiles.map(([c, cs], i) => {
             const tx = 37 + (i % 3) * 16.5;
             const ty = 22 + Math.floor(i / 3) * 19;
@@ -245,7 +216,7 @@ export default {
               </g>
             );
           })}
-        </Phone>
+        </Telefoon>
       </g>
     );
   },
@@ -254,17 +225,23 @@ export default {
   // On the intro card the newest message comes up from behind the keyboard.
   'w.appen': () => (
     <g>
-      <Phone x={34} y={8} w={52} h={88}>
+      <Hand pose="vel" x={35} y={116} rotate={20} scale={0.9} skin={SKIN.jada} />
+      <Hand pose="vel" x={85} y={116} rotate={-20} scale={0.9} skin={SKIN.jada} mirror />
+      <Telefoon x={34} y={8} w={52} h={88}>
         <Msg x={41} y={19} w={28} h={10} />
         <Msg x={51} y={35} w={28} h={10} sent />
-        <Move kind="from" dy={18}>
-          <Msg x={41} y={51} w={24} h={10} />
-        </Move>
+        <Film ms={3600} draw={(t) => <>{t > 0.82 && <Msg x={41} y={51} w={24} h={10} />}</>} />
         <rect x={40} y={68} width={40} height={20} rx="3" fill={PAL.mist} />
         <path d="M44 73H76M44 78H76M48 83H72" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="2.6 3.2" />
-      </Phone>
-      <Hand pose="thumb" x={30} y={120} rotate={32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
-      <Hand pose="thumb" x={90} y={120} rotate={-32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
+      </Telefoon>
+      {/* The thumbs type, in turn; then the message is there */}
+      <Film ms={3600} draw={(t) => {
+        const tik = (m: number) => (t < 0.8 ? r1(5 * Math.max(0, Math.sin(t * Math.PI * 9 + m))) : 0);
+        return <>
+      <g transform={`rotate(${tik(0)} 35 116)`}><Hand pose="velduim" x={35} y={116} rotate={20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} /></g>
+      <g transform={`rotate(${-tik(Math.PI)} 85 116)`}><Hand pose="velduim" x={85} y={116} rotate={-20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror /></g>
+        </>;
+      }} />
     </g>
   ),
 
@@ -300,48 +277,28 @@ export default {
       <circle cx={61} cy={36} r={7} fill="none" stroke={PAL.sky} strokeWidth="3" />
       {/* Teacher */}
       {/* His index finger points at the board (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={91.3} y={84} scale={0.42} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 64, y: 70, rotate: -52, scale: 0.44, mirror: true, elbow: [67, 85] }]} />
-      {/* Learners from behind */}
-      <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
-      <path d="M21 90C21 81 25.6 76 32 76C38.4 76 43 81 43 90C43 96 41.6 100 39.5 102.5H24.5C22.4 100 21 96 21 90Z" fill={PAL.purple} />
-      <path d="M37.4 77.6C41 80 43 84.4 43 90C43 96 41.6 100 39.5 102.5H36C38 99 38.8 95 38.8 90C38.8 84.6 38.4 80.6 37.4 77.6Z" fill={PAL.purpleShade} />
-      <path d="M66 120L67.5 110Q69 102.5 77 101.5H99Q107 102.5 108.5 110L110 120Z" fill={PAL.orange} />
-      <rect x={82.5} y={88} width={11} height={14} fill={SKIN.bram[1]} />
-      <path d="M76 92C76 81 81 75 88 75C95 75 100 81 100 92Z" fill={PAL.yellow} />
-      <rect x={73} y={90} width={30} height={4.4} rx="1.2" fill={PAL.yellowShade} />
-      {/* Open book between them */}
-      <path d="M46 108L60 104L74 108V116L60 112L46 116Z" fill={PAL.paperShade} />
-      <path d="M47 106L60 102V110L47 114Z" fill={PAL.white} />
-      <path d="M73 106L60 102V110L73 114Z" fill={PAL.paper} />
+      <Bust who="henk" x={100} y={118} scale={0.66} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 73, y: 74, rotate: -30, scale: 0.46, mirror: true, elbow: [70, 101] }]} />
+      <g transform="translate(-10 6)">{cursisten()}</g>
     </g>
   ),
 
   // "het examen": the exam — Amina at a desk with a test paper, a stopwatch running.
   // On the intro card: the stopwatch's hand runs on (three rounds: the time keeps running).
   'w.examen': () => (
-    <g>
-      <Bust who="amina" x={46} y={100} scale={0.58} expr="thinking" />
-      {/* Desk */}
-      <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
-      <rect x={6} y={80} width={108} height={7} rx="3" fill={PAL.card} />
-      <rect x={10} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
-      <rect x={102} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
-      {/* Test paper on the desk */}
-      <g transform="rotate(-6 50 76)">
-        <Sheet x={26} y={56} w={46} h={30} rx={3}>
-          <rect x={31} y={61} width="6" height="6" rx="1.5" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
-          <path d="M32 64L34 66L38 61" fill="none" stroke={PAL.ok} strokeWidth="2" strokeLinecap="round" />
-          <path d="M41 64H66" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-          <rect x={31} y={73} width="6" height="6" rx="1.5" fill="none" stroke={PAL.line} strokeWidth="1.8" />
-          <path d="M41 76H62" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        </Sheet>
-      </g>
-      {/* Pencil */}
-      <g transform="rotate(-40 74 70)">
-        <rect x={70} y={50} width="7" height="26" rx="1.5" fill={PAL.yellow} />
-        <rect x={70} y={48} width="7" height="5" rx="2" fill={PAL.redLight} />
-        <path d="M70 76L73.5 84L77 76Z" fill={PAL.card} />
-      </g>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="amina" x={44} y={82} k={0.62}>
+        <Bust who="amina" x={44} y={82} scale={0.62} emotion="serious" gaze={[0.3, 1]} />
+      </Plaats>
+      {tafelvlak()}
+      {/* The test paper flat on the desk */}
+      <path d="M37 96H70L75 113H33Z" fill={PAL.brown} opacity=".3" transform="translate(1 1.200)" />
+      <path d="M37 96H70L75 113H33Z" fill={PAL.white} />
+      <path d="M39.500 100.500L41 102L44 98.500" fill="none" stroke={PAL.ok} strokeWidth="1.600" />
+      <path d="M47 100.500H60M46 105H54" stroke={PAL.line} strokeWidth="1.700" />
+      <rect x="38.500" y="103" width="4" height="3.600" rx=".7" fill="none" stroke={PAL.line} strokeWidth="1.100" />
+      <Rusthand x={24} y={100} s={0.38} rotate={26} skin={SKIN.amina} />
+      <Tafelarm who="amina" x={44} y={82} scale={0.62} side="l" elbow={[22, 91]} to={[24.5, 99.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Schrijfarm who="amina" x={44} y={82} scale={0.62} elbow={[71, 90]} pen={[46, 109]} s={0.37} sleeve={[PAL.green, PAL.greenShade]} potlood />
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
       <circle cx={94} cy={34} r={18} fill={PAL.redShade} />
@@ -413,7 +370,7 @@ export default {
   // and the same message in another script.
   'w.vertaalapp': () => (
     <g>
-      <Phone x={28} y={8} w={64} h={104}>
+      <Telefoon x={28} y={8} w={64} h={104}>
         <Bubble x={36} y={18} w={44} h={24} tail="left">
           <WaveScript x={43} y={30} w={30} color={PAL.skyShade} />
         </Bubble>
@@ -422,7 +379,7 @@ export default {
         <Bubble x={40} y={74} w={44} h={22} tail="right" fill="#fff3d6" depth={PAL.yellowLight}>
           <BlockScript x={47} y={85} w={32} color={PAL.orangeShade} />
         </Bubble>
-      </Phone>
+      </Telefoon>
     </g>
   ),
 
@@ -466,13 +423,15 @@ export default {
   // more (half a turn: the two arrows then lie where they started), so it is said once again.
   'w.herhalen': () => (
     <g>
-      <Bust who="bram" x={37.7} y={120} scale={0.6} expr="pleased" talk />
-      <Bubble x={54} y={8} w={58} h={50} tail="left">
-        <Move kind="turn" turn={-180} at={[83, 35]}>
-          <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
-          <CurveArrow from={[98, 36]} to={[68, 38]} bend={14} color={PAL.sky} width={5.5} head={10} />
-        </Move>
-      </Bubble>
+      <Bust who="bram" x={39} y={132} scale={0.75} expr="pleased" talk />
+      <g transform="translate(14 0) scale(0.88)">
+        <Bubble x={54} y={8} w={58} h={50} naar={[43.8, 98.4, 65.4]} zak={29.5}>
+          <Move kind="turn" turn={-180} at={[83, 35]}>
+            <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
+            <CurveArrow from={[98, 36]} to={[68, 38]} bend={14} color={PAL.sky} width={5.5} head={10} />
+          </Move>
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -480,12 +439,12 @@ export default {
   // On the intro card she lifts the phone up to Henk, then the lines show.
   // On the intro card it plays once and slowly (it happens once: she shows it once).
   'w.latenzien': () => (
-    <g>
-      <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
+    <g transform="translate(-12 -20) scale(1.2)">
+      <Bust who="henk" x={91} y={122} scale={0.5} expr="pleased" gaze={[1.4, -0.7]} flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
-      <Bust who="jada" x={32.5} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 55, y: 69.2, rotate: 10, scale: 0.62, elbow: [63, 98], move: { kind: 'turn', turn: 34, once: true }, hold: (
-        <g transform="rotate(10 60 40)">
+      <Reikt ms={2800} momenten={[[0, { x: 46, y: 110, rotate: -20, elbow: [50, 122] }], [0.2, { x: 46, y: 110, rotate: -20, elbow: [50, 122] }], [0.64, {}]]} who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 57.5, y: 97, rotate: 4, scale: 0.6, elbow: [57, 111.5], hold: (
+        <g transform="translate(59.5 68) rotate(4) skewY(-13) scale(.7 1) translate(-60 -40)">
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
           <rect x={49.8} y={22} width={20.4} height={34} rx="2.4" fill={PAL.ice} />
@@ -494,7 +453,7 @@ export default {
         </g>
       ) }]} />
       <Move kind="show">
-        <Motion x={60} y={45.5} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
+        <Motion x={60} y={72} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
       </Move>
     </g>
   ),
@@ -516,7 +475,8 @@ export default {
     </g>
   ),
 
-  // "de instructie": the instruction — a sheet with three picture steps (one, two, three dots).
+  // "de instructie": the instruction — Henk explains a sheet with three steps to Jada: a box, an arrow,
+  // a tick.
   'w.instructie': () => {
     const badge = (y: number, n: number) => (
       <g>
@@ -529,6 +489,9 @@ export default {
     );
     return (
       <g>
+        {/* Henk explains the steps to Jada */}
+        <Bust who="jada" x={99} y={124} scale={0.5} />
+        <g transform="translate(33 1) scale(.62)">
         <Sheet x={20} y={8} w={80} h={100} rx={6}>
           {badge(28, 1)}
           {/* 1: a box */}
@@ -545,6 +508,9 @@ export default {
           <path d="M82 88H90" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
           <path d="M28 43H92M28 73H92" stroke={PAL.paperShade} strokeWidth="2" strokeLinecap="round" />
         </Sheet>
+        </g>
+        {/* Close to the sheet: the upper arm from his shoulder, the elbow bent, the finger on step three */}
+        <Bust who="henk" x={24} y={124} scale={0.62} talk reach={[{ side: 'r', pose: 'press', x: 57, y: 83, rotate: 2, scale: 0.5, elbow: [60, 108] }]} />
       </g>
     );
   },
@@ -560,64 +526,52 @@ export default {
         ))}
         <path d="M22 40H76M22 52H76M22 64H76M22 76H76M22 88H76" stroke={PAL.paperShade} strokeWidth="2" strokeLinecap="round" />
         <WaveScript x={24} y={51} w={48} color={PAL.navy} width={2.8} />
-        <Move kind="grow">
-          <WaveScript x={24} y={63} w={28} color={PAL.navy} width={2.8} />
-        </Move>
       </Sheet>
       {/* Hand holding the pencil, tip on the end of the written line */}
-      <Move kind="from" dx={-26}>
-      <g transform="translate(53 63) rotate(38.8)">
-        <path d="M0 0L9 -4V4Z" fill={PAL.card} />
-        <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
-        <rect x={9} y={-4} width={46} height={8} rx="1.5" fill={PAL.yellow} />
-        <rect x={9} y={1} width={46} height={3} fill={PAL.yellowShade} />
-        <rect x={53} y={-4} width={8} height={8} rx="2" fill={PAL.redLight} />
-      </g>
-      {/* The pencil between thumb and index finger (5 December 2026, pose "pinch"), the arm in from the right */}
-      <Hand pose="pinch" x={101.2} y={73.3} rotate={-78} scale={0.9} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
-      </Move>
+      <Schrijft
+        d="M24 63q3.5 -5 7 0q3.5 5 7 0q3.5 -5 7 0q3.5 5 7 0"
+        lijn={<path fill="none" stroke={PAL.navy} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<WritingHand x={52} y={63} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} arm={90} />}
+      />
     </g>
   ),
 
-  // "het compliment": the compliment — Henk says something nice (a star in his bubble); Amina
-  // smiles, proud, with sparkles. (No thumbs-up: that gesture is rude in some cultures.)
+  // "het compliment": the compliment — Henk says something nice, his right thumb up; Amina
+  // smiles, proud; one star. (Without the thumb until 23 December 2026: in some cultures it is rude.)
   'w.compliment': () => (
     <g>
-      <Bust who="henk" x={33.5} y={122} scale={0.52} expr="pleased" talk bold />
-      <Bubble x={8} y={16} w={46} h={34} tail="left">
-        <Sparkle x={31} y={33} r={11} />
-      </Bubble>
-      <Bust who="amina" x={82.4} y={122} scale={0.6} emotion="proud" tilt={-4} bold flip />
-      <Sparkle x={66} y={24} r={8} />
-      <Sparkle x={112} y={30} r={6} />
-      <Sparkle x={108} y={10} r={4} color={PAL.yellowShade} />
+      <Bust who="amina" x={99} y={128} scale={0.7} emotion="proud" tilt={-5} flip />
+      {/* His thumb up between the two of them */}
+      <Bust who="henk" x={24} y={128} scale={0.7} expr="joy" talk
+        reach={[{ side: 'r', x: 55, y: 95, elbow: [53, 121], ownHand: <ThumbUp x={54.5} y={91} scale={0.42} rotate={-6} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
+      <Sparkle x={62} y={22} r={11} />
     </g>
   ),
 
-  // "pesten": to bully — two laugh at one and point at her: Bram and Henk (big, in front on the left)
-  // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
+  // "pesten": to bully — two strangers (not the cast) laugh at one and point at her: they
+  // are big, in front on the left, and
+  // grin, a finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
     <g>
-      <Bust who="henk" x={22} y={104} scale={0.42} expr="joy" squint />
+      <StrangerBust x={17} y={121} scale={0.58} trui={JAS} expr="joy" />
       {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={36} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
-      <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
+      <BustBody who="henk" trui={TRUI} x={43} y={122} scale={0.57} kop={(look) => <VreemdeKop look={look} expr="joy" helm />} reach={[{ side: 'r', pose: 'press', x: 76, y: 99, rotate: 66, scale: 0.42, elbow: [67, 115.500] }]} />
+      <Bust who="jada" x={103} y={125} scale={0.56} expr="disappointed" tilt={8} />
+      <g transform="translate(-10 -23.6) scale(1.22)">
       <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
+      </g>
     </g>
   ),
 
   // "de vertrouwenspersoon": the confidential adviser — Amina tells Henk something in private, calm
-  // and listening; behind them their closed door, with a small heart on it: a safe place to talk.
+  // and listening; behind them their closed door, with a speech bubble on it: a safe place to talk.
   'w.vertrouwenspersoon': () => (
     <g>
-      {/* The closed door behind them, a heart on it */}
-      <rect x={38} y={8} width={44} height={90} rx="2" fill={PAL.cardDark} />
-      <rect x={42} y={12} width={36} height={86} rx="1.6" fill={PAL.wood} />
-      <rect x={68} y={12} width={10} height={86} fill={PAL.cardDark} opacity=".35" />
-      <circle cx={72} cy={58} r={2.6} fill={PAL.yellow} />
-      <path d="M60 36Q60 30 54.6 30Q50 30 50 35Q50 40 60 47Q70 40 70 35Q70 30 65.4 30Q60 30 60 36Z" fill={PAL.red} />
-      <Bust who="amina" x={32} y={124} scale={0.56} expr="neutral" talk />
-      <Bust who="henk" x={88} y={124} scale={0.56} expr="pleased" flip />
+      {/* The closed door behind them, a speech bubble on it */}
+      <g transform="translate(17.5 -7)">{kamerdeur()}</g>
+      <path d="M50 20H66Q68 20 68 22V33Q68 35 66 35H58L53 40V35H50Q48 35 48 33V22Q48 20 50 20Z" fill={PAL.white} />
+      <Bust who="amina" x={24} y={127} scale={0.72} expr="neutral" talk />
+      <Bust who="henk" x={96} y={127} scale={0.72} expr="pleased" flip />
     </g>
   ),
 
@@ -637,10 +591,7 @@ export default {
     const [ex, ey] = at(4, f - 6);
     return (
       <g>
-        <Shade color={PAL.skyShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.sky} />
-        </Shade>
-        <circle cx={cx} cy={cy} r={f} fill={PAL.white} />
+        <g transform="translate(60 62) scale(1.76)">{klokBlauw()}</g>
         <path d={`M${p(8, f - 6)}A${f - 6} ${f - 6} 0 1 1 ${p(4, f - 6)}`} fill="none" stroke={PAL.lime} strokeWidth="11" />
         <path d={`M${cx} ${cy}L${p(10, f * 0.5)}`} stroke={PAL.ink} strokeWidth="5" strokeLinecap="round" />
         <path d={`M${cx} ${cy}L${p(0, f * 0.7)}`} stroke={PAL.ink} strokeWidth="3.6" strokeLinecap="round" />
@@ -649,7 +600,6 @@ export default {
         <path d={`M${sx - 2.5} ${sy - 4.5}L${sx + 4.5} ${sy}L${sx - 2.5} ${sy + 4.5}Z`} fill={PAL.white} stroke={PAL.white} strokeWidth="1.4" strokeLinejoin="round" />
         <circle cx={ex} cy={ey} r={9} fill={PAL.red} />
         <rect x={ex - 3.6} y={ey - 3.6} width="7.2" height="7.2" rx="1.4" fill={PAL.white} />
-        <Shine d={`M${cx - r * 0.86} ${cy - r * 0.3}A${r * 0.9} ${r * 0.9} 0 0 1 ${cx - r * 0.32} ${cy - r * 0.86}`} width={3.4} opacity={0.6} />
       </g>
     );
   },
@@ -662,12 +612,12 @@ export default {
       {/* Her fingers round the mug (the hold pose), her arm from the shoulder (6 December 2026);
           the bust leans, the mug and the hand stand upright */}
       <g transform="rotate(-7 50 122)">
-        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'hold', x: 86.2, y: 114.4, rotate: 7, scale: 0.66, elbow: [92, 138], hold: (
+        <Reikt ms={3200} momenten={[[0, {}], [0.3, { x: 84, y: 86, rotate: -52, elbow: [93, 121] }], [0.55, { x: 84, y: 84, rotate: -60, elbow: [93, 120] }]]} who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'grip', x: 109, y: 104, rotate: -48, scale: 0.56, elbow: [98, 130], hold: (
           <g transform="rotate(7 50 122)">
             <path d="M96 84A8 8 0 0 1 96 100" fill="none" stroke={PAL.paperShade} strokeWidth="4.5" strokeLinecap="round" />
-            <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
-            <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
-            <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
+            <rect x={76} y={84} width={21} height={22} rx="4" fill={PAL.white} />
+            <rect x={90} y={84} width={7} height={22} rx="4" fill={PAL.paperShade} />
+            <ellipse cx={86.5} cy={86} rx={9.4} ry={2.6} fill={PAL.brown} />
             {/* The steam, with the mug (it is as large as the hand lets the mug be) */}
             <Move kind="rise" dy={14}>
               <path d="M80 72Q76 66 80 60Q84 54 80 48M90 70Q86 64 90 58Q94 52 90 46" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
@@ -678,28 +628,14 @@ export default {
     </g>
   ),
 
-  // "ziek melden": to call in sick — Henk sits up in bed, under the blanket, and phones in.
+  // "ziek melden": to call in sick — Henk sits up in bed in his pyjamas, under the blanket, and phones in.
   'w.ziekmelden': () => (
     <g>
-      <Ground cy={110} rx={50} ry={4} />
-      {/* Bed: headboard with posts, pillow */}
-      <path d="M16 90V44Q60 26 104 44V90Z" fill={PAL.wood} />
-      <path d="M84 34Q96 38 104 44V90H84Z" fill={PAL.cardDark} opacity=".45" />
-      <rect x={10} y={38} width={10} height={72} rx="4" fill={PAL.cardDark} />
-      <rect x={100} y={38} width={10} height={72} rx="4" fill={PAL.cardDark} />
-      <rect x={24} y={54} width={72} height={24} rx="11" fill={PAL.paperShade} />
-      <rect x={24} y={52} width={72} height={22} rx="11" fill={PAL.white} />
-      {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder,
-          the elbow under the blanket (6 December 2026) */}
-      <Bust who="henk" x={54} y={112} scale={0.52} expr="disappointed" reach={[{ side: 'r', pose: 'hold', x: 70.9, y: 74.9, rotate: 16, scale: 0.46, elbow: [66, 96], hold: (
-        <rect x={70} y={46} width={12} height={22} rx="3" fill={PAL.slate} transform="rotate(16 76 57)" />
-      ) }]} />
-      <Waves x={86} y={46} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
-      {/* Blanket */}
-      <path d="M14 90Q14 84 20 84H100Q106 84 106 90V104Q106 108 102 108H18Q14 108 14 104Z" fill={PAL.blueLight} />
-      <path d="M14 90Q14 84 20 84H100Q106 84 106 90V93H14Z" fill={PAL.white} />
-      <path d="M86 93H106V104Q106 108 102 108H86Z" fill={PAL.blue} opacity=".35" />
-      <path d="M26 24Q32 34 32 38A6 6 0 0 1 20 38Q20 34 26 24Z" fill={PAL.ice} />
+      <BedHead x={8} w={104} />
+      {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder */}
+      <BedBust who="henk" look="l" x={54} y={96} scale={0.58} emotion="sick" reach={[{ side: 'r', pose: 'bel', x: 69.6, y: 63, rotate: 6, scale: 0.48, elbow: [82, 84] }]} />
+      <Waves x={84} y={40} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
+      <Lap x={8} w={104} />
     </g>
   ),
 
@@ -708,12 +644,10 @@ export default {
     <g>
       {/* His fingers round the lower end of the phone (the hold pose); his arm from the shoulder, the
           elbow down and out (6 December 2026) */}
-      <Bust who="bram" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'hold', x: 68, y: 86, rotate: 8, scale: 0.56, elbow: [82, 114], hold: (
-        <rect x={66} y={50} width={14} height={26} rx="3" fill={PAL.slate} transform="rotate(8 73 63)" />
-      ) }]} />
+      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'bel', x: 65.6, y: 87, rotate: 8, scale: 0.56, elbow: [82, 114] }]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
-      <Sun cx={20} cy={22} r={9} />
+      <Zon cx={20} cy={22} r={9} />
     </g>
   ),
 
@@ -721,17 +655,12 @@ export default {
   // holding a work file with a hard hat on it.
   'w.bedrijfsarts': () => (
     <g>
-      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" />
-      {/* White coat and stethoscope, in the bust's own coordinates */}
-      <g transform="translate(44 122) scale(0.68) translate(-60 -134)">
-        <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.white} />
-        <path d="M88 100C97 107 102 118 102 134H86C88 120 89 110 88 100Z" fill={PAL.paperShade} />
-        <path d="M49 92L60 116L71 92Z" fill={PAL.sky} />
-        <path d="M44 94L56 122M76 94L64 122" stroke={PAL.paperShade} strokeWidth="3" strokeLinecap="round" />
-        <path d="M42 96Q36 120 50 128M78 96Q84 112 76 118" fill="none" stroke={PAL.slate} strokeWidth="4.5" strokeLinecap="round" />
-        <circle cx="76" cy="122" r="6" fill={PAL.steel} />
-      </g>
-      {/* Clipboard with a hard hat */}
+      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'r', pose: 'vel', x: 87, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], keep: true, hold: (
+        <>
+          {/* The stethoscope round his neck, the clipboard with a hard hat in his hand */}
+          <path d="M34 91Q34 103 44 106.5Q53 103 53.5 91M44 106.5V112" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
+          <circle cx="44" cy="115" r="4" fill={PAL.steel} />
+          <g transform="translate(-1 -3)">
       <g transform="rotate(8 92 80)">
         <rect x={74} y={56} width={36} height={48} rx="4" fill={PAL.cardDark} />
         <rect x={78} y={62} width={28} height={38} rx="2" fill={PAL.white} />
@@ -739,20 +668,17 @@ export default {
         <HardHat x={92} y={76} s={0.26} />
         <path d="M82 88H102M82 94H96" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       </g>
+          </g>
+        </>
+      ) }]} />
     </g>
   ),
 
   // "de ziekte": the illness — a thermometer in the red and germs around it (no faces).
   'w.ziekte': () => (
     <g>
-      <rect x={38} y={10} width={20} height={80} rx="10" fill={PAL.paperShade} transform="translate(2 3)" />
-      <rect x={38} y={10} width={20} height={80} rx="10" fill={PAL.white} />
-      <rect x={44} y={22} width={8} height={70} rx="4" fill={PAL.red} />
-      <path d="M58 30H52M58 44H52M58 58H52M58 72H52" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <circle cx={48} cy={94} r={15} fill={PAL.redShade} />
-      <circle cx={48} cy={92} r={15} fill={PAL.red} />
-      <Shine d="M40 88A9 9 0 0 1 45 83" width={3} opacity={0.6} />
-      <Motion x={48} y={12} dir={-90} spread={100} n={3} len={6} gap={8} color={PAL.red} width={3.4} />
+      <Thermometer x={50} y={114} h={104} stand={0.9} />
+
       <Germ cx={88} cy={34} r={12} />
       <Germ cx={90} cy={78} r={9} color={PAL.purpleLight} shade={PAL.purple} />
       <Germ cx={18} cy={56} r={8} />
@@ -804,26 +730,9 @@ export default {
   'w.vandaag': () => (
     <g>
       <CalPage cell={(i, cx, cy, r) => (i === 5 ? <circle cx={cx} cy={cy} r={r * 1.1} fill={PAL.orange} /> : null)} />
-      <Hand pose="point" x={66} y={124} rotate={-14} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="press" x={62} y={107} rotate={-10} scale={0.7} arm={40} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
   // "nieuw": new — a shiny hard hat, still with its tag on, and big sparkles.
-  'w.nieuw': () => (
-    <g>
-      <Ground cy={104} rx={36} />
-      <HardHat x={56} y={83.2} s={0.8} />
-      {/* Tag on a string */}
-      <path d="M86 86Q96 88 98 76" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <g transform="rotate(18 100 66)">
-        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.okShade} transform="translate(0 3)" />
-        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.ok} />
-        <circle cx={100} cy={59} r="2.4" fill={PAL.white} />
-        <path d="M96 68H104M96 74H102" stroke={PAL.lime} strokeWidth="2.2" strokeLinecap="round" />
-      </g>
-      <Sparkle x={20} y={34} r={12} />
-      <Sparkle x={58} y={18} r={8} />
-      <Sparkle x={86} y={28} r={6} color={PAL.yellowShade} />
-    </g>
-  ),
 } as Record<string, () => JSX.Element>;

@@ -1,38 +1,20 @@
+import { hoofdset, meldtafel } from '../echt/tuin';
+import { camerawand } from '../echt/dagding';
 import type { JSX } from 'react';
-import { PAL, Shine } from '../kit';
-import { Bust } from '../bust';
-
-/** One small screen of the wall, its top left at (x, y), with a simple camera view in it. */
-const screen = (x: number, y: number, k: number) => (
-  <g key={`${x}-${y}`}>
-    <rect x={x} y={y} width="30" height="22" rx="2.5" fill={PAL.slateDark} />
-    <rect x={x + 2.5} y={y + 2.5} width="25" height="17" rx="1.5" fill={k % 2 ? PAL.sky : PAL.blueLight} />
-    <path d={`M${x + 2.5} ${y + 19.5}L${x + 10} ${y + 11}H${x + 20}L${x + 27.5} ${y + 19.5}Z`} fill={k % 2 ? PAL.skyShade : PAL.blue} />
-  </g>
-);
+import { Pose } from '../poses';
 
 export default {
-  // "de meldkamer": the control room (where people watch the cameras and take calls) — a wall of six
-  // screens with camera views, and in front of it at the desk a guard (Henk) with a headset and its
-  // microphone at his mouth.
+  // "de meldkamer": the control room (where people watch the cameras and take calls) — a guard (Henk)
+  // from the side at a desk, a headset on, looks up at the wall of six camera screens before him; the
+  // screen on his desk shows a plan with an alarm. He faces the screens: never with his back to them.
   'w.meldkamer': () => (
     <g strokeLinejoin="round">
-      {/* The wall of screens */}
-      <rect x="10" y="10" width="100" height="58" rx="5" fill={PAL.slate} />
-      {[0, 1, 2].map((i) => screen(14 + i * 32, 14, i))}
-      {[0, 1, 2].map((i) => screen(14 + i * 32, 41, i + 1))}
-      <Shine d="M17 17H28" width={2.2} opacity={0.7} />
-      {/* The guard */}
-      <Bust who="henk" x={60} y={116} scale={0.6} expr="neutral" bold />
-      {/* The headset: the band, the ear cups, the microphone */}
-      <path d="M44 58Q44 38 60 38Q76 38 76 58" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" />
-      <rect x="40" y="55" width="7" height="12" rx="3" fill={PAL.slateDark} />
-      <rect x="73" y="55" width="7" height="12" rx="3" fill={PAL.slateDark} />
-      <path d="M43 66Q44 76 54 78" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" strokeLinecap="round" />
-      <circle cx="55" cy="78" r="2.8" fill={PAL.slateDark} />
-      {/* The desk */}
-      <rect x="10" y="98" width="100" height="12" rx="3" fill={PAL.card} />
-      <rect x="10" y="106" width="100" height="4" rx="2" fill={PAL.cardShade} />
+      <g transform="translate(40 1) scale(.68)">{camerawand()}</g>
+      {meldtafel()}
+      <Pose who="henk" x={26} y={78} s={1.05} expr="neutral" gaze={[1, -0.4]} thighFront
+        near={[[17, 0.8], [18, 22]]} far={[[15, 1.4], [15.6, 22]]}
+        nearArm={[[8, -13], [25, -11]]} farArm={[[8, -14], [31, -11.4]]} />
+      <g transform="translate(8.9 22.4) scale(.27 .24)">{hoofdset()}</g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

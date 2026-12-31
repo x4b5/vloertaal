@@ -1,6 +1,15 @@
-import type { JSX, ReactNode } from 'react';
+import { Loopt } from './loopt';
+import { Armen, Romp } from './echt/tafelmens';
+import { leuning, mokBlauw, mokOranje, tafelvlak } from './echt/aantafel';
+import { voetspoor } from './echt/figspul2';
+import { bedieningspaneel } from './echt/eenentwintigste';
+import { Telefoon, MuntStapel } from './echt/vast';
+import type { JSX } from 'react';
+import { Film } from './film';
 import { Bust, Figure } from './bust';
-import { Arrow, Box, Bubble, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, CurveArrow, Dots } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 
 /**
  * Word pictures, group 39 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -22,23 +31,6 @@ import { Arrow, Box, Bubble, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, 
  * w.inspreken, w.bericht) and of "Slimme apps" (w.ophangen, w.nummer).
  */
 
-const SCREEN = '#e3f5ff';
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, screen = SCREEN, children }: {
-  x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode;
-}) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
-
 /** A phone handset (as on the call buttons), centred on (x, y), turned `rotate` degrees. */
 function Handset({ x, y, k = 1, rotate = 0, color = PAL.white }: { x: number; y: number; k?: number; rotate?: number; color?: string }) {
   return (
@@ -50,67 +42,19 @@ function Handset({ x, y, k = 1, rotate = 0, color = PAL.white }: { x: number; y:
   );
 }
 
-/** A coin lying flat, its top face centred on (cx, cy). */
-function Coin({ cx, cy }: { cx: number; cy: number }) {
-  return (
-    <g>
-      <path d={`M${cx - 16} ${cy}V${cy + 6}A16 6 0 0 0 ${cx + 16} ${cy + 6}V${cy}Z`} fill={PAL.yellowShade} />
-      <ellipse cx={cx} cy={cy} rx="16" ry="6" fill={PAL.yellow} />
-      <ellipse cx={cx} cy={cy} rx="10" ry="3.4" fill="none" stroke={PAL.yellowShade} strokeWidth="1.8" />
-    </g>
-  );
-}
-
 export default {
-  // "stilstaan": to stand still — the belt with two boxes on it, no motion lines, and above it a
-  // big round pause sign (two bars): the line has stopped. On the intro card the boxes ride in and
-  // come to a stop, then the pause sign shows.
-  // Once and slowly (the line stops: it happens once).
-  'w.stilstaan': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <path d="M22 92V104M98 92V104" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <rect x="8" y="78" width="104" height="15" rx="7.5" fill={PAL.slateDark} />
-      <rect x="12" y="78" width="96" height="5" rx="2.5" fill={PAL.slate} />
-      {[16, 104].map((x) => (
-        <g key={x}>
-          <circle cx={x} cy="85.5" r="5.4" fill={PAL.mist} />
-          <circle cx={x} cy="85.5" r="2" fill={PAL.steel} />
-        </g>
-      ))}
-      <Move kind="from" dx={-24} once>
-        <Box x={18} y={57} w={26} h={21} depth={8} />
-        <Box x={70} y={57} w={26} h={21} depth={8} />
-      </Move>
-      <Move kind="show">
-        <circle cx="60" cy="31" r="21" fill={PAL.skyShade} />
-        <circle cx="60" cy="28" r="21" fill={PAL.sky} />
-        <rect x="50" y="17" width="7" height="22" rx="2.5" fill={PAL.white} />
-        <rect x="63" y="17" width="7" height="22" rx="2.5" fill={PAL.white} />
-        <Shine d="M45 20Q48 12 56 10" width={3.2} opacity={0.5} />
-      </Move>
-    </g>
-  ),
-
   // "het lampje": the (warning) light — a red signal light on its dark foot, lit: light rays
   // come off its dome. On the intro card the light goes on (one fade of its glow and rays).
   // Once and slowly (a light goes on: it happens once).
   'w.lampje': () => (
     <g>
-      <Ground cx={60} cy={104} rx={32} ry={4} />
-      <rect x="32" y="84" width="56" height="18" rx="4" fill={PAL.slateDark} />
-      <rect x="32" y="82" width="56" height="16" rx="4" fill={PAL.slate} />
-      <Shade color={PAL.redShade} opacity={1} at={[86, 62, 12, 30]}>
-        <path d="M40 82V60Q40 38 60 38Q80 38 80 60V82Z" fill={PAL.red} />
-      </Shade>
+      {bedieningspaneel()}
       <Move kind="show" once>
-        <ellipse cx="58" cy="60" rx="8" ry="14" fill={PAL.redLight} opacity=".85" />
+        <circle cx="55.5" cy="46" r="10" fill="#ffd9c2" opacity=".55" />
       </Move>
-      <path d="M38 82H82" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
       <Move kind="show">
-        <Motion x={60} y={56} dir={-90} spread={150} n={5} len={9} gap={30} color={PAL.red} width={4.2} />
+        <Motion x={55.5} y={46} dir={-90} spread={150} n={5} len={8} gap={17} color={PAL.red} width={3.8} />
       </Move>
-      <Shine d="M46 58Q46 48 52 44" width={3.4} opacity={0.7} />
     </g>
   ),
 
@@ -123,32 +67,25 @@ export default {
     <g>
       <Ground cx={60} cy={106} rx={54} ry={4} />
       {/* The footsteps behind him */}
-      <g fill={PAL.steel}>
-        {[6, 15].map((x, i) => <ellipse key={x} cx={x} cy={i % 2 ? 106 : 110} rx="3.4" ry="1.8" />)}
-      </g>
+      {voetspoor()}
       <Figure who="jada" x={94} y={105} s={0.86} step={0} left expr="pleased" gaze={[1, -0.3]} />
-      <Move kind="from" dx={-22} once>
-        <Figure who="henk" x={32} y={105} s={0.86} step={0.8} expr="pleased" />
-      </Move>
+      <Loopt n={3} who="henk" x={32} y={105} s={0.86} step={0.8} expr="pleased" />
       <Arrow from={[48, 50]} to={[78, 50]} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
-  // "aankijken": to look at someone — Jada looks Henk in the eye while he talks (the bubble): a
+  // "aankijken": to look at someone — Jada looks Henk in the eye a
   // dashed line goes from her eyes to his. On the intro card the line goes from her to him.
   // Once and slowly (she looks at him: it happens once).
   'w.aankijken': () => (
-    <g>
+    <g transform="translate(-21 -33) scale(1.35)">
       {/* Style B (2 December 2026): Jada looks Henk in the eye, a dashed line from her eyes to his */}
       <Bust who="jada" x={35} y={118} scale={0.52} expr="pleased" />
       <Bust who="henk" x={85} y={118} scale={0.52} expr="pleased" flip />
       <Move kind="grow" grow={0.15} once>
-        <path d="M45 77.5H70" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeDasharray="5.5 5" />
-        <path d="M68 72.6L75.4 77.5L68 82.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" strokeLinejoin="round" />
+        <path d="M49 77.5H65" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeDasharray="5.5 5" />
+        <path d="M64 72.6L71.4 77.5L64 82.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" strokeLinejoin="round" />
       </Move>
-      <Bubble x={34} y={14} w={52} h={24} tail="none">
-        <Dots cx={60} cy={26} gap={11} r={3.4} color={PAL.sky} />
-      </Bubble>
     </g>
   ),
 
@@ -171,39 +108,47 @@ export default {
 
   // "ademhalen": to breathe — Bram with his eyes calmly closed; a long, slow breath goes out
   // in a soft curve. On the intro card the breath flows slowly out from his mouth.
-  'w.ademhalen': () => (
-    <g>
-      <Bust who="bram" x={44} y={122} scale={0.72} emotion="rest" />
-      <Move kind="slow" dx={-16}>
+  'w.ademhalen': () => {
+    const lucht = (
+      <g>
         <path d="M72 70Q84 62 92 70T110 68" fill="none" stroke={PAL.ice} strokeWidth="5" strokeLinecap="round" />
         <path d="M74 80Q86 74 94 82T108 82" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" opacity=".7" />
         <path d="M72 58Q82 52 90 58" fill="none" stroke={PAL.ice} strokeWidth="3.4" strokeLinecap="round" opacity=".8" />
-      </Move>
-    </g>
-  ),
+      </g>
+    );
+    /* Two breaths: the air goes in to his nose while his chest rises, and out again while it sinks */
+    return (
+      <Film ms={4400} draw={(t) => {
+        if (t >= 1) return <g><Bust who="bram" x={44} y={122} scale={0.72} emotion="rest" />{lucht}</g>;
+        const in_ = (1 - Math.cos(t * 4 * Math.PI)) / 2;
+        return (
+          <g>
+            <g transform={`translate(44 122) scale(${(1 + in_ * 0.025).toFixed(4)} ${(1 + in_ * 0.035).toFixed(4)}) translate(-44 -122)`}>
+              <Bust who="bram" x={44} y={122} scale={0.72} emotion="rest" />
+            </g>
+            <g transform={`translate(${(12 - in_ * 22).toFixed(1)} 0)`} opacity={(0.35 + 0.65 * Math.sin(Math.min(1, in_ * 1.4) * Math.PI) ** 0.5).toFixed(2)}>{lucht}</g>
+          </g>
+        );
+      }} />
+    );
+  },
 
-  // "het gesprek": the talk — a table with two mugs facing each other and a bubble above each:
-  // sitting down to talk it over (not "praten", two people talking, nor the job interview).
+  // "het gesprek": the talk — two people sit at a table and talk it over (not "praten", two people
+  // talking on their feet, nor the job interview).
   'w.gesprek': () => (
     <g>
-      <Ground cx={60} cy={106} rx={44} ry={4} />
-      <path d="M26 86V104M94 86V104" stroke={PAL.cardDark} strokeWidth="6" strokeLinecap="round" />
-      <rect x="10" y="80" width="100" height="10" rx="4" fill={PAL.cardShade} />
-      <rect x="10" y="77" width="100" height="8" rx="4" fill={PAL.card} />
-      {[[24, PAL.blue, PAL.blueShade], [70, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
-        <g key={x as number}>
-          <path d={`M${(x as number) + 22} 62Q${(x as number) + 32} 62 ${(x as number) + 30} 70Q${(x as number) + 28} 76 ${(x as number) + 20} 74`} fill="none" stroke={sh as string} strokeWidth="4" strokeLinecap="round" />
-          <Shade color={sh as string} opacity={1} at={[(x as number) + 26, 68, 6, 14]}>
-            <path d={`M${x} 56H${(x as number) + 24}V72Q${(x as number) + 24} 77 ${(x as number) + 19} 77H${(x as number) + 5}Q${x} 77 ${x} 72Z`} fill={c as string} />
-          </Shade>
-          <ellipse cx={(x as number) + 12} cy={56} rx={12} ry={3} fill={PAL.brown} />
-        </g>
-      ))}
-      <Bubble x={8} y={10} w={44} h={26} tail="left">
-        <Dots cx={30} cy={23} gap={10} r={3.4} color={PAL.skyShade} />
-      </Bubble>
-      <Bubble x={68} y={18} w={44} h={26} tail="right" fill="#fff3d6" depth={PAL.yellowLight}>
-        <Dots cx={90} cy={31} gap={10} r={3.4} color={PAL.yellowShade} />
+      <g transform="translate(31 51) scale(0.88)">{leuning()}</g>
+      <g transform="translate(89 51) scale(0.88)">{leuning()}</g>
+      <Romp who="henk" x={31} y={84} scale={0.56} />
+      <Romp who="amina" x={89} y={84} scale={0.56} />
+      <Bust who="henk" x={31} y={84} scale={0.56} expr="pleased" gaze={[1, 0.2]} talk />
+      <Bust who="amina" look="l" x={89} y={84} scale={0.56} expr="joy" gaze={[1, 0.2]} />
+      {tafelvlak()}
+      <Armen who="henk" x={31} />
+      <g transform="translate(58 111) scale(.8)">{mokBlauw()}</g>
+      <Armen who="amina" x={89} sleeve={[PAL.green, PAL.greenShade]} mok={mokOranje()} />
+      <Bubble x={42} y={6} w={34} h={20} tail="left">
+        <Dots cx={59} cy={16} gap={8} r={2.6} color={PAL.skyShade} />
       </Bubble>
     </g>
   ),
@@ -231,12 +176,12 @@ export default {
   // bent arrow of a call that came in and went away; a red dot at the top.
   'w.gemisteoproep': () => (
     <g>
-      <Phone x={32} y={12} w={54} h={94}>
+      <Telefoon x={32} y={12} w={54} h={94}>
         <circle cx="59" cy="44" r="15" fill={PAL.redLight} />
         <Handset x={59} y={44} k={0.5} color={PAL.redShade} />
         <path d="M44 66L56 80L76 62" fill="none" stroke={PAL.red} strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M66 61H77V72" fill="none" stroke={PAL.red} strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
-      </Phone>
+      </Telefoon>
       <circle cx="86" cy="15" r="9" fill={PAL.white} />
       <circle cx="86" cy="15" r="7" fill={PAL.red} />
     </g>
@@ -246,13 +191,13 @@ export default {
   // joined at the bottom) and a play bar under it.
   'w.voicemail': () => (
     <g>
-      <Phone x={32} y={12} w={54} h={94}>
+      <Telefoon x={32} y={12} w={54} h={94}>
         <circle cx="49" cy="50" r="8.4" fill="none" stroke={PAL.sky} strokeWidth="5" />
         <circle cx="69" cy="50" r="8.4" fill="none" stroke={PAL.sky} strokeWidth="5" />
         <path d="M49 58.4H69" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
         <path d="M54 76L62 81L54 86Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="2" strokeLinejoin="round" />
         <rect x="66" y="79.5" width="12" height="3" rx="1.5" fill={PAL.line} />
-      </Phone>
+      </Telefoon>
       <circle cx="86" cy="15" r="9" fill={PAL.white} />
       <circle cx="86" cy="15" r="7" fill={PAL.red} />
     </g>
@@ -263,13 +208,11 @@ export default {
   'w.beltegoed': () => (
     <g>
       <Ground cx={86} cy={104} rx={22} ry={4} />
-      <Phone x={14} y={14} w={46} h={86}>
+      <Telefoon x={14} y={14} w={46} h={86}>
         <rect x="24" y="40" width="26" height="8" rx="4" fill={PAL.ok} />
         <rect x="24" y="54" width="18" height="6" rx="3" fill={PAL.mist} />
-      </Phone>
-      <Coin cx={88} cy={92} />
-      <Coin cx={88} cy={82} />
-      <Coin cx={88} cy={72} />
+      </Telefoon>
+      <MuntStapel cx={88} base={105} n={4} rx={15} />
       <CurveArrow from={[90, 58]} to={[64, 34]} bend={12} color={PAL.green} width={6} head={11} />
       <Sparkle x={104} y={56} r={6} />
     </g>

@@ -1,5 +1,7 @@
 import type { JSX, ReactNode } from 'react';
-import { CurveArrow, HardHat, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL } from '../kit';
+import { HardHat } from '../kitMeer';
 
 /** One shift as a tile, as in "de dienst" (group11): a paper tile, its centre at (cx, cy). */
 function Tile({ cx, cy, children }: { cx: number; cy: number; children: ReactNode }) {

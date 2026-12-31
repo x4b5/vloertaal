@@ -1,3 +1,4 @@
+import { Ketel } from '../echt/negende';
 import type { ReactNode } from 'react';
 import { PAL, Shade, Shine, r1 } from '../kit';
 
@@ -56,22 +57,8 @@ export function Monitor({ children }: { children?: ReactNode }) {
  */
 export function Kettle({ x, y, s = 1, light = true }: { x: number; y: number; s?: number; light?: boolean }) {
   return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) scale(${s}) translate(-23 -52)`} strokeLinejoin="round" strokeLinecap="round">
-      {/* The handle */}
-      <path d="M34 12H42Q46 12 46 16V36Q46 40 42 40H38" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      {/* The body */}
-      <Shade color={PAL.paperShade} opacity={1} at={[40, 30, 6, 26]}>
-        <path d="M8 46L12 10Q12 6 16 6H32Q36 6 36 10L38 46Z" fill={PAL.paper} />
-      </Shade>
-      {/* The spout and the lid */}
-      <path d="M12 12L2 8L4 14L11 18Z" fill={PAL.paperShade} />
-      <rect x="14" y="3" width="18" height="5" rx="1.5" fill={PAL.slate} />
-      {/* The water window and the power light */}
-      <rect x="27" y="16" width="5" height="22" rx="1.5" fill={PAL.ice} opacity=".9" />
-      <circle cx="20" cy="40" r="2.4" fill={light ? PAL.sky : PAL.steel} />
-      {/* The base */}
-      <rect x="4" y="45" width="38" height="7" rx="2" fill={PAL.slate} />
-      <Shine d="M15 14L13 38" width={2.4} opacity={0.9} />
+    <g transform={`translate(${r1(x)} ${r1(y)}) scale(${s}) translate(-23 -52)`}>
+      <Ketel aan={light} />
     </g>
   );
 }

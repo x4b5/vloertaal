@@ -1,5 +1,8 @@
+import { fabriek } from '../echt/plekken';
 import type { JSX } from 'react';
-import { Arrow, Box, Clock, Move, PAL, Shade } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Box, Move, PAL } from '../kit';
+import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {
@@ -10,16 +13,12 @@ export default {
   // On the intro card the green arrow grows on past the break line, once.
   'w.doorwerken': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The factory behind him */}
-      <rect x="96" y="44" width="7" height="18" rx="1.6" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={1} at={[112, 86, 8, 40]}>
-        <path d="M58 106V66L74 56V66L90 56V66L106 56V106Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="2" />
-      </Shade>
-      <rect x="84" y="82" width="16" height="24" rx="1.6" fill={PAL.slateDark} />
-      <rect x="64" y="74" width="10" height="8" rx="1.6" fill={PAL.ice} />
+      <g transform="translate(60 47) scale(.54)">{fabriek()}</g>
       {/* Bram with a box */}
-      <Bust who="bram" x={50} y={124} scale={0.6} expr="pleased" bold />
-      <Box x={2} y={94} w={28} h={20} depth={8} />
+      <Bust who="bram" x={50} y={124} scale={0.6} expr="pleased" bold reach={[
+        { side: 'l', pose: 'rand', mirror: true, x: 28.6, y: 121, rotate: 10, scale: 0.48, elbow: [23, 135], hold: <Box x={29} y={101} w={34} h={18} depth={9} /> },
+        { side: 'r', pose: 'rand', x: 70, y: 119, rotate: -10, scale: 0.48, elbow: [79, 133] },
+      ]} />
       {/* The clock, the break sign over the dashed line, and the arrow going on past it */}
       <Clock cx={16} cy={30} r={12} hour={10} minute={0} />
       <rect x="54" y="2" width="20" height="18" rx="2" fill={PAL.blue} />

@@ -42,8 +42,10 @@ export type Exercise =
    *  learner knows it and `front.phrase` the words to put first. `past` ("Zeg dat het klaar is",
    *  PROGRESSION.past): `sentence` is a course line said as done (src/content/patterns.ts PAST_LINES;
    *  its own id and meaning), `past.nl` the line as the learner knows it and `past.verb` its verb's
-   *  words, marked there. A lesson has one of the two at most. */
-  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask }
+   *  words, marked there. A lesson has one of the two at most. `preview` (the very first sentence of
+   *  the course): the whole sentence is seen and heard first, then built.
+   *  `earlier`: that line is not one of this lesson but of one before it; the screen says so. */
+  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask; preview?: true; earlier?: true }
   /** Type what you hear. `options` (the word and two others): for a learner who reads only a
    *  non-Latin script, the same exercise becomes "hear and pick the written word" (see
    *  lib/writing.ts); without them it is always typed. `pick` (the first units, PROGRESSION.type):
@@ -686,6 +688,14 @@ export function courseNames(): Set<string> {
       if (/^\p{Lu}\p{Ll}/u.test(w)) names!.add(w);
     });
   }
+  // A word the course also teaches with a small letter is no name: "het loket" (l.digidlogin)
+  // next to "het Juridisch Loket" (l.rights).
+  for (const l of [...allLessons, ...region]) {
+    for (const { nl } of l.words) {
+      const noun = nl.replace(/^(?:de|het) /, '');
+      if (noun !== nl && /^\p{Ll}/u.test(noun)) names.delete(noun.charAt(0).toUpperCase() + noun.slice(1));
+    }
+  }
   return names;
 }
 
@@ -993,7 +1003,7 @@ export function forRetry(ex: Exercise, lesson: Lesson, seed: number): Exercise {
     case 'situation':
       return { ...ex, options: reorder(ex.options, rng, ex.tip.options.find((o) => o.best)?.id) };
     case 'build':
-      return { ...ex, salt: (ex.salt ?? 0) + 1 };
+      return { ...ex, salt: (ex.salt ?? 0) + 1, preview: undefined };
     case 'match':
       return { ...ex, words: reorder(ex.words, rng, ex.words[0]?.id) };
     // A rules question keeps its own options (another step's would be off-topic), in another
@@ -1256,7 +1266,8 @@ export function buildLesson(lesson: Lesson, opts: LessonOptions): Exercise[] {
   }
   const list = lessonExercises(lesson, opts);
   const sounds = klankStepsFor(lesson, opts.review);
-  return sounds.length ? [...sounds, ...list] : list;
+  const all = sounds.length ? [...sounds, ...list] : list;
+  return opts.warm ? [...warmUpExercises(opts.warm, opts), ...all] : all;
 }
 
 /**
@@ -1267,7 +1278,25 @@ export function buildLesson(lesson: Lesson, opts: LessonOptions): Exercise[] {
  * be heard); and typing what you hear starts later (READ_ALOUD_TYPE_FROM): before it the word is
  * heard and picked.
  */
-type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean; readAloud?: boolean };
+type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean; readAloud?: boolean; /** The warm-up before a new lesson (lib/warmup.ts warmUpLesson). */ warm?: Lesson };
+
+/**
+ * The warm-up before a new lesson (src/lib/warmup.ts): its words as today's review asks them, then
+ * its sentence to build. From its own generator and put in front of the built lesson, so nothing in
+ * the lesson itself changes with it.
+ */
+export function warmUpExercises(warm: Lesson, opts: Pick<LessonOptions, 'seed' | 'quiet' | 'nonLatin' | 'readAloud'>): Exercise[] {
+  const rng = createRng(((opts.seed ?? 0) ^ 0x3a9f1) >>> 0);
+  const { words } = warm;
+  const kinds = planReviewKinds(words.map((w) => warm.boxes?.[w.id] ?? 1), { quiet: opts.quiet, offset: Math.floor(rng() * REVIEW_KINDS.length), noType: words.map((w) => !typable(w)) });
+  return [
+    ...words.map((w, i) => reviewExercise(kinds[i], w, warm, rng, Boolean(opts.nonLatin || opts.readAloud), opts.quiet)),
+    ...warmUpSentences(warm).map((sentence): Exercise => ({ kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, warm, rng) })),
+  ];
+}
+const warmUpSentences = (warm: Lesson): Sentence[] => warm.sentences.slice(0, warm.cardSentences ?? 0);
+/** How many exercises of a lesson are its warm-up: the first ones. */
+export const warmUpLength = (warm: Lesson | undefined): number => (warm ? warm.words.length + warmUpSentences(warm).length : 0);
 
 /**
  * "Hoe zeg je het?" in the Klanken lessons (the owner's request, 4 November 2026): a lesson
@@ -1280,6 +1309,32 @@ type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: 
 export function klankStepsFor(lesson: Lesson, review: boolean): Exercise[] {
   if (review || lesson.steps?.length || isMixLesson(lesson) || lesson.repeat || lesson.id === DAILY_ID) return [];
   return klankenForLesson(lesson.id).slice(0, KLANK_STEPS_MAX).map((k) => ({ kind: 'klank', klank: k.id }));
+}
+
+/** The course's very first lesson ("Say hello"), in the Netherlands and in Belgium. */
+export const FIRST_LESSON_ID = 'l.hello';
+
+/** This many sentences to build in a row at most, when the lesson has a chat to put between them. */
+export const BUILDS_IN_A_ROW = 2;
+
+/**
+ * The lesson's chat between the sentences to build (Xavier, 23 December 2026): most lessons had
+ * four of those in a row, and the chat only after them. Now two, the chat, then the rest. Only the
+ * order changes: the same exercises and draws. Done before the speaking exercises get their place,
+ * so "Wat zeg je?" follows its chat (withTurn) and the "say it" never repeats the sentence just
+ * built (speakPlacement). A topic's review keeps its order.
+ */
+export function spreadBuilds(list: Exercise[], lesson: Lesson): Exercise[] {
+  const from = list.findIndex((_, i) => {
+    const row = list.slice(i, i + BUILDS_IN_A_ROW + 1);
+    return row.length > BUILDS_IN_A_ROW && row.every((e) => e.kind === 'build');
+  });
+  if (from < 0) return list;
+  const at = from + BUILDS_IN_A_ROW;
+  const chat = list.findIndex((e, i) => i > at && e.kind === 'chat' && !e.reverse && lesson.dialogues?.includes(e.dialogue));
+  if (chat < 0) return list;
+  const rest = list.filter((_, i) => i !== chat);
+  return [...rest.slice(0, at), list[chat], ...rest.slice(at)];
 }
 
 /** At most this many sound cards open a lesson (the lesson and the path stay about as long). */
@@ -1415,7 +1470,9 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     // Ear training (voorstel 11 of the research report): one sound pair a day, two pictures, by
     // ear only, in a voice that changes by the day. Not without sound.
     if (lesson.ear && !opts.quiet) out.push({ kind: 'dutch', word: lesson.ear.word, options: shuffle([lesson.ear.word, lesson.ear.partner], rng), ear: lesson.ear.turn });
-    for (const sentence of sentences) out.push({ kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, lesson, rng) });
+    // The sentences come right after the words, before the rest (src/lib/breather.ts; Xavier, 25
+    // December 2026): after it, a learner who stopped there hardly ever built a sentence again.
+    out.splice(words.length, 0, ...sentences.map((sentence): Exercise => ({ kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, lesson, rng) })));
     for (const dialogue of dialogues) {
       out.push({ kind: 'chat', dialogue, options: chatOptions(dialogue, rng, 3, lesson) });
     }
@@ -1450,6 +1507,9 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
 
   sentences.forEach((sentence, k) => {
     const build: Exercise = { kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, lesson, rng) };
+    // The first sentence a beginner ever builds ("Hallo, ik ben nieuw."): three of its words were
+    // not taught before, so it is seen and heard first (the test with a beginner, 23 December 2026).
+    if (first && k === 0 && lesson.id === FIRST_LESSON_ID) build.preview = true;
     // Later units: the last sentence is built by ear (never without sound).
     if (later(PROGRESSION.audioBuild) && !opts.quiet && !easy && k === sentences.length - 1 && sentences.length > 1) build.audio = true;
     // Later still: the other sentences in full order, all their tiles at once, where they fit.
@@ -1457,8 +1517,10 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     out.push(build);
   });
   // From its own generator, so nothing else in the lesson changes with it.
-  if (front) out.push(frontExercise(front, lesson, createRng(((opts.seed ?? 0) ^ 0xf40e7) >>> 0)));
-  if (past) out.push(pastExercise(past, lesson, createRng(((opts.seed ?? 0) ^ 0x9a57d) >>> 0)));
+  const own = new Set(linesOf(lesson).map((l) => l.id));
+  const notOwn = (id: string) => (own.has(id) ? {} : { earlier: true as const });
+  if (front) out.push({ ...frontExercise(front, lesson, createRng(((opts.seed ?? 0) ^ 0xf40e7) >>> 0)), ...notOwn(front.line.id) });
+  if (past) out.push({ ...pastExercise(past, lesson, createRng(((opts.seed ?? 0) ^ 0x9a57d) >>> 0)), ...notOwn(past.line.id) });
 
   // Complete the conversation: use the words in a real exchange with a colleague. In a later
   // unit's mixed review the last chat goes the other way round (pick the question).
@@ -1498,9 +1560,10 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   out.push(opts.quiet ? { kind: 'meaning', word: t1, options: options(t1, lesson, rng) }
     : typable(t1) ? { kind: 'type', word: t1, options: options(t1, lesson, pickRng) }
     : { kind: 'listen', word: t1, options: options(t1, lesson, pickRng) });
+  const ordered = mix || lesson.repeat ? out : spreadBuilds(out, lesson);
   // Speaking practice (Settings, on by default; never "Without sound"): one "say it" near the
   // end, placed after the rest is built so the other exercises stay the same with or without it.
-  if (!opts.speak || opts.quiet) return unwritten(out);
+  if (!opts.speak || opts.quiet) return unwritten(ordered);
   // The sentence of "Probeer het vandaag" (workTurn): said from memory as the last exercise, in
   // the place of the "say it" (the lesson keeps its length).
   const work = !mix && !easy ? workTurn(lesson, opts.recorded) : undefined;
@@ -1509,7 +1572,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const pick = work && opts.recorded ? workPick(work, lesson, opts.recorded, opts.seed ?? 0) : undefined;
   // It finds its place last (withWorkPick), so the turns after the chats keep theirs.
   const picked = (list: Exercise[]) => (pick && work ? withWorkPick(list, pick, work, [secondListen, pictureChoice, turnedChat]) : list);
-  const spoken = work ? [...out, work] : withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
+  const spoken = work ? [...ordered, work] : withSpeaking<Exercise>(ordered, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
   // "Wat zeg je?" after a chat: in a lesson of its own (not a review of a topic, not today's
   // review, not the shorter lesson after many mistakes), for a chat whose two lines are recorded.
   const both = (d: Dialogue) => opts.recorded!(d.prompt.nl) && opts.recorded!(d.reply.nl);

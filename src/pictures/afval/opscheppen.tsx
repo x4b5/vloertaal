@@ -1,41 +1,30 @@
+import { zandberg } from '../echt/dagding';
 import type { JSX } from 'react';
-import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { schepMetZand } from '../echt/eenendertigste';
+import { Ground, PAL, r1, type Pt } from '../kit';
+import clips from '../mens/clips.json';
+import { draai } from '../mens/hand';
+import { Veegt } from '../mens/meet';
 
-/** The shovel is drawn lying flat along y 60 (blade left, handle right), then tilted up to the right. */
-const TILT = -38;
-const S = 0.66;
+/**
+ * A shovel in two hands (the handle's line of `Veegt`): its grip in the top hand at the hip, the low hand `op` further
+ * on the shaft at `p`. The picture of the shovel has its grip at its own origin and points along x.
+ */
+export const schep = (p: Pt, h: number, plaat: JSX.Element, op = 22) => {
+  const top = draai([-op + 1.5, 0], h);
+  return <g transform={`translate(${r1(p[0] + top[0])} ${r1(p[1] + top[1])}) rotate(${r1(h)})`}>{plaat}</g>;
+};
 
 export default {
-  // "opscheppen": to scoop up — two hands in work sleeves lift a shovel full of sand out of a heap:
-  // the steel blade heaped with sand comes up on the left, a few grains fall back, an arrow points up.
+  // "opscheppen": to scoop up — Amina lifts a long shovel full of sand off a heap, a few grains fall back.
   // On the intro card the shovel swings up out of the heap (three rounds: the work done again and again).
   'w.opscheppen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={50} cy={105} rx={46} ry={4} />
-      {/* The heap of sand, a bite taken out of its top */}
-      <path d="M4 105Q8 90 18 90Q26 94 34 92Q46 84 58 90Q70 96 74 105Z" fill={PAL.card} />
-      <path d="M44 88Q58 86 66 94Q72 99 74 105H52Q54 96 44 88Z" fill={PAL.cardShade} />
-      <Arrow from={[20, 54]} to={[20, 16]} color={PAL.sky} width={7} head={12} />
-      <Move kind="turn" turn={22} at={[92, 30]}>
-        <g transform={`rotate(${TILT} 60 60)`}>
-          {/* The wooden shaft and its D-handle */}
-          <rect x="38" y="57.6" width="70" height="4.8" rx="1" fill={PAL.wood} />
-          <path d="M108 54H118V66H108" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
-          {/* The blade seen from the side, heaped with sand */}
-          <path d="M4 64L38 58V64Q24 72 6 72Z" fill={PAL.steelDark} />
-          <path d="M4 64Q8 40 24 42Q36 46 38 58Z" fill={PAL.card} />
-          <path d="M24 42Q36 46 38 58L30 60Q32 50 24 42Z" fill={PAL.cardShade} />
-          <Shine d="M10 56Q14 48 20 46" color={PAL.cardLight} width={2.6} opacity={0.9} />
-          {/* The two hands round the shaft, the sleeves running off the card */}
-          <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
-          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
-        </g>
-      </Move>
+      <Ground cx={94} cy={108} rx={20} ry={3} />
+      <g transform="translate(-7.5 -106) scale(1.25 2)">{zandberg()}</g>
+      <g transform="translate(117 10.6) scale(-.9 .9)"><Veegt clip={clips.vegen} who="amina" x={6} y={62} traag={1.2} steel={[3, 22, -2, 14]} recht={2} ding={(q, h) => schep(q, h, schepMetZand())} /></g>
       {/* Grains falling back from the blade */}
-      <g fill={PAL.cardShade}>
-        <circle cx="16" cy="98" r="2.2" />
-        <circle cx="26" cy="94" r="1.8" />
-      </g>
+      <path d="M26 66V66.200M31 74V74.200M24 80V80.200M36 71V71.200M29 84V84.200" stroke={PAL.cardShade} strokeWidth="2.200" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

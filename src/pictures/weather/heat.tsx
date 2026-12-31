@@ -1,22 +1,11 @@
+import { zonnetube } from '../echt/slotronde3';
+import { drinkfles } from '../echt/klusspul';
+import { soft } from '../licht';
+import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { PAL, r1, Shine } from '../kit';
 import { Bust } from '../bust';
-
-/** A sun: a yellow disc with `n` short orange rays, the shade on its lower right. */
-const sun = (cx: number, cy: number, r: number, ray = r * 0.42, width = r * 0.3, n = 8) => (
-  <g>
-    <g stroke={PAL.orange} strokeWidth={width} strokeLinecap="round">
-      {Array.from({ length: n }, (_, i) => {
-        const a = ((i * 360) / n) * (Math.PI / 180);
-        const p = (d: number) => `${Math.round((cx + Math.cos(a) * d) * 10) / 10} ${Math.round((cy + Math.sin(a) * d) * 10) / 10}`;
-        return <path key={i} d={`M${p(r + ray * 0.45)}L${p(r + ray * 0.45 + ray)}`} />;
-      })}
-    </g>
-    <Shade color={PAL.orange} opacity={0.7} at={[cx + r * 0.9, cy + r * 0.6, r * 0.6, r * 1.2]}>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-    </Shade>
-  </g>
-);
+import { Film } from '../film';
 
 /** A drop of water (sweat, or water), point up, its round bottom at (x, y + 0), r its radius. */
 const drop = (x: number, y: number, r: number, fill: string = PAL.sky, rot = 0) => (
@@ -45,7 +34,7 @@ export default {
         return (
           <g key={i}>
             <rect x={cx - 13} y={cy - 13} width="26" height="26" rx="2" fill="#fdf1d0" />
-            {sun(cx, cy, 6.4, 3.6, 2.6)}
+            <Zon x={cx} y={cy} r={6.4} />
           </g>
         );
       })}
@@ -79,62 +68,27 @@ export default {
   // temples, two more flying off.
   'w.zweten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="jada" x={60} y={132} scale={0.9} emotion="rest" bold />
+      <Bust who="jada" x={60} y={132} scale={0.9} emotion="tired" bold />
       {/* The drops, placed in the bust's own box: by the temples, on a cheek, two flying off */}
       <g transform="translate(60 132) scale(0.9) translate(-60 -134)">
-        {drop(38, 66, 5.4)}
-        {drop(82, 66, 5.4)}
-        {drop(75, 84, 4.6)}
-        {drop(20, 44, 5.6, PAL.sky, -35)}
-        {drop(100, 44, 5.6, PAL.sky, 35)}
+        <Film ms={4200} draw={(t) => (
+          <>
+            {[[56, 53, 1.7], [63, 51.5, 1.5], [70, 54, 1.7], [49.5, 66, 1.8], [55, 76, 1.6], [74.5, 71, 1.7]].map(([x, y, r], i) => {
+              // Each drop swells, runs down over the skin and is gone; the next one follows
+              const f = 0.4 + (i % 3) * 0.12;
+              const q = (((t - 1) * 2 + f) % 1 + 1) % 1;
+              return <g key={i} transform={`translate(${x} ${r1(y + (t >= 1 ? 0 : (q - f) * 9))}) scale(${(t >= 1 ? 1 : Math.min(1, q * 4, (1 - q) * 5)).toFixed(2)}) translate(${-x} ${-y})`}>{drop(x, y, r)}</g>;
+            })}
+          </>
+        )} />
       </g>
     </g>
   ),
 
   // "de waterfles": the water bottle — a tall reusable drinking bottle: a clear body with cool water
   // in it, a grey screw cap with a carry loop on top. Not the baby bottle of "de fles".
-  'w.waterfles': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={105} rx={26} ry={4} />
-      {/* The carry loop and the cap */}
-      <path d="M50 24V16Q50 9 57 9H63Q70 9 70 16V24" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <rect x="44" y="20" width="32" height="16" rx="2" fill={PAL.slate} />
-      <rect x="66" y="20" width="10" height="16" rx="2" fill={PAL.slateDark} />
-      <path d="M50 24V32M56 24V32M62 24V32" stroke={PAL.slateDark} strokeWidth="1.6" />
-      {/* The clear body and the water in it */}
-      <path d="M42 36H78V98Q78 104 72 104H48Q42 104 42 98Z" fill="#d9f0fb" />
-      <path d="M42 50H78V98Q78 104 72 104H48Q42 104 42 98Z" fill={PAL.ice} />
-      <path d="M68 50H78V98Q78 104 72 104H68Z" fill={PAL.sky} opacity=".55" />
-      <path d="M42 50H78" stroke={PAL.sky} strokeWidth="2" />
-      {/* A grip band round the middle */}
-      <rect x="42" y="70" width="36" height="10" fill={PAL.sky} />
-      <rect x="68" y="70" width="10" height="10" fill={PAL.skyShade} />
-      <Shine d="M47 40V64M47 86V96" width={3.4} opacity={0.9} />
-    </g>
-  ),
-
-  // "de zonnebrand": the sunscreen (a cream against the sun) — an orange squeeze bottle standing on
-  // its cap, a sun on its label, and a dab of white cream squeezed out beside it.
-  'w.zonnebrand': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={56} cy={105} rx={40} ry={4} />
-      {/* The bottle: body, flip cap at the bottom */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[76, 56, 12, 50]}>
-        <path d="M30 20Q30 12 38 12H66Q74 12 74 20V84Q74 90 68 90H36Q30 90 30 84Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M36 90H68V100Q68 104 64 104H40Q36 104 36 100Z" fill={PAL.paper} />
-      <path d="M60 90H68V100Q68 104 64 104H60Z" fill={PAL.paperShade} />
-      <path d="M36 92H68" stroke={PAL.mist} strokeWidth="2" />
-      {/* The label with the sun */}
-      <rect x="35" y="32" width="34" height="40" rx="2" fill={PAL.yellowShine} />
-      {sun(52, 52, 7.6, 4.4, 3)}
-      <Shine d="M35 22Q35 17 40 16" width={3} opacity={0.7} />
-      {/* The dab of cream, squeezed out in a little swirl */}
-      <path d="M80 104Q78 96 86 95Q86 88 93 88Q98 82 100 88Q102 94 100 95Q108 96 106 104Z" fill={PAL.paperShade} />
-      <path d="M80 102Q78 94 86 93Q86 86 93 86Q98 80 100 86Q102 92 100 93Q106 94 104 102Z" fill={PAL.white} />
-      <path d="M86 96Q93 99 100 95" fill="none" stroke={PAL.paperShade} strokeWidth="1.8" />
-    </g>
-  ),
+  'w.waterfles': () => drinkfles(),
+  'w.zonnebrand': () => zonnetube(),
 
   // "de zonnesteek": the sunstroke (ill from too much sun and heat) — Henk, bareheaded, ill and red in
   // the face, under a hard sun whose long rays hit his head. A memory picture ('hook').
@@ -142,14 +96,13 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="henk" x={70} y={128} scale={0.74} emotion="sick" tilt={-6} bold />
       {/* The flushed face: red cheeks and forehead, in the bust's own box */}
-      <g transform="translate(70 128) scale(0.74) translate(-60 -134) rotate(-6 60 96)" fill={PAL.red} opacity=".45">
-        <ellipse cx="47" cy="73" rx="7" ry="5" />
-        <ellipse cx="73" cy="73" rx="7" ry="5" />
-        <ellipse cx="60" cy="47" rx="11" ry="4.5" />
+      <g transform="translate(70 128) scale(0.74) translate(-60 -134) rotate(-6 60 96)" fill={soft('#d8402c')}>
+        <ellipse cx="68" cy="69" rx="8" ry="7.4" opacity=".62" />
+        <ellipse cx="48.6" cy="69" rx="4.8" ry="7" opacity=".62" />
+        <ellipse cx="57" cy="47.6" rx="13" ry="7.6" opacity=".5" />
       </g>
       {/* The sun and its long rays on his head */}
-      {sun(24, 24, 13, 6, 4)}
-      <path d="M38 38L52 50M44 30L58 36M32 44L42 58" stroke={PAL.orange} strokeWidth="4.4" />
+      <Zon x={26} y={26} r={16} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

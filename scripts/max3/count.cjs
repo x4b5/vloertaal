@@ -8,7 +8,9 @@
  * "NL" button in the lesson's header `.lesson-nl` (the Dutch under every text, for who reads along; the
  * owner, 14 December 2026: a header tool like the ✕ and the flag, not a choice), and the small
  * way out "Ik kan nu niet luisteren" `.skip-sound`, owner's choice 31 October 2026, and its twin in the test
- * "Wat ken je al?", "Ik weet het niet" `.toets-idk`, stap 3) and speaker/play buttons, and
+ * "Wat ken je al?", "Ik weet het niet" `.toets-idk`, stap 3, and the small links under the first page
+ * `.onb-pro-links a`: the privacy statement, 24 December 2026, and the row on the home that folds out the
+ * titles of the other lessons, `.rb-more`, the owner's choice of the same day) and speaker/play buttons, and
  * prints screen -> count -> elements with PASS/FAIL against the limit.
  *
  * A state FAILS when
@@ -243,10 +245,10 @@ function defineStates(LANG) {
   add('flow:sector', '/', firstRun({ gender: 'm' }), { list: true, expect: '.sector-groups' });
   // Back from the sector: the page before it (no password page, OPEN_TO_ALL).
   add('flow:sector-back', '/', async (p) => { await firstRun({ gender: 'm', genderAsked: true })(p); await tap(p, '.chrome-back'); await settle(p); }, gendered ? { expect: '.gender-screen' } : { list: true, expect: '.onb-lang-list' });
-  add('flow:sector-step2', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row', 0); await settle(p); }, { expect: '.sector-step-2' });
+  add('flow:sector-step2', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row[data-group="build"]'); await settle(p); }, { expect: '.sector-step-2' });
   // Back from step 2: the list again, the focus on the row of the group that was open.
-  add('flow:sector-step2-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row', 0); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.sector-groups [data-group="build"]:focus' });
-  add('flow:sector-step2-phone-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row', 1); await settle(p); await p.goBack(); await settle(p); }, { list: true, expect: '.sector-groups [data-group="make"]:focus' });
+  add('flow:sector-step2-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row[data-group="build"]'); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.sector-groups [data-group="build"]:focus' });
+  add('flow:sector-step2-phone-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row[data-group="make"]'); await settle(p); await p.goBack(); await settle(p); }, { list: true, expect: '.sector-groups [data-group="make"]:focus' });
   // The first run: after "Weet ik nog niet" the country page, its back arrow to the sector.
   add('flow:country', '/', async (p) => { await firstRun({ gender: 'm', genderAsked: true })(p); await tap(p, '.sector-group-row[data-group="none"]'); await settle(p, 900); }, { expect: '.country-screen .chrome-back' });
   add('flow:country-back', '/', async (p) => { await firstRun({ gender: 'm', genderAsked: true })(p); await tap(p, '.sector-group-row[data-group="none"]'); await settle(p, 900); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.sector-groups' });
@@ -275,19 +277,22 @@ function defineStates(LANG) {
   add('flow:home-new', '/', (p) => realHome(p), { expect: '.home3' });
   add('flow:home-quiet', '/', (p) => realHome(p, { quiet: true }), { expect: '.sound-off-mark' });
   // "Bewaar je voortgang" (src/components/BackupNudge.tsx): 3 lessons done on a phone whose browser
-  // said no to keeping the storage: the card in the block's place ([Bewaar nu] [Later], "Ander
-  // onderwerp"); Later closes it; Bewaar nu opens Settings › Bewaar je voortgang (with a share sheet).
+  // said no to keeping the storage: a line under the next lesson; it opens the card on its own page
+  // ([Bewaar nu] [Later], the back arrow); Later closes it; Bewaar nu opens Settings › Bewaar je voortgang (with a share sheet).
   const atRisk = async (p) => {
     await p.evaluate(() => localStorage.setItem('vloertaal:persist', 'denied'));
     await realHome(p, { completed: { 'l.hello': { best: 1, times: 1 }, 'l.people': { best: 1, times: 1 }, 'l.understand': { best: 1, times: 1 } } });
   };
-  add('flow:bewaar-home', '/', atRisk, { expect: '.home-offer .bewaar-card .bewaar-go' });
+  const toBewaar = async (p) => { await atRisk(p); await tap(p, '.offer-line-nudge'); await settle(p); };
+  add('flow:bewaar-home', '/', atRisk, { expect: '.home3 .rb-current ~ .offer-line-nudge' });
+  add('flow:bewaar-page', '/', toBewaar, { expect: '.offer-page .bewaar-card .bewaar-go' });
   // Stap 3: "Wil je ook de werkregels leren?" (src/components/BridgeOffer.tsx), most of the course done.
-  add('home:bridge', shot('bridge'), null, { expect: '.home-offer .bridge-card .bridge-go' });
-  add('home:bridge-later', shot('bridge'), async (p) => { await tap(p, '.bridge-later'); await settle(p); }, { expect: '.home3:not(.home-offer)' });
-  add('flow:bewaar-later', '/', async (p) => { await atRisk(p); await tap(p, '.bewaar-later'); await settle(p); }, { expect: '.home3 .bay-now' });
+  add('home:bridge', shot('bridge'), null, { expect: '.home3 .rb-current ~ .offer-line-bridge' });
+  add('home:bridge-page', shot('bridge&state=page'), null, { expect: '.offer-page .bridge-card .bridge-go' });
+  add('home:bridge-later', shot('bridge&state=page'), async (p) => { await tap(p, '.bridge-later'); await settle(p); }, { expect: '.home3:not(:has(.offer-line))' });
+  add('flow:bewaar-later', '/', async (p) => { await toBewaar(p); await tap(p, '.bewaar-later'); await settle(p); }, { expect: '.home3 .bay-now' });
   add('flow:bewaar-go', '/', async (p) => {
-    await atRisk(p);
+    await toBewaar(p);
     await p.evaluate(() => { navigator.share = () => Promise.resolve(); navigator.canShare = () => true; });
     await tap(p, '.bewaar-go'); await settle(p);
   }, { expect: '.waybill .keep-hint-share' });
@@ -315,7 +320,7 @@ function defineStates(LANG) {
     await tap(p, '.player-top .lesson-close');
   }, { expect: '.pause-sheet .sheet-sound.picked[aria-pressed="true"]' });
   // Stopped halfway with words due as well: [Herhaal vandaag] [Continue] [Other topic]; "Start
-  // again" is then on the topic page (Other topic > the topic), next to the pocket card.
+  // again" is then on the topic page (Other topic > the topic).
   const dueHome = (p) => realHome(p, { completed: { 'l.hello': { best: 1, times: 1 } }, cards: { 'w.hallo': { box: 1, due: '2000-01-01' }, 'w.ja': { box: 1, due: '2000-01-01' } } });
   const stopHalfwayDue = async (p) => {
     await dueHome(p); await tap(p, '.bay-card .bay-start', 0); await settle(p, 900);
@@ -357,7 +362,7 @@ function defineStates(LANG) {
   add('flow:settings-me', '/', async (p) => { await realHome(p); await navTab(p, 2); await settle(p); await tap(p, '.set-row', 0); await settle(p); }, { list: true });
   add('flow:settings-sector', '/', async (p) => {
     await realHome(p); await navTab(p, 2); await settle(p); await tap(p, '.set-row', 0); await settle(p);
-    await tapText(p, '.set-row', 'Waar werk je'); await settle(p); await tap(p, '.sector-group-row', 1); await settle(p);
+    await tapText(p, '.set-row', 'In welke sector werk je'); await settle(p); await tap(p, '.sector-group-row[data-group="make"]'); await settle(p);
   }, { expect: '.sector-step-2' });
   // The bottom bar from deep pages: Route always lands on the home, Settings on the Settings menu,
   // and the phone's Back from a tab goes home.
@@ -371,6 +376,13 @@ function defineStates(LANG) {
 
   // Home / route
   for (const st of ['new', 'mid', 'finished', 'shelf', 'pick', 'coach', 'done']) add(`route:${st}`, shot(`route&state=${st}`));
+  // "Het verhaal" (src/components/Verhaal.tsx): the cover, a line, the question, the end.
+  add('story:cover', shot('story&n=3'), null, { expect: '.story-go' });
+  add('story:line', shot('story&n=3&at=1'), null, { expect: '.story-nl' });
+  add('story:question', shot('story&n=3&at=3'), null, { expect: '.story-choices' });
+  add('story:answered', shot('story&n=3&at=3&pick=1'), null, { expect: '.story-go' });
+  add('story:end', shot('story&n=3&at=end'), null, { expect: '.story-end' });
+  add('daily:rest', shot('breather'), null, { expect: '.breather-go ~ .breather-done' });
   add('route:daily-due', shot('route&state=mid&daily=due'));
   // Today's review done, a few words left: the small "Extra ronde" button, the lesson yellow.
   add('route:extra-few', shot('route&state=mid&daily=few'), null, { expect: '.daily-done .daily-extra' });
@@ -720,8 +732,6 @@ function defineStates(LANG) {
   add('after:result', shot('result'));
   add('after:result-perfect', shot('result&perfect=1'));
   add('after:result-review', shot('result&review=1'));
-  // The first lesson's result, once: Continue and the row to the emergency phrases.
-  add('after:result-phrases', shot('result&phrases=1'));
   // "Probeer het vandaag op je werk" (src/components/WorkTry.tsx): a sentence with a speaker, no button.
   add('after:result-worktry', shot('result&worktry=l.arrive'), null, { expect: '.result-worktry' });
   // "Type what you hear" in the first units (PROGRESSION.type): hear and pick, for a Latin script too.
@@ -808,8 +818,8 @@ function defineStates(LANG) {
   // page it opens (since 4 November 2026: the card no longer takes the lesson's place), a question
   // of each part (and one picked: no colour, no Continue), the speaking task, both results, its
   // Settings page, and the real way from a new learner's home into the test.
-  add('toets:offer', shot('toets&state=offer'), null, { expect: '.home3:not(.home-offer) .rb-current ~ .toets-line-instap' });
-  add('toets:offer-eind', shot('toets&state=offer-eind'), null, { expect: '.home3:not(.home-offer) .rb-current ~ .toets-line-eind' });
+  add('toets:offer', shot('toets&state=offer'), null, { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .toets-line-instap' });
+  add('toets:offer-eind', shot('toets&state=offer-eind'), null, { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .toets-line-eind' });
   add('toets:offer-page', shot('toets&state=offer-page'), null, { voices: true, expect: '.toets-offer-page .toets-offer-instap .toets-do' });
   add('toets:offer-eind-page', shot('toets&state=offer-eind-page'), null, { expect: '.toets-offer-page .toets-offer-eind .toets-do' });
   add('toets:offer-open', shot('toets&state=offer'), async (p) => { await tap(p, '.toets-line-home'); await settle(p); }, { expect: '.toets-offer-page .chrome-back' });
@@ -863,7 +873,7 @@ function defineStates(LANG) {
   const afterFirst = { toets: undefined, completed: { 'l.hello': { best: 1, times: 1 } }, cards: { 'w.hallo': { box: 1, due: tomorrow }, 'w.ja': { box: 1, due: tomorrow } } };
   const toToetsPage = async (p) => { await realHome(p, afterFirst); await tap(p, '.toets-line-home'); await settle(p, 900); };
   add('flow:toets-none-first', '/', (p) => realHome(p, { toets: undefined }), { expect: '.home3 .bay-now' });
-  add('flow:toets-offer', '/', (p) => realHome(p, afterFirst), { expect: '.home3:not(.home-offer) .rb-current ~ .toets-line-instap' });
+  add('flow:toets-offer', '/', (p) => realHome(p, afterFirst), { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .toets-line-instap' });
   add('flow:toets-page', '/', toToetsPage, { expect: '.toets-offer-page .toets-do' });
   add('flow:toets-page-back', '/', async (p) => { await toToetsPage(p); await tap(p, '.chrome-back'); await settle(p, 900); }, { expect: '.home3 .toets-line-home' });
   add('flow:toets-page-phone-back', '/', async (p) => { await toToetsPage(p); await p.goBack(); await settle(p, 900); }, { expect: '.home3 .toets-line-home' });
@@ -921,6 +931,17 @@ function defineStates(LANG) {
     for (let i = 0; i < 4; i++) await tap(p, '.samen-next');
     await tap(p, '.samen-swap');
   }, { expect: '.samen-turn-them .samen-badge-2' });
+  // "Een gesprek" (src/components/Gesprek.tsx): the first page (Start, Later), a turn (two speakers,
+  // Volgende), the round from memory, the end of both rounds, and the way through to the second round.
+  add('gesprek:intro', shot('gesprek'), null, { expect: '.gp-go' });
+  add('gesprek:turn', shot('gesprek&step=turn&at=2'), null, { expect: '.gp-next' });
+  add('gesprek:heart', shot('gesprek&step=turn&at=0&heart=1'), null, { expect: '.gp-help-only' });
+  add('gesprek:end', shot('gesprek&step=end'), null, { expect: '.gp-again' });
+  add('gesprek:through', shot('gesprek'), async (p) => {
+    await tap(p, '.gp-go');
+    for (let i = 0; i < 3; i++) await tap(p, '.gp-next');
+    await tap(p, '.gp-again');
+  }, { expect: '.gp-help-only' });
   add('samen:no-help', shot('samen&step=turn&at=0'), async (p) => { await tap(p, '.samen-help-toggle'); }, { expect: '.samen-help-toggle[aria-pressed="false"]' });
   // "Ik ken dit al: korte check" (src/lib/instapCheck.ts): the topic page with the button, each
   // of the 5 questions, the end (passed: Afvinken / Toch de lessen doen; not passed: Verder), the
@@ -942,10 +963,11 @@ function defineStates(LANG) {
 /** The notice's states, in both tracks (the shot's `lang` is the configuration's). */
 function meldingStates(add, shot) {
   // With device voices: the Dutch speaker and the help language's read-aloud are on the card.
-  add('melding:home', shot('melding'), null, { voices: true, expect: '.home-offer .notice-card .notice-ok' });
-  add('melding:ok', shot('melding'), async (p) => { await tap(p, '.notice-ok'); await settle(p); }, { expect: '.home3 .bay-now' });
-  add('melding:more', shot('melding'), async (p) => { await tap(p, '.notice-more'); await settle(p); }, { expect: '.news .chrome-back' });
-  add('melding:back', shot('melding'), async (p) => { await tap(p, '.notice-more'); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { expect: '.home3 .bay-now' });
+  add('melding:home', shot('melding'), null, { expect: '.home3 .rb-current ~ .offer-line-notice' });
+  add('melding:page', shot('melding&state=page'), null, { voices: true, expect: '.offer-page .notice-card .notice-ok' });
+  add('melding:ok', shot('melding&state=page'), async (p) => { await tap(p, '.notice-ok'); await settle(p); }, { expect: '.home3 .bay-now' });
+  add('melding:more', shot('melding&state=page'), async (p) => { await tap(p, '.notice-more'); await settle(p); }, { expect: '.news .chrome-back' });
+  add('melding:back', shot('melding&state=page'), async (p) => { await tap(p, '.notice-more'); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { expect: '.home3 .bay-now' });
   add('melding:be', shot('melding&country=be'), null, { expect: '.home3 .bay-now' });
   add('melding:new', shot('melding&state=new'), null, { expect: '.home3 .bay-now' });
   // "Gelukt?" a day after the work sentence (since 4 November 2026, verbeterplan fase 2): a line
@@ -954,8 +976,8 @@ function meldingStates(add, shot) {
   // arrow; "Nog niet" gives the home without the line, Back keeps it. With words due there is
   // no room: the line waits. Since 5 November 2026 "Ja, gelukt" first gives a short moment
   // (Bram: "Al 4 zinnen gelukt op het werk", one button Verder), then the home without the line.
-  const noLine = '.home3:not(.home-offer):not(:has(.gelukt-line)) .bay-now';
-  add('gelukt:home', shot('gelukt'), null, { expect: '.home3:not(.home-offer) .rb-current ~ .gelukt-line' });
+  const noLine = '.home3:not(:has(.offer-line)):not(:has(.gelukt-line)) .bay-now';
+  add('gelukt:home', shot('gelukt'), null, { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .gelukt-line' });
   add('gelukt:page', shot('gelukt&state=page'), null, { voices: true, expect: '.gelukt-page .gelukt-card .notice-ok' });
   add('gelukt:open', shot('gelukt'), async (p) => { await tap(p, '.gelukt-line'); await settle(p); }, { voices: true, expect: '.gelukt-page .gelukt-card .notice-ok' });
   add('gelukt:ja', shot('gelukt'), async (p) => { await tap(p, '.gelukt-line'); await settle(p); await tap(p, '.gelukt-card .notice-ok'); await settle(p); }, { expect: '.gelukt-done-page .gelukt-done-go' });
@@ -1221,7 +1243,7 @@ function countInPage() {
   }
   const counted = [], speakers = [], helpSpeakers = [], nav = [], disabled = [], chrome = [], hiddenTappables = [];
   const inner = [...set].filter((el) => ![...set].some((o) => o !== el && o.contains(el) && o.matches('label') && el.matches('input')));
-  const ITEM = '.choice-wrap, .tile-slot, .speaker-bubble, .chat-bubble, .max3-card-wrap, .phrase, .tip-bubble, .situation-quote, .intro-nl, .listen-buttons, .say-row, li';
+  const ITEM = '.choice-wrap, .tile-slot, .speaker-bubble, .chat-bubble, .gp-bubble, .max3-card-wrap, .phrase, .tip-bubble, .situation-quote, .intro-nl, .listen-buttons, .say-row, li';
   const items = [];
   for (const el of inner) {
     if (!present(el)) continue;
@@ -1232,7 +1254,7 @@ function countInPage() {
     // Fixed chrome: the lesson ✕ and the back arrow (same component, same corner everywhere), and
     // the "Iets melden" flag (a tool, not a step of the lesson; src/lib/report.ts), and its
     // switch at the bottom of Over (after the credits, like the flag a tool).
-    if (el.matches('.lesson-close') || el.matches('.lesson-report') || el.matches('.lesson-nl') || el.matches('.about-tester') || el.matches('.skip-sound') || el.matches('.toets-idk') || (el.closest('.player-top') && el.getAttribute('aria-label') === 'Quit lesson') || el.matches('.chrome-back')) { chrome.push(item); continue; }
+    if (el.matches('.lesson-close') || el.matches('.lesson-report') || el.matches('.lesson-nl') || el.matches('.about-tester') || el.matches('.skip-sound') || el.matches('.onb-pro-links a') || el.matches('.toets-idk') || el.matches('.rb-more > summary') || (el.closest('.player-top') && el.getAttribute('aria-label') === 'Quit lesson') || el.matches('.chrome-back')) { chrome.push(item); continue; }
     if (transparent(el)) { hiddenTappables.push(item); continue; }
     const al = el.getAttribute('aria-label') || '';
     if (/(^|\s)help-say(\s|$)/.test(cls)) { helpSpeakers.push(item); continue; }

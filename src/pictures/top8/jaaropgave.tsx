@@ -1,5 +1,7 @@
+import { Munt } from '../echt/vast';
 import type { JSX } from 'react';
-import { Calendar, PAL, Shine } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 export default {
   // "de jaaropgave": the annual statement (a paper from your employer with your pay of the whole year) —
@@ -19,10 +21,7 @@ export default {
       <path d="M26 96H56" stroke={PAL.line} strokeWidth="2.6" />
       <Shine d="M22 20Q22 14 27 13.5" width={2.4} opacity={0.5} />
       {/* The pay: a big coin */}
-      <circle cx="88" cy="88" r="20" fill={PAL.yellowShade} />
-      <circle cx="86.6" cy="86.4" r="19" fill={PAL.yellow} />
-      <circle cx="86.6" cy="86.4" r="13" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
-      <Shine d="M74 80Q76 72 84 70" width={3} opacity={0.7} />
+      <Munt x={87} y={87} r={19} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

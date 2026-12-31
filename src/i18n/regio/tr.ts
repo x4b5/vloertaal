@@ -7,10 +7,6 @@ import type { CultureTranslation } from '../culture/types';
  */
 const t: CultureTranslation = {
   ui: {
-    regionTitle: 'Nerede yaşıyorsun?',
-    regionHint: 'Zuid-Limburg’da yaşıyor ya da çalışıyor musun? O zaman bölgen hakkında ek dersler alırsın.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    regionOther: 'Başka bir yer / söylememeyi tercih ederim',
-    regionNone: 'Seçilmedi',
     socialMap: 'Yardım adresleri',
     socialMapHint: 'Ne için nereye gidersin. Aramak ya da siteyi açmak için bir satıra dokun.',
     socialMapNote: 'Genel bilgi, tavsiye değil. İsimler, numaralar ve siteler değişebilir.',

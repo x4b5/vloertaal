@@ -1,32 +1,37 @@
+import { Film } from '../film';
+import { zacht } from '../gang';
+import { couvert, dektafel } from '../echt/drieentwintigste';
 import type { JSX } from 'react';
-import { Arrow, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { PAL, Shade, Shine, r1 } from '../kit';
 
 export default {
   // "dekken": to lay the table — a table seen from the front, a little from above (one view for all of
   // it): its top as a band, its front edge and legs. On it the fork (left) and the knife (right) lie
   // ready, a glass stands at the back on the left; a hand from the right, flat under the plate (pose "side", palm
   // up), puts the plate down on its place between them; its shadow already on the table, a short arrow.
+  // On the intro card he brings the plate to the table.
   'w.dekken': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The table: the top, the front edge, two legs */}
-      <path d="M10 104V90M110 104V90" stroke={PAL.woodShade} strokeWidth="6" />
-      <path d="M18 68H102L110 86H10Z" fill={PAL.wood} />
-      <rect x="8" y="85" width="104" height="7" rx="1.2" fill={PAL.woodShade} />
-      <path d="M20 70.6H100" stroke={PAL.cardLight} strokeWidth="1.6" opacity=".8" />
+      <g transform="translate(-4 26) scale(.78)">
+      {dektafel()}
       {/* Where the plate goes: its shadow on the table */}
-      <ellipse cx="60" cy="78" rx="22" ry="5" fill="#000" opacity=".14" />
-      {/* The fork (left) and the knife (right), lying ready, pointing away from us */}
-      <path d="M27 86L30.4 76" stroke={PAL.steel} strokeWidth="4" />
-      <path d="M29 77L31.4 69.4M32 77.6L34.6 70.2M26.4 76.6L28.4 69" stroke={PAL.steel} strokeWidth="2" />
-      <path d="M93 86L90 75.6" stroke={PAL.steelDark} strokeWidth="4" />
-      <path d="M90.4 77L87.6 67.6Q90.6 66.8 92.4 71L93 77Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="1.4" />
+      <ellipse cx="98" cy="78" rx="16" ry="3.6" fill="#000" opacity=".14" />
+      <g transform="translate(98 78) scale(.48 .34) translate(-60 -77)">{couvert()}</g>
+      <g transform="translate(12.5 26.400) scale(.68)">
       {/* The glass at the back, on the left */}
       <path d="M12 50H26L24.2 72H13.8Z" fill={PAL.ice} opacity=".85" />
       <path d="M21.4 50H26L24.2 72H20.6Z" fill={PAL.sky} opacity=".55" />
       <ellipse cx="19" cy="50" rx="7" ry="1.8" fill={PAL.sky} opacity=".7" />
       <path d="M14.6 54L15.4 66" stroke={PAL.white} strokeWidth="1.8" opacity=".9" />
-      {/* The hand under the plate, from the right */}
-      <Hand pose="side" x={116} y={48} rotate={-90} scale={0.8} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
+      </g>
+      </g>
+      <Film ms={2300} draw={(t) => {
+        // The plate from in front of him to its place
+        const d = 1 - zacht(t, 0.15, 0.9);
+        return <>
+      <Figure who="henk" x={100 + d * 4} y={112} s={0.95} step={0.3} left expr="neutral" gaze={[1, 0.8]} near={[[16 - d * 2, -44 - d * 6], [15 + d * 5, -30 - d * 28]]} />
+      <g transform={`translate(${r1(41.75 - d * 0.75)} ${r1(59.5 - d * 26.6)}) scale(.52)`}>
       {/* The plate, coming down: its rim and well */}
       <ellipse cx="58" cy="47" rx="27" ry="7.4" fill={PAL.steel} />
       <Shade color={PAL.mist} opacity={1} at={[86, 42, 14, 12]}>
@@ -35,7 +40,9 @@ export default {
       <ellipse cx="58" cy="45.4" rx="22" ry="5.6" fill="none" stroke={PAL.blueLight} strokeWidth="1.8" />
       <ellipse cx="58" cy="45.6" rx="14" ry="3.4" fill={PAL.paperShade} />
       <Shine d="M36 43Q40 40.4 47 39.6" width={2.4} opacity={0.9} />
-      <Arrow from={[58, 56]} to={[58, 73]} color={PAL.sky} width={5} head={8} />
+      </g>
+        </>;
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

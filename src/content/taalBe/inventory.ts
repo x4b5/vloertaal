@@ -34,11 +34,9 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   'u.firstday': { kind: 'B', lessons: {
     'l.hello': L('A', 'B', 'tip "Je of u": in Vlaanderen zeg je op het werk vaker "u" (en tussen collega’s soms "ge")'),
     'l.people': L('A', 'A'),
+    'l.pronouns': L('A', '-'),
     'l.arrive': L('B', 'A', 'de kantine heet in Vlaanderen vaak de refter (zelfde plaatje)'),
-    // 26 November 2026: the first weeks. The tip says "some contracts start with a trial period":
-    // true in Belgium too (no proeftijd for most contracts since 2014, but still for a student
-    // contract and interim work).
-    'l.firstweeks': L('A', 'A', 'nakijken: de rondleiding, de begeleider, het notitieboekje ("het notaboekje"), meelopen'),
+    'l.haveandbe': L('A', '-'),
   } },
   'u.help': { kind: 'A', lessons: {
     'l.understand': L('A', 'A', 'de tip zegt "Supervisors here" (was "Dutch supervisors")'),
@@ -48,8 +46,6 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   } },
   // "Basis" (5 December 2026): the small words and the numbers 1 to 20, the same in Belgium. No tips.
   'u.basis': { kind: 'A', lessons: {
-    'l.pronouns': L('A', '-'),
-    'l.haveandbe': L('A', '-'),
     'l.onetofour': L('A', '-'),
     'l.mustcan': L('A', '-'),
     'l.fivetoeight': L('A', '-'),
@@ -122,6 +118,10 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.agree': L('A', 'A'),
     'l.task': L('A', 'B', '"In the Netherlands a supervisor …"'),
     'l.clear': L('A', 'A', 'de tip zegt "At work here" (niet "in the Netherlands"): eerst de kern geldt ook in Vlaanderen, al verpakt men het daar vaak wat voorzichtiger (nakijken door een Vlaamse NT2-docent)'),
+    // 26 November 2026: the first weeks. The tip says "some contracts start with a trial period":
+    // true in Belgium too (no proeftijd for most contracts since 2014, but still for a student
+    // contract and interim work).
+    'l.firstweeks': L('A', 'A', 'nakijken: de rondleiding, de begeleider, het notitieboekje ("het notaboekje"), meelopen'),
     'l.newcolleague': L('A', 'A', 'inwerken en de kast zeg je in Vlaanderen ook; de tip noemt geen land (nakijken door een Vlaamse NT2-docent)'),
   } },
   // "Goed communiceren" (5 November 2026): no country in the lessons or the tips ("here", "the agency").
@@ -179,6 +179,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.hirer': L('C', 'C', 'het uitzendbureau → het interimkantoor; de inlener → de gebruiker; de intercedent → de consulent; ziekmelden en veiligheid volgens het Belgische recht'),
     'l.phases': L('C', 'C', 'geen fasen A, B en C en geen uitzendbeding in België: interimcontracten (ook dagcontracten) volgens de Uitzendarbeidswet en PC 322'),
     'l.deductions': L('C', 'C', 'de loonstrook → de loonbrief; de Nederlandse regel over inhoudingen op het minimumloon geldt niet; Belgische regels over inhoudingen (Loonbeschermingswet)'),
+    'l.breaking': L('C', 'C', 'schade op het werk: Arbeidsovereenkomstenwet art. 18 (bedrog, zware schuld, lichte schuld die vaak voorkomt) in plaats van het Nederlandse recht; de familiale verzekering in plaats van de aansprakelijkheidsverzekering'),
     'l.agencyhome': L('C', 'C', 'Wet goed verhuurderschap, Juridisch Loket, FairWork en de Nederlandse Arbeidsinspectie → Vlaamse huurregels, justitiehuis, Payoke, Toezicht op de Sociale Wetten'),
     // The VOG (23 November 2026): Belgium has no VOG, no Justis, no personenregister and no beveiligerspas.
     'l.vog': L('C', 'C', 'de VOG en Justis → het uittreksel uit het strafregister (model 1, model 2 voor werk met kinderen), aan te vragen bij de gemeente of online; het personenregister kinderopvang bestaat niet; de beveiligerspas → de identificatiekaart (FOD Binnenlandse Zaken); DigiD → itsme'),
@@ -454,6 +455,59 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.langroute': L('C', 'C', 'Wet inburgering 2021, leerroute en leerbaarheidstoets → de Vlaamse inburgering (Agentschap Integratie en Inburgering, Atlas, Amal), met een eigen traject en eigen boetes'),
     'l.towork': L('C', 'C', 'de bijstand → het leefloon (OCMW); proefplaatsing en werkervaringsplek → de beroepsverkennende stage, de IBO, tewerkstelling via artikel 60'),
     'l.passon': L('C', 'C', 'Participatiewet en Awb → de RMI-wet (leefloon); beroep bij de arbeidsrechtbank in plaats van bezwaar binnen zes weken; Juridisch Loket → justitiehuis'),
+  } },
+  // Daily life (23 December 2026): the everyday units are neutral; the other five are about Dutch offices and rules, with no Belgian version yet (BE_TAAL_TODO).
+  'u.family': { kind: 'A', lessons: {
+    'l.aboutme': L('A', 'A'),
+    'l.myfamily': L('A', 'A'),
+    'l.together': L('A', 'A', 'nakijken: "de vriend" (in Vlaanderen ook "de lief")'),
+  } },
+  'u.groceries': { kind: 'A', lessons: {
+    'l.foodday': L('A', 'A'),
+    'l.supermarket': L('A', 'A', 'nakijken: "de bon" ("het kasticket"), "de zelfscankassa"'),
+    'l.clothes': L('A', 'A', 'nakijken: "de trui", "de sokken" ("de kousen"); bedenktijd bij online kopen is ook 14 dagen'),
+  } },
+  'u.clock': { kind: 'A', lessons: {
+    'l.clocktime': L('A', 'A'),
+    'l.months1': L('A', 'A'),
+    'l.months2': L('A', 'A', 'nakijken: "week 32" is in Vlaanderen minder gewoon'),
+    'l.bignumbers': L('A', 'A'),
+  } },
+  'u.peoplebody': { kind: 'A', lessons: {
+    'l.peoplearound': L('A', '-'),
+    'l.feelings': L('A', '-'),
+    'l.headtotoe': L('A', '-'),
+    'l.howitlooks': L('A', '-'),
+    'l.whatcolour': L('A', '-'),
+  } },
+  'u.dayandtown': { kind: 'A', lessons: {
+    'l.daynight': L('A', '-'),
+    'l.seasons': L('A', '-'),
+    'l.intown': L('A', '-'),
+    'l.lunchtime': L('A', '-'),
+    'l.freetime': L('A', '-'),
+  } },
+  'u.doctor': { kind: 'C', lessons: {
+    'l.symptoms': L('B', 'B', 'de assistente aan de telefoon: in Vlaanderen neemt de huisarts vaak zelf op'),
+    'l.gpvisit': L('C', 'C', 'verwijzing verplicht en eigen risico → geen verplichte verwijzing, remgeld en de derdebetaler'),
+    'l.pregnancy': L('C', 'C', 'verloskundige, kraamzorg, consultatiebureau → vroedvrouw of gynaecoloog, kraamzorg via het ziekenhuis, Kind en Gezin'),
+  } },
+  'u.findhome': { kind: 'C', lessons: {
+    'l.homesearch': L('C', 'C', 'woningcorporatie en inschrijven → de woonmaatschappij'),
+    'l.rentproblem': L('C', 'C', 'Huurcommissie → de vrederechter; het Vlaams Woninghuurdecreet'),
+    'l.energybill': L('B', 'B', 'leverancier of gemeente → leverancier, OCMW of CAW; "de energierekening" ("de factuur")'),
+  } },
+  'u.digid': { kind: 'C', lessons: {
+    'l.digidlogin': L('C', 'C', 'DigiD en Berichtenbox → itsme, eID en de eBox'),
+    'l.childmoney': L('C', 'C', 'toeslagen en kinderbijslag van de SVB → het Groeipakket en de sociale toeslag'),
+  } },
+  'u.safehome': { kind: 'C', lessons: {
+    'l.homesafe': L('B', 'C', 'Veilig Thuis → 1712'),
+    'l.safehelp': L('C', 'C', 'wijkteam en Veilig Thuis → CAW en 1712; de eigen verblijfsregels voor slachtoffers in België'),
+  } },
+  'u.alert': { kind: 'C', lessons: {
+    'l.nlalert': L('C', 'C', 'NL-Alert → BE-Alert'),
+    'l.emergencykit': L('B', 'B', 'de regels en de lijst van het noodpakket: Nationaal Crisiscentrum'),
   } },
   'u.parent': { kind: 'A', lessons: {
     'l.callschool': L('A', 'A', 'nakijken: thuisblijven, de luizen, beterschap; "de klas" van je kind ("de klasgroep")'),

@@ -12,7 +12,7 @@ import { NlPair } from './NlPair';
 import { HelpText } from './Bi';
 import { BeNote } from './BeNote';
 import { lifeThemeHere } from '../content/taalBe';
-import { learnerCountry } from '../content/country';
+import { homeCountry } from '../content/country';
 
 /**
  * Theme headers ("hoofdstukken", src/content/themes.ts): a plain, non-tappable row above a
@@ -24,7 +24,7 @@ import { learnerCountry } from '../content/country';
 export function themeText(theme: Theme, lang?: HelpLanguage): Bilingual {
   // "Leven in België" in Belgium (docs/taal-belgie.md). The work-rules track kept "Leven in
   // Nederland" until 19 December 2026, over a list with "Meedoen in België" (the fresh-eyes round).
-  if (theme.id === 'theme.life' && dutchUi(lang) && learnerCountry() === 'be') return { en: BE_LIFE.titleNl, lang };
+  if (theme.id === 'theme.life' && dutchUi(lang) && homeCountry() === 'be') return { en: BE_LIFE.titleNl, lang };
   if (theme.id === 'theme.life' && !dutchUi(lang) && lifeThemeHere() === 'be') return gloss('be.theme.life', BE_LIFE.title, lang);
   return dutchUi(lang) ? { en: theme.titleNl, lang } : gloss(theme.id, theme.title, lang);
 }
@@ -143,7 +143,7 @@ export function SectorBlockRow({ block, lang, completed, open, onToggle }: {
 }
 
 /**
- * A kind of work ("soort werk") above its sectors: the six kinds of work of "Waar werk je?"
+ * A kind of work ("soort werk") above its sectors: the six kinds of work of "In welke sector werk je?"
  * ("Bouw en techniek" above Bouw, Techniek and Garage; the owner's choice and name, 6 December
  * 2026). A plain header like a theme's, never a button: it costs no tap, it only shows which
  * sectors belong together.

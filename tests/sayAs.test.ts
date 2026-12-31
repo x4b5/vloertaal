@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALONE_TAKE, APP_TAKE, CAO_TAKE, LETTERS_TAKE, minTake, sayAs } from '../src/lib/sayAs';
+import { ALONE_TAKE, APP_TAKE, BSO_TAKE, CAO_TAKE, LETTERS_TAKE, minTake, recordAs, sayAs, SPELLED_TAKE } from '../src/lib/sayAs';
 
 describe('sayAs: how a voice is told to pronounce a line', () => {
   it('says "app" like the English word, always "epp" (never "ep.", read as "episode")', () => {
@@ -25,6 +25,23 @@ describe('sayAs: how a voice is told to pronounce a line', () => {
   it('says "ID" letter by letter', () => {
     expect(sayAs('Mag ik even uw ID zien?')).toBe('Mag ik even uw ie-dee zien?');
     expect(sayAs('Een goed idee')).toBe('Een goed idee');
+  });
+
+  it('says "NL-Alert" without "streepje" and "bso" letter by letter (27 December 2026)', () => {
+    expect(sayAs('de NL-Alert')).toBe('de en-el alert');
+    expect(sayAs('nl-alert')).toBe('en-el alert');
+    expect(sayAs('de bso')).toBe('de BSO');
+    expect(minTake('nl-alert')).toBe(SPELLED_TAKE);
+    expect(minTake('bso')).toBe(BSO_TAKE);
+  });
+
+  it('cuts "hoesten" and "lachen" from a line: on their own the voice coughed and laughed (27 December 2026)', () => {
+    for (const t of ['hoesten', 'lachen']) {
+      const { say, cutFrom } = recordAs(t);
+      expect(say.slice(cutFrom)).toBe(`${t}.`);
+      expect(minTake(t)).toBe(17);
+    }
+    expect(minTake('Waarom lachen jullie?')).toBe(0);
   });
 
   it('leaves other words alone', () => {
@@ -84,7 +101,7 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
   it('gives the phone voice "duh" for the tile "de", not the letter "dee" (the owner, 9 December 2026)', () => {
     expect(sayAs('de')).toBe('duh');
     expect(sayAs('De')).toBe('duh');
-    expect(minTake('de')).toBe(13); // cut from "De tas.", stretched (12 December 2026)
+    expect(minTake('de')).toBe(16); // the last word of a line, said on its own (23 December 2026)
     expect(sayAs('de helm')).toBe('de helm');
     expect(minTake('Pak de helm.')).toBe(0);
   });
@@ -109,11 +126,13 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
 });
 
 describe('the tiles "de" and "we" (the owner, 12 December 2026: "Duhhh", cut off; "we" as English "wee")', () => {
-  it('are cut from a short line, up to the next word, in a new take', async () => {
+  it('are cut from a line ("we" its first word, "de" its last), in a new take', async () => {
     const { recordAs, minTake } = await import('../src/lib/sayAs');
-    expect(recordAs('de')).toEqual({ say: 'De tas.', cutAt: 3, length: 0.43 });
+    const de = recordAs('de');
+    expect(de.say.slice(de.cutFrom)).toBe('De.');
+    expect(de.cutAt).toBeUndefined();
     expect(recordAs('We')).toEqual({ say: 'We gaan.', cutAt: 3 });
-    expect(minTake('de')).toBe(13);
+    expect(minTake('de')).toBe(16);
     expect(minTake('we')).toBe(10);
     expect(recordAs('Ik ben er.').cutAt).toBeUndefined();
   });

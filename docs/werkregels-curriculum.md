@@ -1266,8 +1266,8 @@ waar je werkt. Vraag aan het begin hoe het moet.
 - Dat kan tot 2 jaar ⚖️ duren.
 - In het eerste jaar krijg je minstens het minimumloon ⚖️. Een cao geeft vaak meer.
 - Heb je een tijdelijk contract? Dan stopt je loon op de einddatum ⚖️.
-- Werk je via een uitzendbureau? Soms stopt je contract dan al als je ziek wordt ⚖️. Kijk in je contract.
-- Vraag dan UWV naar de Ziektewet.
+- Werk je via een uitzendbureau van de ABU of de NBBU? Dan stopt je contract niet omdat je ziek bent ⚖️. Bij een ander bureau kan dat soms wel ⚖️.
+- Is je contract gestopt en ben je nog ziek? Vraag UWV naar de Ziektewet.
 
 **Vraag 1 · Waar of niet waar?** "Als je ziek bent, krijg je geen loon."
 
@@ -1309,8 +1309,8 @@ Pas deze vraag dan aan.*
 
 **Onthoud:** Ziek? Je krijgt meestal minstens 70 procent ⚖️ van je loon.
 
-**Wie kan je helpen:** de bedrijfsarts · UWV (heb je geen werkgever meer, of werk je via een
-uitzendbureau? Vraag naar de Ziektewet) · een vakbond · het Juridisch Loket.
+**Wie kan je helpen:** de bedrijfsarts · UWV (heb je geen werkgever meer?
+Vraag naar de Ziektewet) · een vakbond · het Juridisch Loket.
 
 ---
 
@@ -1396,7 +1396,13 @@ of veiligheidsschoenen. Erom vragen is normaal. Zonder bescherming werken is gev
 **Waarom:** Je hebt recht op uitleg over de gevaren ⚖️. En over hoe je veilig werkt. Ook als je nieuw
 bent of uitzendkracht. Snap je het niet? Vraag het nog een keer.
 
-**Vraag 3 · Wat is het beste?** Op de bouw is vaak een korte vergadering over veiligheid: de toolboxmeeting. Piotr vindt het saai. Wat kan Piotr het beste doen?
+**Vraag 3 · Waar of niet waar?** "Bij een draaiende machine mag je een ring of ketting dragen."
+
+**Antwoord: niet waar.**
+**Waarom:** Een ring, ketting of oorbel kan blijven haken. Dan trekt de machine je mee. Doe je sieraden
+af voor je begint, ook je horloge. Draag lang haar vast. Op veel werkplekken is dit een vaste regel.
+
+**Vraag 4 · Wat is het beste?** Op de bouw is vaak een korte vergadering over veiligheid: de toolboxmeeting. Piotr vindt het saai. Wat kan Piotr het beste doen?
 
 - **A.** Hij blijft weg. Hij weet het meeste toch al.
   → *Er kan nieuws zijn. En het hoort bij zijn werk.*
@@ -2519,7 +2525,8 @@ is altijd beter.
 
 **Antwoord: waar.**
 **Waarom:** Boven 2,5 meter ⚖️ is er valgevaar. Dan moet je werkgever zorgen voor bescherming ⚖️.
-Bijvoorbeeld een leuning of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.
+Kun je lager ook gevaarlijk vallen? Dan moet er daar ook bescherming zijn ⚖️. Bijvoorbeeld een leuning
+of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.
 
 **Vraag 3 · Wat is het beste?** In de toolboxmeeting zegt de uitvoerder: "Doe altijd eerst een LMRA." Wat betekent dat?
 
@@ -2734,11 +2741,12 @@ planken en messen. Was je handen na rauw vlees.
 restaurant moet weten welke allergenen in het eten zitten ⚖️. Het gaat om 14 allergenen ⚖️. Raad
 nooit. Vraag het na.
 
-**Vraag 2 · Waar of niet waar?** "Fooi telt mee voor je minimumloon."
+**Vraag 2 · Waar of niet waar?** "Fooi telt altijd mee voor je minimumloon."
 
 **Antwoord: niet waar.**
-**Waarom:** Fooi is extra, van de gasten. Je werkgever betaalt je gewoon minstens het minimumloon ⚖️.
-Fooi mag hij daar niet bij optellen ⚖️. Vraag hoe de fooi in jullie team wordt verdeeld.
+**Waarom:** Fooi telt alleen mee als je dat met je werkgever hebt afgesproken ⚖️. Fooi komt van de
+gasten. Staat er niets over in je contract? Dan betaalt je werkgever minstens het minimumloon, zonder
+de fooi. Vraag hoe de fooi in jullie team wordt verdeeld.
 
 **Vraag 3 · Wat is het beste?** Esra werkt er al 2 maanden. Ze hoort niets over de fooi. Wat kan Esra het beste doen?
 
@@ -4165,7 +4173,8 @@ een huis van het bureau. Op haar loonstrook staan huur, vervoer en een boete.
 
 **Regelkaart** · *Wonen via het bureau? Check het keurmerk en je loonstrook.*
 
-- Heeft het huis een keurmerk? Alleen dan mag het bureau huur inhouden ⚖️. Dat keurmerk is van SNF of AKF.
+- Van je minimumloon mag alleen huur af als jij daar schriftelijk ja op zei ⚖️.
+- En het huis moet een keurmerk hebben (SNF of AKF), of van een woningcorporatie zijn ⚖️.
 - Het mag hooguit 25 procent van het minimumloon zijn ⚖️.
 - Je huurcontract staat los van je werkcontract ⚖️.
 - Voor vervoer mag niets van je minimumloon af ⚖️ (Wml art. 13: alleen huisvesting en zorgverzekering).

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** The heights of the sound bars: one spoken message, loud and soft in turn. */
@@ -13,7 +14,7 @@ export default {
   'w.boodschap': () => (
     <g strokeLinecap="round">
       <Bust who="amina" x={38} y={136} scale={0.86} expr="neutral" talk bold />
-      <Bubble x={46} y={8} w={64} h={44} tail="left">
+      <Bubble x={46} y={8} w={64} h={44} naar={[52.9, 84, 68.3]}>
         {/* The voicemail sign */}
         <circle cx="56" cy="21" r="5" fill="none" stroke={PAL.sky} strokeWidth="3.4" />
         <circle cx="69" cy="21" r="5" fill="none" stroke={PAL.sky} strokeWidth="3.4" />

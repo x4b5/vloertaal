@@ -1,23 +1,12 @@
+import { Maan } from './echt/vast';
 import type { JSX } from 'react';
-import { Bubble, Clock, Cross, Dots, ExclaimMark, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Handshake } from './handen';
+import { Cross, Dots, ExclaimMark, Tick } from './kitMeer';
+import { Motion, QuestionMark, Sparkle, Hand, Move, PAL, SKIN } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { Bust } from './bust';
 
 /** Word pictures, group 6 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A crescent moon (yellow), centred on (x, y), radius r. */
-function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
-  const d =
-    `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-    `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-  return (
-    <g>
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-        <path d={d} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${x - r * 0.72} ${y + r * 0.1}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.3} ${y - r * 0.6}`} color={PAL.yellowShine} width={3.6} opacity={0.9} />
-    </g>
-  );
-}
 
 export default {
   // "het probleem": Bram is stuck — worried brows and a wavering mouth, a bead of sweat, and a
@@ -35,16 +24,15 @@ export default {
     </g>
   ),
 
-  // "praten": two co-workers face each other and talk — dots in both speech bubbles
+  // "praten": two co-workers face each other and talk — dots in the bubble
+  // of the one who talks, her hand open
   'w.praten': () => (
     <g>
-      <Bust who="amina" x={32.7} y={118} scale={0.5} expr="pleased" />
-      <Bust who="henk" x={87.2} y={118} scale={0.5} expr="neutral" flip />
-      <Bubble x={10} y={12} w={46} h={28} tail="left">
-        <Dots cx={33} cy={26} gap={10} r={3.6} color={PAL.skyShade} />
-      </Bubble>
-      <Bubble x={64} y={24} w={46} h={28} tail="right" fill="#fff3d6" depth={PAL.yellowLight}>
-        <Dots cx={87} cy={38} gap={10} r={3.6} color={PAL.yellowShade} />
+      <Bust who="henk" x={95} y={128} scale={0.7} expr="pleased" flip />
+      <Bust who="amina" x={27} y={128} scale={0.7} expr="pleased" talk
+        reach={[{ side: 'r', x: 60, y: 111, rotate: 8, scale: 0.46, elbow: [57, 128] }]} />
+      <Bubble x={36} y={4} w={48} h={27} naar={[39.8, 85.5, 52.4]} zak={22}>
+        <Dots cx={60} cy={17.5} gap={11} r={3.9} color={PAL.skyShade} />
       </Bubble>
     </g>
   ),
@@ -57,10 +45,10 @@ export default {
   'w.nietfijn': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="amina" x={68} y={122} scale={0.76} emotion="pain" tilt={12} bold reach={[
-        { side: 'l', pose: 'side', x: 50, y: 80, rotate: 12, scale: 0.5, elbow: [32, 108] },
+        { side: 'l', pose: 'side', x: 53, y: 80, rotate: 14, scale: 0.5, elbow: [32, 108] },
       ]} />
       {/* The noise, coming in from the left edge */}
-      <g fill="none" stroke={PAL.red} strokeWidth="4.6">
+      <g fill="none" stroke={PAL.red} strokeWidth="2.800">
         <path d="M4 30L12 40L18 30L26 40L32 32" />
         <path d="M2 56L10 52L14 60L22 54L30 58" />
         <path d="M4 80L12 74L18 82L26 74L32 78" />
@@ -73,7 +61,7 @@ export default {
   'w.boos': () => (
     <g>
       <Bust who="henk" x={43.6} y={122} scale={0.72} emotion="angry" arms="crossed" bold />
-      <Bubble x={66} y={10} w={44} h={38} tail="left" fill="#ffe3e3" depth={PAL.redLight}>
+      <Bubble x={66} y={10} w={44} h={38} fill="#ffe3e3" depth={PAL.redLight} naar={[56.7, 79.1, 76]} zak={20}>
         <path d="M75 35L81 21L87 35L93 21L99 35L103 26" fill="none" stroke={PAL.redShade} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
       </Bubble>
       <Motion x={24} y={42} dir={-130} spread={70} n={3} len={7} gap={6} color={PAL.red} width={3.6} />
@@ -115,14 +103,18 @@ export default {
   // "het oneens zijn": to disagree — one says yes (tick), the other says no (cross)
   'w.oneens': () => (
     <g>
-      <Bust who="bram" x={32.7} y={118} scale={0.5} expr="neutral" />
-      <Bust who="jada" x={87.2} y={118} scale={0.5} expr="disappointed" flip />
-      <Bubble x={10} y={14} w={42} h={34} tail="left" fill="#e8f9d9" depth={PAL.lime}>
-        <Tick x={31} y={30} r={11} />
-      </Bubble>
-      <Bubble x={68} y={14} w={42} h={34} tail="right" fill="#ffe3e3" depth={PAL.redLight}>
-        <Cross x={89} y={30} r={11} />
-      </Bubble>
+      <Bust who="bram" x={23} y={132} scale={0.68} expr="neutral" />
+      <Bust who="jada" x={97} y={132} scale={0.68} expr="disappointed" flip />
+      <g transform="translate(8 0) scale(0.85)">
+        <Bubble x={10} y={14} w={42} h={34} fill="#e8f9d9" depth={PAL.lime} naar={[32.4, 106.7, 41]} zak={5.5}>
+          <Tick x={31} y={30} r={11} />
+        </Bubble>
+      </g>
+      <g transform="translate(10 0) scale(0.85)">
+        <Bubble x={68} y={14} w={42} h={34} fill="#ffe3e3" depth={PAL.redLight} naar={[87.6, 106.7, 79]} zak={14.5}>
+          <Cross x={89} y={30} r={11} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -130,7 +122,7 @@ export default {
   'w.overwerken': () => (
     <g>
       <Bust who="bram" x={44} y={118} scale={0.62} expr="disappointed" />
-      <Moon x={92} y={30} r={17} />
+      <Maan x={92} y={30} r={17} />
       <Sparkle x={70} y={16} r={5} color={PAL.yellowLight} />
       <Clock cx={92} cy={84} r={17} hour={10} minute={0} rim={PAL.navy} rimShade={PAL.navyShade} />
     </g>

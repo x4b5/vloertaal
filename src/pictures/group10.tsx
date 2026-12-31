@@ -1,9 +1,23 @@
+import { Armen, Plaats, Tafelarm } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
+import { klokNavy } from './echt/dertigste';
+import { formulierTafel } from './echt/vierde';
+import { Biljet } from './echt/biljet';
+import { slaapkamer, stadhuis } from './echt/gangen';
+import { kantoorpand } from './echt/spulletjes';
+import { Munt, Telefoon, Zon } from './echt/vast';
+import { Huis, PANNEN, WIT } from './echt/huis';
+import { JAS, VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
 import type { JSX, ReactNode } from 'react';
-import { CastHead } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Calendar } from './kitMeer';
+import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust, StrangerBust } from './bust';
+import { Bust } from './bust';
+import { WritingHand } from './handwerk';
 
 /** Word pictures, group 10 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -52,55 +66,8 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-/** A gold euro coin seen from the front, centred on (cx, cy). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={cx} cy={cy} r={r * 0.78} fill="none" stroke={PAL.yellowLight} strokeWidth={Math.max(1.4, r * 0.08)} />
-      <EuroSign cx={cx} cy={cy} s={r * 0.42} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
-  );
-}
-
-/** A sun: yellow disc with orange rays. */
-function Sun({ cx, cy, r = 16 }: { cx: number; cy: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    const o = r * 1.32;
-    const e = r * 1.72;
-    return `M${r1(cx + Math.cos(a) * o)} ${r1(cy + Math.sin(a) * o)}L${r1(cx + Math.cos(a) * e)} ${r1(cy + Math.sin(a) * e)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth={Math.max(3.6, r * 0.3)} strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-    </g>
-  );
-}
-
 /** A little house: clay roof, light wall, wooden door. (x, y) = middle of the bottom; `s` = scale (44 wide at 1). */
-function House({ x, y, s = 1, wall = PAL.paper, door = PAL.wood }: { x: number; y: number; s?: number; wall?: string; door?: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x="10" y="-52" width="8" height="16" rx="1.5" fill={PAL.slate} />
-      <Shade color={PAL.paperShade} opacity={1} at={[30, -18, 14, 30]}>
-        <rect x="-21" y="-32" width="42" height="32" rx="2" fill={wall} />
-      </Shade>
-      <path d="M-27 -29L0 -54L27 -29Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M0 -54L27 -29H0Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="-6" y="-19" width="12" height="19" rx="2" fill={door} />
-      <rect x="-17" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-      <rect x="9" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-    </g>
-  );
-}
+const House = ({ x, y, s = 1, door = PAL.wood }: { x: number; y: number; s?: number; door?: string }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={door} />;
 
 /** A small person icon (head and shoulders, flat). */
 function PersonIcon({ x, y, s = 1, color = PAL.navy }: { x: number; y: number; s?: number; color?: string }) {
@@ -108,22 +75,6 @@ function PersonIcon({ x, y, s = 1, color = PAL.navy }: { x: number; y: number; s
     <g transform={`translate(${x} ${y}) scale(${s})`} fill={color}>
       <circle cx="0" cy="-22" r="9" />
       <path d="M-16 0C-16 -8 -9 -12 0 -12C9 -12 16 -8 16 0Z" />
-    </g>
-  );
-}
-
-/** A pen: tip at (x, y), lying at `angle` degrees (0 = body to the right of the tip). */
-function Pen({ x, y, angle = -45, len = 40, color = PAL.blue, shade = PAL.blueShade }: {
-  x: number; y: number; angle?: number; len?: number; color?: string; shade?: string;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      <path d="M0 0L9 -4V4Z" fill={PAL.card} stroke={PAL.card} strokeWidth="1.5" strokeLinejoin="round" />
-      <path d="M0 0L3.4 -1.5V1.5Z" fill={PAL.ink} />
-      <rect x="8" y="-4.5" width={len - 8} height="9" rx="3" fill={color} />
-      <rect x="8" y="0.5" width={len - 8} height="4" rx="2" fill={shade} />
-      <rect x={len - 10} y="-5" width="10" height="10" rx="3" fill={PAL.slate} />
-      <rect x={len - 20} y="-7.5" width="14" height="3" rx="1.5" fill={PAL.steel} />
     </g>
   );
 }
@@ -186,7 +137,7 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
       <g clipPath={`url(#${id})`}>
         <g transform={`translate(${r1(px + pw / 2 - 60 * s)} ${r1(py + ph - 92 * s)}) scale(${r1(s * 100) / 100})`}>
           <path d="M18 134C18 108 36 96 60 96C84 96 102 108 102 134Z" fill={who === 'henk' ? PAL.navy : who === 'amina' ? PAL.green : who === 'bram' ? PAL.orange : PAL.sky} />
-          <CastHead who={who} expr="pleased" />
+          <Kop who={who} expr="pleased" />
         </g>
       </g>
       <Lines x={lx} y0={py + ph * 0.18} widths={[lw]} color={PAL.navy} width={Math.max(2.6, w * 0.06)} />
@@ -194,18 +145,6 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
       <rect x={px} y={py + ph + h * 0.08} width={w * 0.26} height={Math.max(3, h * 0.045)} rx="1.5" fill={PAL.sky} />
       <Lines x={px} y0={py + ph + h * 0.2} widths={[w * 0.74, w * 0.6, w * 0.68]} gap={h * 0.1} width={Math.max(2.2, w * 0.045)} />
     </Paper>
-  );
-}
-
-/** A table seen from the front: wooden top with a light edge, two legs. */
-function Table({ x0, x1, y }: { x0: number; x1: number; y: number }) {
-  return (
-    <g>
-      <rect x={x0 + 6} y={y + 6} width="7" height={110 - y - 6} rx="2" fill={PAL.cardDark} />
-      <rect x={x1 - 13} y={y + 6} width="7" height={110 - y - 6} rx="2" fill={PAL.cardDark} />
-      <rect x={x0} y={y} width={x1 - x0} height="10" rx="3" fill={PAL.wood} />
-      <rect x={x0} y={y} width={x1 - x0} height="3.5" rx="1.75" fill={PAL.card} />
-    </g>
   );
 }
 
@@ -250,29 +189,8 @@ function Keys({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 /** A banknote, top-left (x, y), with a euro sign in a round window. */
-function Note({ x, y, w = 64, h = 36, color, shade, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade: string; rot?: number }) {
-  return (
-    <g transform={rot ? `rotate(${rot} ${x + w / 2} ${y + h / 2})` : undefined}>
-      <rect x={x} y={y + 3.5} width={w} height={h} rx="5" fill={shade} />
-      <rect x={x} y={y} width={w} height={h} rx="5" fill={color} />
-      <rect x={x + 4} y={y + 4} width={w - 8} height={h - 8} rx="3" fill="none" stroke={PAL.white} strokeWidth="1.8" opacity=".55" />
-      <circle cx={x + w * 0.62} cy={y + h / 2} r={h * 0.3} fill={PAL.white} opacity=".9" />
-      <EuroSign cx={x + w * 0.62} cy={y + h / 2} s={h * 0.15} color={shade} />
-      <path d={`M${x + 9} ${y + h * 0.36}h${w * 0.24}M${x + 9} ${y + h * 0.62}h${w * 0.16}`} stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".7" />
-    </g>
-  );
-}
-
-/** A mobile phone (screen tint), top-left (x, y). */
-function Phone({ x, y, w = 22, h = 40, screen = TINT, children }: { x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2} y={y + 3} width={w} height={h} rx="5" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="5" fill={PAL.slate} />
-      <rect x={x + 2.8} y={y + 5} width={w - 5.6} height={h - 10} rx="2.5" fill={screen} />
-      {children}
-    </g>
-  );
+function Note({ x, y, w = 64, h = 36, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
+  return <Biljet cx={x + w / 2} cy={y + h / 2} w={w} rot={rot} kleur={color === PAL.orange ? 'oranje' : color === PAL.green ? 'groen' : 'blauw'} />;
 }
 
 const pt = (cx: number, cy: number, r: number, t: number): [number, number] => {
@@ -284,11 +202,18 @@ export default {
   // "het sollicitatiegesprek": the job interview — Amina and Henk face each other across a
   // table; Henk has her CV in front of him.
   'w.sollicitatiegesprek': () => (
-    <g>
-      <Bust who="amina" x={33.8} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={86.2} y={98} scale={0.52} expr="neutral" flip />
-      <CvSheet x={64} y={56} w={30} h={36} who="amina" rot={-8} id="g10-gesprek-cv" />
-      <Table x0={6} x1={114} y={86} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="amina" x={31} k={0.56}>
+        <Bust who="amina" x={31} y={84} scale={0.56} expr="pleased" />
+      </Plaats>
+      <Plaats who="henk" x={89} k={0.56}>
+        <Bust who="henk" x={89} y={84} scale={0.56} expr="neutral" flip reach={[{ side: 'l', pose: 'vel', x: 70, y: 74, rotate: -8, scale: 0.42, mirror: true, elbow: [69, 90], keep: true, hold: (
+          <CvSheet x={46} y={40} w={27} h={33} who="amina" rot={-6} id="g10-gesprek-cv" />
+        ) }]} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="amina" x={31} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="henk" x={89} k={0.56} wat="r" />
     </g>
   ),
 
@@ -303,9 +228,9 @@ export default {
   // On the intro card the lines of his story fill the bubble from left to right.
   'w.vertellen': () => (
     <g>
-      <Bust who="bram" x={38.6} y={122} scale={0.62} expr="pleased" talk />
-      <Bust who="jada" x={92.5} y={122} scale={0.4} expr="neutral" flip />
-      <Bubble x={50} y={10} w={60} h={42} tail="left">
+      <Bust who="bram" x={33} y={122} scale={0.6} expr="pleased" talk />
+      <Bust who="jada" x={92} y={122} scale={0.54} expr="pleased" flip />
+      <Bubble x={50} y={10} w={60} h={42} naar={[44.6, 85.5, 60]} zak={6}>
         <Move kind="grow" grow={0.1}>
           <Lines x={60} y0={22} widths={[40, 32, 22]} gap={9} color={PAL.skyShade} width={4} />
         </Move>
@@ -332,14 +257,20 @@ export default {
   // "het uitzendbureau": the temp agency — an agent at her desk, job cards on the wall behind.
   'w.uitzendbureau': () => (
     <g>
-      <JobCard x={14} y={10} icon="hat" rot={-4} />
-      <JobCard x={46} y={8} icon="box" />
-      <JobCard x={78} y={10} icon="leaf" rot={4} />
-      <Bust who="amina" x={42} y={98} scale={0.42} expr="pleased" />
-      <rect x="70" y="58" width="34" height="24" rx="3" fill={PAL.slate} />
-      <rect x="73" y="61" width="28" height="18" rx="2" fill={TINT} />
-      <rect x="84" y="81" width="6" height="6" fill={PAL.slateDark} />
-      <Table x0={6} x1={114} y={86} />
+      <g transform="translate(40 -1) scale(.72)">
+        <JobCard x={14} y={10} icon="hat" rot={-4} />
+        <JobCard x={46} y={8} icon="box" />
+        <JobCard x={78} y={10} icon="leaf" rot={4} />
+      </g>
+      <Plaats who="amina" x={30} k={0.5} y={84}>
+        <Bust who="amina" x={30} y={84} scale={0.5} expr="pleased" />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="amina" x={30} k={0.5} y={84} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Her screen, its back to us */}
+      <path d="M58 60L84 57V80L58 82Z" fill={PAL.slate} /><path d="M58 60L56.500 61.500V82.500L58 82Z" fill={PAL.slateDark} /><path d="M69 81H76V86H69ZM64 85H81V87H64Z" fill={PAL.slateDark} /><circle cx="71" cy="69" r="2.4" fill={PAL.steel} />
+      {/* The one who looks for work, before the desk */}
+      <Bust who="bram" bare x={97} y={122} scale={0.56} expr="pleased" />
     </g>
   ),
 
@@ -347,15 +278,17 @@ export default {
   // reaches for it with an open hand.
   // On the intro card her hand brings the CV over to Henk, once and slowly (it happens once).
   'w.solliciteren': () => (
-    <g>
+    <g transform="translate(-7 -14) scale(1.12)">
       {/* Henk behind his desk */}
-      {/* His flat hand out across the desk, the elbow on it (6 December 2026) */}
-      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 82, y: 90, rotate: -90, scale: 0.5, elbow: [103, 96] }]} />
-      <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
-      <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
+      {/* He takes the other edge of the sheet (6 December 2026) */}
+      <Plaats who="henk" x={88} k={0.54} y={86}>
+        <Bust who="henk" x={88} y={86} scale={0.54} expr="pleased" flip />
+      </Plaats>
+      <g transform="translate(6.250 12.500) scale(.893)">{tafelvlak()}</g>
+      <Armen who="henk" x={88} k={0.54} y={86} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
-      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
-        <CvSheet x={46} y={40} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
+      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
+        <CvSheet x={46} y={55} w={24} h={32} who="jada" rot={6} id="g10-sol-cv" />
       ) }]} />
     </g>
   ),
@@ -381,15 +314,7 @@ export default {
   // "de werkgever": the employer — Henk in front of his company building.
   'w.werkgever': () => (
     <g>
-      <Ground cx={68} cy={106} rx={46} ry={4} />
-      <Shade color={PAL.steel} opacity={0.5} at={[116, 60, 12, 60]}>
-        <rect x="48" y="24" width="62" height="82" rx="3" fill={PAL.mist} />
-      </Shade>
-      <rect x="48" y="18" width="62" height="10" rx="3" fill={PAL.orange} />
-      {[0, 1, 2].map((r) =>
-        [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={56 + c * 17} y={36 + r * 18} width="11" height="11" rx="2" fill={PAL.sky} />),
-      )}
-      <rect x="84" y="88" width="16" height="18" rx="2" fill={PAL.slate} />
+      {kantoorpand()}
       <Bust who="henk" x={39.8} y={120} scale={0.64} expr="pleased" />
     </g>
   ),
@@ -411,15 +336,15 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={39.6} y={122} scale={0.64} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 63, y: 95, rotate: 14, scale: 0.5, elbow: [62, 121], hold: (
-        <Move kind="turn" turn={-25} at={[59, 84]}>
-          <g transform="rotate(14 62 72)">
-            <Phone x={54} y={54} w={16} h={30} />
+      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 81, y: 104, rotate: 4, scale: 0.6, elbow: [84, 122], keep: true, hold: (
+        <Move kind="turn" turn={-25} at={[75, 96]}>
+          <g transform="rotate(4 78 78)">
+            <Telefoon x={68.5} y={56} w={20} h={38} />
           </g>
         </Move>
       ) }]} />
-      <Bubble x={60} y={6} w={52} h={54} tail="left">
-        <Calendar x={70} y={17} w={32} h={38} mark={6} />
+      <Bubble x={66} y={3} w={46} h={38} naar={[48.3, 81.9, 74]} zak={7.5}>
+        <Calendar x={76} y={12} w={26} h={24} mark={6} />
       </Bubble>
     </g>
   ),
@@ -428,32 +353,13 @@ export default {
   // On the intro card the wind blows the flag out from the pole (three rounds).
   'w.gemeente': () => (
     <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <path d="M60 22V6" stroke={PAL.steel} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M58 26V3" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
       <Move kind="grow" grow={0.4}>
-        <rect x="60" y="6" width="20" height="4.5" fill={PAL.red} />
-        <rect x="60" y="10.5" width="20" height="4.5" fill={PAL.white} />
-        <rect x="60" y="15" width="20" height="4.5" fill={PAL.blue} />
+        <path d="M58 3.4Q64 1.6 69 3.6T80 3.4V7.4Q74 9.4 69 7.6T58 7.4Z" fill={PAL.red} />
+        <path d="M58 7.4Q64 5.6 69 7.6T80 7.4V11.4Q74 13.4 69 11.6T58 11.4Z" fill={PAL.white} />
+        <path d="M58 11.4Q64 9.6 69 11.6T80 11.4V15.4Q74 17.4 69 15.6T58 15.4Z" fill={PAL.blue} />
       </Move>
-      <path d="M46 36L60 22L74 36Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="3" strokeLinejoin="round" />
-      <Shade color={PAL.cardShade} opacity={1} at={[76, 50, 6, 20]}>
-        <rect x="48" y="34" width="24" height="30" fill={PAL.card} />
-      </Shade>
-      <circle cx="60" cy="46" r="7" fill={PAL.white} />
-      <path d="M60 46V41.5M60 46H63.5" stroke={PAL.ink} strokeWidth="1.8" strokeLinecap="round" />
-      <path d="M12 58H108L102 50H18Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="3" strokeLinejoin="round" />
-      <Shade color={PAL.cardShade} opacity={1} at={[116, 80, 16, 30]}>
-        <rect x="16" y="56" width="88" height="44" fill={PAL.card} />
-      </Shade>
-      {[22, 36, 76, 90].map((x) => (
-        <g key={x}>
-          <rect x={x} y="64" width="9" height="12" rx="4.5" fill={PAL.sky} />
-          <rect x={x} y="82" width="9" height="12" rx="4.5" fill={PAL.sky} />
-        </g>
-      ))}
-      <path d="M52 100V80A8 8 0 0 1 68 80V100Z" fill={PAL.brown} />
-      <rect x="10" y="98" width="100" height="7" rx="2" fill={PAL.mist} />
-      <rect x="44" y="100" width="32" height="6" rx="2" fill={PAL.steel} />
+      {stadhuis()}
     </g>
   ),
 
@@ -462,24 +368,9 @@ export default {
   // On the intro card it plays once and slowly (it happens once: you sign up once).
   'w.inschrijven': () => (
     <g>
-      <Paper x={22} y={10} w={62} h={74}>
-        <path d="M30 20H60" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
-        {[0, 1, 2, 3].map((i) => (
-          <g key={i}>
-            <rect x="30" y={30 + i * 13} width="8" height="8" rx="2" fill="none" stroke={PAL.sky} strokeWidth="2.2" />
-            <path d={`M43 ${34 + i * 13}H${[74, 68, 74, 62][i]}`} stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-          </g>
-        ))}
-        <path d="M31 33.5L33.5 36L38 30.5" fill="none" stroke={PAL.ok} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M31 46.5L33.5 49L38 43.5" fill="none" stroke={PAL.ok} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      </Paper>
-      <rect x="4" y="86" width="112" height="24" rx="3" fill={PAL.wood} />
-      <rect x="4" y="80" width="112" height="9" rx="3" fill={PAL.card} />
-      <rect x="4" y="80" width="112" height="3" rx="1.5" fill="#f0c48a" />
+      {formulierTafel()}
       <Move kind="from" dx={-6} dy={-24} once>
-        <Pen x={62} y={58} angle={58} len={40} />
-        {/* The pen between thumb and index finger (hands of 5 December 2026) */}
-        <Hand pose="pinch" x={64.6} y={98.1} rotate={-4} scale={0.75} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+        <WritingHand x={58} y={74} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
       </Move>
     </g>
   ),
@@ -488,15 +379,7 @@ export default {
   'w.adres': () => (
     <g>
       <Ground cx={60} cy={106} rx={40} ry={4.5} />
-      <Shade color={PAL.paperShade} opacity={1} at={[100, 84, 14, 30]}>
-        <rect x="28" y="62" width="64" height="44" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M20 65L60 36L100 65Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="5" strokeLinejoin="round" />
-      <path d="M60 36L100 65H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="5" strokeLinejoin="round" />
-      <rect x="36" y="72" width="14" height="14" rx="2" fill={PAL.sky} />
-      <rect x="54" y="80" width="14" height="26" rx="2" fill={PAL.wood} />
-      <rect x="73" y="74" width="14" height="10" rx="2" fill={PAL.blue} />
-      <rect x="75.5" y="76.5" width="9" height="5" rx="1" fill="none" stroke={PAL.white} strokeWidth="1.4" />
+      <Huis x={58} y={105} s={1.3} muur={WIT} dak={PANNEN} deur={PAL.blue} />
       <g>
         <path d="M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z" fill={PAL.redShade} transform="translate(1.5 2)" />
         <path d="M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z" fill={PAL.red} />
@@ -507,28 +390,7 @@ export default {
   ),
 
   // "de kamer": the (rented) room — a bed, a window and a small table, in one room.
-  'w.kamer': () => (
-    <g>
-      <rect x="10" y="12" width="100" height="74" rx="6" fill={TINT} />
-      <path d="M10 86H110V100A6 6 0 0 1 104 106H16A6 6 0 0 1 10 100Z" fill={PAL.card} />
-      <path d="M10 86H110" stroke={PAL.cardShade} strokeWidth="2.4" />
-      <rect x="64" y="22" width="34" height="30" rx="3" fill={PAL.white} />
-      <rect x="67" y="25" width="28" height="24" rx="2" fill={PAL.ice} />
-      <path d="M81 25V49M67 37H95" stroke={PAL.white} strokeWidth="3" />
-      {/* Bed */}
-      <rect x="16" y="54" width="7" height="44" rx="3" fill={PAL.wood} />
-      <rect x="20" y="70" width="44" height="18" rx="4" fill={PAL.paper} />
-      <rect x="22" y="64" width="16" height="10" rx="4" fill={PAL.white} />
-      <rect x="36" y="68" width="30" height="20" rx="4" fill={PAL.blue} />
-      <rect x="36" y="68" width="30" height="5" rx="2.5" fill={PAL.blueLight} />
-      <rect x="20" y="86" width="48" height="6" rx="2" fill={PAL.wood} />
-      <rect x="61" y="80" width="6" height="18" rx="2" fill={PAL.wood} />
-      {/* Table with a mug */}
-      <rect x="78" y="76" width="26" height="5" rx="2" fill={PAL.wood} />
-      <path d="M82 81V98M100 81V98" stroke={PAL.cardDark} strokeWidth="3.6" strokeLinecap="round" />
-      <rect x="86" y="67" width="9" height="9" rx="2" fill={PAL.red} />
-    </g>
-  ),
+  'w.kamer': () => slaapkamer(),
 
   // "het huurcontract": the rental contract — a contract with a house on top, signed.
   'w.huurcontract': () => (
@@ -546,11 +408,11 @@ export default {
   // "de huisbaas": the landlord — Henk holds up the house keys, in front of the house.
   'w.huisbaas': () => (
     <g>
-      <Ground cx={78} cy={106} rx={30} ry={4} />
-      <House x={82} y={106} s={1.02} />
+      <Ground cx={88} cy={104} rx={30} ry={4} />
+      <House x={87} y={104} s={1.06} />
       {/* He holds the ring up between thumb and finger; the keys hang behind his hand; his arm from
           the shoulder (6 December 2026) */}
-      <Bust who="henk" x={40} y={122} scale={0.62} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 76, y: 75, rotate: -8, scale: 0.6, elbow: [80, 104], hold: <Keys x={78.3} y={58.5} s={1} /> }]} />
+      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={72} y={45} s={0.5} /> }]} />
     </g>
   ),
 
@@ -561,27 +423,32 @@ export default {
     </g>
   ),
 
-  // "afpakken": to take away — two people: a man in a dark suit (the faceless stranger) has taken
+  // "afpakken": to take away — two people: a man in a dark jumper (the stranger) has taken
   // Amina's passport out of her hand and holds it up, away from her; her empty hand still reaches for
   // it, and one red arrow says where it went. On the intro card (docs/tekenstijl.md "Beweging", the
   // last round) the passport goes from her hand away to his, at an even pace, once and slowly.
   'w.afpakken': () => (
     <g>
-      {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
-      <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
-      <StrangerBust x={94} y={124} scale={0.54} />
-      <Move kind="from" dx={-30} dy={20} once>
-        <Passport cx={80} cy={62} s={0.46} rot={8} />
-        <Hand pose="pinch" x={80} y={98} rotate={-12} scale={0.6} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={20} />
-      </Move>
-      <Move kind="show">
-        <Motion x={60} y={62} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />
-      </Move>
-      <Arrow from={[34, 26]} to={[70, 26]} color={PAL.red} width={6} head={10} />
+      <g transform="translate(-15 -28) scale(1.25)">
+        {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
+        <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
+        {/* His arm from his shoulder, his fingers behind the passport, his thumb on it; the passport comes to his hand */}
+        <BustBody who="henk" trui={JAS} x={96} y={124} scale={0.54} kop={(look) => <VreemdeKop look={look} emotion="angry" />} reach={[{ side: 'l', pose: 'vel', mirror: true, x: 74, y: 95, rotate: 4, scale: 0.5, elbow: [70.500, 114.500], keep: true, hold: (
+          <Move kind="from" dx={-30} dy={20} once>
+            <Passport cx={76} cy={66} s={0.38} rot={8} />
+          </Move>
+        ) }]} />
+        <Move kind="show">
+          <Motion x={56} y={64} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />
+        </Move>
+      </g>
+      <g transform="translate(0 -14)">
+        <Arrow from={[34, 26]} to={[70, 26]} color={PAL.red} width={6} head={10} />
+      </g>
     </g>
   ),
 
-  // "de loonstrook": the payslip — a slip with the euro sign, the amounts and the total in green.
+  // "de loonstrook": the payslip — a slip with the euro sign, the amounts and the total in green. 
   'w.loonstrook': () => (
     <g>
       <Paper x={28} y={10} w={64} h={94}>
@@ -604,17 +471,17 @@ export default {
   'w.uurloon': () => (
     <g>
       <Clock cx={50} cy={50} r={36} hour={1} minute={0} />
-      <Coin cx={84} cy={82} r={24} />
+      <Munt cx={84} cy={82} r={24} />
     </g>
   ),
 
   // "het vakantiegeld": holiday pay — money (notes and a coin) with the holiday sun.
   'w.vakantiegeld': () => (
     <g>
-      <Sun cx={92} cy={26} r={12} />
+      <Zon cx={92} cy={26} r={12} />
       <Note x={10} y={42} w={70} h={40} color={PAL.sky} shade={PAL.skyShade} rot={-14} />
       <Note x={18} y={56} w={70} h={40} color={PAL.orange} shade={PAL.orangeShade} rot={-4} />
-      <Coin cx={92} cy={88} r={16} />
+      <Munt cx={92} cy={88} r={16} />
     </g>
   ),
 
@@ -631,14 +498,8 @@ export default {
     const [mx, my] = pt(cx, cy, r * 0.6, 0);
     return (
       <g>
-        <Shade color={PAL.navyShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.navy} />
-        </Shade>
-        <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.1, cy, r * 0.55, r * 1.2]}>
-          <circle cx={cx} cy={cy} r={f} fill={PAL.white} />
-        </Shade>
+        <g transform="translate(54 62) scale(1.6)">{klokNavy()}</g>
         <path d={`M${cx} ${cy}L${ax} ${ay}A${f} ${f} 0 0 1 ${bx} ${by}Z`} fill={PAL.orangeLight} />
-        <path d={`M${cx} ${cy - f * 0.78}V${cy - f * 0.9}M${cx + f * 0.78} ${cy}H${cx + f * 0.9}M${cx - f * 0.78} ${cy}H${cx - f * 0.9}`} stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
         <path d={`M${cx} ${cy}L${hx} ${hy}`} stroke={PAL.ink} strokeWidth="5" strokeLinecap="round" />
         <path d={`M${cx} ${cy}L${mx} ${my}`} stroke={PAL.ink} strokeWidth="3.4" strokeLinecap="round" />
         <circle cx={cx} cy={cy} r="3.6" fill={PAL.red} />
@@ -662,8 +523,8 @@ export default {
         <path d="M22 61H38M30 55V67" stroke={PAL.yellowShade} strokeWidth="1.4" />
         <path d="M22 75h12M38 75h12M54 75h12" stroke={PAL.blueLight} strokeWidth="3.2" strokeLinecap="round" />
       </g>
-      <Coin cx={88} cy={94} r={14} />
-      <Coin cx={94} cy={80} r={14} />
+      <Munt cx={88} cy={94} r={14} />
+      <Munt cx={94} cy={80} r={14} />
     </g>
   ),
 
@@ -692,18 +553,27 @@ export default {
   // at the control panel of a machine, each with a finger on a button: Henk shows how it goes and Bram
   // does it with him: he learns by doing it.
   'w.training': () => (
-    <g>
-      <Bust who="henk" x={28} y={104} scale={0.52} expr="pleased" />
-      <Bust who="bram" x={92} y={104} scale={0.52} expr="thinking" flip />
-      {/* The control panel between them, in front */}
-      <rect x="22" y="82" width="76" height="30" rx="2" fill={PAL.steelDark} transform="translate(2 3)" />
-      <rect x="22" y="82" width="76" height="30" rx="2" fill={PAL.steel} />
-      <rect x="26" y="86" width="68" height="22" rx="1" fill={PAL.mist} />
-      <circle cx="46" cy="97" r="6" fill={PAL.ok} />
-      <circle cx="74" cy="97" r="6" fill={PAL.red} />
-      {/* Henk's finger on the green button, Bram's on the red one: he does it with him */}
-      <Hand pose="press" x={42} y={124} rotate={12} scale={0.52} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={12} />
-      <Hand pose="press" x={76} y={124} rotate={-12} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={12} mirror />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="henk" x={21} k={0.52}>
+        <Bust who="henk" x={21} y={84} scale={0.52} expr="pleased" gaze={[1.2, 1.4]} bold />
+      </Plaats>
+      <Plaats who="bram" x={99} k={0.52}>
+        <Bust who="bram" x={99} y={84} scale={0.52} expr="thinking" gaze={[1.2, 1.4]} flip bold />
+      </Plaats>
+      {tafelvlak()}
+      {/* The practice panel lies between them: Henk's finger on the green button, Bram's on the red one */}
+      <path d="M41 93H79L85 111H35Z" fill={PAL.brown} opacity=".35" transform="translate(1.500 2.500)" />
+      <path d="M35 108H85V112.500H35Z" fill={PAL.steelDark} />
+      <path d="M41 90H79L85 108H35Z" fill={PAL.steel} />
+      <path d="M43.500 92H76.500L81 106H39Z" fill={PAL.mist} />
+      <ellipse cx="61.500" cy="96" rx="5" ry="2.800" fill={PAL.greenShade} /><ellipse cx="61.500" cy="95" rx="5" ry="2.800" fill={PAL.ok} />
+      <ellipse cx="60" cy="103.500" rx="5.600" ry="3.100" fill={PAL.redShade} /><ellipse cx="60" cy="102.400" rx="5.600" ry="3.100" fill={PAL.red} />
+      <Hand pose="press" x={43.500} y={95} rotate={92} scale={0.38} skin={SKIN.henk} />
+      <Tafelarm who="henk" x={21} y={84} scale={0.52} side="r" elbow={[39.500, 90]} to={[44, 94.500]} />
+      <Hand pose="press" x={78.500} y={102} rotate={-90} scale={0.38} skin={SKIN.bram} mirror />
+      <Tafelarm who="bram" x={99} y={84} scale={0.52} side="l" elbow={[80.500, 92]} to={[78, 101.500]} />
+      <Armen who="henk" x={21} k={0.52} wat="l" />
+      <Armen who="bram" x={99} k={0.52} wat="r" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

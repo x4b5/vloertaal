@@ -1,5 +1,10 @@
+import { helmBord } from './echt/borden';
+import { Glas } from './echt/glazen';
+import { straal, Vol } from './echt/eerste';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Box, Bubble, CalPage, Clock, Cross, CurveArrow, Dots, ExclaimMark, PAL, QuestionMark, Shine, Tick } from './kit';
+import { Arrow, CalPage, Cross, CurveArrow, Dots, ExclaimMark, Tick } from './kitMeer';
+import { Box, QuestionMark, PAL, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { Bust } from './bust';
 import { Forklift } from './gear';
 
@@ -44,8 +49,8 @@ function Who({ meant }: { meant: 'me' | 'you' | 'we' | 'they' }) {
       )}
       <Bust who="henk" x={meant === 'they' ? 64 : 88} y={124} scale={0.5} flip bold />
       <Bust who="bram" x={28} y={124} scale={0.5} talk bold />
-      <Bubble x={6} y={6} w={40} h={26} tail="left">
-        <Dots cx={26} cy={19} gap={10} r={3.6} />
+      <Bubble x={16} y={6} w={40} h={26} naar={[38.2, 93.4, 46]} zak={17}>
+        <Dots cx={36} cy={19} gap={10} r={3.6} />
       </Bubble>
     </g>
   );
@@ -159,30 +164,6 @@ function SmallSun({ x, y, r }: { x: number; y: number; r: number }) {
 
 // ---------------------------------------------------------------------------------- Hoeveelheid
 
-/** A drinking glass, filled to `level` (0 to 1); `mark` draws the line it should be filled to. */
-function Glass({ cx, base = 104, w = 44, h = 66, level, mark }: { cx: number; base?: number; w?: number; h?: number; level: number; mark?: number }) {
-  const a = w / 2;
-  const b = w * 0.36;
-  const top = base - h;
-  const half = (f: number) => b + (a - b) * f;
-  const cup = (f: number) => {
-    const y = base - h * f;
-    const x0 = half(f);
-    return `M${cx - x0} ${y}H${cx + x0}L${cx + b} ${base - 4}Q${cx + b} ${base} ${cx + b - 4} ${base}H${cx - b + 4}Q${cx - b} ${base} ${cx - b} ${base - 4}Z`;
-  };
-  return (
-    <g>
-      <ellipse cx={cx} cy={base + 1} rx={a * 0.9} ry={4} fill={PAL.paperShade} />
-      <path d={cup(1)} fill={PAL.ice} opacity=".55" />
-      {level > 0 && <path d={cup(Math.min(level, 1))} fill={PAL.sky} />}
-      {mark !== undefined && (
-        <path d={`M${cx - half(mark) - 3} ${base - h * mark}H${cx + half(mark) + 3}`} stroke={PAL.slate} strokeWidth="3" strokeDasharray="5 3" strokeLinecap="round" />
-      )}
-      <path d={cup(1)} fill="none" stroke={PAL.skyShade} strokeWidth="2.4" strokeLinejoin="round" />
-      <Shine d={`M${cx - a * 0.62} ${top + h * 0.2}L${cx - b * 0.7} ${base - h * 0.18}`} width={3} opacity={0.75} />
-    </g>
-  );
-}
 
 export default {
   // Wie ------------------------------------------------------------------------------
@@ -198,30 +179,25 @@ export default {
   // with the blue tick: you may.
   'w.mogen': () => (
     <g>
-      <Bust who="henk" x={86} y={124} scale={0.54} flip bold expr="pleased" talk />
-      <Bust who="bram" x={34} y={124} scale={0.54} bold talk />
-      <Bubble x={0} y={0} w={68} h={50} tail="left">
-        <g transform="translate(0 0) scale(0.44)">
-          <Forklift load={false} detail={false} />
-        </g>
-        <QuestionMark x={57} y={18} size={24} color={PAL.sky} />
-      </Bubble>
-      <Bubble x={74} y={10} w={42} h={36} tail="right">
-        <Tick x={95} y={28} r={14} />
-      </Bubble>
+      <Bust who="henk" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
+      <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
+      <g transform="translate(2 1.4) scale(0.82)">
+        <Bubble x={0} y={0} w={68} h={50} naar={[44.9, 109.9, 55.8]} zak={3}>
+          <g transform="translate(0 0) scale(0.44)">
+            <Forklift load={false} />
+          </g>
+          <QuestionMark x={57} y={18} size={24} color={PAL.sky} />
+        </Bubble>
+      </g>
+      <g transform="translate(8 0) scale(0.85)">
+        <Bubble x={74} y={10} w={42} h={36} naar={[76.7, 108.6, 85]} zak={20}>
+          <Tick x={95} y={28} r={14} />
+        </Bubble>
+      </g>
     </g>
   ),
   // "verplicht": the real sign "helm verplicht", a white hard hat on blue.
-  'w.verplicht': () => (
-    <RoundSign color={PAL.blue} shade={PAL.blueShade}>
-      <g fill={PAL.white}>
-        <path d="M30 70Q30 38 60 36Q90 38 90 70Z" />
-        <rect x="22" y="68" width="76" height="9" rx="4.5" />
-        <rect x="56" y="30" width="8" height="12" rx="3" />
-      </g>
-      <path d="M44 66Q44 48 54 42M76 66Q76 48 66 42" fill="none" stroke={PAL.blue} strokeWidth="3" strokeLinecap="round" opacity=".5" />
-    </RoundSign>
-  ),
+  'w.verplicht': () => helmBord(60, 58, 50),
   'w.ikmoet': () => <MeAndSign sign={MUST(26, 90, 34)} />,
   // "ik mag": Bram in the glow of "ik", the blue tick of the drawing set above him (drawing review,
   // 20 December 2026: the green sign read as "your answer is right").
@@ -232,7 +208,7 @@ export default {
   // 2026: a green tick reads as "your answer is right" in the app).
   'w.klopt': () => (
     <Talk henk>
-      <Bubble x={58} y={6} w={46} h={40} tail="right">
+      <Bubble x={58} y={6} w={46} h={40} naar={[74.9, 91.6, 68]} zak={16}>
         <Tick x={81} y={26} r={14} />
       </Bubble>
     </Talk>
@@ -240,7 +216,7 @@ export default {
   // "de vraag": one big question bubble of Bram's, the thing itself.
   'w.vraag': () => (
     <Talk bram>
-      <Bubble x={8} y={4} w={66} h={50} tail="left">
+      <Bubble x={8} y={4} w={66} h={50} naar={[45.1, 91, 54.9]}>
         <QuestionMark x={41} y={29} size={40} color={PAL.sky} />
       </Bubble>
       <Shine d="M14 14Q18 8 26 8" width={3} opacity={0.8} />
@@ -249,10 +225,10 @@ export default {
   // "onderbreken": Henk's orange bubble cuts into Bram's, which is still talking.
   'w.onderbreken': () => (
     <Talk bram henk>
-      <Bubble x={4} y={10} w={52} h={34} tail="left">
+      <Bubble x={4} y={10} w={52} h={34} naar={[45.1, 91, 46]} zak={9.5}>
         <Dots cx={22} cy={27} gap={12} r={4} />
       </Bubble>
-      <Bubble x={40} y={4} w={58} h={40} tail="right" fill="#ffe9d6" depth={PAL.orangeLight}>
+      <Bubble x={40} y={4} w={58} h={40} fill="#ffe9d6" depth={PAL.orangeLight} naar={[74.9, 91.6, 65.1]} zak={13.5}>
         <ExclaimMark x={69} y={24} size={28} color={PAL.orange} />
       </Bubble>
     </Talk>
@@ -260,7 +236,7 @@ export default {
   // "uitpraten": Bram talks to the end; Henk's bubble waits, empty, for its turn.
   'w.uitpraten': () => (
     <Talk bram>
-      <Bubble x={4} y={10} w={56} h={34} tail="left">
+      <Bubble x={4} y={10} w={56} h={34} naar={[45.1, 91, 50]} zak={9.5}>
         <Dots cx={32} cy={27} gap={13} r={4.2} />
       </Bubble>
       <WaitBubble x={68} y={12} w={46} h={30} />
@@ -269,38 +245,47 @@ export default {
   // "doorvragen": a question, an answer, and one more question.
   'w.doorvragen': () => (
     <Talk bram>
-      <Bubble x={2} y={2} w={38} h={26} tail="left">
-        <QuestionMark x={21} y={15} size={18} color={PAL.sky} />
+      <Bubble x={4} y={14} w={32} h={24} tail="right">
+        <QuestionMark x={20} y={26} size={16} color={PAL.sky} />
       </Bubble>
-      <Bubble x={62} y={10} w={40} h={26} tail="right">
-        <Dots cx={82} cy={23} gap={10} r={3.4} />
+      <Bubble x={74} y={16} w={36} h={24} naar={[74.9, 91.6, 83.4]} zak={22}>
+        <Dots cx={92} cy={28} gap={9} r={3} />
       </Bubble>
-      <Bubble x={22} y={33} w={38} h={22} tail="left" fill="#ffe9d6" depth={PAL.orangeLight}>
-        <QuestionMark x={41} y={44} size={16} color={PAL.orange} />
+      <Bubble x={39} y={4} w={30} h={24} fill="#ffe9d6" depth={PAL.orangeLight} naar={[45.1, 91, 54.9]} zak={29}>
+        <QuestionMark x={54} y={16} size={16} color={PAL.orange} />
       </Bubble>
     </Talk>
   ),
   // "het misverstand": Bram means a box, Henk hears tools; the two do not match.
   'w.misverstand': () => (
     <g>
-      <Bust who="henk" x={88} y={124} scale={0.5} flip bold />
-      <Bust who="bram" x={32} y={124} scale={0.5} bold talk />
-      <Bubble x={4} y={8} w={46} h={40} tail="left">
-        <g transform="translate(-2 -6)">
-          <Box x={14} y={28} w={22} h={18} depth={8} />
-        </g>
-      </Bubble>
-      <Bubble x={70} y={8} w={46} h={40} tail="right" fill="#fdeceb" depth={PAL.redLight}>
-        <path d="M80 40L96 18M88 26L100 34" stroke={PAL.steelDark} strokeWidth="5" strokeLinecap="round" />
-        <path d="M78 42L84 34" stroke={PAL.woodShade} strokeWidth="6" strokeLinecap="round" />
-      </Bubble>
-      <Cross x={60} y={30} r={10} />
+      <Bust who="henk" x={98} y={134} scale={0.68} flip bold />
+      <Bust who="bram" x={22} y={134} scale={0.68} bold talk />
+      <g transform="translate(6 0) scale(0.85)">
+        <Bubble x={4} y={8} w={46} h={40} naar={[33.6, 109.1, 38.4]} zak={7.5}>
+          <g transform="translate(-2 -6)">
+            <Box x={14} y={28} w={22} h={18} depth={8} />
+          </g>
+        </Bubble>
+      </g>
+      <g transform="translate(12 0) scale(0.85)">
+        <Bubble x={70} y={8} w={46} h={40} fill="#fdeceb" depth={PAL.redLight} naar={[86.4, 110, 81.6]} zak={20.5}>
+          <g transform="rotate(38 92 28)">
+            <path d="M90 24H94L95 46Q92 48 89 46Z" fill="#b9803f" />
+            <path d="M78 18Q82 14 88 15H98V25H88Q82 23 78 18Z" fill="#59656c" />
+            <path d="M97 14H103V26H97ZM88 15H97V17H86Z" fill="#aab6bc" />
+          </g>
+        </Bubble>
+      </g>
+      <g transform="translate(9 0) scale(0.85)">
+        <Cross x={60} y={30} r={10} />
+      </g>
     </g>
   ),
   // "de uitleg": Henk talks Bram through the steps, one after the other, to the end.
   'w.uitleg': () => (
     <Talk henk>
-      <Bubble x={22} y={6} w={92} h={38} tail="right">
+      <Bubble x={22} y={6} w={92} h={38} naar={[74.9, 91.6, 65.1]} zak={9.5}>
         <rect x={30} y={17} width={16} height={16} rx="3" fill={PAL.mist} />
         <Arrow from={[49, 25]} to={[60, 25]} color={PAL.line} width={3.4} head={6} />
         <rect x={62} y={17} width={16} height={16} rx="3" fill={PAL.mist} />
@@ -320,17 +305,6 @@ export default {
         }
       />
       <CurveArrow from={[66, 58]} to={[39, 58]} bend={18} color={PAL.orange} width={7} head={12} />
-    </g>
-  ),
-  // "vanochtend": the sun just up, and from the clock of now an arrow back to it.
-  'w.vanochtend': () => (
-    <g>
-      <path d="M6 96H114" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
-      <path d="M8 96A22 22 0 0 1 52 96Z" fill={PAL.yellow} />
-      <path d="M30 96V74A22 22 0 0 1 52 96Z" fill={PAL.yellowShade} opacity=".35" />
-      <path d="M30 66V58M12 72L7 67M48 72L53 67M4 88H-2" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
-      <Clock cx={86} cy={52} r={22} hour={10} minute={10} />
-      <CurveArrow from={[70, 70]} to={[44, 70]} bend={-12} color={PAL.orange} width={6} head={11} />
     </g>
   ),
   // "nu": the thing is right at the clock: now.
@@ -398,36 +372,31 @@ export default {
   // "genoeg": filled just to the line.
   'w.genoeg': () => (
     <g>
-      <Glass cx={52} base={108} w={60} h={88} level={0.55} mark={0.55} />
+      <Glas cx={52} base={108} w={60} h={88} level={0.55} mark={0.55} />
       <Tick x={96} y={34} r={14} />
     </g>
   ),
   // "te veel": over the line and over the top.
   'w.teveel': () => (
     <g>
-      <ellipse cx={60} cy={110} rx={40} ry={6} fill={PAL.ice} />
-      <Glass cx={60} base={108} w={60} h={88} level={1} mark={0.55} />
-      <path d="M32 21Q46 10 60 16Q74 10 88 21Z" fill={PAL.sky} />
-      <path d="M31 22Q26 40 28 60" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" fill="none" />
-      <path d="M89 22Q95 44 92 70" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" fill="none" />
-      <circle cx="100" cy="86" r="4" fill={PAL.sky} />
-      <circle cx="20" cy="78" r="3.4" fill={PAL.sky} />
+      {straal()}
+      {Vol()}
     </g>
   ),
   // "meer": the same glass again, with more in it.
   'w.meer': () => (
     <g>
-      <Glass cx={30} base={106} w={38} h={60} level={0.3} />
+      <Glas cx={30} base={106} w={38} h={60} level={0.3} />
       <Arrow from={[52, 74]} to={[68, 60]} color={PAL.orange} width={6} head={10} />
-      <Glass cx={90} base={106} w={38} h={60} level={0.8} />
+      <Glas cx={90} base={106} w={38} h={60} level={0.8} />
     </g>
   ),
   // "meer dan": two glasses side by side; the fuller one glows.
   'w.meerdan': () => (
     <g>
       <ellipse cx={36} cy={70} rx={30} ry={46} fill={PAL.yellowLight} opacity=".85" />
-      <Glass cx={36} base={106} w={42} h={72} level={0.85} />
-      <Glass cx={86} base={106} w={42} h={72} level={0.35} />
+      <Glas cx={36} base={106} w={42} h={72} level={0.85} />
+      <Glas cx={86} base={106} w={42} h={72} level={0.35} />
     </g>
   ),
   // "alles": all the boxes, every one inside the ring.
@@ -438,6 +407,18 @@ export default {
         <Box key={`${x}-${y}`} x={x} y={y} w={24} h={20} depth={8} />
       ))}
       <rect x={8} y={14} width={104} height={92} rx={18} fill="none" stroke={PAL.orange} strokeWidth="4" />
+    </g>
+  ),
+
+  // "twijfelen": to doubt — Jada between two boxes, looking from one to the other: which one? A "?"
+  // over her head.
+  'w.twijfelen': () => (
+    <g>
+      <Bust who="jada" x={60} y={128} scale={0.66} expr="thinking" tilt={6} bold />
+      <QuestionMark x={60} y={16} size={24} color={PAL.sky} />
+      <Box x={5} y={78} w={24} h={24} depth={8} />
+      <Box x={83} y={78} w={24} h={24} depth={8} label />
+      <path d="M30 32Q16 40 16 62M90 32Q104 40 100 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
     </g>
   ),
 } satisfies Record<string, () => JSX.Element>;

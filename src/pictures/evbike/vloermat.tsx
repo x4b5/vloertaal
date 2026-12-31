@@ -1,5 +1,6 @@
+import { mat } from '../echt/zesde';
+import '../handwerk';
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "de vloermat": the floor mat — the open driver's door of a red car (the door swung open on the right,
@@ -7,30 +8,24 @@ export default {
   // sill by a hand.
   'w.vloermat': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The car's side round the door opening: roof, pillar, sill */}
-      <path d="M4 22Q4 14 12 14H84L96 30V100H4Z" fill={PAL.red} />
-      <path d="M84 14L96 30V100H86Z" fill={PAL.redShade} />
-      {/* The opening and the inside */}
-      <path d="M14 22H80L86 32V88H14Z" fill={PAL.slateDark} />
-      {/* The seat */}
-      <path d="M18 30Q18 26 22 26H30Q34 26 33 30L30 64H18Z" fill={PAL.slate} />
-      <path d="M18 62Q18 58 22 58H50Q54 58 54 62V68Q54 72 50 72H18Z" fill={PAL.slate} />
+      {/* The footwell of a car, seen from the open door (25 December 2026): the dashboard, the wheel, the seat's
+          edge, the pedals and the carpet */}
+      <path d="M4 8H116V112H4Z" fill="#2b343a" />
+      <path d="M4 8H116V30Q92 38 60 36Q28 36 4 40Z" fill="#465159" />
+      <path d="M4 26Q30 34 60 33Q92 34 116 27V31Q92 39 60 37Q28 37 4 41Z" fill="#1b2227" />
+      <rect x="80" y="14" width="26" height="9" rx="2" fill="#20282d" />
+      <path d="M83 16.6H103M83 20H103" stroke="#5b676f" strokeWidth="1.4" />
+      <path d="M14 8Q18 27 40 27Q62 27 66 8" fill="none" stroke="#12171b" strokeWidth="7" strokeLinecap="butt" />
+      <path d="M14 8Q18 27 40 27Q62 27 66 8" fill="none" stroke="#5b676f" strokeWidth="2" strokeLinecap="butt" />
+      <path d="M4 40Q60 38 116 32V104L104 100H16L4 104Z" fill="#353f46" />
       {/* The pedals */}
-      <path d="M70 40L74 66M80 40L82 66" stroke={PAL.steel} strokeWidth="2.6" />
-      <rect x="70" y="64" width="8" height="5" rx="1" fill={PAL.mist} />
-      <rect x="79" y="64" width="7" height="5" rx="1" fill={PAL.mist} />
-      {/* The sill and the wheel arch below */}
-      <rect x="4" y="88" width="92" height="10" fill={PAL.red} />
-      <rect x="4" y="96" width="92" height="4" fill={PAL.redShade} />
-      {/* The open door, swung towards us */}
-      <path d="M96 14L114 6V104L96 98Z" fill={PAL.red} />
-      <path d="M98 18L112 12V44L98 46Z" fill={PAL.ice} />
-      <path d="M96 14L114 6V104L96 98Z" fill="none" stroke={PAL.redShade} strokeWidth="1.6" />
-      {/* The mat: from the footwell out over the sill */}
-      <path d="M44 80L82 78L66 108L22 112Z" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="3.4" />
-      <path d="M46 86L74 85M42 93L70 92M38 100L66 99M34 106L60 106" stroke={PAL.steelDark} strokeWidth="2" />
-      {/* The hand pulling it out by its edge */}
-      <Hand pose="grip" x={42} y={121} rotate={-5} scale={0.66} skin={SKIN.jada} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      <path d="M34 34L31 50M52 34L52 50M70 34L72 46" stroke="#7d8a93" strokeWidth="3" />
+      <path d="M25 48H37L36 57H24ZM46 48H58V57H46Z" fill="#aab6bd" /><path d="M68 44H77L79 64H70Z" fill="#aab6bd" />
+      <path d="M26 51H36M26 54H35.6M47 51H57M47 54H57M70 49H77M70.6 53H77.6M71 57H78M71.4 61H78.4" stroke="#5b676f" strokeWidth="1.3" />
+      {/* The sill */}
+      <path d="M4 104L16 100H104L116 104V112H4Z" fill="#b92a21" />
+      <path d="M4 104L16 100H104L116 104V107H4Z" fill="#d85c50" />
+      {mat()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

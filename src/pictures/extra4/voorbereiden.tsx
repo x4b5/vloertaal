@@ -1,6 +1,9 @@
+import { Plaats, Rusthand, Schrijfarm, Tafelarm } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
+import { rugtasRood } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Move, PAL } from '../kit';
+import { Move, PAL, SKIN } from '../kit';
 
 export default {
   // "voorbereiden": to prepare (to get ready for something) — Amina at home at a small table writes a
@@ -8,36 +11,24 @@ export default {
   // On the intro card her hand writes the third point of the list from left to right (three rounds:
   // writing).
   'w.voorbereiden': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The small table and the notepad (spiral top, three points with a dot and a line) stand
-          under her forearm; her hand with the pen, its tip at the end of the third
-          point (pose "pinch"), her arm from her own shoulder, the forearm on the table (6 December 2026) */}
-      <Bust who="amina" x={37.8} y={112} scale={0.6} expr="thinking" bold reach={[{ side: 'l', pose: 'pinch', x: 44.9, y: 96.3, rotate: 50, scale: 0.6, elbow: [24, 106], move: { kind: 'turn', turn: -10 }, under: <>
-        <rect x="20" y="98" width="7" height="12" rx="2" fill={PAL.cardDark} />
-        <rect x="98" y="98" width="7" height="12" rx="2" fill={PAL.cardDark} />
-        <rect x="12" y="92" width="102" height="9" rx="3" fill={PAL.wood} />
-        <rect x="12" y="92" width="102" height="3.2" rx="1.6" fill={PAL.card} />
-        <rect x="50" y="42" width="40" height="52" rx="3.5" fill={PAL.paperShade} />
-        <rect x="48" y="39" width="40" height="52" rx="3.5" fill={PAL.white} />
-        <rect x="48" y="39" width="40" height="8" rx="3.5" fill={PAL.purple} />
-        {[56, 64, 72, 80].map((x) => (
-          <rect key={x} x={x - 1.6} y="35" width="3.2" height="9" rx="1.6" fill={PAL.slate} />
-        ))}
-        {[56, 67, 78].map((y) => (
-          <circle key={y} cx="54" cy={y} r="2.6" fill={PAL.purple} />
-        ))}
-        <path d="M60 56H82M60 67H78" stroke={PAL.navy} strokeWidth="2.8" />
-        <Move kind="grow" grow={0.1}>
-          <path d="M60 78H74" stroke={PAL.navy} strokeWidth="2.8" />
-        </Move>
-      </>, hold: (
-        <g transform="translate(75 79) rotate(143)">
-          <path d="M0 0L8 -3.6V3.6Z" fill={PAL.mist} />
-          <path d="M0 0L2.8 -1.3V1.3Z" fill={PAL.ink} />
-          <rect x="8" y="-3.8" width="26" height="7.6" rx="2" fill={PAL.blue} />
-          <rect x="8" y="-3.8" width="26" height="3" rx="1.4" fill={PAL.blueShade} />
-        </g>
-      ) }]} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* She writes the last point of her list; the pad lies flat on the table, the bag for tomorrow stands ready */}
+      <Plaats who="amina" x={42} y={82} k={0.62}>
+        <Bust who="amina" x={42} y={82} scale={0.62} expr="thinking" gaze={[0.2, 1]} bold />
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(107 62) scale(1.15)">{rugtasRood()}</g>
+      <path d="M36 94H68L74 113H31Z" fill={PAL.brown} opacity=".3" transform="translate(1 1.200)" />
+      <path d="M36 94H68L74 113H31Z" fill={PAL.white} />
+      <path d="M36 94H68L69 97H35.200Z" fill={PAL.purple} />
+      <path d="M38.500 100.500H38.700M37.500 104.800H37.700M36.500 109.500H36.700" stroke={PAL.purple} strokeWidth="2.400" />
+      <path d="M42 100.500H58M41.500 104.800H53" stroke={PAL.navy} strokeWidth="1.700" />
+      <Move kind="grow" grow={0.1}>
+        <path d="M41 109.500H50" stroke={PAL.navy} strokeWidth="1.700" />
+      </Move>
+      <Rusthand x={22} y={100} s={0.38} rotate={26} skin={SKIN.amina} />
+      <Tafelarm who="amina" x={42} y={82} scale={0.62} side="l" elbow={[20, 91]} to={[22.5, 99.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Schrijfarm who="amina" x={42} y={82} scale={0.62} elbow={[69, 90]} pen={[46, 109.500]} s={0.37} sleeve={[PAL.green, PAL.greenShade]} wrap={(hand) => <Move kind="turn" turn={-10} at={[64, 98]}>{hand}</Move>} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

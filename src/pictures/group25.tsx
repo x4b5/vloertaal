@@ -1,6 +1,34 @@
+import { WritingHand } from './handwerk';
+import { Schrijft } from './reikt';
+import { stekker } from './echt/snijden';
+import { sleutel } from './echt/sleutel';
+import { computermuis } from './echt/vierentwintigste';
+import { politieJas } from './echt/elfde';
+import { PolitiePet } from './echt/streng';
+import { VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
+import { ictafdeling } from './echt/achtste';
+import { HandRug } from './handrug';
+import { lezen } from './echt/vierde';
+import { schroevendraaier } from './echt/tangen';
+import { werkbank } from './echt/tweede';
+import { hamerZelf } from './echt/dagelijks';
+import { steek } from './echt/sleutels';
+import { kistAchter, kistVoor } from './echt/lijfdingen';
+import { Thermometer } from './echt/thermometer';
+import { Zon } from './echt/vast';
+import { accu } from './echt/apparaten';
+import { School } from './echt/loods';
+import { luidspreker } from './echt/huishoud';
+import { oorkap } from './echt/dagelijks';
+import { vonk } from './echt/klein';
+import { oliedruppel, oliekan } from './echt/schuur';
 import { useId, type JSX } from 'react';
-import { Arrow, BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
-import { Bust, StrangerBust } from './bust';
+import { CurveArrow } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bust } from './bust';
+import { Auto } from './echt/voertuigen';
+import { Drupt } from './film';
 
 /**
  * Word pictures, group 25 (keyed by id): the Entree topics at the end of the Taal track that
@@ -84,44 +112,6 @@ function Wrench({ x, y, rotate = 0, len = 70, color = PAL.mist, shade = PAL.stee
   );
 }
 
-/** A gear: a disc with eight teeth and a hole, centred on (x, y), radius `r`. */
-function Gear({ x, y, r, color, hole }: { x: number; y: number; r: number; color: string; hole: string }) {
-  return (
-    <g transform={`translate(${x} ${y})`}>
-      {Array.from({ length: 8 }, (_, i) => (
-        <rect key={i} x={-r * 0.22} y={-r * 1.18} width={r * 0.44} height={r * 0.6} rx={r * 0.1} fill={color} transform={`rotate(${i * 45})`} />
-      ))}
-      <circle r={r * 0.86} fill={color} />
-      <circle r={r * 0.36} fill={hole} />
-    </g>
-  );
-}
-
-/** A small car seen from the side, the middle of its underside at (x, y), facing right. */
-function Car({ x, y, k = 1, body = PAL.blue, shade = PAL.blueShade }: { x: number; y: number; k?: number; body?: string; shade?: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <Shade color={shade} opacity={1} at={[52, 0, 18, 40]}>
-        <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={body} />
-      </Shade>
-      {/* Windows */}
-      <path d="M-20 -25L-11 -36H0V-25Z" fill={PAL.ice} />
-      <path d="M5 -25V-36H14L24 -25Z" fill={PAL.ice} />
-      {/* Lights */}
-      <rect x="40" y="-18" width="6" height="5" rx="2" fill={PAL.yellowLight} />
-      <rect x="-44" y="-18" width="4" height="5" rx="1.6" fill={PAL.red} />
-      {/* Wheels */}
-      {[-25, 26].map((wx) => (
-        <g key={wx}>
-          <circle cx={wx} cy="0" r="10.5" fill={PAL.slateDark} />
-          <circle cx={wx} cy="0" r="4.6" fill={PAL.mist} />
-        </g>
-      ))}
-      <Shine d="M-38 -16Q-36 -20 -30 -20" opacity={0.5} width={3} />
-    </g>
-  );
-}
-
 /** A lightning bolt, centred on (x, y), `s` tall. */
 function Bolt({ x, y, s = 30, color = PAL.yellow }: { x: number; y: number; s?: number; color?: string }) {
   const k = s / 30;
@@ -180,85 +170,17 @@ function Envelope({ x, y, w, h }: { x: number; y: number; w: number; h: number }
   );
 }
 
-/** The stranger (StrangerBust) as a police officer: the uniform, the cap and the badge over his suit. */
-function PoliceOfficer() {
-  const id = `po-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return (
-    <g>
-      <StrangerBust x={60} y={124} scale={0.8} />
-      <g transform="translate(60 124) scale(0.8) translate(-60 -134)">
-        <defs>
-          <clipPath id={id}><path d={BUST} /></clipPath>
-        </defs>
-        {/* The uniform: navy with its lighter rim, the light-blue shirt in the V */}
-        <path d={BUST} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
-        <g clipPath={`url(#${id})`}>
-          <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={PAL.navyShade} />
-          <path d="M48 92.8L60 112L72 92.8Z" fill={PAL.blueLight} />
-          <path d="M60 112V134" stroke={PAL.navyShade} strokeWidth="1.6" />
-          <rect x="18" y="104" width="16" height="9" rx="1.6" fill={PAL.sky} />
-        </g>
-        {/* The gold badge on the chest */}
-        <path d="M74 110L80 107L86 110V117Q86 121 80 124Q74 121 74 117Z" fill={PAL.yellow} />
-        <path d="M80 107L86 110V117Q86 121 80 124Z" fill={PAL.yellowShade} />
-        {/* The peaked cap */}
-        <path d="M40 42Q40 20 60 19Q80 20 80 42Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2" />
-        <rect x="40" y="37" width="40" height="7" fill={PAL.blue} />
-        <path d="M38 44H82Q80 52 60 52Q40 52 38 44Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1.6" />
-        <path d="M60 25L64 28V32Q64 34 60 36Q56 34 56 32V28Z" fill={PAL.yellow} />
-      </g>
-    </g>
-  );
-}
-
 export default {
   /* ---------------------------------------------------------------------------------------
    * l.greensafe: safe in the greenhouse
    * ------------------------------------------------------------------------------------- */
 
-  // "drinken": to drink — Amina drinks from a water bottle (in the heat, drink enough)
-  // On the intro card her arm brings the bottle up from below to her lips.
-  // Once and slowly (one drink: it happens once).
-  'w.drinken': () => (
-    <g>
-      {/* The bottle, its cap at her lips, tipped up; her hand round it (the kit's fist round a bar,
-          pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
-      <Bust who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, move: { kind: 'turn', turn: 22, once: true }, hold: (
-        <g transform="translate(56 73) rotate(-34)">
-          <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
-          <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
-          <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
-          <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
-          <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
-          <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
-        </g>
-      ) }]} />
-    </g>
-  ),
-
   // "de hitte": the heat — a hot sun over a thermometer that is red to the top
   // On the intro card the heat waves rise from the ground: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.hitte': () => (
     <g>
-      {/* The sun */}
-      <g stroke={PAL.orange} strokeWidth="6" strokeLinecap="round">
-        {Array.from({ length: 8 }, (_, i) => {
-          const a = (i * 45 * Math.PI) / 180;
-          return <path key={i} d={`M${44 + Math.cos(a) * 28} ${44 + Math.sin(a) * 28}L${44 + Math.cos(a) * 37} ${44 + Math.sin(a) * 37}`} />;
-        })}
-      </g>
-      <Shade color={PAL.orange} opacity={0.8} at={[64, 54, 14, 26]}>
-        <circle cx="44" cy="44" r="21" fill={PAL.yellow} />
-      </Shade>
-      <Shine d="M32 38Q34 30 41 28" color={PAL.yellowShine} opacity={0.8} />
-      {/* The thermometer */}
-      <rect x="78" y="20" width="20" height="70" rx="10" fill={PAL.paperShade} />
-      <rect x="78" y="18" width="20" height="70" rx="10" fill={PAL.white} />
-      <circle cx="88" cy="92" r="15" fill={PAL.paperShade} />
-      <circle cx="88" cy="90" r="15" fill={PAL.white} />
-      <rect x="84" y="24" width="8" height="64" rx="4" fill={PAL.red} />
-      <circle cx="88" cy="90" r="10" fill={PAL.red} />
-      <path d="M78 40H84M78 52H84M78 64H84" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <Zon x={44} y={44} r={23} />
+      <Thermometer x={94} y={108} h={94} stand={0.92} />
       {/* Heat waves */}
       <Move kind="rise" dy={14}>
         <g fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" opacity=".8">
@@ -298,18 +220,10 @@ export default {
   ),
 
   // "lezen": to read — Jada reads an open book
-  'w.lezen': () => (
-    <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" />
-      {/* The open book in front of her */}
-      <path d="M20 84Q40 76 60 84Q80 76 100 84V112H20Z" fill={PAL.blueShade} />
-      <path d="M24 82Q42 74 59 82V108Q42 100 24 106Z" fill={PAL.white} />
-      <path d="M61 82Q78 74 96 82V106Q78 100 61 108Z" fill={PAL.paperShade} />
-      <path d="M31 87Q41 83 52 87M31 94Q41 90 52 94M68 87Q78 83 89 87M68 94Q78 90 89 94" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
-    </g>
-  ),
+  'w.lezen': lezen,
 
   // "de handtekening": the signature — a blue signature on the line of a form, the pen beside it
+  // On the intro card the pen writes the name.
   'w.handtekening': () => (
     <g>
       <rect x="10" y="30" width="100" height="64" rx="5" fill={PAL.paperShade} />
@@ -318,45 +232,28 @@ export default {
       {/* The line to sign on, with a small cross */}
       <path d="M20 78H96" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       <path d="M20 66L26 72M26 66L20 72" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
-      <path
+      <Schrijft
         d="M30 72Q34 50 40 58Q44 66 38 74Q46 56 52 62Q54 70 58 64Q62 56 66 66Q70 74 74 62Q76 56 80 64"
-        fill="none"
-        stroke={PAL.blue}
-        strokeWidth="3.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+        ms={3000}
+        lijn={<path fill="none" stroke={PAL.blue} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<WritingHand x={80} y={64} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} pen={[PAL.slateDark, PAL.ink]} arm={120} />}
       />
-      {/* The pen, its tip at the end of the signature */}
-      <g transform="rotate(38 82 64)">
-        <path d="M80 64L84 64L83 56H81Z" fill={PAL.slate} />
-        <rect x="78.5" y="20" width="9" height="38" rx="3" fill={PAL.slateDark} />
-        <rect x="78.5" y="20" width="9" height="8" rx="2" fill={PAL.yellow} />
-      </g>
     </g>
   ),
 
-  // "opruimen": to tidy up, to put away — a hand puts the wrench away in a crate, all neat. On the
+  // "opruimen": to tidy up, to put away — Henk stands behind his toolbox and puts the wrench away in it, all neat. On the
   // intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the hand lowers the wrench into the crate, then the sparkles come.
   // Once and slowly (it is put away: it happens once).
   'w.opruimen': () => (
     <g>
-      <Ground cy={106} rx={42} />
-      {/* Crate: back, what is already in it, the wrench going in, then the front */}
-      <path d="M20 58H100L96 66H24Z" fill={PAL.blueShade} />
-      <rect x="32" y="48" width="9" height="18" rx="3" fill={PAL.yellow} />
-      <rect x="45" y="44" width="10" height="22" rx="3" fill={PAL.red} />
-      <Move kind="from" dy={-30} once>
-        <Wrench x={66} y={42} rotate={-90} len={44} />
-        {/* The fist round the handle (5 December 2026, pose "grip"), the arm in from the right */}
-        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={44} />
-      </Move>
-      <Shade color={PAL.blueShade} opacity={1} at={[106, 86, 16, 30]}>
-        <path d="M18 62H102L98 104H22Z" fill={PAL.blue} />
-      </Shade>
-      <rect x="44" y="74" width="32" height="8" rx="4" fill={PAL.blueShade} />
-      <Shine d="M24 68H46" opacity={0.45} width={3} />
+      <Bust who="henk" x={56} y={79} scale={0.61} expr="pleased" gaze={[0.6, 1]} bold reach={[{
+        side: 'r', pose: 'grip', x: 86, y: 59, rotate: -66, scale: 0.47, elbow: [93, 71], move: { kind: 'turn', turn: 28, once: true },
+        under: <g transform="translate(16.8 30) scale(.72)">{kistAchter()}</g>,
+        hold: <Wrench x={77} y={58} rotate={-90} len={36} />, keep: true,
+      }]} />
+      <g transform="translate(16.8 30) scale(.72)">{kistVoor()}</g>
       <Move kind="show">
-        <Sparkle x={100} y={40} r={8} />
+        <Sparkle x={104} y={16} r={8} />
         <Sparkle x={16} y={42} r={5} color={PAL.yellowLight} />
       </Move>
     </g>
@@ -369,110 +266,20 @@ export default {
   // "het gereedschap": the tools — a red toolbox with a screwdriver, a hammer and a wrench in it
   'w.gereedschap': () => (
     <g>
-      <Ground cy={106} rx={46} />
-      {/* Tools sticking out of the box */}
-      <g transform="rotate(-14 38 50)">
-        <rect x="35" y="16" width="5" height="26" rx="2" fill={PAL.steel} />
-        <rect x="31" y="34" width="13" height="26" rx="4" fill={PAL.yellow} />
-      </g>
-      <g transform="rotate(10 64 46)">
-        <rect x="60" y="24" width="7" height="40" rx="3" fill={PAL.wood} />
-        <rect x="50" y="16" width="28" height="11" rx="3" fill={PAL.slate} />
-      </g>
-      <Wrench x={86} y={42} rotate={-70} len={40} />
-      {/* The box */}
-      <path d="M44 62V54Q44 50 48 50H72Q76 50 76 54V62" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <Shade color={PAL.redShade} opacity={1} at={[112, 84, 18, 30]}>
-        <rect x="14" y="60" width="92" height="44" rx="6" fill={PAL.red} />
-      </Shade>
-      <rect x="14" y="70" width="92" height="5" fill={PAL.redShade} />
-      <rect x="52" y="66" width="16" height="12" rx="2.4" fill={PAL.mist} />
-      <Shine d="M20 84V96" opacity={0.45} />
-    </g>
-  ),
-
-  // "zagen": to saw — a hand saws a wooden plank; sawdust falls from the cut
-  'w.zagen': () => (
-    <g>
-      <Ground cy={106} rx={48} />
-      {/* The plank */}
-      <rect x="8" y="80" width="104" height="18" rx="3" fill={PAL.cardShade} />
-      <rect x="8" y="78" width="104" height="14" rx="3" fill={PAL.card} />
-      <path d="M14 84H40M74 86H104" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-      {/* The saw: the blade in the cut, the handle up right. On the intro card it saws once, along
-          its blade: a pull back (from), then a push forward (then), ending where it is drawn. */}
-      <g transform="rotate(-24 58 76)">
-        <Move kind="from" dx={22}>
-          <Move kind="then" dx={-22}>
-            <path d="M20 70L90 62V84L20 80Z" fill={PAL.mist} strokeLinejoin="round" stroke={PAL.mist} strokeWidth="2" />
-            <path d="M22 80L90 84" stroke={PAL.steel} strokeWidth="2.4" />
-            <path d="M24 72L86 65" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-            <path d="M86 56H104Q110 56 110 64V82Q110 90 102 90H88Z" fill={PAL.wood} />
-            <rect x="93" y="64" width="9" height="16" rx="4" fill={PAL.cardDark} />
-          </Move>
-        </Move>
-      </g>
-      {/* Sawdust: it comes from the cut as the saw saws */}
-      <Move kind="show">
-        <g fill={PAL.cardShade}>
-          <circle cx="40" cy="102" r="2.4" />
-          <circle cx="47" cy="106" r="2" />
-          <circle cx="34" cy="107" r="1.8" />
-        </g>
-      </Move>
-      {/* Back and forth */}
-      <g transform="rotate(-24 60 30)">
-        <Arrow from={[52, 30]} to={[82, 30]} color={PAL.sky} width={5} head={9} />
-        <Arrow from={[52, 30]} to={[24, 30]} color={PAL.sky} width={5} head={9} />
-      </g>
+      <Ground cy={101} rx={52} />
+      {werkbank()}
+      <g transform="translate(-9 14) scale(.72)">{hamerZelf()}</g>
+      <g transform="translate(64 80) rotate(-52) scale(.4)">{steek()}</g>
+      <g transform="translate(91 66) rotate(-42) scale(.56) translate(-60 -60)">{schroevendraaier()}</g>
     </g>
   ),
 
   // "de vonk": the spark — sparks fly off the end of a metal bar
   // On the intro card the sparks appear once at the end of the bar (one fade, no flashing).
-  'w.vonk': () => (
-    <g>
-      <rect x="4" y="84" width="54" height="13" rx="4" fill={PAL.slate} transform="rotate(-32 30 90)" />
-      <rect x="4" y="84" width="54" height="5" rx="2.5" fill={PAL.steel} transform="rotate(-32 30 90)" />
-      {/* The flying sparks */}
-      <Move kind="show">
-      <g stroke={PAL.orange} strokeWidth="4" strokeLinecap="round">
-        <path d="M58 60L80 34" />
-        <path d="M60 62L98 48" />
-        <path d="M60 66L100 74" />
-      </g>
-      <g stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="round">
-        <path d="M56 58L64 22" />
-        <path d="M62 64L92 92" />
-      </g>
-      <circle cx="82" cy="31" r="3.4" fill={PAL.orange} />
-      <circle cx="101" cy="47" r="3" fill={PAL.orange} />
-      <circle cx="103" cy="75" r="3" fill={PAL.orange} />
-      <Sparkle x={58} y={62} r={22} />
-      <Sparkle x={58} y={62} r={10} color={PAL.yellowShine} />
-      <Sparkle x={66} y={18} r={6} color={PAL.yellowLight} />
-      <Sparkle x={95} y={95} r={6} color={PAL.yellowLight} />
-      </Move>
-    </g>
-  ),
+  'w.vonk': vonk,
 
   // "de gehoorbescherming": hearing protection — big orange ear muffs on their head band
-  'w.gehoorbescherming': () => (
-    <g>
-      <path d="M30 66Q28 16 60 16Q92 16 90 66" fill="none" stroke={PAL.slate} strokeWidth="10" strokeLinecap="round" />
-      <path d="M36 40Q42 24 58 22" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
-      {[[30, false], [90, true]].map(([cx, right]) => (
-        <g key={String(cx)}>
-          <rect x={(cx as number) - 7} y="52" width="14" height="22" rx="4" fill={PAL.slateDark} />
-          <Shade color={PAL.orangeShade} opacity={1} at={[(cx as number) + 18, 78, 10, 30]}>
-            <rect x={(cx as number) - 16} y="50" width="32" height="50" rx="14" fill={PAL.orange} />
-          </Shade>
-          <rect x={right ? (cx as number) - 20 : (cx as number) + 12} y="56" width="8" height="38" rx="4" fill={PAL.slateDark} />
-          {!right && <Shine d={`M${(cx as number) - 10} 66Q${(cx as number) - 9} 58 ${(cx as number) - 3} 56`} opacity={0.6} />}
-        </g>
-      ))}
-    </g>
-  ),
+  'w.gehoorbescherming': oorkap,
 
   // "het lawaai": the noise — a loudspeaker blasting big red sound waves
   // On the intro card the sound waves go out of the speaker in pulses, each fading as it goes (the owner, 30 November 2026).
@@ -486,53 +293,29 @@ export default {
           <path d="M92 24Q112 60 92 96" strokeWidth="7" />
         </g>
       </Move>
-      <Shade color={PAL.slateDark} opacity={1} at={[60, 60, 6, 40]}>
-        <path d="M12 46Q12 42 16 42H32L56 20V100L32 78H16Q12 78 12 74Z" fill={PAL.slate} />
-      </Shade>
-      <rect x="16" y="48" width="12" height="24" rx="3" fill={PAL.slateDark} />
-      <Motion x={60} y={18} dir={-60} spread={30} n={2} len={6} gap={4} color={PAL.red} width={3} />
+      {luidspreker()}
     </g>
   ),
 
   // "de stekker": the plug — round 8 (5 December 2026): a grey plug lying on its side, its two pins
   // pointing right at a wall socket on the right edge (so it reads as a plug, not a hook or a funnel),
   // its black cable trailing off to the left.
-  'w.stekker': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={54} cy={96} rx={44} ry={4} />
-      {/* The socket on the wall, at the right edge */}
-      <rect x="92" y="34" width="22" height="46" rx="3" fill={PAL.paperShade} transform="translate(2 3)" />
-      <rect x="92" y="34" width="22" height="46" rx="3" fill={PAL.paper} />
-      <circle cx="104" cy="57" r="9" fill={PAL.mist} />
-      <circle cx="104" cy="52" r="2" fill={PAL.slateDark} />
-      <circle cx="104" cy="62" r="2" fill={PAL.slateDark} />
-      {/* The cable */}
-      <path d="M30 57Q14 58 12 74Q10 88 26 90" fill="none" stroke={PAL.slate} strokeWidth="6" />
-      {/* The plug: the grip with its ribs, the round front plate, the two pins */}
-      <rect x="66" y="50.5" width="20" height="4" rx="1.6" fill={PAL.steel} />
-      <rect x="66" y="59.5" width="20" height="4" rx="1.6" fill={PAL.steel} />
-      <Shade color={PAL.steel} opacity={0.7} at={[50, 74, 30, 10]}>
-        <path d="M28 50Q28 46 32 46H50L58 40H66V74H58L50 68H32Q28 68 28 64Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M36 48V66M42 48V66" stroke={PAL.steel} strokeWidth="1.8" />
-      <rect x="62" y="38" width="7" height="38" rx="2" fill={PAL.paperShade} />
-      <Shine d="M33 50H48" width={2.4} opacity={0.8} />
-    </g>
-  ),
+  'w.stekker': stekker,
 
   // "de elektricien": the electrician — Jada, with a lightning bolt badge and a tester screwdriver
   'w.elektricien': () => (
     <g>
-      <Bust who="jada" x={48} y={116} scale={0.74} expr="pleased" />
-      <Badge x={92} y={30} r={17} fill={PAL.navy} depth={PAL.navyShade}>
-        <Bolt x={92} y={30} s={24} />
+      <Badge x={95} y={24} r={15} fill={PAL.navy} depth={PAL.navyShade}>
+        <Bolt x={95} y={24} s={21} />
       </Badge>
-      {/* Tester screwdriver, its handle against her arm (the narrower bust, 6 December 2026) */}
-      <g transform="translate(-6 0) rotate(28 96 82)">
-        <rect x="93.5" y="52" width="5" height="22" rx="2" fill={PAL.steel} />
-        <rect x="90" y="70" width="12" height="34" rx="4" fill={PAL.red} />
-        <rect x="93" y="76" width="6" height="12" rx="2" fill={PAL.redLight} />
-      </g>
+      {/* The tester screwdriver upright in her fist */}
+      <Bust who="jada" x={46} y={118} scale={0.76} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 92, y: 98, rotate: 4, scale: 0.6, elbow: [84, 118], keep: true, hold: (
+        <g transform="translate(-3 -9) rotate(4 96 82) translate(96 94) scale(.7) translate(-96 -94)">
+          <rect x="93.5" y="54" width="5" height="22" rx="2" fill={PAL.steel} />
+          <rect x="89.5" y="70" width="13" height="34" rx="4" fill={PAL.red} />
+          <rect x="93" y="74" width="6" height="9" rx="2" fill={PAL.redLight} />
+        </g>
+      ) }]} />
     </g>
   ),
 
@@ -558,56 +341,20 @@ export default {
   // On the intro card the drop comes out of the spout and drips down, three rounds (two, as a drop).
   'w.olie': () => (
     <g>
-      <Ground cy={104} rx={34} />
-      {/* Spout and handle */}
-      <path d="M64 50L100 24" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      <path d="M22 66Q10 66 12 80Q14 92 24 90" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      {/* Cone and body */}
-      <path d="M38 62L52 44H64L76 62Z" fill={PAL.mist} strokeLinejoin="round" stroke={PAL.mist} strokeWidth="2" />
-      <Shade color={PAL.redShade} opacity={1} at={[90, 84, 16, 30]}>
-        <rect x="22" y="60" width="70" height="44" rx="10" fill={PAL.red} />
-      </Shade>
-      <rect x="34" y="72" width="44" height="18" rx="3" fill={PAL.yellow} />
-      <path d="M44 81H68" stroke={PAL.yellowShade} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M28 72Q28 66 33 64" opacity={0.6} />
-      {/* The drop */}
-      <Move kind="drop" dy={-22}>
-        <path d="M102 34Q109 46 109 51A7 7 0 0 1 95 51Q95 46 102 34Z" fill={PAL.yellowShade} />
-        <path d="M99 49Q99 46 101 44" stroke={PAL.yellowShine} strokeWidth="2" strokeLinecap="round" fill="none" />
-      </Move>
+      {oliekan()}
+      <Drupt at={[103, 28]} van={5} op={74} n={3}>{oliedruppel()}</Drupt>
     </g>
   ),
 
   // "de accu": the car battery — a dark battery block with a red + pole and a black - pole
-  'w.accu': () => (
-    <g>
-      <Ground cy={104} rx={46} />
-      {/* Poles */}
-      <rect x="26" y="26" width="16" height="14" rx="3" fill={PAL.red} />
-      <rect x="78" y="26" width="16" height="14" rx="3" fill={PAL.slateDark} />
-      {/* Lid and body */}
-      <rect x="14" y="36" width="92" height="14" rx="4" fill={PAL.slateDark} />
-      <Shade color={PAL.slateDark} opacity={1} at={[112, 76, 14, 30]}>
-        <rect x="16" y="46" width="88" height="58" rx="5" fill={PAL.slate} />
-      </Shade>
-      {/* Plus and minus on the front */}
-      <path d="M34 62V78M26 70H42" stroke={PAL.red} strokeWidth="5" strokeLinecap="round" />
-      <path d="M78 70H94" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
-      <rect x="22" y="88" width="76" height="8" rx="3" fill={PAL.yellow} />
-      <Bolt x={60} y={70} s={22} />
-      <Shine d="M20 56V70" opacity={0.4} />
-    </g>
-  ),
+  'w.accu': accu,
 
-  // "de monteur": the mechanic — Amina with a big wrench and a tyre badge (the electrician is
-  // Jada with a lightning badge)
   'w.monteur': () => (
     <g>
-      <Bust who="amina" x={50} y={116} scale={0.74} expr="pleased" />
-      <Badge x={93} y={30} r={17} fill={PAL.mist} depth={PAL.steel}>
-        <Tyre x={93} y={30} r={12} />
-      </Badge>
-      <Wrench x={92} y={78} rotate={-62} len={62} color={PAL.steel} shade={PAL.slate} />
+      {/* The wrench upright in her fist */}
+      <Bust who="amina" x={46} y={118} scale={0.76} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 92, y: 100, rotate: 4, scale: 0.6, elbow: [84, 119], keep: true, hold: (
+        <Wrench x={94} y={77} rotate={-86} len={54} color={PAL.steel} shade={PAL.slate} />
+      ) }]} />
     </g>
   ),
 
@@ -619,19 +366,13 @@ export default {
       <rect x="8" y="94" width="104" height="8" rx="4" fill={PAL.mist} />
       <path d="M20 98H34M52 98H66M84 98H98" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" />
       <Move kind="from" dx={-28} once>
-        <Car x={64} y={88} k={0.98} body={PAL.green} shade={PAL.greenShade} />
+        <Auto kleur={PAL.green} x={64} y={101} s={0.86} />
       </Move>
       <g stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" opacity=".8">
         <path d="M10 62H18M6 72H16M12 82H18" />
       </g>
       {/* The key */}
-      <g transform="rotate(-20 32 30)">
-        <circle cx="22" cy="30" r="10" fill={PAL.yellow} />
-        <circle cx="20" cy="30" r="3.4" fill={PAL.yellowShade} />
-        <rect x="30" y="27" width="22" height="6" rx="2" fill={PAL.steel} />
-        <rect x="44" y="31" width="4" height="6" rx="1" fill={PAL.steel} />
-        <rect x="38" y="31" width="4" height="5" rx="1" fill={PAL.steel} />
-      </g>
+      <g transform="translate(8 -6) scale(.52)">{sleutel()}</g>
     </g>
   ),
 
@@ -643,9 +384,7 @@ export default {
       <rect x="10" y="26" width="100" height="12" rx="6" fill={PAL.purpleLight} opacity=".6" />
       {/* The photo */}
       <rect x="18" y="44" width="30" height="38" rx="3" fill="#e3f5ff" />
-      <circle cx="33" cy="58" r="7.5" fill={SKIN.amina[0]} />
-      <path d="M20 82Q20 68 33 68Q46 68 46 82Z" fill={PAL.green} />
-      <path d="M25 56Q25 48 33 48Q41 48 41 56L41 62Q36 52 25 60Z" fill={PAL.purple} />
+      <Bust who="amina" x={33} y={82} scale={0.29} expr="neutral" />
       {/* A small car, and the details as lines */}
       <g transform="translate(78 58) scale(0.38)">
         <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={PAL.purple} />
@@ -653,25 +392,6 @@ export default {
         <circle cx="26" cy="0" r="10" fill={PAL.purpleShade} />
       </g>
       <path d="M56 68H100M56 76H90M56 84H96" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "repareren": to repair, to fix — a hand turns a big nut tight with a wrench
-  // On the intro card the wrench and the hand turn the nut round, the way the arrow goes.
-  'w.repareren': () => (
-    <g>
-      {/* The part with its nut */}
-      <rect x="10" y="22" width="56" height="50" rx="8" fill={PAL.mist} />
-      <rect x="10" y="66" width="56" height="8" rx="4" fill={PAL.steel} />
-      <polygon points="38,32 50,39 50,53 38,60 26,53 26,39" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <circle cx="38" cy="46" r="5" fill={PAL.slate} />
-      {/* The wrench on the nut, handle down to the right, held by the hand */}
-      <Move kind="turn" turn={-30} at={[38, 46]}>
-        <Wrench x={59} y={65} rotate={-135} len={64} color={PAL.blue} shade={PAL.blueShade} />
-        {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
-        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={50} />
-      </Move>
-      <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 
@@ -684,44 +404,26 @@ export default {
   // mentor at the company, explains something.
   'w.stage': () => (
     <g>
-      <Bust who="henk" x={90} y={104} scale={0.5} expr="pleased" talk flip />
-      <Bust who="jada" x={44} y={126} scale={0.66} expr="pleased" />
+      <Bust who="henk" x={93} y={122} scale={0.58} expr="pleased" talk flip bold />
+      <Bust who="jada" x={36} y={122} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 65, y: 119, rotate: 4, scale: 0.44, elbow: [62, 136], keep: true, hold: (
+        <g transform="translate(1 -5) rotate(5 64 100)">
+          <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
+          <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
+          <path d="M58 95H72M58 101H72M58 107H67" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
+        </g>
+      ) }]} />
       {/* The learner badge: a mortarboard on green, on her chest (in from the hanging arm, 6 December 2026) */}
+      <g transform="translate(-8 -3)">
       <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
       <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.ok} />
       <path d="M31 103.6L36.5 101L42 103.6L36.5 106.2Z" fill={PAL.white} />
       <path d="M33.6 105V107.6Q36.5 109 39.4 107.6V105" fill={PAL.white} />
-      {/* Her notebook */}
-      <g transform="rotate(-8 64 100)">
-        <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
-        <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
-        <path d="M58 95H72M58 101H72M58 107H67" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
       </g>
     </g>
   ),
 
   // "de school": the school — a brick school building with a clock in the gable
-  'w.school': () => (
-    <g>
-      <Ground cy={106} rx={50} />
-      {/* Roof and gable */}
-      <path d="M8 52L60 14L112 52Z" fill={PAL.redShade} strokeLinejoin="round" stroke={PAL.redShade} strokeWidth="4" />
-      <Shade color={PAL.clayShade} opacity={1} at={[112, 76, 16, 50]}>
-        <path d="M16 50L60 20L104 50V104H16Z" fill={PAL.clay} />
-      </Shade>
-      {/* Clock */}
-      <circle cx="60" cy="40" r="9" fill={PAL.white} />
-      <path d="M60 34V40L64 42" stroke={PAL.ink} strokeWidth="2" strokeLinecap="round" fill="none" />
-      {/* Windows and door */}
-      {[22, 40, 70, 88].map((wx) => (
-        <rect key={wx} x={wx} y="60" width="11" height="14" rx="2" fill={PAL.ice} />
-      ))}
-      {[22, 88].map((wx) => (
-        <rect key={wx} x={wx} y="82" width="11" height="14" rx="2" fill={PAL.ice} />
-      ))}
-      <path d="M50 104V86Q50 78 60 78Q70 78 70 86V104Z" fill={PAL.brown} />
-    </g>
-  ),
+  'w.school': () => <School x={2} y={106} w={116} />,
 
   // "het leerdoel": the learning goal — a target with an arrow in the middle
   'w.leerdoel': () => (
@@ -796,10 +498,14 @@ export default {
     </g>
   ),
 
-  // "de agent": the police officer — round 8 (5 December 2026): not one of the cast (Henk is the boss),
-  // but the faceless stranger in a dark-blue police uniform: a peaked cap with a badge, a light-blue
-  // shirt collar, a gold badge on the chest and a shoulder patch (neutral, no weapon).
-  'w.agent': () => <PoliceOfficer />,
+  // "de agent": the police officer — a stranger in the uniform of the Dutch police: the cap, and a dark
+  // jacket with the yellow band POLITIE (the real uniform has that text).
+  'w.agent': () => (
+    <g>
+      <BustBody who="henk" trui={[PAL.navy, PAL.navyShade]} x={60} y={124} scale={0.84} kop={(look) => <VreemdeKop look={look} />} wear={politieJas()} />
+      <PolitiePet x={60} y={124} scale={0.84} />
+    </g>
+  ),
 
   /* ---------------------------------------------------------------------------------------
    * l.login / l.phish: logging in; fake e-mails
@@ -839,19 +545,20 @@ export default {
         <Motion x={54} y={50} dir={-90} spread={100} n={3} len={6} gap={20} color={PAL.ice} width={2.6} />
       </Move>
       {/* The index finger on the padlock, seen from the side (5 December 2026, pose "press") */}
-      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} mirror />
+      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={61} mirror />
     </g>
   ),
 
   // "de afzender": the sender — Bram sends an envelope off (the e-mail comes from him)
   'w.afzender': () => (
     <g>
-      <Bust who="bram" x={37.8} y={118} scale={0.6} expr="pleased" />
-      <CurveArrow from={[56, 64]} to={[70, 40]} bend={-6} color={PAL.sky} width={5} head={9} />
-      <g transform="rotate(-12 86 32)">
-        <Envelope x={64} y={14} w={44} h={32} />
-      </g>
-      <Motion x={70} y={52} dir={150} spread={40} n={2} len={7} gap={2} color={PAL.line} width={2.8} />
+      {/* He sends it: the envelope still between his fingers, the arrow away from him */}
+      <Bust who="bram" x={38} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 74, y: 82, rotate: 10, scale: 0.6, elbow: [76, 108], keep: true, hold: (
+        <g transform="rotate(-8 90 42)">
+          <Envelope x={68} y={35} w={42} h={29} />
+        </g>
+      ) }]} />
+      <CurveArrow from={[66, 22]} to={[110, 20]} bend={12} color={PAL.sky} width={5} head={10} />
     </g>
   ),
 
@@ -859,16 +566,10 @@ export default {
   // On the intro card the finger comes down on the button, then the click lines.
   'w.klikken': () => (
     <g>
-      <Ground cx={50} cy={96} rx={28} ry={4} />
-      <Shade color={PAL.steel} opacity={0.9} at={[80, 60, 14, 40]}>
-        <rect x="22" y="22" width="56" height="72" rx="26" fill={PAL.mist} />
-      </Shade>
-      <path d="M50 22V50M22 50H78" stroke={PAL.steel} strokeWidth="2" />
-      <path d="M48 22H46Q22 22 22 46V48H48Z" fill={PAL.sky} />
-      <rect x="47" y="30" width="6" height="12" rx="3" fill={PAL.slate} />
+      <g transform="translate(51 62) scale(.86) translate(-50 -58)">{computermuis()}</g>
       <Move kind="from" dx={8} dy={-18}>
-        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
-        <Hand pose="press" x={65.4} y={60.9} rotate={-52} scale={0.86} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={78} mirror />
+        {/* The hand rests on the mouse, the index finger on the left button */}
+        <HandRug x={60} y={91} rotate={-12} scale={1.12} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={50} />
       </Move>
       <Move kind="show">
         <Motion x={34} y={30} dir={-135} spread={80} n={3} len={7} gap={12} color={PAL.sky} width={3} />
@@ -893,23 +594,6 @@ export default {
     </g>
   ),
 
-  // "de ICT-afdeling": the IT department — Amina with a headset, behind a laptop with a gear
-  'w.ictafdeling': () => (
-    <g>
-      <Ground cy={108} rx={46} ry={4} />
-      <Bust who="amina" x={60} y={96} scale={0.62} expr="pleased" />
-      {/* Headset */}
-      <path d="M38 44Q38 22 60 22Q82 22 82 44" fill="none" stroke={PAL.slateDark} strokeWidth="4" />
-      <rect x="33" y="40" width="9" height="15" rx="4" fill={PAL.slateDark} />
-      <rect x="78" y="40" width="9" height="15" rx="4" fill={PAL.slateDark} />
-      <path d="M37 54Q38 64 48 66" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" strokeLinecap="round" />
-      {/* The laptop, seen from the back */}
-      {/* A silver lid (a slate one was lost on the dark card), the gear in sky blue */}
-      <Shade color={PAL.steel} opacity={1} at={[104, 88, 10, 30]}>
-        <path d="M22 70Q22 66 26 66H94Q98 66 98 70L100 104H20Z" fill={PAL.mist} />
-      </Shade>
-      <rect x="14" y="102" width="92" height="6" rx="3" fill={PAL.steel} />
-      <Gear x={60} y={85} r={11} color={PAL.sky} hole={PAL.mist} />
-    </g>
-  ),
+  // "de ICT-afdeling": the IT department — Amina puts a cable in an open computer
+  'w.ictafdeling': () => ictafdeling(),
 } as Record<string, () => JSX.Element>;

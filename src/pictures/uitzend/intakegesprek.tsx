@@ -1,5 +1,9 @@
+import { Armen, Plaats, Schrijfarm } from '../echt/tafelmens';
+import { tafelblad, tafelvlak } from '../echt/aantafel';
 import type { JSX } from 'react';
-import { Bubble, Dots, PAL, Shade } from '../kit';
+import { Dots } from '../kitMeer';
+import { PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {
@@ -7,24 +11,21 @@ export default {
   // (left) and Bram (right) face each other across the desk; she asks (a speech bubble), and on the
   // desk between them lies the form she fills in, with a pen.
   'w.intakegesprek': () => (
-    <g strokeLinejoin="round">
-      <Bust who="amina" x={35.8} y={100} scale={0.56} expr="pleased" talk bold />
-      <Bust who="bram" x={84.2} y={100} scale={0.56} expr="neutral" flip bold />
-      <Bubble x={42} y={6} w={40} h={22} tail="left">
-        <Dots cx={62} cy={17} gap={10} r={3.4} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="amina" x={31} k={0.56}>
+        <Bust who="amina" x={31} y={84} scale={0.56} expr="pleased" talk bold />
+      </Plaats>
+      <Plaats who="bram" x={89} k={0.56}>
+        <Bust who="bram" x={89} y={84} scale={0.56} bare trui={[PAL.blue, PAL.blueShade]} emotion="serious" gaze={[0.6, 1]} look="l" bold />
+      </Plaats>
+      <Bubble x={42} y={2} w={34} h={20} naar={[43, 52, 52]}>
+        <Dots cx={59} cy={12} gap={8} r={2.8} />
       </Bubble>
-      {/* The desk */}
-      <rect x="6" y="90" width="108" height="16" rx="3" fill={PAL.card} />
-      <rect x="6" y="102" width="108" height="4" rx="2" fill={PAL.cardShade} />
-      {/* The form on the desk */}
-      <path d="M44 78L76 78L80 96L40 96Z" fill={PAL.mist} transform="translate(0 2)" />
-      <Shade color={PAL.paperShade} opacity={1} at={[84, 88, 8, 16]}>
-        <path d="M44 78L76 78L80 96L40 96Z" fill={PAL.white} />
-      </Shade>
-      <path d="M48 83H58M47 87.5H70M46 92H66" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
-      <rect x="60" y="81" width="6" height="3.6" rx="1" fill={PAL.sky} />
-      {/* The pen */}
-      <path d="M70 92L84 84" stroke={PAL.blue} strokeWidth="3.6" strokeLinecap="round" />
+      {tafelvlak()}
+      <Armen who="amina" x={31} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
+      <g transform="translate(87 108.500) scale(0.9)">{tafelblad()}</g>
+      <Armen who="bram" x={89} wat="l" sleeve={[PAL.blue, PAL.blueShade]} />
+      <Schrijfarm who="bram" x={89} y={84} scale={0.56} elbow={[113, 91]} pen={[91, 108]} s={0.35} sleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

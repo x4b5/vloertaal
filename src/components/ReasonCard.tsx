@@ -6,8 +6,8 @@ import { NlPair } from './NlPair';
 import '../melding.css';
 
 /**
- * "Waarom leer jij Nederlands?" (src/lib/reason.ts): a calm card in the block's place on the home,
- * once, built like "Er is iets veranderd" (NoticeCard). Six pictures to tap (as many as fit) and a
+ * "Waarom leer jij Nederlands?" (src/lib/reason.ts): a calm card on its own page behind a line under
+ * the next lesson (src/components/HomeOffer.tsx), once, built like "Er is iets veranderd" (NoticeCard). Six pictures to tap (as many as fit) and a
  * field for a reason of one's own (12 December 2026), then [Klaar]; [Later] closes it without a
  * choice. Either way it does not come back.
  */

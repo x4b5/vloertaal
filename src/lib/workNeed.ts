@@ -1,5 +1,5 @@
 import { units } from '../content/curriculum';
-import { unitSector, type SectorChoice, type SectorId } from '../content/sectors';
+import { hasSector, unitSector, type SectorChoice, type SectorId } from '../content/sectors';
 import { taalNlId } from '../content/taalBe/ids';
 import type { WorkSectorNeed } from '../i18n';
 
@@ -25,7 +25,7 @@ import type { WorkSectorNeed } from '../i18n';
  */
 
 /** Screens that show no text of a sector's own units. */
-export const CORE_VIEWS: ReadonlySet<string> = new Set(['settings', 'about', 'news', 'coaches', 'klanken', 'klank', 'socialmap', 'moredutch', 'keep', 'streak']);
+export const CORE_VIEWS: ReadonlySet<string> = new Set(['settings', 'about', 'news', 'coaches', 'klanken', 'klank', 'socialmap', 'moredutch', 'offer', 'keep', 'streak']);
 
 /** Screens that show titles and the lessons done: the learner's own sector and the sectors of those lessons. */
 export const START_VIEWS: ReadonlySet<string> = new Set(['home', 'topic']);
@@ -47,7 +47,7 @@ export function lessonSector(lessonId: string): SectorId | undefined {
 /** The sectors a learner's first screen needs: their own and those of the lessons they finished. */
 export function startWorkSectors(p: { sector?: SectorChoice; completed?: Record<string, unknown> }): SectorId[] {
   const out = new Set<SectorId>();
-  if (p.sector && p.sector !== 'none') out.add(p.sector);
+  if (hasSector(p.sector)) out.add(p.sector);
   for (const id of Object.keys(p.completed ?? {})) {
     const s = lessonSector(id);
     if (s) out.add(s);

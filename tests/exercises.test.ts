@@ -208,3 +208,41 @@ describe('chat replies and sentence tiles are taught and never confusable', () =
     }
   });
 });
+
+describe('the chat stands between the sentences to build (Xavier, 23 December 2026)', () => {
+  const plain = teachingLessons.filter((l) => l.dialogues?.length && !l.repeat);
+  const options = { review: false, speak: true, recorded: () => true, snapFits: () => true };
+
+  it('never more than two to build in a row in a lesson with a chat', () => {
+    for (const lesson of plain) {
+      const kinds = buildLesson(lesson, { ...options, seed: 7 }).map((e) => e.kind);
+      const row = kinds.some((_, i) => kinds.slice(i, i + 3).join() === 'build,build,build');
+      expect(row, lesson.id).toBe(false);
+    }
+  });
+
+  it('"Wat zeg je?" still comes right after its chat, and never two speaking exercises in a row', () => {
+    for (const lesson of plain) {
+      const list = buildLesson(lesson, { ...options, seed: 7 });
+      list.forEach((e, i) => {
+        if (e.kind !== 'speak') return;
+        expect(list[i + 1]?.kind, lesson.id).not.toBe('speak');
+        if (!e.turn) return;
+        const before = list[i - 1];
+        expect(before.kind === 'chat' && before.dialogue, lesson.id).toBe(e.turn);
+      });
+    }
+  });
+
+  it('a sentence of an earlier lesson says so, one of the lesson itself does not', () => {
+    let earlier = 0;
+    for (const lesson of plain) {
+      for (const e of buildLesson(lesson, { ...options, seed: 7 })) {
+        if (e.kind !== 'build') continue;
+        if (e.earlier) earlier++;
+        if (lesson.sentences.some((s) => s.id === e.sentence.id)) expect(e.earlier, lesson.id).toBeUndefined();
+      }
+    }
+    expect(earlier).toBeGreaterThan(0);
+  });
+});

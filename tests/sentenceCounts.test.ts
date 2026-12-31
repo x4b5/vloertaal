@@ -8,6 +8,7 @@ import { setRulesCountry } from '../src/content/rulesCourse';
 import { allRegionTips } from '../src/content/regio';
 import { lessonSayings, sayingQuestion, sayingsTips } from '../src/content/sayings';
 import { chatWhy, chatWhyIds } from '../src/content/chatWhy';
+import { VERHAAL } from '../src/content/verhaal';
 import { aboutIds } from '../src/content/about';
 import { translationPending } from '../src/content/translationPending';
 import { getHelpLanguage, helpLanguageSources } from '../src/i18n/all';
@@ -42,6 +43,9 @@ for (const t of [...cultureTips, ...sayingsTips, ...beTaalTips, ...allRegionTips
 // A saying in a later lesson is asked like a tip (situation, options, why); its "body" is its meaning (`.m`).
 for (const s of lessonSayings) addTip(sayingQuestion(s), false);
 for (const id of chatWhyIds) english.set(id, chatWhy(id.slice(0, -'.why'.length))!.en);
+
+// "Het verhaal": the second option of a part's question has an id on `.b` too; counted along.
+for (const a of VERHAAL) for (const o of a.opties) if (o.id.endsWith('.b')) english.set(o.id, o.en);
 
 const SUFFIX = /\.(b|s|w|why)$/;
 /** Keys with such an ending that are no tip text: the About page's sections (shown as a whole, not paired). */

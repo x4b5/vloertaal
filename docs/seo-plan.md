@@ -243,3 +243,38 @@ Uit de SEO/GEO-check van 10 november: de basis was sterk, maar elke hulptaal had
 - Alles opnieuw sturen, veranderd of niet: Actions › IndexNow › Run workflow, vink "Alle pagina's" aan.
 
 **Webfilters (10 november 2026).** Op een werklaptop blokkeerde Microsoft Defender vloertaal.nl, omdat de site nog geen categorie had. Begeleiders en werkgevers lopen daar ook tegenaan. Hoe je vloertaal.nl bij elk filterbedrijf de categorie *Education* geeft, staat met een checklist in `docs/webfilters.md`.
+
+## Ook voor wie alleen beter Nederlands wil, in elke hulptaal (23 december 2026)
+
+De vraag van Xavier: ook mensen vinden die niet voor werk zoeken, maar gewoon hun Nederlands willen verbeteren, in hun eigen taal. Wat ontbrak: elke pagina ging over werk, de woordenlijsten stonden alleen op Nederlandse pagina's, en de titels gebruikten het woord van de app in plaats van het woord waarop mensen zoeken. Tests: `tests/learnPages.test.ts`.
+
+- **`/nederlands-leren/` en `/<taal>/learn-dutch/`** (16 pagina's, `src/lib/learnPages.ts`, teksten in `src/content/learn.ts`): wat je oefent, vier stappen om je Nederlands te verbeteren, en zes vragen met antwoord (ook als `FAQPage`). Eerlijk over het niveau: van nul naar A1, op weg naar A2, geen examentraining, en een cursus blijft nodig.
+- **`/<taal>/learn-dutch/<onderwerp>/`** (33 onderwerpen × 15 talen = 495 pagina's): woorden, zinnen en gesprekjes, Nederlands naast de vertaling uit de app. De keuze staat in `src/lib/wordTopics.ts`: 25 onderwerpen en de 8 grootste sectoren, niet alles. Google waarschuwt voor veel pagina's met weinig waarde; er staan er al ruim 4.700. Onderwerpen over rechten wachten op de controle door een expert.
+- **Titels en beschrijvingen van `/pl/`, `/ar/` …** zijn nu geschreven voor zoekers. Dit vervangt de tabel "Nog te doen: zoekwoorden in de eigen taal" hierboven. De kop op de pagina bleef de tagline van de app.
+- **Zoekwoord en appwoord**: Pools *holenderski* (app: *niderlandzki*), Bulgaars *холандски* (*нидерландски*), Spaans *holandés* (*neerlandés*), Portugees *holandês* (*neerlandês*). Oekraïens, Turks, Duits en Dari noemen het tweede woord (*голландська*, *Felemenkçe*, *Holländisch*, *هلندی*) in de beschrijving. Elke pagina legt uit dat het dezelfde taal is. Gekozen op basis van wat andere sites in de zoekresultaten gebruiken en taalkennis, niet op gemeten zoekvolume.
+- **hreflang**: elke versie van een pagina noemt alle andere, ook de Nederlandse onderwerp- en sectorpagina's.
+- **AI-zoekmachines**: een vraag erbij op de voorpagina ("Kan ik mijn Nederlands verbeteren als ik geen werk zoek?"), en `llms.txt` noemt de nieuwe pagina's.
+
+**Nog te doen (Xavier):**
+- De teksten in `src/content/learn.ts` laten nalezen door moedertaalsprekers, Tigrinya en Somalisch eerst. Ze zijn met AI geschreven; op elke pagina in een hulptaal staat dat de vertaling nog niet gecontroleerd is.
+- Bing Webmaster Tools (stap 1). Search Console staat aan sinds 28 oktober 2026. Na 4 tot 6 weken per taal kijken op welke woorden mensen komen.
+- Links van andere sites (stap 6): dat weegt nu het zwaarst.
+
+## Deelplaatjes, tekeningen en geluid, titels van de tips (25 december 2026)
+
+Eerst gemeten, met de export uit Search Console (29 oktober tot en met 23 december): ruim 4.000 vertoningen en 48 klikken. De tips kregen 60% van de vertoningen, vaak van mensen die iets anders zochten ("what is stop"), want de titel noemde geen land.
+
+- **Titels van de tips**: achter elke tip staat nu "Praca i życie w Holandii" (`hereNl` in `src/content/learn.ts`), in plaats van alleen "tips voor het werk". Met het woord waarop mensen zoeken.
+- **Deelplaatje per taal**: `public/delen/<taal>.png`, voor alles onder `/pl/`, `/ar/` … (`shareImage` in `src/lib/plainPage.ts`). Maken: `scripts/icons/make-og.cjs`.
+- **Tekeningen en geluid op de woordenlijsten** (`src/lib/wordMedia.ts`): 967 tekeningen als `public/woorden/<woord>.webp`, met het Nederlandse woord en de vertaling als beschrijving, zodat ze ook bij Google Afbeeldingen kunnen komen. De knop speelt de opname uit de app. **Na een ronde nieuwe tekeningen**: `node scripts/icons/make-woorden.cjs`, en `V` in `src/lib/wordMedia.ts` ophogen. Een nieuw woord heeft tot dan geen tekening op de site.
+
+**Wat de cijfers nog meer zeggen:** op rechten wordt echt gezocht (pauze, werktijden, baan kwijt, "prawo pracy holandia"), maar we staan rond plek 40 of lager. En "taaltraining" met techniek, installatie, zorg of bouw gaf zo'n 230 vertoningen zonder klik: waarschijnlijk werkgevers.
+
+## Taaltraining per sector, voor werkgevers (voorstel, 25 december 2026)
+
+Vijf pagina's (`src/lib/trainingPages.ts`, tests in `tests/trainingPages.test.ts`): `/taaltraining/` en een pagina voor techniek (met installatietechniek), zorg, bouw en logistiek. Alleen de sectoren waar in Search Console op gezocht is; andere sectoren volgen pas als daar vraag naar is.
+
+- Per sector: waarom taal daar telt, voorbeeldzinnen uit de lessen (die groeien mee) en een taaltrainingsplan voor vier weken, met elke week een onderwerp in de app en een opdracht van tien minuten op het werk.
+- Eerlijk bovenaan: geen trainer, geen lesgroep, geen diploma. En de voortgang blijft van de medewerker: laten zien is vrijwillig, niet voor een beoordeling, contract of loon.
+- Geen subsidies genoemd: die regels veranderen vaak en vragen om een bron met datum.
+- De weekopdrachten zijn geschreven door AI. Een leidinggevende of taalcoach uit de sector heeft ze nog niet bekeken.

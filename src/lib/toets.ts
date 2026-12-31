@@ -1,5 +1,5 @@
 import { allDialogues, allLessons, allReplies, allWords, beOnlyTaalLessons } from '../content/curriculum';
-import { taalBeActive } from '../content/taalBe';
+import { taalBeActive, taalBeLesson } from '../content/taalBe';
 import { taalBeId } from '../content/taalBe/ids';
 import { TOETS_FORM, TOETS_PARTS, TOETS_SPEAK, TOETS_VERSIONS, type ToetsItem, type ToetsPart, type ToetsVersion } from '../content/toets';
 import type { ChatLine, Dialogue, Lesson, Sentence, Word } from '../content/types';
@@ -117,7 +117,7 @@ export function toetsLater(p: Progress, moment: ToetsMoment, today: Date, unitsD
  * A finished lesson took the start past its last day on offer (INSTAP_UNTIL_LESSONS lessons) and
  * the test was neither done nor put off: it was passed over, as with "Later", so the end still
  * comes after END_DAYS days or END_UNITS topics. Since 4 November 2026 the home offers the test
- * as a line under the next lesson (src/components/Toets.tsx ToetsHomeLine), not as a card in its
+ * as a line under the next lesson (src/components/ToetsHomeLine.tsx), not as a card in its
  * place that had to be answered first, so many learners go on with their lessons instead; without
  * this they would never be offered the end. `after`: the progress with the lesson in it.
  */
@@ -149,6 +149,7 @@ export function inCountry<T extends { id: string }>(x: T): T {
   if (!taalBeActive()) return x;
   const id = taalBeId(x.id);
   for (const l of beOnlyTaalLessons()) {
+    if (!taalBeLesson(l.id)) continue;
     const hit = [...l.words, ...l.sentences, ...(l.dialogues ?? []).flatMap((d) => [d.prompt, d.reply])].find((y) => y.id === id);
     if (hit) return { ...x, ...hit } as T;
   }

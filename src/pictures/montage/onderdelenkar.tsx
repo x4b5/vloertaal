@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Ground, PAL, Shine, r1 } from '../kit';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -35,7 +35,7 @@ export default {
   'w.onderdelenkar': () => (
     <g strokeLinejoin="round">
       <Ground cx={58} cy={105} rx={46} ry={4} />
-      <Move kind="from" dx={-26} once>
+      <g>
       {/* The back uprights */}
       <path d="M26.6 44V84M86.6 44V84" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
       {/* The push handle on the right */}
@@ -60,7 +60,7 @@ export default {
           <circle cx={wx} cy="97" r="2.6" fill={PAL.mist} />
         </g>
       ))}
-      </Move>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

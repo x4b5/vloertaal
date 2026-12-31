@@ -1,7 +1,7 @@
+import { oversteek } from '../echt/zesde';
 import type { JSX } from 'react';
-import { PAL } from '../kit';
-import { Figure } from '../bust';
 import { Forklift } from '../gear';
+import { Loopt } from '../loopt';
 
 export default {
   // "de voetganger": the pedestrian (a person on foot) — round 8, 5 December 2026: Bram in his orange
@@ -11,19 +11,13 @@ export default {
   'w.voetganger': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The floor: the grey lane far back, the crossing in front */}
-      <path d="M4 56H116V108H4Z" fill={PAL.mist} />
-      <path d="M4 64H116" stroke={PAL.yellow} strokeWidth="2.4" />
-      <g fill={PAL.white} stroke={PAL.steel} strokeWidth="1" paintOrder="stroke">
-        {[0, 1, 2, 3, 4].map((i) => (
-          <path key={i} d={`M${30 + i * 2} ${70 + i * 8}H${90 - i * 2}L${92 - i * 2} ${75 + i * 8}H${28 + i * 2}Z`} transform={`translate(${-i * 0} 0)`} />
-        ))}
-      </g>
+      {oversteek()}
       {/* The small forklift far back in the lane */}
-      <g transform="translate(84 38) scale(0.26)">
-        <Forklift load={false} detail={false} />
+      <g transform="translate(52 34) scale(0.27)">
+        <Forklift load={false} />
       </g>
       {/* Bram walking across */}
-      <Figure who="bram" x={52} y={104} s={0.9} step={0.7} />
+      <Loopt n={3} who="bram" x={42} y={102} s={0.9} step={0.7} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

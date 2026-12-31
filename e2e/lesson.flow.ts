@@ -24,9 +24,68 @@ test('a first start, to lesson 1.1 finished', async ({ page }) => {
   await expect(page.locator('.player .lbar')).toBeVisible();
   await finishLesson(page);
   expect(Object.keys((await progress(page)).completed)).toEqual(['l.hello']);
-  // On from the result: the app goes on (the screens after a first lesson), no error.
+  // On from the result: the app goes on (the day streak, no story on the first day), no error.
   await tapUntilChanged(page, page.locator('.result-screen .result-go'));
   await expect(page.locator('.player .lbar')).toHaveCount(0);
+  await expect(page.locator('.milestone-screen')).toBeVisible();
+});
+
+test('"Ik leer voor het dagelijks leven": the first lesson is about you and your family', async ({ page }) => {
+  await page.goto('/');
+  await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));
+  await answerReadEasy(page);
+  // The kinds of work come first: the last two rows are daily life and "Weet ik nog niet".
+  await expect(page.locator('.sector-group-row').nth(-2)).toHaveAttribute('data-group', 'life');
+  await expect(page.locator('.sector-group-row').last()).toHaveAttribute('data-group', 'none');
+  await tapUntilChanged(page, page.locator('.sector-group-row[data-group="life"]'));
+  await expect(page.locator('.country-screen')).toContainText('Waar woon je?');
+  await tapUntilChanged(page, page.locator('.country-screen .max3-card').first());
+  await tapUntilChanged(page, page.locator('.one-phone .one-phone-ok'));
+  await expect(page.locator('.home3 #unit-family')).toBeVisible();
+  expect((await progress(page)).sector).toBe('life');
+});
+
+test('after lesson 3: the next lesson stays, one question a day as a line under it', async ({ page }) => {
+  const did = { best: 1, times: 1 };
+  await page.addInitScript(() => localStorage.setItem('vloertaal:persist', 'denied'));
+  await openAsLearner(page, { completed: { 'l.hello': did, 'l.people': did, 'l.understand': did } });
+  const line = page.locator('.home3 .offer-line-nudge');
+  await expect(page.locator('.home3 button.bay-card')).toBeVisible();
+  await expect(line).toContainText('Bewaar je voortgang');
+  // The arrow back leaves the question open.
+  await tapUntilChanged(page, line);
+  await tapUntilChanged(page, page.locator('.offer-page .chrome-back'));
+  await tapUntilChanged(page, line);
+  await tapUntilChanged(page, page.locator('.offer-page .bewaar-later'));
+  // "Waarom leer jij Nederlands?" is due too, but waits for another day.
+  await expect(page.locator('.home3 button.bay-card')).toBeVisible();
+  await expect(page.locator('.offer-line')).toHaveCount(0);
+});
+
+test('a new word in steps: the picture and its meaning, "Luister", then the word and Continue', async ({ page }) => {
+  await openAsLearner(page);
+  await page.locator('.home3 button.bay-card').click();
+  const word = page.locator('.player .intro-nl').first();
+  const go = page.locator('.player-foot .btn-go');
+  await expect(word).toHaveClass(/is-waiting/);
+  // It waits for the learner, not for a clock.
+  await page.waitForTimeout(2500);
+  await expect(word).toHaveClass(/is-waiting/);
+  await tapUntilChanged(page, go);
+  await expect(word).toHaveClass(/is-in/);
+  // The word is there to be read first, then the voice says it. The button is gone right after the tap, no bar.
+  await expect(go).toHaveCSS('opacity', '0', { timeout: 500 });
+  await expect(go.locator('.go-fill')).toHaveCount(0);
+  await expect(page.locator('.player .intro-sounds')).not.toHaveAttribute('inert', { timeout: 5000 });
+  await expect(page.locator('.player .say-aloud.is-waiting')).toHaveCount(0);
+  // Out of sight and without a bar while the word is said twice; then it is Continue, there at once.
+  await expect(go).toHaveCSS('opacity', '0');
+  await expect(go.locator('.go-fill')).toHaveCount(0);
+  await expect(go).not.toHaveAttribute('aria-disabled', 'true', { timeout: 20_000 });
+  await expect(go).toHaveCSS('opacity', '1');
+  expect(await lessonPlace(page)).toBe(0);
+  await tapUntilChanged(page, go);
+  await expect.poll(() => lessonPlace(page)).toBe(1);
 });
 
 test('a reload in the middle of a lesson goes on where it was', async ({ page }) => {

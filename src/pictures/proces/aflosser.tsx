@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Move, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Hand, Move, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
 
 /** A folded hi-vis vest: orange, two silver bands, the V of its neck. */
@@ -19,14 +20,15 @@ export default {
   'w.aflosser': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <CurveArrow from={[40, 14]} to={[80, 14]} bend={-12} color={PAL.sky} width={5.4} head={10} />
-      {/* The hands, palm up, their arms from the shoulders, the elbows down (6 December 2026): his
-          gives, hers takes; the vest lies on them */}
-      <Bust who="bram" x={27} y={114} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 42, y: 106, rotate: 80, mirror: true, scale: 0.46, elbow: [50, 118] }]} />
-      <Bust who="jada" x={93} y={114} scale={0.7} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 78, y: 106, rotate: -80, scale: 0.46, elbow: [70, 118], over: (
+      {/* Both arms from the shoulders with the elbows down: his hand gives, hers takes, the fingers behind the vest
+          and the thumbs over its edge (27 December 2026) */}
+      <Bust who="bram" x={21} y={120} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 50, y: 100, rotate: 6, scale: 0.46, elbow: [48, 119] }]} />
+      <Bust who="jada" x={99} y={120} scale={0.66} expr="pleased" flip reach={[{ side: 'l', pose: 'vel', mirror: true, x: 70, y: 100, rotate: -6, scale: 0.46, elbow: [72, 119], keep: true, hold: (
         <Move kind="slow" dx={-10} once>
-          {vest(60, 91)}
+          {vest(60, 80)}
         </Move>
       ) }]} />
+      <Hand pose="velduim" x={50} y={100} rotate={6} scale={0.51} skin={SKIN.bram} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

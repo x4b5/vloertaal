@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { PAL, Shine } from '../kit';
 
 export default {
@@ -19,8 +19,8 @@ export default {
       {/* The photo */}
       <rect x="36" y="52" width="24" height="30" rx="2.5" fill={PAL.ice} />
       <svg x="36" y="52" width="24" height="30" viewBox="0 0 24 30" overflow="hidden">
-        <g transform="translate(12 35) scale(0.29) translate(-60 -96)">
-          <CastHead who="henk" expr="neutral" gaze={[0, 0]} bold />
+        <g transform="translate(11 29) scale(0.29) translate(-60 -96)">
+          <Kop who="henk" expr="neutral" gaze={[0, 0]} />
         </g>
       </svg>
       {/* The shield with a star */}

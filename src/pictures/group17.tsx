@@ -1,8 +1,17 @@
+import { plastictas } from './echt/zevenentwintigste';
+import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
+import { deurBlauw, zaakje } from './echt/panden';
+import { moerOpBout } from './echt/maten';
+import { hoed } from './echt/stoffen';
+import { Huis } from './echt/huis';
 import type { JSX, ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit';
+import { Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
 import { Bust } from './bust';
+import { BustBody, type Reach } from './bustBody';
+import { eieren, ui } from './echt/eten';
 
 /**
  * Word pictures, group 17 (keyed by id): "Klanken" (src/content/sounds.ts). The words come in
@@ -13,35 +22,16 @@ import { Bust } from './bust';
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
 
-/** The bust outline of the kit (Bust), for people in their own clothes. */
-const BUST = 'M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z';
 
 /**
- * A cast head on clothes of the picture's own (`torso`, in the bust's 120 x 134 box), bottom
- * middle at (x, y); `hat` is drawn over the head in the same box.
+ * A cast head on other clothes: a jumper (`trui`, colour and shade) on the cast's own shoulders and arms, with
+ * `wear` over it (in the bust's 120 x 134 box); `hat` is drawn over the head in the same box.
  */
-function Person({ who, torso, hat, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion }: {
-  who: CharacterId; torso: ReactNode; hat?: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; emotion?: Emotion;
+function Person({ who, trui, wear, hat, reach, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion }: {
+  who: CharacterId; trui: [string, string]; wear?: ReactNode; hat?: ReactNode; reach?: Reach[]; x?: number; y?: number; scale?: number; expr?: Expr; emotion?: Emotion;
 }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
-      {torso}
-      <path d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" fill="#000" opacity=".13" />
-      <CastHead who={who} expr={expr} emotion={emotion} bold gaze={[0, 0]} />
-      {hat}
-    </g>
-  );
+  return <BustBody who={who} x={x} y={y} scale={scale} trui={trui} wear={wear} reach={reach} look="r" kop={() => <><Kop who={who} expr={expr} emotion={emotion} bare={!!hat} />{hat}</>} />;
 }
-
-/** An egg standing up: top (cx, top), `w` wide and `h` tall. */
-const egg = (cx: number, top: number, w: number, h: number) => {
-  const b = top + h;
-  const m = top + h * 0.6;
-  return `M${cx} ${top}C${r1(cx + w * 0.36)} ${top} ${r1(cx + w / 2)} ${r1(top + h * 0.34)} ${r1(cx + w / 2)} ${r1(m)}` +
-    `C${r1(cx + w / 2)} ${r1(top + h * 0.86)} ${r1(cx + w * 0.28)} ${b} ${cx} ${b}` +
-    `C${r1(cx - w * 0.28)} ${b} ${r1(cx - w / 2)} ${r1(top + h * 0.86)} ${r1(cx - w / 2)} ${r1(m)}` +
-    `C${r1(cx - w / 2)} ${r1(top + h * 0.34)} ${r1(cx - w * 0.36)} ${top} ${cx} ${top}Z`;
-};
 
 /** The euro sign as strokes, centred on (cx, cy), `s` = radius of the C. */
 function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
@@ -129,86 +119,19 @@ export default {
   // "de zak": the bag — a plastic carrier bag with two loop handles, bread and a leek in it.
   'w.kl.zak': () => (
     <g>
-      <Ground cx={60} cy={105} rx={40} ry={4.5} />
-      {/* Handles (the back one first) */}
-      <path d="M66 50Q64 18 79 18Q92 18 90 50" fill="none" stroke={PAL.ice} strokeWidth="6" strokeLinecap="round" />
-      {/* What is in it */}
-      <g transform="rotate(-16 46 40)">
-        <rect x="38" y="16" width="16" height="44" rx="8" fill={PAL.card} />
-        <path d="M42 24L50 21M42 32L50 29M42 40L50 37" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-      </g>
-      <path d="M64 50L70 22M66 50L80 26" stroke={PAL.leaf} strokeWidth="6" strokeLinecap="round" />
-      {/* The bag */}
-      <Shade color={PAL.ice} opacity={1} at={[106, 80, 18, 40]}>
-        <path d="M24 46H96L102 98Q102 104 96 104H24Q18 104 18 98Z" fill="#e3f5ff" />
-      </Shade>
-      <path d="M30 48Q28 18 43 18Q56 18 54 48" fill="none" stroke="#e3f5ff" strokeWidth="6" strokeLinecap="round" />
-      <path d="M30 48Q28 18 43 18" fill="none" stroke={PAL.ice} strokeWidth="2" strokeLinecap="round" opacity=".8" />
-      <path d="M40 62L46 90M70 60L66 92" stroke={PAL.ice} strokeWidth="2" strokeLinecap="round" />
-      <rect x="18" y="46" width="84" height="5" rx="2.5" fill={PAL.ice} />
+      {plastictas()}
     </g>
   ),
 
   // "de zaak": the shop — a small shop front: red and white awning, a big window with goods,
   // the door on the right.
-  'w.kl.zaak': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={48} ry={4} />
-      {/* Facade */}
-      <Shade color={PAL.blueShade} opacity={1} at={[108, 70, 10, 40]}>
-        <rect x="16" y="26" width="88" height="78" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="12" y="16" width="96" height="10" rx="3" fill={PAL.slate} />
-      {/* Window with goods on a shelf */}
-      <rect x="22" y="56" width="48" height="40" rx="2" fill={PAL.ice} />
-      <rect x="22" y="80" width="48" height="4" fill={PAL.white} opacity=".9" />
-      <circle cx="32" cy="74" r="6" fill={PAL.red} />
-      <rect x="42" y="64" width="10" height="16" rx="2" fill={PAL.leaf} />
-      <path d="M56 80Q56 68 63 68Q70 68 70 80Z" fill={PAL.card} />
-      <Shine d="M27 61L33 61" width={2.6} opacity={0.8} />
-      {/* Door */}
-      <rect x="76" y="54" width="22" height="50" rx="2" fill={PAL.wood} />
-      <rect x="80" y="59" width="14" height="18" rx="2" fill={PAL.ice} />
-      <circle cx="93" cy="84" r="2.4" fill={PAL.yellow} />
-      {/* Awning: stripes and a scalloped edge */}
-      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-        <g key={i} fill={i % 2 ? PAL.white : PAL.red}>
-          <rect x={12 + i * 12} y="26" width="12" height="14" />
-          <path d={`M${12 + i * 12} 40A6 6 0 0 0 ${24 + i * 12} 40Z`} />
-        </g>
-      ))}
-      <rect x="12" y="26" width="96" height="3.5" fill={PAL.redShade} />
-    </g>
-  ),
+  'w.kl.zaak': () => zaakje(),
 
   // "de ui": the onion — a red onion with its pointed top, dry roots and a green shoot.
-  'w.kl.ui': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={30} ry={4.5} />
-      <path d="M60 30Q56 18 48 12M60 30Q64 18 72 13" fill="none" stroke={PAL.leaf} strokeWidth="5" strokeLinecap="round" />
-      <path d="M55 100L51 106M60 101V107M65 100L69 106" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[96, 74, 18, 34]}>
-        <path d="M60 26C66 40 94 46 94 70C94 90 79 101 60 101C41 101 26 90 26 70C26 46 54 40 60 26Z" fill={PAL.purple} />
-      </Shade>
-      <path d="M58 34C46 50 40 78 50 98M62 34C74 50 80 78 70 98M60 36V100" fill="none" stroke={PAL.purpleShade} strokeWidth="2" strokeLinecap="round" opacity=".8" />
-      <Shine d="M34 66Q36 54 46 47" color={PAL.purpleLight} width={4} opacity={0.9} />
-    </g>
-  ),
+  'w.kl.ui': ui,
 
   // "het ei": the egg — two plain eggs side by side, a white one and a brown one (no egg cup).
-  'w.kl.ei': () => (
-    <g>
-      <Ground cx={60} cy={103} rx={44} ry={5} />
-      <Shade color={PAL.mist} opacity={1} at={[64, 68, 12, 40]}>
-        <path d={egg(42, 20, 46, 82)} fill={PAL.paper} />
-      </Shade>
-      <Shine d="M30 44Q26 54 26 64" width={4} opacity={0.9} color={PAL.white} />
-      <Shade color={PAL.cardShade} opacity={1} at={[100, 80, 12, 30]}>
-        <path d={egg(80, 40, 40, 64)} fill={PAL.card} />
-      </Shade>
-      <Shine d="M70 56Q66 64 66 72" width={3.6} opacity={0.6} />
-    </g>
-  ),
+  'w.kl.ei': eieren,
 
   /* ---------------------------------------------------------------------------------------
    * Lesson l.roundsounds: uu, oe and eu
@@ -242,41 +165,23 @@ export default {
   },
 
   // "de moer": the nut (for a bolt) — a big steel hex nut screwed onto a bolt.
-  'w.kl.moer': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={42} ry={5} />
-      {/* Side faces of the nut */}
-      <path d="M18 56L39 75V97L18 78Z" fill="#a3aeb6" />
-      <path d="M39 75H81V97H39Z" fill={PAL.steel} />
-      <path d="M81 75L102 56V78L81 97Z" fill="#6b7782" />
-      {/* Top face with the hole */}
-      <path d="M18 56L39 37H81L102 56L81 75H39Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" strokeLinejoin="round" />
-      <ellipse cx="60" cy="56" rx="19" ry="10" fill={PAL.slateDark} />
-      {/* The bolt coming up through it */}
-      <path d="M48 56V18H72V56A12 5 0 0 1 48 56Z" fill={PAL.paperShade} />
-      <path d="M64 18H72V56A12 5 0 0 1 64 60.6Z" fill={PAL.steel} opacity=".55" />
-      <ellipse cx="60" cy="18" rx="12" ry="5" fill={PAL.paper} />
-      <path d="M48 28L72 24M48 36L72 32M48 44L72 40M48 52L72 48" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
-      <Shine d="M26 55L38 44" width={3} opacity={0.8} />
-    </g>
-  ),
+  'w.kl.moer': () => moerOpBout(),
 
   // "de buur": the neighbour — Amina waves over the garden fence, her house behind her.
   'w.kl.buur': () => (
     <g>
-      {/* The house */}
-      <path d="M10 46L32 24L54 46Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="14" y="44" width="36" height="46" fill={PAL.clay} />
-      <rect x="21" y="52" width="12" height="12" rx="2" fill={PAL.ice} />
+      <Huis x={32} y={104} s={0.98} />
       {/* Amina, waving */}
-      <Bust who="amina" x={66} y={118} scale={0.62} expr="joy" bold reach={[{ side: 'r', x: 104, y: 60, scale: 0.62, elbow: [101, 84] }]} />
+      <Bust who="amina" x={62} y={108} scale={0.68} expr="joy" bold reach={[{ side: 'r', x: 104, y: 60, scale: 0.6, elbow: [102, 84] }]} />
       <Motion x={106} y={28} dir={-60} spread={70} n={3} len={6} gap={8} color={PAL.sky} width={3} />
       {/* The garden fence in front */}
+      <g transform="translate(0 8)">
       <rect x="10" y="88" width="100" height="5" rx="2" fill={PAL.cardShade} />
       {[12, 26, 40, 54, 68, 82, 96].map((x) => (
         <path key={x} d={`M${x} 106V86L${x + 5} 80L${x + 10} 86V106Z`} fill={PAL.card} stroke={PAL.card} strokeWidth="1.5" strokeLinejoin="round" />
       ))}
       <rect x="10" y="96" width="100" height="5" rx="2" fill={PAL.cardShade} />
+      </g>
     </g>
   ),
 
@@ -292,10 +197,10 @@ export default {
         y={118}
         scale={0.74}
         expr="pleased"
-        torso={
+        trui={[PAL.red, PAL.redShade]}
+        reach={[{ side: 'r', x: 91, y: 93, elbow: [90, 114], pose: 'grip', rotate: 48, scale: 0.6 }]}
+        wear={
           <>
-            <path d={BUST} fill={PAL.red} />
-            <path d="M34 112H44V134H34ZM76 112H86V134H76Z" fill={PAL.redShade} opacity=".5" />
             {/* Dungarees: bib and straps */}
             <path d="M44 110H76V134H44Z" fill={PAL.blueShade} />
             <path d="M44 112L38 95M76 112L82 95" stroke={PAL.blueShade} strokeWidth="6" strokeLinecap="round" />
@@ -318,24 +223,7 @@ export default {
 
   // "de deur": the door — a plain blue front door in its frame, with a little window and a
   // brass knob, on a doorstep.
-  'w.kl.deur': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={44} ry={4} />
-      <rect x="22" y="100" width="76" height="7" rx="2.5" fill={PAL.slate} />
-      <Shade color={PAL.paperShade} opacity={1} at={[96, 60, 8, 50]}>
-        <rect x="28" y="10" width="64" height="92" rx="3" fill={PAL.paper} />
-      </Shade>
-      <rect x="28" y="10" width="64" height="92" rx="3" fill="none" />
-      <Shade color={PAL.blueShade} opacity={1} at={[90, 60, 9, 50]}>
-        <rect x="35" y="17" width="50" height="85" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="42" y="24" width="36" height="18" rx="3" fill={PAL.ice} />
-      <rect x="42" y="50" width="36" height="20" rx="2.5" fill={PAL.blueShade} />
-      <rect x="42" y="76" width="36" height="20" rx="2.5" fill={PAL.blueShade} />
-      <circle cx="76" cy="66" r="3.6" fill={PAL.yellow} />
-      <Shine d="M38 34V50" width={2.6} opacity={0.5} />
-    </g>
-  ),
+  'w.kl.deur': () => deurBlauw(),
 
   // "duur": expensive — a red price tag with three big euro signs: it costs a lot.
   'w.kl.duur': () => (
@@ -386,23 +274,8 @@ export default {
   // "de bak": the crate — an empty green plastic crate with slots and a handle hole.
   'w.kl.bak': () => (
     <g>
-      <Ground cx={62} cy={102} rx={46} ry={5} />
-      {/* Inside, seen from above */}
-      <path d="M16 46L32 32H106L90 46Z" fill="#25622d" stroke="#25622d" strokeWidth="2" strokeLinejoin="round" />
-      {/* Right side */}
-      <path d="M90 46L106 32V86L90 100Z" fill={PAL.greenShade} stroke={PAL.greenShade} strokeWidth="2" strokeLinejoin="round" />
-      {/* Front */}
-      <rect x="16" y="46" width="74" height="54" rx="2" fill={PAL.green} />
-      <rect x="40" y="52" width="26" height="8" rx="4" fill="#25622d" />
-      {[24, 40, 56, 72].map((x) => (
-        <g key={x} fill={PAL.greenShade}>
-          <rect x={x} y="66" width="10" height="12" rx="3" />
-          <rect x={x} y="83" width="10" height="11" rx="3" />
-        </g>
-      ))}
-      <path d="M94 50V84" stroke="#25622d" strokeWidth="3" strokeLinecap="round" opacity=".5" />
-      <path d="M16 46L32 32H106" fill="none" stroke={PAL.leaf} strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round" />
-      <Shine d="M20 52V62" width={2.6} opacity={0.5} />
+      {kratGroenAchter()}
+      {kratGroenVoor()}
     </g>
   ),
 
@@ -433,15 +306,7 @@ export default {
         y={118}
         scale={0.78}
         emotion="worried"
-        torso={
-          <>
-            <path d={BUST} fill={PAL.sky} />
-            {/* The scarf: a thick roll round the neck and one end hanging down */}
-            <path d="M34 98Q60 112 86 98L84 88Q60 98 36 88Z" fill={PAL.red} stroke={PAL.red} strokeWidth="6" strokeLinejoin="round" />
-            <rect x="64" y="100" width="14" height="34" rx="4" fill={PAL.redShade} />
-            <path d="M66 126H76" stroke={PAL.red} strokeWidth="2.4" strokeLinecap="round" />
-          </>
-        }
+        trui={[PAL.sky, PAL.skyShade]}
         hat={
           <g>
             <path d="M36 34Q36 6 60 6Q84 6 84 34Z" fill={PAL.purple} />
@@ -451,26 +316,17 @@ export default {
           </g>
         }
       />
+      {/* The scarf: a thick roll round the neck and one end hanging down */}
+      <g transform="translate(60 118) scale(.78) translate(-60 -134)">
+        <path d="M36 96Q60 112 84 96L82 87Q60 98 38 87Z" fill={PAL.red} stroke={PAL.red} strokeWidth="6" strokeLinejoin="round" />
+        <rect x="64" y="100" width="14" height="34" rx="4" fill={PAL.redShade} />
+        <path d="M66 126H76" stroke={PAL.red} strokeWidth="2.4" strokeLinecap="round" />
+      </g>
     </g>
   ),
 
   // "de hoed": the hat — a classic felt hat with a dent in the top and a dark band.
-  'w.kl.hoed': () => (
-    <g>
-      <Ground cx={60} cy={100} rx={44} ry={5} />
-      {/* Brim, back half */}
-      <ellipse cx="60" cy="80" rx="50" ry="14" fill={PAL.cardDark} />
-      {/* Crown */}
-      <Shade color={PAL.cardDark} opacity={1} at={[92, 60, 14, 40]}>
-        <path d="M30 82C30 56 32 32 44 28Q52 34 60 30Q68 34 76 28C88 32 90 56 90 82Z" fill={PAL.wood} />
-      </Shade>
-      <path d="M30 66Q60 72 90 66V80Q60 86 30 80Z" fill={PAL.brown} />
-      {/* Brim, front half */}
-      <path d="M10 80Q60 76 110 80Q110 98 60 98Q10 98 10 80Z" fill={PAL.wood} />
-      <path d="M86 80Q110 80 110 82Q108 96 76 97Z" fill={PAL.cardDark} opacity=".7" />
-      <Shine d="M38 60Q38 44 44 36" width={3.4} opacity={0.45} />
-    </g>
-  ),
+  'w.kl.hoed': hoed,
 
   // "goed": good — Amina, glad, beside a big tick, with sparkles (no thumbs-up: that
   // gesture is rude in some of the learners' cultures). The tick is blue since the drawing review

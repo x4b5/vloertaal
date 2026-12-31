@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, PAL, Shade } from '../kit';
+import { Cross } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 import { HardHat } from '../gear';
 
 export default {

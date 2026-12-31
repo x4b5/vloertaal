@@ -6,25 +6,26 @@ import { dutchUi } from '../lib/track';
 import { forgetProgress, loadProgress, rawBackupFile, savedProgressText } from '../lib/progress';
 import { sendBackup } from '../lib/backupShare';
 import { AlertIcon, CheckIcon, CrateIcon, RestartIcon } from './Icons';
-import { CAST } from './Characters';
-import { LogoMark } from './Logo';
+import { Crew } from './Crew';
 import { NlPair } from './NlPair';
 import { errorPath, reportError } from '../lib/errors';
 
 /**
  * The calm start screen while a help language's texts load: the same as the static splash in
- * index.html (the four colleagues, Bram, Amina, Henk and Jada, above the name in ink on kraft), so
- * nothing jumps when React takes over. index.html's copy is made from this: `npm run splash`. With no connection
+ * index.html (the four colleagues, Amina, Bram, Jada and Henk, behind the name in ink on kraft), so
+ * nothing jumps when React takes over. While it loads, the full stop of the name hops. index.html's copy is made from this: `npm run splash`. With no connection
  * and no saved copy, one line says so (in Dutch and the help language, from src/i18n/meta.ts: its
  * pack may be the file that did not come) and one button tries again (it also retries by itself
  * when the phone is back online). `children`: what shows under the name instead (BootFailed).
  */
-export function Splash({ failed = false, onRetry, lang, children }: {
+export function Splash({ failed = false, onRetry, lang, children, enter = false }: {
   failed?: boolean;
   onRetry?: () => void;
   /** The help language (null: English); the saved one when not given. */
   lang?: UiCode | null;
   children?: ReactNode;
+  /** The colleagues come up from behind the name (index.html's own copy: scripts/splash-html.ts). */
+  enter?: boolean;
 }) {
   const code = lang === undefined ? loadProgress().helpLang : lang;
   const help = code === 'nl' ? null : code ? langMeta(code) : undefined;
@@ -32,11 +33,7 @@ export function Splash({ failed = false, onRetry, lang, children }: {
   const retryLabel = `${NL_META.ui.retry} · ${help === null ? '' : help ? help.ui.retry : 'Try again'}`.replace(/ · $/, '');
   return (
     <div className="boot-splash" aria-busy={!failed && !children}>
-      <div className="boot-cast" aria-hidden="true">
-        {CAST.map((who) => (
-          <span key={who} className="boot-cast-one"><LogoMark size={64} variant="full" who={who} /></span>
-        ))}
-      </div>
+      <Crew enter={enter} />
       <div className="boot-label" role="img" aria-label="Vloertaal">
         <span className="boot-word" lang="nl" dir="ltr">vloertaal<span className="boot-dot">.</span></span>
       </div>

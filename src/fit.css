@@ -1,0 +1,304 @@
+/* Every screen of a lesson on one screen (Xavier, 25 December 2026). src/components/FitScreen.ts
+   measures the exercise and turns these steps on one by one, only while it does not fit above the
+   footer: data-fit="1", "1 2", "1 2 3", "1 2 3 4" on .player. First the empty room and the drawings
+   get smaller, then the text a little (never under 16 px), touch targets stay 44 px. A screen that
+   fits keeps the sizes of styles.css. In a file of its own, outside the start (FitScreen.ts). */
+
+/* ---- Every exercise ---- */
+.player[data-fit~='1'] .player-body { padding-top: 8px; }
+/* The header and the footer are the same on every step of a lesson (they never jump), so on a short
+   phone they are lower for all of them. */
+@media (max-height: 700px) {
+  .player .player-top { padding-top: calc(8px + env(safe-area-inset-top)); }
+  .player .player-foot:not(.foot-empty) { padding-top: 6px; padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+}
+.player[data-fit~='1'] .player-foot { margin-top: 10px; }
+.player[data-fit~='1'] .player-foot.foot-empty { margin-top: 4px; }
+.player[data-fit~='1'] .prompt { margin-block: 0 8px; }
+.player[data-fit~='2'] .player-body { padding-top: 4px; }
+.player[data-fit~='2'] .player-foot { margin-top: 6px; }
+.player[data-fit~='3'] .prompt { font-size: 1.2rem; line-height: 1.2; }
+
+/* The hidden line for screen readers hung 1 px under the screen: a scroll bar on a computer. */
+.player-foot .sr-only { bottom: 2px; }
+
+/* ---- A new word's card ---- */
+.player[data-fit~='1'] .intro-card { --card-gap: 8px; gap: 8px; padding-bottom: 12px; }
+.player[data-fit~='1'] .intro-card:has(> .intro-time-btn) { padding-top: 54px; }
+.player[data-fit~='1'] .intro-card svg.emoji-xl { width: 112px; height: 112px; }
+.player[data-fit~='1'] .intro-word-only { padding-bottom: 16px; }
+.player[data-fit~='1'] .intro-say { margin-top: 6px; }
+.player[data-fit~='1'] .intro-bram { width: 80px; height: 93px; }
+.player[data-fit~='2'] .intro-card { --card-gap: 6px; gap: 6px; }
+.player[data-fit~='2'] .intro-card svg.emoji-xl { width: 88px; height: 88px; }
+.player[data-fit~='2'] .intro-bram { width: 66px; height: 77px; }
+/* The drawing beside "More time" instead of under it. */
+.player[data-fit~='3'] .intro-card:has(> .intro-time-btn):not(.intro-word-only) { padding-top: 10px; }
+.player[data-fit~='3'] .intro-card > svg.emoji-xl { align-self: flex-start; }
+/* "Nog een keer" then stands right beside the drawing (its width and 6 px), clear of "More time". */
+.player[data-fit~='3'] .intro-card > .intro-again { align-self: flex-start; margin-inline: 94px 0; }
+.player[data-fit~='3'] .intro-card .intro-meaning { font-size: 1.125rem; line-height: 1.25; }
+.player[data-fit~='4'] .intro-card svg.emoji-xl { width: 64px; height: 64px; }
+.player[data-fit~='4'] .intro-card > .intro-again { margin-inline-start: 70px; }
+.player[data-fit~='4'] .intro-card { --card-gap: 4px; gap: 4px; padding-bottom: 10px; }
+.player[data-fit~='4'] .intro-card .intro-nl { font-size: 1.6rem; gap: 4px 10px; }
+.player[data-fit~='4'] .intro-card .saying-lines { gap: 4px; }
+.player[data-fit~='4'] .intro-bram { width: 54px; height: 63px; }
+.player[data-fit~='4'] .intro-say > .say-aloud { padding-block: 2px 6px; }
+
+/* ---- "Zo werkt het hier": the tip to read ---- */
+.player[data-fit~='1'] .tip-page-read .tip-pic svg { width: 84px; height: 84px; }
+.player[data-fit~='1'] .tip-page-read .tip-title { font-size: 1.35rem; line-height: 1.2; }
+.player[data-fit~='1'] .tip-page-read:not([data-fit]) .tip-body { font-size: 1.125rem; line-height: 1.42; margin-bottom: 8px; }
+/* The drawing beside the title instead of above it. */
+.player[data-fit~='2'] .tip-page-read .tip-pic { float: inline-end; margin: 0; margin-inline-start: 10px; }
+.player[data-fit~='2'] .tip-page-read .tip-pic svg { width: 68px; height: 68px; }
+.player[data-fit~='2'] .tip-page-read .tip-body { clear: both; }
+.player[data-fit~='2'] .tip-page-read:not([data-fit]) .tip-body { font-size: 1.0625rem; line-height: 1.38; margin-bottom: 4px; }
+.player[data-fit~='2'] .tip-page-read .info-more { margin-top: 2px; }
+/* "About these tips" and "Source" on one line; an opened one gets the full width again. */
+.player[data-fit~='3'] .tip-page-read .info-more:not([open]) { display: inline-block; vertical-align: middle; margin-inline-end: 18px; }
+.player[data-fit~='4'] .tip-page-read:not([data-fit]) .tip-body { font-size: 1rem; line-height: 1.35; }
+.player[data-fit~='4'] .tip-page-read .tip-body .tip-lines > .bi-en { gap: 4px; }
+
+/* ---- "Zeg het zo": the sentence of the tip ---- */
+/* The back arrow in the card's corner, before the label, instead of on a line of its own. */
+.player[data-fit~='1'] .ex-slide:has(.tip-page-say) { position: relative; }
+.player[data-fit~='1'] .ex-slide:has(.tip-page-say) > .ex-back { position: absolute; z-index: 1; top: 2px; inset-inline-start: 4px; margin: 0; }
+.player[data-fit~='1'] .ex-back + .tip-page-say .tip-say-label { margin-inline-start: 40px; }
+.player[data-fit~='1'] .tip-say-page { margin-top: 0; }
+.player[data-fit~='1'] .tip-say-page .say-aloud { margin-top: 6px; }
+.player[data-fit~='1'] .tip-say-page .record-self { margin-top: 6px; }
+.player[data-fit~='2'] .tip-say-page .tip-phrase-nl { font-size: 1.15rem; }
+.player[data-fit~='2'] .tip-say-page .record-self-row > .btn { min-height: 46px; padding-block: 6px; }
+.player[data-fit~='3'] .tip-say-page { padding: 8px 10px; }
+.player[data-fit~='3'] .tip-say-page .tip-char .ch { height: 48px; }
+.player[data-fit~='3'] .tip-say-page .tip-bubble { padding-block: 5px; }
+.player[data-fit~='3'] .tip-say-page .say-aloud { margin-top: 2px; padding-block: 2px 6px; }
+.player[data-fit~='4'] .tip-say-page .tip-phrase-nl { font-size: 1.05rem; line-height: 1.2; }
+.player[data-fit~='4'] .tip-say-page .tip-phrase .bi { font-size: 1rem; line-height: 1.2; }
+
+.player[data-fit~='1'] .saying-card { gap: 8px; padding: 12px 14px; }
+.player[data-fit~='1'] .saying .tip-say-row { margin: 4px 0 8px; }
+.player[data-fit~='2'] .saying-card svg.emoji-xl { width: 88px; height: 88px; }
+.player[data-fit~='3'] .saying-card svg.emoji-xl { width: 68px; height: 68px; }
+.player[data-fit~='3'] .saying-lines { gap: 6px; }
+
+/* ---- A chat, "Wat zeg je?" and speaking ---- */
+.player[data-fit~='1'] .chat { gap: 4px; margin-bottom: 6px; }
+.player[data-fit~='1'] .chat-char { font-size: 72px; }
+.player[data-fit~='1'] .chat-me .chat-char { font-size: 44px; }
+.player[data-fit~='1'] .chat-bubble { padding-block: 6px; }
+.player[data-fit~='1'] .say-mic-area { margin-top: 14px; }
+.player[data-fit~='1'] .say-mic { width: 76px; height: 76px; }
+.player[data-fit~='1'] .say-privacy { margin-top: 10px; }
+.player[data-fit~='1'] .say-brave { margin-top: 6px; }
+.player[data-fit~='2'] .chat-row { gap: 8px; }
+.player[data-fit~='2'] .chat-char { font-size: 56px; }
+.player[data-fit~='2'] .chat-line { font-size: 1.1rem; line-height: 1.25; padding-block: 0; min-height: 0; }
+.player[data-fit~='2'] .chat-hint { font-size: 1rem; line-height: 1.25; }
+.player[data-fit~='2'] .chat-choices { gap: 6px; }
+.player[data-fit~='2'] .chat-choices .choice { min-height: 46px; padding-block: 3px; }
+.player[data-fit~='2'] .say-mic-area { gap: 4px; margin-top: 12px; }
+.player[data-fit~='2'] .say-mic { width: 64px; height: 64px; }
+.player[data-fit~='2'] .say-privacy { max-width: 44ch; margin-top: 8px; line-height: 1.25; }
+.player[data-fit~='3'] .chat-char { font-size: 44px; }
+.player[data-fit~='3'] .chat-me .chat-char { font-size: 32px; }
+.player[data-fit~='3'] .chat-bubble { padding-block: 4px; }
+.player[data-fit~='3'] .chat-bubble-me { min-height: 34px; padding-block: 2px; }
+.player[data-fit~='3'] .chat-blank { margin-top: 10px; }
+.player[data-fit~='3'] .chat-choices .choice-nl { font-size: 1.0625rem; }
+.player[data-fit~='3'] .say-brave .ch { height: 40px; width: auto; }
+.player[data-fit~='4'] .chat-line, .player[data-fit~='4'] .chat-choices .choice-nl { font-size: 1rem; line-height: 1.2; }
+.player[data-fit~='4'] .say-aloud-instead { padding-block: 4px; }
+
+/* ---- Questions with answers, building a sentence, matching ---- */
+.player[data-fit~='1'] .speaker { margin-bottom: 6px; }
+.player[data-fit~='1'] .choices { gap: 7px; }
+.player[data-fit~='1'] .tile-bank { margin-top: 8px; }
+.player[data-fit~='1'] .build-earlier { margin-bottom: 2px; }
+.player[data-fit~='2'] .choices-rows .choice { min-height: 50px; padding-block: 4px; }
+.player[data-fit~='2'] .speaker-char { font-size: 56px; }
+.player[data-fit~='2'] .speaker-build .speaker-char { font-size: 48px; }
+.player[data-fit~='2'] .speaker-build .speaker-bubble { margin-bottom: 4px; padding-block: 5px; }
+.player[data-fit~='2'] .answer-line { min-height: 50px; background-size: 100% 50px; row-gap: 2px; }
+.player[data-fit~='2'] .answer-line.answer-two { min-height: 102px; }
+.player[data-fit~='3'] .choices { gap: 5px; }
+.player[data-fit~='3'] .choices-rows .choice-label { font-size: 1.0625rem; line-height: 1.2; }
+.player[data-fit~='3'] .choices-pics .choice { min-height: 84px; padding-block: 6px; }
+.player[data-fit~='3'] .tile-bank { margin-top: 4px; gap: 5px; }
+.player[data-fit~='4'] .choices-rows .choice-label { font-size: 1rem; }
+.player[data-fit~='4'] .choices-rows .choice { min-height: 44px; }
+
+/* Step 5 only comes after the answer, when the feedback needs the room too: the question's title and
+   the options that were neither picked nor right have done their work. */
+.player[data-fit~='5'] .ex-slide .prompt:not(.rule-prompt),
+.player[data-fit~='5'] .choices-rows .choice-wrap.faded { display: none; }
+
+/* ---- Work rules: a story, a rule, a card with numbers ---- */
+.player[data-fit~='1'] .rule-stage { min-height: 96px; margin-bottom: 10px; padding-top: 6px; }
+.player[data-fit~='1'] .rule-stage-char .ch { height: 84px; }
+.player[data-fit~='1'] .rule-badges { margin-bottom: 8px; }
+.player[data-fit~='1'] .rule-story { padding: 10px 14px; }
+.player[data-fit~='1'] .rule-label { padding: 12px 14px 10px; }
+.player[data-fit~='1'] .rule-title { margin-bottom: 6px; }
+.player[data-fit~='2'] .rule-stage { min-height: 70px; }
+.player[data-fit~='2'] .rule-stage-char .ch { height: 60px; }
+.player[data-fit~='2'] .rule-stage-say { margin-bottom: 8px; }
+.player[data-fit~='2'] .rule-story { gap: 4px; font-size: 1.0625rem; line-height: 1.38; }
+.player[data-fit~='2'] .rule-title { font-size: 1.2rem; }
+.player[data-fit~='2'] .rule-body p { font-size: 1.0625rem; line-height: 1.38; }
+.player[data-fit~='2'] .rule-advice { margin-top: 6px; }
+/* The back arrow and the badges of a rule on one line. */
+.player[data-fit~='3'] .ex-slide:has(.rule-badges) { position: relative; }
+.player[data-fit~='3'] .ex-slide:has(.rule-badges) > .ex-back { position: absolute; z-index: 1; top: 0; inset-inline-start: 0; margin: 0; }
+.player[data-fit~='3'] .ex-back + .exercise > .rule-badges { min-height: 44px; margin-bottom: 4px; padding-inline-start: 40px; }
+.player[data-fit~='4'] .rule-story, .player[data-fit~='4'] .rule-body p { font-size: 1rem; line-height: 1.32; }
+
+/* A card to read (a work order, a roster): the back arrow and the task on one line, tighter rows. */
+.player[data-fit~='2'] .ex-slide:has(> .ex-tag) { position: relative; }
+.player[data-fit~='2'] .ex-slide:has(> .ex-tag) > .ex-back { position: absolute; z-index: 1; top: 0; inset-inline-start: 0; margin: 0; }
+.player[data-fit~='2'] .ex-back + .ex-tag { min-height: 40px; margin: 0; padding-inline-start: 40px; }
+.player[data-fit~='2'] .rule-q { margin-block: 0 6px; }
+.player[data-fit~='2'] .slip { margin-bottom: 8px; padding-block: 6px; }
+.player[data-fit~='2'] .slip.card-werkbon { margin-top: 6px; padding-top: 10px; }
+.player[data-fit~='2'] .slip-row { padding-block: 3px; }
+.player[data-fit~='3'] .slip .slip-head { padding-block: 0 2px; }
+.player[data-fit~='3'] .slip .slip-row { padding-block: 1px; font-size: 1rem; line-height: 1.25; }
+.player[data-fit~='4'] .slip.card-werkbon .slip-row { flex-direction: row; flex-wrap: wrap; gap: 0 8px; }
+.player[data-fit~='4'] .slip.card-werkbon .slip-row dt { flex: none; }
+.player[data-fit~='4'] .slip.card.card-werkbon .slip-row dd { flex: 0 1 auto; }
+
+/* ---- A long tip or rule in pages (useFitScreen.ts) ---- */
+.player [data-off] { display: none !important; }
+/* The dots stand in the footer's margin, so it needs that room. */
+.player[data-paged] .player-foot { margin-top: 22px; }
+.page-dots { position: absolute; inset: -16px 0 auto; display: flex; justify-content: center; gap: 8px; pointer-events: none; }
+.page-dots > span { width: 9px; height: 9px; border-radius: 50%; background: var(--track); box-shadow: inset 0 0 0 1.5px var(--edge); }
+.page-dots > .is-now { background: var(--yellow); box-shadow: inset 0 0 0 1.5px var(--on-yellow); }
+/* With the room of more pages the text can be read easily again. */
+.player[data-paged] .exercise.tip-page-read .tip-body { font-size: 1.0625rem; line-height: 1.4; }
+.player[data-paged] .rule-story, .player[data-paged] .rule-body p { font-size: 1.0625rem; line-height: 1.4; }
+.player[data-paged='first'] .ex-back-page { display: none; }
+/* From the second page on: the title and the lines; the drawing was on the first. */
+.player[data-paged='next'] :is(.tip-pic, .tip-badge, .rule-badges, .rule-stage) { display: none; }
+.player[data-paged='next'] .ex-slide > .ex-back { position: static; margin: -4px 0 0; }
+
+/* ---- Larger drawings where there is room (Xavier, 28 December 2026) ----
+   FitScreen.ts sets --grow (0 to 1) on .player: the most that still leaves everything on one screen.
+   Each drawing: its size of styles.css plus a part of --grow. */
+.player[data-grow] .intro-card svg.emoji-xl {
+  width: var(--card-pic); height: auto; aspect-ratio: 1;
+}
+.player[data-grow] .intro-card { --card-pic: min(calc(140px + 220px * var(--grow)), var(--pic-max, 45vw)); }
+.player[data-grow] .tip-page-read .tip-pic svg { width: min(calc(120px + 160px * var(--grow)), 60vw); height: auto; aspect-ratio: 1; }
+.player[data-grow] .saying-card svg.saying-picture { width: min(calc(116px + 160px * var(--grow)), 60vw); height: auto; aspect-ratio: 1; }
+.player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 28px * var(--grow)); height: auto; aspect-ratio: 1; }
+.player[data-grow] .choices-pics svg.pic-emoji { width: min(calc(104px + 100px * var(--grow)), 88%); height: auto; }
+.player[data-grow] .rule-stage-char .ch { height: calc(112px + 60px * var(--grow)); }
+
+/* A tablet, a laptop, a desktop: the colleagues too, and the pictures in the answers much larger. */
+@media (min-width: 760px) {
+  .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 64px * var(--grow)); }
+  .player[data-grow] .build-bubble .build-pic { width: calc(56px + 48px * var(--grow)); height: auto; aspect-ratio: 1; }
+  .player[data-grow] .speaker-char { font-size: calc(150px + 60px * var(--grow)); }
+  .player[data-grow] .prompt-row .speaker-char { font-size: 68px; }
+  .player[data-grow] .speaker-build .speaker-char { font-size: calc(170px + 50px * var(--grow)); }
+  .player[data-grow] .chat-char { font-size: calc(148px + 40px * var(--grow)); }
+}
+/* A low laptop window: from the smaller colleagues of a short screen. */
+@media (min-width: 760px) and (max-height: 700px) {
+  .player[data-grow] .speaker-char { font-size: calc(92px + 90px * var(--grow)); }
+  .player[data-grow] .speaker-build .speaker-char { font-size: calc(80px + 100px * var(--grow)); }
+  .player[data-grow] .chat-char { font-size: calc(84px + 60px * var(--grow)); }
+  .player[data-grow] .chat-me .chat-char { font-size: calc(56px + 50px * var(--grow)); }
+}
+@media (min-width: 760px) { .player[data-grow] .tip-say-page .tip-char .ch { height: calc(76px + 74px * var(--grow)); width: auto; } }
+/* Continue right under the exercise instead of at the bottom of a high window (Xavier, 30 December 2026:
+   sooner seen, and near the mouse): the room that is left stands half above the two, half below. */
+@media (min-width: 760px) {
+  .player:has(> .player-top) > .player-body { justify-content: flex-end; }
+  .player:has(> .player-top)::after { content: ''; flex: 1 1 0; }
+}
+/* The answers easier to hit with a mouse (the same day: "de labels mogen groter, er is toch genoeg
+   ruimte"): word tiles, their speakers, options and pairs. The words on the tiles get the size of a
+   Dutch sentence. Until the screen is too full (the second step). */
+@media (min-width: 760px) {
+  .player:not([data-fit~='2']) .tile { min-height: 64px; padding: 10px 26px; }
+  .player.player .tile { font-size: var(--fs-question); }
+  .player:not([data-fit~='2']) :is(.tile-slot > .tile-with-say, .tile-slot-used > .tile-spot, .tile-next) { min-width: 96px; min-height: 64px; }
+  .player:not([data-fit~='2']) .tile-bank { column-gap: 22px; row-gap: 12px; }
+  .player:not([data-fit~='2']) :is(.tile-say, .tile-say-spot, .choice-say) { width: 56px; height: 56px; }
+  .player:not([data-fit~='2']) :is(.tile-say, .choice-say) .icon { width: 28px; height: 28px; }
+  .player:not([data-fit~='2']) .answer-line { min-height: 82px; background-size: 100% 80px; }
+  .player:not([data-fit~='2']) .answer-line.answer-two { min-height: 162px; }
+  .player:not([data-fit~='2']) .answer-end { padding-bottom: 14px; }
+  .player:not([data-fit~='2']) .answer-dot { padding-bottom: 12px; }
+  .player:not([data-fit~='2']) .choices-rows .choice { min-height: 80px; }
+  .player:not([data-fit~='2']) .match { min-height: 84px; }
+}
+/* A laptop or a desktop: a wider column, and Bram beside the word card instead of under it, so the
+   card's drawing gets his room. */
+@media (min-width: 1180px) {
+  .player .player-body { max-width: 760px; }
+  .player .foot-inner { max-width: 712px; }
+  .player .exercise:has(> .intro-card) { position: relative; }
+  .player .intro-say { position: absolute; bottom: 0; inset-inline-end: calc(100% + 18px); width: 200px; flex-direction: column; margin: 0; padding: 0; }
+  .player .intro-say > .intro-bram { width: 134px; height: 156px; }
+  .player .intro-say > .say-aloud { flex: none; order: -1; }
+  .player .intro-say::before { inset-inline: auto -28px; bottom: 84px; border-width: 0 0 2px 2px; }
+  [dir='rtl'] .player .intro-say::before, .player[dir='rtl'] .intro-say::before { border-width: 2px 2px 0 0; }
+  /* A tip to read: the drawing beside the text, so a long text leaves it large too. */
+  .player .tip-page-read .tip-pic { float: inline-end; margin: 0; margin-inline-start: 28px; }
+  .player .tip-page-read .tip-pic svg, .player[data-fit] .tip-page-read .tip-pic svg { width: 170px; height: 170px; }
+  .player[data-grow] .tip-page-read .tip-pic svg { width: calc(170px + 130px * var(--grow)); height: auto; }
+  .player[data-fit] .tip-page-read .tip-body { clear: none; }
+}
+
+/* ---- A phone: less empty room, so more drawing (Xavier, 28 December 2026: "ook minder padding") ---- */
+@media (max-width: 759px) {
+  .player .player-body { padding-inline: 10px; }
+  .player .player-foot { padding-inline: 10px; }
+  .player .ex-ghost { inset-inline: 10px; }
+  .player.player .exercise > .intro-word-only { padding-top: 24px; }
+  .player.player .intro-card > svg.emoji-xl { align-self: center; }
+  .player.player .intro-card > .intro-again { align-self: flex-end; margin-inline: 0; }
+  .player[data-grow] .intro-card { --card-gap: 8px; gap: 8px; --card-pic: min(calc(100px + 200px * var(--grow)), var(--pic-max, 45vw)); }
+  .player[data-grow] .intro-card:not(.intro-word-only) + .intro-say > .intro-bram { width: 72px; height: 84px; }
+  .player[data-grow]:has(.intro-card) .player-foot { margin-top: 8px; }
+  /* Less room between the blocks too ("En margin?"). */
+  .player[data-grow] .player-body { padding-top: 6px; }
+  .player[data-grow] .exercise > .prompt:not(.sr-only) { margin: 0 0 6px; }
+  .player[data-grow] .exercise > .speaker:not(.speaker-build) { margin-bottom: 8px; }
+  /* The answers: less room around a larger picture. */
+  .player[data-grow] .choices-rows .choice:has(> .choice-pic) { gap: 10px; padding: 4px 10px; }
+  .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 52px * var(--grow)); }
+  .player[data-grow] .choices-pics { gap: 8px; }
+  .player[data-grow] .choices-pics .choice { padding: 6px; }
+  .player[data-grow] .choices-pics svg.pic-emoji { width: min(calc(100px + 70px * var(--grow)), 100%); }
+  .player[data-grow] .tip-page-read .tip-pic { margin: 0; }
+  .player[data-grow] .tip-page-read .tip-pic svg { width: min(calc(120px + 180px * var(--grow)), 76vw); }
+  .player[data-grow] .tip-say-page .tip-char .ch { height: calc(60px + 18px * var(--grow)); width: auto; }
+  .player[data-grow] .chat-char { font-size: calc(84px + 26px * var(--grow)); }
+  .player[data-grow] .chat-me .chat-char { font-size: calc(56px + 24px * var(--grow)); }
+  .player[data-grow] .build-steps .speaker-char { font-size: calc(60px + 32px * var(--grow)); }
+}
+@media (min-width: 360px) and (max-width: 759px) {
+  /* The word card. "Meer tijd" stands beside the question, above the card, instead of on a row of its
+     own in it: the drawing gets that row. (A narrower phone has no room for both on one line.) */
+  .player .exercise:has(> .intro-card > .intro-time-btn) { position: relative; }
+  .player .exercise:has(> .intro-card > .intro-time-btn):not(:has(> .prompt:not(.sr-only), > .prompt-say)) { padding-top: 50px; }
+  .player .exercise:has(> .intro-card > .intro-time-btn) > :is(.prompt:not(.sr-only), .prompt-say) {
+    display: flex; align-items: center; min-height: 44px; margin: 0 0 6px; padding-inline-end: calc(var(--time-w, 160px) + 8px);
+  }
+  .player .exercise:has(> .intro-card > .intro-time-btn) > .prompt-say > .prompt { margin: 0; }
+  .player .intro-card { position: static; }
+  .player .intro-card > .icon-btn.intro-time-btn { top: 0; inset-inline-end: 0; max-width: 72%; padding: 2px 8px; gap: 6px; white-space: nowrap; }
+  .player.player .exercise > .intro-card:not(.intro-word-only) { padding: max(10px, calc(var(--pic-up, 0) * var(--card-pic, 112px))) 12px 12px; }
+}
+@media (max-width: 380px) { .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(48px + 40px * var(--grow)); } }
+@media (min-width: 381px) and (max-width: 759px) {
+  .player[data-grow] .speaker-word:not(.len-m, .len-l) .speaker-char { font-size: calc(84px + 24px * var(--grow)); }
+}
+/* "Nog eens" stands in the wrong option: its text needs the width there. */
+@media (max-width: 759px) { .player[data-grow] .choices-rows .choice:has(> .stamp) .choice-pic:not(.hear-pick-pic) { width: 48px; } }

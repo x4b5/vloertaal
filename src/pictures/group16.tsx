@@ -1,7 +1,25 @@
+import { Film } from './film';
+import { zacht } from './gang';
+import { MuntStapel } from './echt/vast';
+import { geschenk, muntklok } from './echt/dertigste';
+import { kroon } from './echt/achtentwintigste';
+import { wolbol, zeilbootje } from './echt/zevenentwintigste';
+import { hartRiem } from './echt/streng';
+import { Wolk } from './echt/vast';
+import { Thermometer } from './echt/thermometer';
+import { eitje } from './echt/hapje';
+import { scheepsbel, belbalk, belTouw } from './echt/ambacht';
+import { deurInHuis } from './echt/plekken';
+import { Huis } from './echt/huis';
 import type { JSX } from 'react';
-import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Arrow, Calendar, ExclaimMark, Tick } from './kitMeer';
+import { Box, Ground, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
+import { Bubble, Clock } from './kitMeer';
+import { Vat } from './vak/delen';
 import { Bust, Figure } from './bust';
+import { Onderarm } from './onderarm';
 import { Pose } from './poses';
+import { alsEenTrein } from './echt/weg';
 
 /**
  * Word pictures, group 16 (keyed by id): "Uitdrukkingen en gezegden" (src/content/sayings.ts).
@@ -13,118 +31,43 @@ import { Pose } from './poses';
  * See docs/tekenstijl.md and ./kit.tsx.
  */
 
-/** A forearm coming up from below, its sleeve rolled up (wrist at x, y): for "de handen uit de mouwen". */
-function RolledArm({ x, y, rotate, skin, sleeve, mirror = false }: {
-  x: number; y: number; rotate: number; skin: [string, string]; sleeve: [string, string, string]; mirror?: boolean;
-}) {
-  const [cloth, roll, rollShade] = sleeve;
-  return (
-    <g>
-      <g transform={`translate(${x} ${y}) rotate(${rotate})`}>
-        {/* The sleeve, down to the edge */}
-        <rect x="-15" y="34" width="30" height="60" rx="3" fill={cloth} />
-        {/* Bare forearm: a limb that tapers to the wrist (hands of 5 December 2026: no thick bar) */}
-        <Shade color={skin[1]} opacity={0.9} at={[13, 18, 5, 30]}>
-          <path d={limb([0, -1], [0, 36], 13.6, 20)} fill={skin[0]} />
-        </Shade>
-        {/* The rolled-up cuff: a fat band with a fold */}
-        <rect x="-16.5" y="28" width="33" height="14" rx="3" fill={roll} />
-        <path d="M-12 35.5H12" stroke={rollShade} strokeWidth="2" strokeLinecap="round" />
-      </g>
-      <Hand pose="open" x={x} y={y} rotate={rotate} scale={0.9} skin={skin} mirror={mirror} />
-    </g>
-  );
-}
-
-/** A thermometer standing upright, bulb at the bottom (x = middle, y = bottom of the bulb). */
-function Thermometer({ x, y, h = 66 }: { x: number; y: number; h?: number }) {
-  return (
-    <g>
-      <rect x={x - 8} y={y - h} width="16" height={h - 10} rx="8" fill={PAL.mist} transform="translate(2 2)" />
-      <rect x={x - 8} y={y - h} width="16" height={h - 10} rx="8" fill={PAL.white} />
-      <rect x={x - 3.2} y={y - h * 0.62} width="6.4" height={h * 0.5} rx="3" fill={PAL.red} />
-      <path d={`M${x + 8} ${y - h + 16}h-4M${x + 8} ${y - h + 26}h-4M${x + 8} ${y - h + 36}h-4`} stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
-      <circle cx={x} cy={y - 11} r="11" fill={PAL.redShade} />
-      <circle cx={x - 0.8} cy={y - 12} r="10" fill={PAL.red} />
-      <Shine d={`M${x - 5} ${y - 14}A6 6 0 0 1 ${x - 2} ${y - 18}`} width={2.6} opacity={0.6} />
-    </g>
-  );
-}
-
-/** A heart centred on (cx, cy), `s` = about its width. */
-const heart = (cx: number, cy: number, s: number) => {
-  const k = s / 40;
-  const p = (dx: number, dy: number) => `${Math.round((cx + dx * k) * 10) / 10} ${Math.round((cy + dy * k) * 10) / 10}`;
-  return `M${p(0, 16)}C${p(-6, 10)} ${p(-20, 2)} ${p(-20, -7)}C${p(-20, -15)} ${p(-14, -19)} ${p(-9, -19)}C${p(-4, -19)} ${p(-1, -16)} ${p(0, -12)}` +
-    `C${p(1, -16)} ${p(4, -19)} ${p(9, -19)}C${p(14, -19)} ${p(20, -15)} ${p(20, -7)}C${p(20, 2)} ${p(6, 10)} ${p(0, 16)}Z`;
-};
-
 export default {
   /* ---------------------------------------------------------------------------------------
    * Lesson l.easy: when work goes well
    * ------------------------------------------------------------------------------------- */
 
   // "een eitje": a little egg (very easy) — one brown egg in a red egg cup, a twinkle.
-  'w.eitje': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={30} ry={5} />
-      <Shade color={PAL.card} opacity={1} at={[90, 50, 18, 44]}>
-        <path d="M60 14C78 14 88 42 88 58C88 76 76 84 60 84C44 84 32 76 32 58C32 42 42 14 60 14Z" fill="#f6dcae" />
-      </Shade>
-      <Shine d="M46 28Q40 37 39 48" width={4} opacity={0.75} />
-      {/* The egg cup */}
-      <ellipse cx="60" cy="99" rx="24" ry="6" fill={PAL.redShade} />
-      <rect x="51" y="84" width="18" height="14" rx="3" fill={PAL.redShade} />
-      <Shade color={PAL.redShade} opacity={1} at={[92, 76, 14, 20]}>
-        <path d="M28 62H92Q92 90 60 90Q28 90 28 62Z" fill={PAL.red} />
-      </Shade>
-      <Shine d="M35 68Q37 79 46 84" width={3.4} opacity={0.45} />
-      <Sparkle x={97} y={24} r={9} />
-      <Sparkle x={22} y={36} r={5} />
-    </g>
-  ),
-
-  // "als een trein": like a train (going very well) — a modern yellow train at full speed on the
-  // rails, speed lines behind it (style B, 2 December 2026: no longer a toy steam engine).
-  // On the intro card: the train drives in from the left along the rail and stops (once, slowly).
-  'w.alseentrein': () => (
-    <g strokeLinejoin="round">
-      {/* Style B (2 December 2026): a modern train at full speed, no longer a toy steam engine */}
-      <rect x="4" y="100" width="112" height="4" rx="1" fill={PAL.slate} />
-      <path d="M2 58H14M6 68H18M2 78H14" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".8" />
-      <Move kind="slow" dx={-44} once>
-        {/* The bogies and wheels */}
-        <rect x="24" y="86" width="26" height="6" rx="1" fill={PAL.slateDark} />
-        <rect x="70" y="86" width="26" height="6" rx="1" fill={PAL.slateDark} />
-        {[30, 44, 76, 90].map((cx) => <circle key={cx} cx={cx} cy={95} r="4.6" fill={PAL.slate} />)}
-        {/* The body: a long carriage with a sloping nose to the right */}
-        <path d="M20 48H82Q96 48 104 62L110 78Q111.4 86 104 86H20Q18 86 18 84V50Q18 48 20 48Z" fill={PAL.yellow} />
-        <path d="M18 78H110.4Q111 86 104 86H20Q18 86 18 84Z" fill={PAL.yellowShade} />
-        <path d="M18 70H108L109.4 74.6H18Z" fill={PAL.blue} />
-        {/* Windows, the door, the cab window and the head light */}
-        {[24, 40, 56].map((x) => <rect key={x} x={x} y="54" width="12" height="10" rx="1.4" fill={PAL.slateDark} />)}
-        <rect x="72" y="53" width="8" height="25" rx="1" fill={PAL.yellowShade} />
-        <path d="M86 53H90Q97 54 101 64H86Z" fill={PAL.slateDark} />
-        <circle cx="106" cy="81" r="2.2" fill={PAL.white} />
-        <Shine d="M24 51H66" width={2.4} opacity={0.6} color={PAL.yellowShine} />
-      </Move>
-    </g>
-  ),
+  'w.eitje': () => eitje(),
+  'w.alseentrein': alsEenTrein,
 
   // "de handen uit de mouwen": the hands out of the sleeves (to get going, work hard) — round 8
   // (5 December 2026), the meaning as a scene: Bram, ready to start, rolls up the sleeve of his raised
   // forearm (an arrow along it shows the sleeve going up); beside him the stack of work waiting.
   'w.mouwen': () => (
-    <g>
-      <Ground cx={92} cy={105} rx={20} ry={3.6} />
-      <Box x={76} y={80} w={26} h={24} depth={8} />
-      <Box x={78} y={58} w={24} h={22} depth={8} />
-      <Bust who="bram" x={40} y={126} scale={0.66} expr="pleased" />
-      <g transform="translate(70 62) scale(0.6) translate(-70 -62)">
-        <RolledArm x={70} y={62} rotate={14} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueLight, PAL.blue]} mirror />
-      </g>
-      <Arrow from={[58, 58]} to={[62, 36]} color={PAL.sky} width={5} head={9} />
-    </g>
+    <Film ms={3400} draw={(t) => {
+      // Turn by turn the sleeve goes up his arm: the hand pushes it on
+      const op = -15 * (1 - (zacht(t, 0.1, 0.4) + zacht(t, 0.52, 0.86)) / 2);
+      return (
+        <g>
+          {/* He rolls up his sleeve: to work */}
+          <Bust who="bram" x={50} y={124} scale={0.9} expr="pleased" reach={[
+            { side: 'r', x: 97, y: 88, rotate: 2, scale: 0.8, elbow: [93, 109], keep: true, ownHand: (
+              <>
+                <Onderarm from={[95.6, 94]} to={[98.6, 60]} pose="fist" bend={3} scale={0.72} skin={SKIN.bram} full={1.6} />
+                {/* The sleeve rolled up in two turns round the arm */}
+                <path d={`M87 ${r1(88 + op)}L106 ${r1(88 + op)}L107 100H85Z`} fill={PAL.blueLight} />
+                  <g strokeLinejoin="round" transform={`translate(${r1(-op * 0.05)} ${r1(op)})`}>
+                  <path d="M86 86.6Q96 91 106 87.4L105.6 95.4Q95.6 99.6 85.6 94.6Z" fill={PAL.blueShade} stroke={PAL.blueShade} strokeWidth="3" />
+                  <path d="M86.6 82.4Q96.4 86.6 106 83L105.8 89.4Q96 93.4 86.2 88.8Z" fill={PAL.blueLight} stroke={PAL.blueLight} strokeWidth="3" />
+                  <path className="pic-fine" d="M88 87.8Q96 91 104 88.4" fill="none" stroke={PAL.blueShade} strokeWidth="1.2" />
+                </g>
+              </>
+            ) },
+            { side: 'l', pose: 'rand', x: 70, y: r1(98 + op), rotate: 72, scale: 0.72, mirror: true, elbow: [27, 124] },
+          ]} />
+        </g>
+      );
+    }} />
   ),
 
   // "een handje helpen": to lend a little hand (to help a bit) — round 8 (5 December 2026): Bram lifts
@@ -133,12 +76,18 @@ export default {
   'w.handje': () => (
     <g>
       <Ground cx={64} cy={105} rx={46} ry={4} />
-      <Move kind="from" dy={16} once>
-        <Box x={44} y={46} w={34} h={22} depth={10} />
-      </Move>
-      <Figure who="bram" x={30} y={104} s={0.94} step={0.2} expr="neutral" near={[[18, -58], [28, -62]]} far={[[6, -58], [20, -64]]} />
-      <Figure who="jada" x={100} y={104} s={0.88} step={0.2} left expr="pleased" near={[[16, -58], [22, -62]]} />
-      <Arrow from={[60, 38]} to={[60, 8]} color={PAL.sky} width={6} head={10} />
+      <Film ms={2400} draw={(t) => {
+        // The hands go up together, the box on them
+        const d = 9 * (1 - zacht(t, 0.2, 0.9));
+        return (
+          <>
+            <g transform={`translate(0 ${r1(d)})`}><Box x={41.5} y={41} w={34} h={22} depth={10} /></g>
+            <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[7 + d * 0.1, -55 + d * 0.3], [11, -46 + d * 1.06]]} far={[[12, -55 + d * 0.3], [15, -46.5 + d * 1.06]]} />
+            <Figure who="jada" x={96} y={104} s={0.88} step={0.2} left expr="pleased" near={[[8 + d * 0.1, -56 + d * 0.3], [14, -47 + d * 1.13]]} far={[[12, -57 + d * 0.3], [16.5, -48.5 + d * 1.13]]} />
+          </>
+        );
+      }} />
+      <Arrow from={[60, 32]} to={[60, 6]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 
@@ -148,9 +97,9 @@ export default {
   'w.knie': () => (
     <g>
       <Ground cx={62} cy={103} rx={50} ry={4} />
-      <Pose who="bram" x={36} y={74} s={1.16} lean={32} expr="pleased" gaze={[1, 0.4]}
+      <Pose who="bram" x={36} y={74} s={1.16} lean={62} expr="pleased" gaze={[1, 0.4]}
         near={[[7, 21], [-14, 21.6]]} far={[[21, -1], [22, 20.4]]} nearFoot={160}
-        nearArm={[[30, -3], [38, 15]]} farArm={[[24, -5], [31, 12]]}
+        nearArm={[[31, -2], [33.6, 12.4]]} farArm={[[27, -3], [27, 11]]}
       >
         {/* The tile he lays, in the row */}
         <path d="M28 25L33 19.6H56L51 25Z" fill={PAL.paper} />
@@ -159,10 +108,9 @@ export default {
         <path d="M2.6 15.6Q7.6 12.6 12.4 16.4L12.6 24.2Q7.6 25.6 2.8 24.2Z" fill={PAL.orange} />
         <path d="M9.6 14.8Q12.4 16 12.4 18.6L12.6 24.2Q11 24.8 9.8 24.8Z" fill={PAL.orangeShade} />
       </Pose>
-      <Tick x={96} y={30} r={17} />
+      <circle cx="45" cy="95" r="13.6" fill="none" stroke={PAL.yellow} strokeWidth="4.4" />
     </g>
   ),
-
 
   // "voor de bakker": for the baker (done, sorted) — round 8 (5 December 2026), the meaning as a scene:
   // Bram stands with his arms folded and a satisfied smile, and a big tick beside him: that is sorted.
@@ -182,21 +130,23 @@ export default {
   // pulls its rope down; it rings.
   // On the intro card: the hand pulls down along the rope, then the bell's ringing lines appear.
   'w.aandebel': () => (
-    <g>
-      <rect x="26" y="10" width="64" height="9" rx="3" fill={PAL.wood} />
-      <rect x="54" y="16" width="8" height="8" fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[82, 44, 14, 30]}>
-        <path d="M58 20C71 20 74 32 74 42C74 52 78 57 86 62H30C38 57 42 52 42 42C42 32 45 20 58 20Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="27" y="59" width="62" height="7" rx="3.5" fill={PAL.yellowShade} />
-      <Shine d="M49 28Q46 36 46 46" color={PAL.yellowShine} width={3.5} opacity={0.8} />
-      <circle cx="58" cy="70" r="5.5" fill={PAL.slate} />
-      {/* The rope, pulled down by a hand */}
-      <path d="M58 72V108" stroke={PAL.card} strokeWidth="5" strokeLinecap="round" />
-      <path d="M56 78l4 3M56 85l4 3M56 92l4 3" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-      <Move kind="from" dy={-18}>
-        <Hand pose="hold" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      </Move>
+    <g transform="translate(12 0) scale(.8)">
+      {belbalk()}
+      <Film ms={3600} draw={(t) => {
+        // She pulls the rope, three times: the bell swings on its strap and the clapper strikes
+        const u = Math.min(1, (1 - t) * 4) * zacht(t, 0, 0.12);
+        const h = 13 * u * Math.sin(t * Math.PI * 6);
+        const trek = 5 * u * Math.sin(t * Math.PI * 6 + 0.6);
+        return (
+          <>
+      <g transform={`translate(0 ${r1(trek)}) rotate(${r1(h * 1.4)} 58 118)`}>{belTouw()}</g>
+      <g transform={`rotate(${r1(-h)} 58 26)`}>{scheepsbel()}</g>
+      <g transform={`translate(0 ${r1(trek)})`}>
+        <Vat v="kam" op={[58, 116]} as={90} s={1.05} arm={[4, 60]} wie={{ skin: SKIN.amina, kleur: [PAL.purple, PAL.purpleShade] }} />
+      </g>
+          </>
+        );
+      }} />
       <Move kind="show">
         <Motion x={58} y={42} dir={180} spread={50} n={2} len={9} gap={26} color={PAL.orange} width={3.6} />
         <Motion x={58} y={42} dir={0} spread={50} n={2} len={9} gap={26} color={PAL.orange} width={3.6} />
@@ -214,11 +164,10 @@ export default {
       <Ground cx={58} cy={105} rx={34} ry={4} />
       <Pose who="jada" x={54} y={64} s={1.02} lean={24} tilt={18} emotion="sad"
         near={[[8, 20], [9, 40.5]]} far={[[-2, 21], [-8, 39]]} farFoot={14}
-        nearArm={[[20, -8], [24, 10]]} farArm={[[12, -8], [16, 10]]} />
+        nearArm={[[14, -14], [15, -1]]} farArm={[[20, -9], [22, 3]]} />
       <path d="M92 28Q96 34 96 36A4 4 0 0 1 88 36Q88 34 92 28Z" fill={PAL.ice} />
       <path d="M100 42Q103 46.6 103 48A3 3 0 0 1 97 48Q97 46.6 100 42Z" fill={PAL.ice} />
       <path d="M66 14Q69 18.6 69 20A3 3 0 0 1 63 20Q63 18.6 66 14Z" fill={PAL.ice} />
-      <Motion x={22} y={92} dir={180} spread={30} n={2} len={8} gap={4} color={PAL.line} width={3} />
     </g>
   ),
 
@@ -226,21 +175,10 @@ export default {
   // away) — a house whose green front door tips over into the dark doorway.
   'w.deur': () => (
     <g>
-      <Ground cx={60} cy={105} rx={46} ry={4} />
-      <path d="M12 52L60 14L108 52Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="4" strokeLinejoin="round" />
-      <Shade color={PAL.clayShade} opacity={1} at={[106, 76, 14, 40]}>
-        <rect x="20" y="48" width="80" height="56" rx="2" fill={PAL.clay} />
-      </Shade>
-      <rect x="28" y="58" width="16" height="14" rx="2" fill={PAL.ice} />
-      <rect x="44" y="60" width="32" height="44" rx="2" fill={PAL.slateDark} />
-      {/* The door, falling in: tilted round its bottom left corner */}
-      <g transform="rotate(24 46 104)">
-        <rect x="46" y="62" width="28" height="42" rx="2" fill={PAL.green} />
-        <rect x="64" y="62" width="10" height="42" rx="2" fill={PAL.greenShade} />
-        <circle cx="68" cy="84" r="2.6" fill={PAL.yellow} />
-      </g>
-      <path d="M80 56Q90 60 94 70" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
-      <path d="M86 50Q98 56 102 68" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
+      <Ground cx={58} cy={104} rx={48} ry={5} />
+      <Huis x={56} y={101} s={1.36}>{deurInHuis}</Huis>
+      <path d="M8 92Q2 100 6 110" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
+      <path d="M66 106Q70 112 66 118" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
     </g>
   ),
 
@@ -251,7 +189,7 @@ export default {
     <g>
       {/* His finger up, the arm from the shoulder (6 December 2026) */}
       <Bust who="henk" x={42} y={124} scale={0.72} talk bold reach={[{ side: 'r', pose: 'point', x: 86, y: 90, rotate: 4, scale: 0.58, elbow: [87, 116] }]} />
-      <Bubble x={70} y={8} w={40} h={36} tail="left">
+      <Bubble x={70} y={8} w={40} h={36} naar={[55.1, 81.1, 80]} zak={13.5}>
         <ExclaimMark x={90} y={26} size={26} />
       </Bubble>
     </g>
@@ -264,7 +202,6 @@ export default {
   // drawn under the cloud, so they come out from behind it.
   'w.pijpenstelen': () => (
     <g>
-      <Bust who="bram" x={60} y={128} scale={0.6} emotion="sad" />
       <Move kind="from" dy={-26}>
         <g stroke={PAL.sky} strokeWidth="3" strokeLinecap="round">
           {[14, 24, 34, 44, 54, 64, 74, 84, 94, 104].map((x, i) => (
@@ -272,39 +209,16 @@ export default {
           ))}
         </g>
       </Move>
-      <g>
-        <circle cx="38" cy="28" r="15" fill={PAL.slate} />
-        <circle cx="62" cy="20" r="18" fill={PAL.slate} />
-        <circle cx="84" cy="30" r="14" fill={PAL.slate} />
-        <rect x="18" y="28" width="86" height="18" rx="4" fill={PAL.slate} />
-        <rect x="20" y="40" width="82" height="6" rx="2" fill={PAL.slateDark} />
-      </g>
-      <Shine d="M28 26Q30 18 38 15" color={PAL.steel} width={3.5} opacity={0.8} />
+      {/* In front of the rain: no stroke over his face */}
+      <Bust who="bram" x={60} y={128} scale={0.6} emotion="sad" />
+      <Wolk x={14} y={2} w={92} h={44} fill={PAL.slate} shade={PAL.slateDark} />
     </g>
   ),
 
   // "een hart onder de riem": a heart under the belt (kind words) — a red heart tucked
   // behind the belt of work trousers.
   'w.hart': () => (
-    <g>
-      {/* Trousers, waist up */}
-      <Shade color={PAL.navyShade} opacity={1} at={[110, 80, 16, 40]}>
-        <path d="M20 54H100L104 108H66L60 86L54 108H16Z" fill={PAL.navy} strokeLinejoin="round" stroke={PAL.navy} strokeWidth="3" />
-      </Shade>
-      <path d="M60 74V86" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-      <path d="M26 74Q34 82 40 74" fill="none" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-      {/* The heart, tucked under the belt */}
-      <path d={heart(80, 56, 46)} fill={PAL.redShade} transform="translate(1 2)" />
-      <path d={heart(80, 56, 46)} fill={PAL.red} />
-      <Shine d="M66 44Q67 38 72 37" width={3.4} opacity={0.6} />
-      {/* Belt with buckle */}
-      <rect x="12" y="56" width="96" height="16" rx="3" fill={PAL.brown} />
-      <path d="M16 60H106" stroke={PAL.wood} strokeWidth="1.4" strokeLinecap="round" opacity=".8" />
-      <rect x="28" y="52" width="24" height="24" rx="4" fill={PAL.yellow} />
-      <rect x="33" y="57" width="14" height="14" rx="2" fill={PAL.brown} />
-      <rect x="38" y="62" width="9" height="4" rx="2" fill={PAL.yellowShade} />
-      <circle cx="98" cy="64" r="2" fill={PAL.slateDark} />
-    </g>
+    <g>{hartRiem()}</g>
   ),
 
   /* ---------------------------------------------------------------------------------------
@@ -315,22 +229,12 @@ export default {
   // well) — a sailboat on the water with an eye in its sail.
   'zg.zeil': () => (
     <g>
-      {/* Water */}
-      <path d="M10 98Q20 93 30 98T50 98T70 98T90 98T110 98V106H10Z" fill={PAL.sky} />
-      {/* Sails */}
-      <Shade color={PAL.paperShade} opacity={1} at={[96, 70, 18, 40]}>
-        <path d="M62 12L62 80H102Z" fill={PAL.paper} stroke={PAL.paper} strokeWidth="4" strokeLinejoin="round" />
-      </Shade>
-      <path d="M56 22L56 80H28Z" fill="#e3f5ff" stroke="#e3f5ff" strokeWidth="4" strokeLinejoin="round" />
-      <rect x="57" y="10" width="5" height="76" rx="2" fill={PAL.wood} />
+      {zeilbootje()}
       {/* The eye in the sail, looking out */}
       <path d="M64 58Q74 46 86 58Q74 70 64 58Z" fill={PAL.white} />
       <path d="M64 58Q74 46 86 58" fill="none" stroke={PAL.ink} strokeWidth="2.4" strokeLinecap="round" />
       <circle cx="77" cy="58" r="5" fill={PAL.sky} />
       <circle cx="78" cy="58" r="2.4" fill={PAL.ink} />
-      {/* Hull */}
-      <path d="M20 84H106L94 100H32Z" fill={PAL.red} stroke={PAL.red} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M26 90H101" stroke={PAL.redShade} strokeWidth="4" strokeLinecap="round" />
     </g>
   ),
 
@@ -338,8 +242,8 @@ export default {
   // with the red high.
   'zg.lekker': () => (
     <g>
-      <Bust who="bram" x={46} y={122} scale={0.74} emotion="sick" tilt={-8} bold />
-      <Thermometer x={94} y={100} h={70} />
+      <Bust who="bram" x={46} y={122} scale={0.74} emotion="sick" tilt={-8} bold bare trui={[PAL.ice, PAL.blueLight]} />
+      <Thermometer x={98} y={104} h={80} stand={0.9} />
       <Motion x={94} y={28} dir={-90} spread={90} n={3} len={6} gap={6} color={PAL.red} width={3.4} />
     </g>
   ),
@@ -369,24 +273,7 @@ export default {
   // a tangled thread hanging out.
   'zg.pluis': () => (
     <g>
-      <Ground cx={56} cy={100} rx={32} ry={5} />
-      <Shade color={PAL.purpleShade} opacity={1} at={[92, 76, 22, 36]}>
-        <circle cx="54" cy="60" r="36" fill={PAL.purple} />
-      </Shade>
-      <g fill="none" stroke={PAL.purpleShade} strokeWidth="2.4" strokeLinecap="round">
-        <path d="M26 44Q54 28 84 48" />
-        <path d="M20 62Q54 42 90 66" />
-        <path d="M26 82Q56 60 86 84" />
-        <path d="M44 26Q30 58 46 94" />
-      </g>
-      <g fill="none" stroke={PAL.purpleLight} strokeWidth="2.6" strokeLinecap="round">
-        <path d="M34 34Q42 30 48 36Q42 44 52 46" />
-        <path d="M60 30Q70 24 76 32" />
-      </g>
-      {/* Fluff sticking out and a loose, tangled thread */}
-      <path d="M40 22L36 14M58 22L60 13M74 28L80 20" stroke={PAL.purpleLight} strokeWidth="3" strokeLinecap="round" />
-      <path d="M86 74Q104 74 102 88Q100 100 88 96Q78 92 88 86Q98 82 104 96Q107 104 96 106" fill="none" stroke={PAL.purple} strokeWidth="3.4" strokeLinecap="round" />
-      <Shine d="M30 52Q32 40 40 34" width={3.5} opacity={0.4} />
+      {wolbol()}
     </g>
   ),
 
@@ -430,18 +317,7 @@ export default {
   // twinkles all round.
   'zg.temooi': () => (
     <g>
-      <Ground cx={60} cy={105} rx={40} ry={5} />
-      <Shade color={PAL.purpleShade} opacity={1} at={[96, 80, 12, 30]}>
-        <rect x="26" y="56" width="68" height="48" rx="3" fill={PAL.purple} />
-      </Shade>
-      <rect x="22" y="44" width="76" height="16" rx="3" fill={PAL.purpleLight} />
-      <rect x="53" y="44" width="14" height="60" fill={PAL.yellow} />
-      <rect x="61" y="44" width="6" height="60" fill={PAL.yellowShade} />
-      {/* Bow */}
-      <path d="M60 44Q42 22 36 34Q32 46 60 44Z" fill={PAL.yellow} />
-      <path d="M60 44Q78 22 84 34Q88 46 60 44Z" fill={PAL.yellowShade} />
-      <circle cx="60" cy="43" r="5" fill={PAL.yellowLight} />
-      <Shine d="M30 66V86" width={3.4} opacity={0.4} />
+      {geschenk()}
       <Sparkle x={98} y={22} r={10} />
       <Sparkle x={18} y={26} r={7} />
       <Sparkle x={106} y={58} r={5} />
@@ -456,9 +332,10 @@ export default {
       <Ground cx={60} cy={105} rx={46} ry={4} />
       <Clock cx={98} cy={20} r={11} hour={8} minute={55} />
       <Figure who="bram" x={58} y={104} s={0.96} step={1} expr="neutral"
-        near={[[19, -60], [26, -66]]} far={[[6, -60], [22, -70]]}>
-        <rect x="14" y="-82" width="22" height="18" rx="1.4" fill={PAL.card} />
-        <rect x="28" y="-82" width="8" height="18" rx="1.4" fill={PAL.cardShade} />
+        near={[[-1, -59], [11, -55]]} far={[[11, -59], [22, -54.500]]}>
+        <rect x="8" y="-72" width="22" height="18" rx=".8" fill={PAL.card} />
+        <rect x="23" y="-72" width="7" height="18" rx=".8" fill={PAL.cardShade} />
+        <rect x="13.500" y="-72" width="4.500" height="6" fill={PAL.tape} />
       </Figure>
       {/* The box that falls off behind him */}
       <g transform="rotate(-30 22 50)">
@@ -492,21 +369,7 @@ export default {
   // "de klant is koning": the customer is king — a golden crown with jewels.
   'zg.koning': () => (
     <g>
-      <Ground cx={60} cy={100} rx={40} ry={5} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[100, 64, 18, 40]}>
-        <path d="M18 36L38 58L60 28L82 58L102 36L96 86H24Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="4" strokeLinejoin="round" />
-      </Shade>
-      <rect x="22" y="80" width="76" height="16" rx="4" fill={PAL.yellowShade} />
-      <circle cx="18" cy="34" r="6" fill={PAL.yellowLight} />
-      <circle cx="60" cy="25" r="7" fill={PAL.yellowLight} />
-      <circle cx="102" cy="34" r="6" fill={PAL.yellowLight} />
-      <circle cx="60" cy="66" r="7" fill={PAL.red} />
-      <circle cx="38" cy="72" r="5" fill={PAL.sky} />
-      <circle cx="82" cy="72" r="5" fill={PAL.green} />
-      <circle cx="40" cy="88" r="3.2" fill={PAL.yellowLight} />
-      <circle cx="60" cy="88" r="3.2" fill={PAL.yellowLight} />
-      <circle cx="80" cy="88" r="3.2" fill={PAL.yellowLight} />
-      <Shine d="M30 54L28 68" color={PAL.yellowShine} width={3.5} opacity={0.8} />
+      {kroon()}
       <Sparkle x={100} y={14} r={7} />
     </g>
   ),
@@ -515,26 +378,9 @@ export default {
   'zg.tijdgeld': () => (
     <g>
       <Ground cx={60} cy={106} rx={44} ry={4} />
-      {/* The stack of coins in front, bottom left */}
-      {[100, 92, 84].map((y) => (
-        <g key={y}>
-          <ellipse cx="30" cy={y + 3} rx="18" ry="6" fill={PAL.yellowShade} />
-          <rect x="12" y={y - 2} width="36" height="5" fill={PAL.yellowShade} />
-          <ellipse cx="30" cy={y - 2} rx="18" ry="6" fill={PAL.yellow} />
-        </g>
-      ))}
-      {/* The coin-clock, standing on its edge */}
-      <circle cx="70" cy="58" r="38" fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[112, 56, 18, 50]}>
-        <circle cx="66" cy="56" r="38" fill={PAL.yellow} />
-      </Shade>
-      <circle cx="66" cy="56" r="29" fill={PAL.yellowLight} />
-      <path d="M66 31V36M91 56H86M66 81V76M41 56H46" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M66 56V37M66 56L80 64" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
-      <circle cx="66" cy="56" r="4" fill={PAL.ink} />
-      <Shine d="M36 44A32 32 0 0 1 52 24" color={PAL.yellowShine} width={4} opacity={0.8} />
+      {muntklok()}
+      <MuntStapel cx={30} base={105} n={3} rx={18} />
       <Sparkle x={104} y={16} r={8} />
-      <ellipse cx="30" cy="82" rx="10" ry="3" fill={PAL.yellowLight} opacity=".8" />
     </g>
   ),
 
@@ -543,18 +389,18 @@ export default {
   // empty, the last coin drops out; beside her a calendar page whose last day, the end of the month, is still far off.
   'zg.eindjes': () => (
     <g>
-      <Bust who="amina" x={36} y={124} scale={0.62} emotion="worried" />
-      {/* The calendar, the month's last day ringed */}
-      <Calendar x={76} y={14} w={34} h={36} mark={11} />
-      {/* The wallet held open upside down: empty, the last coin dropping out */}
-      <path d="M66 58H106Q108 58 108 60V84Q108 86 106 86H66Q64 86 64 84V60Q64 58 66 58Z" fill={PAL.brown} stroke="#8a5a36" strokeWidth="2.4" paintOrder="stroke" />
-      <path d="M64 66H108" stroke="#4e2c16" strokeWidth="2" />
-      <path d="M70 86L74 92H98L102 86Z" fill="#4e2c16" />
-      <rect x="92" y="70" width="10" height="8" rx="1" fill={PAL.brass} />
-      <circle cx="86" cy="101" r="5.6" fill={PAL.yellowShade} />
-      <circle cx="85.4" cy="100.4" r="5" fill={PAL.yellow} />
-      <path d="M78 96L76 93M94 96L96 93" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <Hand pose="hold" x={64} y={96} rotate={30} scale={0.44} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* She holds her wallet open upside down: empty, the last coin dropping out */}
+      <Calendar x={78} y={10} w={34} h={36} mark={11} />
+      <Bust who="amina" x={36} y={124} scale={0.66} emotion="worried" reach={[{ side: 'r', pose: 'vel', x: 73, y: 95, rotate: 12, scale: 0.5, elbow: [64, 116], keep: true, hold: (
+        <g transform="translate(18.500 16) rotate(6 86 72) scale(.74)">
+          <path d="M66 58H106Q108 58 108 60V84Q108 86 106 86H66Q64 86 64 84V60Q64 58 66 58Z" fill={PAL.brown} stroke="#8a5a36" strokeWidth="2.4" paintOrder="stroke" />
+          <path d="M64 66H108" stroke="#4e2c16" strokeWidth="2" />
+          <path d="M70 86L74 92H98L102 86Z" fill="#4e2c16" />
+          <rect x="92" y="70" width="10" height="8" rx="1" fill={PAL.brass} />
+          <circle cx="88" cy="101" r="5.6" fill={PAL.yellowShade} />
+          <circle cx="87.4" cy="100.4" r="5" fill={PAL.yellow} />
+        </g>
+      ) }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

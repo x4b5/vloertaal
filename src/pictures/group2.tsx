@@ -1,6 +1,12 @@
+import { langzaam } from './echt/eerste';
 import type { JSX } from 'react';
-import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
-import { Bust, Figure } from './bust';
+import { Greep } from './greep';
+import { CurveArrow } from './kitMeer';
+import { QuestionMark, Ground, Move, PAL, Shade, Shine, SKIN } from './kit';
+import { Bubble } from './kitMeer';
+import { Bust } from './bust';
+import { Pose } from './poses';
+import { wc } from './echt/eerste';
 
 /** Word pictures, group 2 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -9,23 +15,27 @@ export default {
   // with both palms up; a question in her bubble
   'w.begrijpniet': () => (
     <g>
-      <Bust who="amina" x={42} y={116} scale={0.62} emotion="confused" arms="shrug" tilt={9} bold />
-      <Bubble x={62} y={8} w={48} h={40} tail="left">
-        <QuestionMark x={86} y={28} size={30} color={PAL.sky} />
+      <Bust who="amina" x={56} y={122} scale={0.62} emotion="confused" reach={[
+        { side: 'l', pose: 'side', x: 24, y: 92, rotate: -50, scale: 0.5, mirror: true, elbow: [28, 114] },
+        { side: 'r', pose: 'side', x: 89, y: 92, rotate: 50, scale: 0.5, elbow: [84, 114] },
+      ]} tilt={9} bold />
+      <Bubble x={68} y={5} w={44} h={36} naar={[69.7, 85, 80.8]} zak={13.5}>
+        <QuestionMark x={90} y={23} size={27} color={PAL.sky} />
       </Bubble>
     </g>
   ),
 
   // "nog een keer": one more time — Jada cups her hand to her ear: "say it again?"
+  // On the intro card the sound comes to the ear again and again.
   'w.nogeenkeer': () => (
     <g>
       {/* Hand cupped behind the ear, the elbow down and out (6 December 2026) */}
-      <Bust who="jada" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', x: 67, y: 90, rotate: -12, scale: 0.62, mirror: true, elbow: [86, 112] }]} />
+      <Bust who="jada" look="l" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', pose: 'side', mirror: true, x: 59.5, y: 88, rotate: 20, scale: 0.56, elbow: [76, 118] }]} />
       {/* Sound arriving at the ear */}
-      <path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
+      <Move kind="pulse" dx={12}><path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" /></Move>
       {/* Her question: "again?" — a bubble with a loop-back arrow */}
-      <Bubble x={64} y={8} w={48} h={30} tail="left">
-        <CurveArrow from={[103, 30]} to={[76, 28]} bend={-13} color={PAL.sky} width={5} head={10} />
+      <Bubble x={2} y={8} w={48} h={30} naar={[32.9, 74.3, 20]}>
+        <CurveArrow from={[41, 30]} to={[14, 28]} bend={-13} color={PAL.sky} width={5} head={10} />
       </Bubble>
     </g>
   ),
@@ -33,27 +43,7 @@ export default {
   // "langzaam": slowly — a snail creeping along the floor. On the intro card (docs/tekenstijl.md
   // "Beweging") it creeps a little way in 2 s: the same slide as the shoe of "snel", four times
   // slower. (Both keep their own still picture, so the two stay apart in a picture choice.)
-  'w.langzaam': () => (
-    <g>
-      <Ground cx={58} cy={100} rx={44} ry={4.5} />
-      <Move kind="slow" dx={-20}>
-        {/* Body with two eye stalks */}
-        <path d="M12 100Q12 90 24 90H84Q94 90 98 80L102 66Q104 60 109 62Q113 64 111 70L106 92Q104 100 94 100Z" fill={PAL.lime} />
-        <path d="M100 66L94 48M106 64L108 46" stroke={PAL.lime} strokeWidth="4" strokeLinecap="round" />
-        <circle cx="94" cy="47" r="5.4" fill={PAL.lime} />
-        <circle cx="108" cy="45" r="5.4" fill={PAL.lime} />
-        <circle cx="95" cy="47" r="3" fill={PAL.ink} />
-        <circle cx="109" cy="45" r="3" fill={PAL.ink} />
-        <path d="M18 99H100" stroke={PAL.leaf} strokeWidth="2.4" strokeLinecap="round" />
-        {/* Shell */}
-        <Shade color={PAL.cardDark} opacity={1} at={[90, 72, 18, 36]}>
-          <circle cx="58" cy="62" r="30" fill={PAL.card} />
-        </Shade>
-        <path d="M58 62m0 -5a5 5 0 1 1 -5 5a11 11 0 0 1 11 -11a17 17 0 0 1 17 17a23 23 0 0 1 -23 23" fill="none" stroke={PAL.cardShade} strokeWidth="4.5" strokeLinecap="round" />
-        <Shine d="M36 52Q40 40 52 35" width={4} />
-      </Move>
-    </g>
-  ),
+  'w.langzaam': langzaam,
 
   // "helpen": to help — someone helps someone up: Amina sits low on the floor and reaches up, Bram
   // stands over her and takes her hand; their hands meet in the middle (round 8, the owner, 20 December
@@ -62,12 +52,19 @@ export default {
   'w.helpen': () => (
     <g>
       <Ground cx={60} cy={112} rx={50} />
-      <Move kind="from" dy={8} once>
-        <Bust who="amina" x={30} y={138} scale={0.6} expr="disappointed" reach={[{ side: 'r', pose: 'side', x: 50, y: 76, rotate: 40, scale: 0.4, elbow: [40, 106] }]} />
+      {/* Amina sits on the floor, as big as Bram: her leg out behind, the near knee up (23 December
+          2026: she was a head and shoulders nearly twice his size) */}
+      {/* Bram bends to her, so his arm keeps its own length */}
+      <Pose who="bram" x={97} y={65.4} s={1.04} left lean={24} expr="pleased" gaze={[1, 0.8]}
+        near={[[6.6, 21], [4.4, 40.6]]} far={[[-4, 21.4], [-9.6, 39.6]]} farFoot={4}
+        hand={false} nearArm={[[27, -9], [35.4, 1]]} farArm={[[-4, -21], [-9, -9]]} />
+      <Move kind="turn" turn={-3} at={[28, 108]} once>
+        <Pose who="amina" x={28} y={104.6} lean={-3} tilt={4} s={1} expr="neutral" gaze={[1, -1]} thighFront
+          far={[[15, 0], [30, 3.4]]} farFoot={-62} near={[[15.6, -15.4], [19.4, 3]]}
+          farArm={[[-14.6, -13], [-16.4, 0.6]]} hand={false} nearArm={[[17, -20.4], [22, -28.4]]} />
+        {/* Their hands hold each other, from her wrist to his */}
+        <Greep from={[50.6, 76.6]} to={[60.4, 66.6]} left={SKIN.amina} right={SKIN.bram} />
       </Move>
-      <Figure who="bram" x={88} y={112} s={1.04} step={0.3} left expr="pleased" near={[[14, -57], [32, -41]]} />
-      {/* Their hands clasped: the kit's handshake, turned up the line from her hand to his */}
-      <Handshake x={53} y={71} s={0.4} rotate={-48} left={SKIN.amina} right={SKIN.bram} />
     </g>
   ),
 
@@ -86,23 +83,5 @@ export default {
   ),
 
   // "de wc": the toilet — a white toilet bowl with its cistern
-  'w.wc': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={34} ry={5} />
-      {/* Cistern */}
-      <rect x="30" y="12" width="56" height="34" rx="6" fill={PAL.paperShade} />
-      <rect x="30" y="12" width="46" height="34" rx="6" fill={PAL.paper} />
-      <rect x="62" y="8" width="14" height="7" rx="3" fill={PAL.steel} />
-      {/* Pedestal */}
-      <path d="M42 70H78L74 100Q74 104 70 104H50Q46 104 46 100Z" fill={PAL.paperShade} />
-      <path d="M42 70H66L64 104H50Q46 104 46 100Z" fill={PAL.paper} />
-      {/* Bowl and seat */}
-      <path d="M20 58H98Q98 80 74 84H44Q20 80 20 58Z" fill={PAL.mist} />
-      <path d="M20 58H86Q84 78 64 84H44Q20 80 20 58Z" fill={PAL.paper} />
-      <rect x="16" y="48" width="86" height="12" rx="6" fill={PAL.sky} />
-      <rect x="16" y="54" width="86" height="6" rx="3" fill={PAL.skyShade} />
-      <Shine d="M26 66Q30 76 40 79" width={3.5} color={PAL.mist} opacity={1} />
-      <Shine d="M36 18H54" width={3.5} color={PAL.white} opacity={1} />
-    </g>
-  ),
+  'w.wc': wc,
 } as Record<string, () => JSX.Element>;

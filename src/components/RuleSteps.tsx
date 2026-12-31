@@ -16,6 +16,7 @@ import { learnerVoice, voiceFor, type VoiceRef } from '../lib/voices';
 import { Character, MeAvatar, useTalking } from './Characters';
 import { type Answer, ChoiceGrid, moodFor, reactClass, SayAloudLine, useSayAloud } from './Exercises';
 import { CheckIcon, InfoIcon } from './Icons';
+import { SourceNote } from './SourceNote';
 import { SpeakButton } from './SpeakButton';
 import { SpokenWords } from './SpokenWords';
 import { SpeedSlider } from './SpeedSlider';
@@ -186,6 +187,7 @@ export function RuleCard({ ex, lang, onAnswer }: RuleProps<'rule'>) {
       {/* Where to ask for your own situation: a text block with its own speaker. */}
       {advice && <p className="rule-advice" lang="nl"><InfoGlyph /><span className="rule-advice-text">{advice}</span><Say text={advice} lang={lang} /></p>}
       {stale && <p className="rule-advice rule-stale" lang="nl" role="note">{stale}</p>}
+      <SourceNote id={step.id} lang={lang} />
     </div>
   );
 }

@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Pedes desculpa pelo teu neerlandês e começas a trabalhar.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Aqui, os chefes esperam perguntas. É melhor perguntar duas vezes do que cometer um erro.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'As regras de segurança são para todos',
-    'c.gear.b': 'As regras sobre capacetes, sapatos e luvas não são uma sugestão: toda a gente as cumpre, também o chefe. O teu empregador tem de te dar o equipamento de proteção de que precisas, de graça. Equipamento que não serve não te protege bem. Por isso, pede o teu tamanho: "Heb je dit ook in mijn maat?"',
+    'c.gear.b': 'As regras sobre capacetes, sapatos e luvas não são uma sugestão: toda a gente as cumpre, também o chefe. Tira anéis, colares e brincos antes de trabalhares numa máquina: podem ficar presos. O teu empregador tem de te dar o equipamento de proteção de que precisas, de graça. Equipamento que não serve não te protege bem. Por isso, pede o teu tamanho: "Heb je dit ook in mijn maat?"', // sieraden: nieuw, nalezen
     'c.gear.p': 'As minhas luvas estão estragadas. Onde arranjo umas novas?',
     'c.gear.s': 'As tuas luvas estão rasgadas. O que fazes?',
     'c.gear.o1': 'Pedes luvas novas ao teu chefe.',
@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Primeiro vais buscar o casaco e o telemóvel ao cacifo.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'O fumo espalha-se depressa, por isso sais logo. As tuas coisas podem esperar. No ponto de encontro contam toda a gente: assim ninguém tem de te procurar lá dentro.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Comunica todos os acidentes',
-    'c.accident.b': 'Conta ao teu chefe ou ao BHV’er (o socorrista da empresa) todos os acidentes, também os pequenos. Trabalhas através de uma agência? Avisa também a agência. Numa emergência, liga primeiro para o 112. A empresa onde o acidente aconteceu tem de comunicar um acidente grave à Nederlandse Arbeidsinspectie (também se trabalhas através de uma agência): quando alguém morre, fica com lesões para a vida ou tem de ficar no hospital. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.',
+    'c.accident.b': 'Conta ao teu chefe ou ao BHV’er (o socorrista da empresa) todos os acidentes, também os pequenos. Trabalhas através de uma agência? Avisa também a agência. Numa emergência, liga primeiro para o 112. A empresa onde o acidente aconteceu tem de comunicar um acidente grave à Nederlandse Arbeidsinspectie (também se trabalhas através de uma agência): quando alguém morre, fica com lesões para a vida ou tem de ficar no hospital, mesmo que sejam só algumas horas. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.', // nieuw, nalezen
     'c.accident.p': 'O meu colega está ferido. Onde está o BHV’er?',
     'c.accident.s': 'Magoaste as costas a levantar um peso. Tens medo de perder o emprego. O que fazes?',
     'c.accident.o1': 'Comunicas ao teu chefe no mesmo dia.', // nagelezen (2e lezing) // nagelezen AI 22 nov

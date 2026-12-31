@@ -1,16 +1,8 @@
+import { Munt } from '../echt/vast';
 import type { JSX } from 'react';
 import { Bust, StrangerBust } from '../bust';
-import { Hand, Move, PAL, SKIN, limb } from '../kit';
-import { HardHat } from '../gear';
-
-/** A gold coin, seen a little from the side. */
-const coin = (x: number, y: number) => (
-  <g>
-    <ellipse cx={x} cy={y + 2.4} rx="8" ry="7" fill={PAL.yellowShade} />
-    <ellipse cx={x} cy={y} rx="8" ry="7" fill={PAL.yellow} />
-    <ellipse cx={x} cy={y} rx="4.4" ry="3.6" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
-  </g>
-);
+import { CurveArrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "de tussenpersoon": the middleman (someone who arranges work for money) — a man in a dark suit (no
@@ -19,17 +11,15 @@ export default {
   // On the intro card the coin goes from her hand into his (once: she pays him).
   'w.tussenpersoon': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The middleman: the hard hat held up, the other hand open for the money */}
-      <StrangerBust x={84} y={124} scale={0.58} />
-      <path d={limb([102, 104], [104, 54], 9, 7.4)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <HardHat x={100} y={46.5} s={0.34} />
-      <Hand pose="grip" x={104} y={54} scale={0.46} skin={SKIN.henk} />
-      <Hand pose="side" x={100} y={98} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={14} />
-      {/* Jada, who pays: her hand over his, palm down */}
-      <Bust who="jada" x={28} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 44, y: 80, rotate: 90, scale: 0.5, elbow: [50, 112] }]} />
-      {/* The coin, going from her fingers into his hand */}
-      <Move kind="slow" dx={-4} dy={-12} once>
-        {coin(70, 90)}
+      {/* The two who find each other through him, on either side, and he between them, in front */}
+      <Bust who="jada" x={23} y={112} scale={0.52} expr="pleased" bold />
+      <Bust who="bram" x={97} y={112} scale={0.52} expr="pleased" flip bold />
+      <StrangerBust x={60} y={122} scale={0.56} expr="pleased" />
+      <CurveArrow from={[24, 42]} to={[53, 40]} bend={12} color={PAL.sky} width={5} head={9} />
+      <CurveArrow from={[67, 38]} to={[95, 40]} bend={12} color={PAL.sky} width={5} head={9} />
+      {/* The coin he earns with it */}
+      <Move kind="slow" dy={-6} once>
+        <Munt x={60} y={46} r={8} />
       </Move>
     </g>
   ),

@@ -1,3 +1,5 @@
+import './pictures.css';
+import { homeFields } from '../lib/home';
 import { setReadAloudNow } from '../lib/readAloud';
 import { MoreDutch, MoreDutchLink } from '../components/MoreDutch';
 import { tipForLesson } from '../content/culture';
@@ -10,7 +12,7 @@ import { sayingForLesson, sayingQuestion } from '../content/sayings';
 import { findLesson } from '../content/curriculum';
 import { useState } from 'react';
 import { LessonPlayer } from '../components/LessonPlayer';
-import { About, BottomNav, Onboarding, Phrasebook, Result, Tips, TopBar, WordsHub } from '../components/Screens';
+import { About, BottomNav, Onboarding, Result, Tips, TopBar, WordsHub } from '../components/Screens';
 import { Settings } from '../components/Settings';
 import { Coaches } from '../components/Coaches';
 import { News } from '../components/News';
@@ -27,7 +29,10 @@ import type { Access } from '../lib/access';
 import { dayKey, emptyProgress, workWeek, type Progress } from '../lib/progress';
 import { Milestone, StreakStopped } from '../components/Milestone';
 import { BootFailed } from '../components/Splash';
-import { askAgainLine, dailyCard, dailyRuleLesson, gradedStepIds } from '../lib/spaced';
+import { StoryShot } from './StoryShot';
+import { WoordenShot } from './WoordenShot';
+import { breatherIn } from '../lib/breather';
+import { askAgainLine, dailyCard, dailyLesson, dailyRuleLesson, gradedStepIds } from '../lib/spaced';
 import { REVIEW_FIRST_ABOVE } from '../lib/pace';
 import { CAST, Character, type Mood } from '../components/Characters';
 import { getHelpLanguage } from '../i18n';
@@ -40,7 +45,8 @@ import { setSpeakShotBrave, setSpeakShotChorus, setSpeakShotHeard, setSpeakShotP
 import { createRng } from '../lib/random';
 import { units } from '../content/curriculum';
 import { WordPicture, pictures, unitPictures } from '../pictures';
-import * as kit from '../pictures/kit';
+import * as kitDeel from '../pictures/kit';
+import * as kitMeer from '../pictures/kitMeer';
 import { DepthShot } from './DepthShot';
 import { Bust } from '../pictures/bust';
 import { lessonSayings } from '../content/sayings';
@@ -62,6 +68,7 @@ import { SocialMap, SocialMapLink } from '../components/SocialMap';
 import { allRegionUnits, isRegionChoice, regionOf, type RegionChoice } from '../content/regio';
 import { ToetsShot } from './ToetsShot';
 import { NiveauShot } from './NiveauShot';
+import { GesprekShot } from './GesprekShot';
 import { SamenShot } from './SamenShot';
 import { SceneShot } from './SceneShot';
 import { InstapCheckShot } from './InstapCheckShot';
@@ -69,6 +76,10 @@ import { MeldingShot } from './MeldingShot';
 import { GeluktShot } from './GeluktShot';
 import { BridgeShot } from './BridgeShot';
 import { KlankShot } from './KlankShot';
+import { LogoArt } from './LogoArt';
+import { WelkomSheet } from './WelkomArt';
+
+const kit = { ...kitDeel, ...kitMeer };
 
 /**
  * Development-only page that opens one exercise in a fixed state, so screens can be
@@ -94,7 +105,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   const gender: Gender | undefined = gp === 'f' || gp === 'm' || gp === 'x' ? gp : undefined;
   // Lesson complete: 9 of 11 right the first time, 6 new words (24 in all), next lesson named.
   // &perfect=1: 11 of 11 (FOUTLOOS); &review=1: after "Herhaal vandaag" (8 words, 5 stronger);
-  // &phrases=1: the first lesson's one-time row to the emergency phrases; &waiting=42: words still
+  // &waiting=42: words still
   // due after the review (back after a long absence).
   // &lang=nl: after a rules lesson (one new rule, five in all, its "Onthoud" line; &lesson=
   // another lesson); &review=1 after "Herhaal vandaag" of that track (6 questions, 4 stronger).
@@ -130,7 +141,6 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
         waiting={Number(q.get('waiting') ?? 0)}
         kind={review ? 'daily' : q.get('mix') === '1' ? 'review' : 'lesson'}
         next={!review && next ? { en: next.title, help: l?.gloss[next.id], lang: l, id: next.id, minutes: lessonMinutes(next, { speak: true }) } : undefined}
-        onPhrases={q.get('phrases') === '1' ? () => {} : undefined}
         // &worktry=l.arrive: "Probeer het vandaag op je werk" with that lesson's sentence.
         workTry={q.get('worktry') ? workTryLine(q.get('worktry')!) : undefined}
         // &play=1: "Spelmodus" (110 points, the day's goal reached, a tool: &tool=w.hammer); &easier=1:
@@ -159,6 +169,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   if (shot === 'diepte') return <DepthShot q={q} />;
   if (shot === 'pictures' && q.get('ids')) return <PictureIds ids={q.get('ids')!.split(',')} />;
   if (shot === 'pictures') return <PicturesSheet />;
+  if (shot === 'woorden') return <WoordenShot />;
   // "Vloertaal kan niet starten" (src/components/Splash.tsx BootFailed): /?shot=bootfailed. As the
   // real screen, it reads this browser's save (vloertaal:v1) for the help language; without a save
   // only "Opnieuw beginnen" shows.
@@ -171,7 +182,11 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // Lessons at the learner's level: /?shot=niveau&state=faster|easier|daily (src/dev/NiveauShot.tsx).
   if (shot === 'niveau') return <NiveauShot lang={lang} gender={gender} q={q} />;
   // "Oefen samen": /?shot=samen&step=intro|turn|end|result&at=N&swap=1&cu=<lesson> (src/dev/SamenShot.tsx).
+  // "Een gesprek": /?shot=gesprek&step=intro|turn|end&at=N&heart=1&cu=<unit> (src/dev/GesprekShot.tsx).
+  if (shot === 'gesprek') return <GesprekShot lang={lang} gender={gender} q={q} />;
   if (shot === 'samen') return <SamenShot lang={lang} gender={gender} q={q} />;
+  // "Het verhaal": /?shot=story&n=3&at=cover|0|1|end|list&pick=K (src/dev/StoryShot.tsx).
+  if (shot === 'story') return <StoryShot lang={lang} gender={gender} q={q} />;
   // "Luister op de werkvloer": /?shot=scene&state=topic|listen|question&id=<scene>&at=N&pick=K (src/dev/SceneShot.tsx).
   if (shot === 'scene') return <SceneShot lang={lang} gender={gender} q={q} />;
   // "Ik ken dit al: korte check": /?shot=instapcheck&state=topic|question&at=N|passed|notyet|checked|route|kaart (src/dev/InstapCheckShot.tsx).
@@ -183,9 +198,11 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // "Voor je collega" (the Hulp tab): /?shot=colleague&lang=pl.
   if (shot === 'colleague') return <ColleagueCard lang={getHelpLanguage((lang ?? 'en') as LangCode, gender)} onBack={() => {}} />;
   // "Wil je ook de werkregels leren?" on the home, most of the course done (src/dev/BridgeShot.tsx).
-  if (shot === 'bridge') return <BridgeShot lang={lang} gender={gender} />;
+  if (shot === 'bridge') return <BridgeShot lang={lang} gender={gender} page={q.get('state') === 'page'} />;
   // "Hoe zeg je het?", the pilot with a mouth per sound: /?shot=klanken, klank&k=uu, klankstrip (src/dev/KlankShot.tsx).
   if (shot === 'klank' || shot === 'klanken' || shot === 'klankstrip' || shot === 'klankwoord') return <KlankShot shot={shot} lang={lang} gender={gender} />;
+  // The layers of the start screen's drawing (scripts/icons/make-welkom.cjs reads these): /?shot=welkom
+  if (shot === 'welkom') return <WelkomSheet />;
   // The app icon in every variant (scripts/icons/make-icons.cjs reads these): /?shot=logo&px=512
   if (shot === 'logo') return <LogoSheet px={Number(q.get('px') ?? 120)} />;
   // The pocket card ("Spiekkaartje") of a unit: /?shot=pocket&cu=u.safety
@@ -302,7 +319,6 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // (&gender=f shows it picked; Settings has the same cards: /?shot=settings&lang=pl&gender=f).
   if (shot === 'gender') return <GenderShot lang={(lang as LangCode) ?? 'pl'} gender={gender} greet={q.get('greet') === '1'} />;
   if (shot === 'rulesnotice') return <RulesNoticeScreen country={q.get('country') === 'be' ? 'be' : undefined} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} />;
-  if (shot === 'phrasebook') return <Phrasebook lang={getHelpLanguage(lang as LangCode, gender)} onBack={() => {}} />;
   if (shot === 'admin') return <Admin onLesson={() => {}} onBack={() => {}} />;
   // &novoice=1 (the work-rules track): the line that this phone has no Dutch voice, on the home
   // and on Settings › Geluid, whatever the browser has.
@@ -374,7 +390,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   }
   // The whole cast in every mood, big, for judging the drawings.
   if (shot === 'cast') {
-    const moods: Mood[] = ['idle', 'happy', 'sad', 'pleased', 'thinking', 'cheer'];
+    const moods: Mood[] = ['idle', 'happy', 'sad', 'thinking', 'wave', 'tells', 'yourTurn'];
     return (
       <div style={{ display: 'grid', gridTemplateColumns: `repeat(${moods.length}, 1fr)`, gap: 8, padding: 16 }}>
         {CAST.flatMap((who) => moods.map((m) => <Character key={who + m} who={who} mood={m} size={150} />))}
@@ -388,6 +404,18 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // wrong one the 2nd (a true/false shot uses a true statement). &retry=1: the step comes back
   // as a mistake at the end.
   if (shot === 'rule') return <RuleShot quiet={quiet} lang={getHelpLanguage((lang ?? 'nl') as LangCode, gender)} q={q} />;
+  if (shot === 'breather') {
+    // The rest halfway "Herhaal vandaag" (src/lib/breather.ts): /?shot=breather&lang=pl; &at=0 plays the review from its first word.
+    const words = units.slice(0, 2).flatMap((u) => u.lessons).flatMap((l) => l.words).slice(3, 13);
+    const review = dailyLesson(words.map((w) => w.id));
+    const list = buildLesson(review, { review: true, seed: 1 });
+    return (
+      <QuietLesson
+        quiet={quiet} lesson={review} review breather lang={getHelpLanguage((lang ?? 'pl') as LangCode, gender)}
+        exercises={list} startAt={Number(q.get('at') ?? breatherIn(list)?.at ?? 0)} onQuit={() => {}} onFinish={() => {}}
+      />
+    );
+  }
   // "Herhaal vandaag" of the work-rules track: /?shot=daily&lang=nl, the questions of the first
   // two rules units (at most 6, lib/spaced.ts dailyRuleLesson), best option first; &at=2 the third.
   if (shot === 'daily') {
@@ -638,7 +666,7 @@ function RouteShot({ shot, state, lang: shotLang, access, sector, region, daily,
   if (topic) {
     return (
       <>
-        <TopicPage unit={topic} progress={progress} lang={lang} access={access} onBack={() => setOpen(null)} onStart={() => {}} onRestart={() => {}} onPocket={() => {}} onCertificate={() => {}} onUpgrade={() => {}} />
+        <TopicPage unit={topic} progress={progress} lang={lang} access={access} onBack={() => setOpen(null)} onAll={() => {}} onStart={() => {}} onRestart={() => {}} onCertificate={() => {}} onUpgrade={() => {}} />
         <BottomNav current="route" onTab={() => {}} lang={lang} />
       </>
     );
@@ -754,7 +782,7 @@ function SettingsShot({ progress: start, access }: { progress: Progress; access:
       onLang={(helpLang) => set({ helpLang })}
       onGender={(gender) => set({ gender })}
       onSector={(sector) => set({ sector })}
-      onRegion={(region) => set({ region })}
+      onHome={(choice) => set(homeFields(choice))}
       onTheme={(theme) => set({ theme })}
       onTextSize={pickSize}
       onReadAloud={(on) => set({ readAloud: on ? true : undefined })}
@@ -976,7 +1004,7 @@ function LogoSheet({ px }: { px: number }) {
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16, padding: 16 }}>
       {variants.map(([id, variant, shape]) => (
         <div key={id} id={`icon-${id}`} style={{ width: px, height: px, lineHeight: 0 }}>
-          <LogoMark size={px} variant={variant} shape={shape} />
+          <LogoArt size={px} variant={variant} shape={shape} />
         </div>
       ))}
       <h1 id="logo-wordmark" className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>

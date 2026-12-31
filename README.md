@@ -37,7 +37,7 @@ Hulptalen in het spoor Taal:
 ## Wat zit erin
 
 **Spoor Taal**
-- **91 onderwerpen, 478 lessen** (387 lessen en 91 herhalingen; 2306 woorden, 1161 zinnen, 387 gesprekjes; geteld op 22 december 2026), in **8 thema's**:
+- **99 onderwerpen, 508 lessen** (409 lessen en 99 herhalingen; 2438 woorden, 1227 zinnen, 409 gesprekjes; geteld op 23 december 2026), in **8 thema's**:
   Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland en
   Jouw sector (Logistiek, Bouw, Productie, Zorg, Horeca, Schoonmaak, Tuinbouw, Techniek, Garage,
   Winkel, Groen, Facilitair, Beveiliging, Voedingsindustrie, Afval en recycling, Kinderopvang,
@@ -66,7 +66,8 @@ Hulptalen in het spoor Taal:
 - **Lespad**: de app kiest het volgende onderwerp, passend bij je sector. Bij **Alle onderwerpen**
   kies je zelf: op thema of op volgorde.
 - **Herhaal vandaag**: elke dag een korte herhaling van wat je het minst goed kent (gespreid
-  herhalen).
+  herhalen). Eerst alleen je woorden, ongeveer 2 minuten; daarna kies je: doorgaan of klaar voor
+  vandaag.
 - **Certificaat** per afgerond onderwerp, een **zakkaart** met de belangrijkste zinnen, en bij 3, 7,
   14 en 30 dagen op rij een kort **"Wist je dat?"**.
 - **Bram**, de collega met de V op zijn helm: zegt rustig één zin, zonder schuldgevoel en zonder
@@ -103,6 +104,8 @@ Hulptalen in het spoor Taal:
   begeleiderskaart als plaatje (onderwerpen af, dagen geoefend in de laatste 4 weken, laatste les,
   de toets), die de leerling zelf laat zien of deelt. Er gaat niets naar een server. Een voorbeeld
   van vier weken met een groep: [`docs/weekplan.md`](docs/weekplan.md).
+- **Het verhaal**: een vervolgverhaal in tien delen, één per oefendag, na de eerste les of
+  herhaling (`src/content/verhaal.ts`, [`docs/verhaal.md`](docs/verhaal.md)).
 
 ## Toegang
 
@@ -159,7 +162,7 @@ beveiliging en bewaartijden staan in `public/_headers`, doorsturen in `public/_r
 Actions draait de tests
 (`.github/workflows/deploy.yml`). Nieuwe of gewijzigde Nederlandse zinnen neem je op met **Actions
 → Record ElevenLabs voices**. Zie [`docs/livegang.md`](docs/livegang.md) voor de checklist, ook
-voor het aanzetten van de regio's.
+voor de open punten van de regio's.
 
 **Logboek**: wat er verandert, staat in `src/content/updates.ts` ("Wat is er nieuw?"). Een
 verandering in rechten, loon, ziekte, uitkering of veiligheid krijgt een melding die de leerling
@@ -173,7 +176,7 @@ zonder het logboek krijgt een waarschuwing (`.github/workflows/logboek.yml`). Zi
 src/content/          spoor Taal: curriculum.ts, work.ts (onderwerpen en tips), culture.ts,
                       sectors.ts, themes.ts, sounds.ts, sayings.ts, facts.ts, updates.ts, about.ts
 src/content/regels/   spoor Werkregels
-src/content/regio/    regio Zuid-Limburg (staat nog uit)
+src/content/regio/    regio Zuid-Limburg (alleen voor wie die regio kiest)
 src/i18n/             per hulptaal: UI-teksten (<taal>.ts) en vertalingen per onderdeel
 src/lib/              oefeningen, lespad, herhalen, voortgang, audio, toegang, telling, offline
 src/components/       schermen en oefeningen
@@ -215,7 +218,7 @@ gemaakt met `node scripts/licenses.mjs`).
   [`docs/werkregels-bronnen.md`](docs/werkregels-bronnen.md).
 - **Uitdrukkingen**: [`docs/uitdrukkingen.md`](docs/uitdrukkingen.md).
 - **Regio Zuid-Limburg**: de sociale kaart en de regels, zie
-  [`docs/regio-controle.md`](docs/regio-controle.md). Pas daarna aanzetten.
+  [`docs/regio-controle.md`](docs/regio-controle.md). Staat aan sinds 23 december 2026; open punten in `docs/livegang.md`.
 - **Rechten op de stemmen**: volgens `docs/livegang.md` en `voices.json` zijn de opnames gemaakt
   met een betaald ElevenLabs-abonnement (commercieel gebruik). Bevestig dat dit ook geldt voor de
   oudste opnames (zie [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).

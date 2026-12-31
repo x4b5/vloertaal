@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 export default {
   // "gebeld": called — a phone whose call is over: on the screen the green handset with an arrow

@@ -20,6 +20,9 @@ import vervoer from './uitzend/vervoer';
 import schriftelijk from './uitzend/schriftelijk';
 import navragen from './uitzend/navragen';
 import brutoloon from './uitzend/brutoloon';
+// You break something (l.breaking, 28 December 2026).
+import latenvallen from './uitzend/latenvallen';
+import aansprakelijkheidsverzekering from './uitzend/aansprakelijkheidsverzekering';
 import huisvesting from './uitzend/huisvesting';
 import huisgenoot from './uitzend/huisgenoot';
 import huisregels from './uitzend/huisregels';
@@ -49,6 +52,8 @@ export default {
   ...schriftelijk,
   ...navragen,
   ...brutoloon,
+  ...latenvallen,
+  ...aansprakelijkheidsverzekering,
   ...huisvesting,
   ...huisgenoot,
   ...huisregels,

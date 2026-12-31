@@ -1,14 +1,17 @@
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { findLesson, playLesson, taalCourseUnits } from './content/curriculum';
-import { ensureLanguage, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isWorkSectorsLoaded, langTag } from './i18n';
+import { ensureLanguage, ensureStoryTexts, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isStoryTextsLoaded, isWorkSectorsLoaded, langTag } from './i18n';
 import { setRulesCountry } from './content/rulesCourse';
 import { Splash } from './components/Splash';
-import { loadPictures, usePicturesLoaded } from './pictures';
+import { welcomeOnFirstTap } from './lib/welcome';
+import { loadPictures, usePicturesHere } from './pictures';
+import { firstPicturesEnough } from './pictures/firstTopics';
 import { loadTips, useTipsLoaded } from './lib/tips';
 import { loadLessonTexts, useLessonTextsLoaded } from './content/lessonTexts';
-import { beTaalLoaded, loadBeTaal, onBeTaal } from './content/taalBe';
+import { beTaalLoaded, beTaalWanted, loadBeTaal, onBeTaal } from './content/taalBe';
 import { isTaalBeId } from './content/taalBe/ids';
-import { beTaalOn } from './content/taalBe/live';
+import { homeOf } from './content/country';
+import { asksHome, homeFields, lessonHere, type HomeChoice } from './lib/home';
 import { workNeedFor } from './lib/workNeed';
 import { warmLanguageCache } from './lib/offline';
 import type { UiCode } from './i18n/types';
@@ -16,17 +19,17 @@ import { isPlayable, learnedItems, rulesTwinHere } from './content/courses';
 import { dutchUi, trackOfId } from './lib/track';
 import { playSounds, setDeviceRate, setPreferredVoice, setQuietAudio, setTempo, unpackIndexSoon } from './lib/audio';
 import { tempoOf } from './lib/tempo';
+import { warmUpFor, warmUpLesson } from './lib/warmup';
 import { lessonPace, paceAfterLesson, reviewSoon, setFaster } from './lib/pace';
 import { lessonMinutes } from './lib/lessonTime';
 import { speakingOn } from './lib/speaking';
 import { addGelukt, answerGelukt, geluktCount, geluktDue, type WorkTryLine, workTryFor } from './lib/workTry';
 import { GeluktDonePage, GeluktLine, GeluktPage } from './components/GeluktCard';
-import { ColleagueCard } from './components/ColleagueCard';
 import { applyTheme } from './lib/theme';
 import { LessonPlayer, type LessonResult } from './components/LessonPlayer';
-import { About, BottomNav, Onboarding, Phrasebook, Result, Tips, TopBar, WordsHub, type Tab } from './components/Screens';
-import { News } from './components/News';
+import { About, BottomNav, Onboarding, Result, Tips, TopBar, WordsHub, type Tab } from './components/Screens';
 import { NoticeCard } from './components/NoticeCard';
+import { HomeOfferLine, HomeOfferPage } from './components/HomeOffer';
 import { ReasonCard } from './components/ReasonCard';
 import { reasonDue, withReasons } from './lib/reason';
 import { setCastCountry } from './lib/voices';
@@ -34,17 +37,18 @@ import { noticeFor, seeNotice } from './lib/notice';
 import { NoVoiceNote, RulesHelp, RulesNoticeScreen, RulesPathNote, RulesShelf } from './components/RulesHelp';
 import { GenderScreen } from './components/Gender';
 import { shouldAskGender } from './lib/askGender';
-import { onboardingStep, previousStep, shouldAskCountry, stepIndex, trialLessonAllowed, type OnbStep } from './lib/onboarding';
-import { CountryScreen } from './components/Country';
+import { onboardingStep, previousStep, shouldAskCountry, stepIndex, type OnbStep } from './lib/onboarding';
+import { CountryScreen, HomeCountryScreen } from './components/Country';
 import { OnePhoneScreen } from './components/OnePhone';
 import { ReadEasyScreen } from './components/ReadEasy';
+import { setSayHidden } from './components/HelpSay';
 import { readAloudOn, setReadAloudNow } from './lib/readAloud';
 import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StreakStopped, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
-import { keepOffered } from './lib/keepOffered';
+import { ColleagueCard, News, Admin, CertEarned, CertificateScreen, CheckResult, CoachCardScreen, Coaches, Gesprek, KeepScreen, Milestone, MyWords, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
 import type { SectorChoice, SectorId } from './content/sectors';
@@ -53,7 +57,7 @@ import { restedYesterday } from './lib/greeting';
 import { accessFromIntro, higherAccess, type Access, lessonAllowed, loadAccess, saveAccess, unitAllowed } from './lib/access';
 import { blockAfterLesson, pickBlock, routeNextLesson } from './lib/route';
 import { type AfterStep, afterLessonSteps, nextAfter } from './lib/afterLesson';
-import { HOME_CARDS, RESULT_QUESTIONS, firstDue, rowFits } from './lib/momentOrder';
+import { type HomeCard, HOME_CARDS, RESULT_QUESTIONS, askedToday, firstDue, markAsked, rowFits } from './lib/momentOrder';
 import { forgetLinkedLesson, forgetLinkedUnit, takeLinkedLesson, takeLinkedUnit } from './lib/unitLink';
 import { countFeel, feelDue, type FeelAt, markFeelAsked } from './lib/feel';
 import { rulesTwinOf, trackTwin } from './content/trackTwins';
@@ -71,7 +75,7 @@ import { afterSpeak, braveLine, chorusDue, type SpeakEvent } from './lib/chorus'
 import { nudgeClosed, nudgeDue, nudgeEnv, nudgeRecord, progressAtRisk } from './lib/backupNudge';
 import { SAYINGS_FROM } from './content/sayings';
 import { colleagueAtCertificate, earnCertificates, findUnit, forgetCertName, unitDone, unitJustDone } from './lib/certificate';
-import { clockMinutes, count, countDayMilestones, countArrival, countFirstOpen, countStartDone, pauseClock, quarterOf, resumeClock, startClock } from './lib/count';
+import { clockMinutes, count, countDayMilestones, countArrival, countFirstOpen, countStartDone, onFirstTap, pauseClock, quarterOf, resumeClock, startClock } from './lib/count';
 import { explainReport, testerMode } from './lib/report';
 import { recoverFromLoadError, screenChanged, setReloadWhen } from './lib/appUpdate';
 import { clearSave } from './lib/resume';
@@ -79,20 +83,20 @@ import { applyTextSize } from './lib/textSize';
 import { applyCalm, calmOn } from './lib/calm';
 import { applyPlay, finishPlayLesson, playOn, withSfeer, type PlayOutcome } from './lib/play';
 import { PlayStrip } from './components/PlayStrip';
-import { MyWords } from './components/MyWords';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
-import { regionOf, type RegionChoice } from './content/regio';
+import { StoryLink } from './components/StoryLink';
+import { storyDue, storyLater, storyRead } from './lib/verhaal';
+import { regionOf } from './content/regio';
 import { ensureRegionFor, regionReady } from './lib/region';
-import { ToetsHomeLine, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult } from './components/Toets';
+import { ToetsHomeLine } from './components/ToetsHomeLine';
 import { recordToets, toetsAfterLesson, toetsLater, toetsOffer, versionOf, type ToetsMoment } from './lib/toets';
 import { forgetVoices, keepVoice } from './lib/toetsVoice';
 import { forgetFirstVoices } from './lib/firstVoice';
-import { Samen } from './components/Samen';
-import { CheckResult } from './components/Check';
 import { checkExercises, checkLesson, checkOffered, checkPassed, recordCheck, undoCheck } from './lib/instapCheck';
 import { isUnlocked, type Exercise } from './lib/exercises';
+import { hasGesprek } from './lib/gesprek';
 import { hasSamen, samenDialogues } from './lib/samen';
 import { KlankOverview, KlankPage } from './components/KlankScreens';
 
@@ -102,12 +106,14 @@ export type View =
   /** fresh: "Start again" (the saved place is kept until the first answer, see LessonPlayer). */
   | { name: 'lesson'; lessonId: string; review: boolean; ids?: string[]; fresh?: boolean; admin?: boolean }
   /** after: the screens that follow this result, in order (src/lib/afterLesson.ts). A screen opened
-   *  on the way (samen, phrasebook, certificate, pocket, colleague) carries what is left in `after`. */
-  /** phrases: the first lesson's result, once: a row to the emergency phrases. */
-  | { name: 'result'; play?: PlayOutcome; right: number; total: number; newWords: number; words: number; remember?: string; after: AfterStep[]; repeated?: number; stronger?: number; kept?: { right: number; of: number }; waiting?: number; next?: string; nextMinutes?: number; skipped?: number; kind?: 'lesson' | 'daily' | 'review'; phrases?: boolean; askFaster?: boolean; feel?: FeelAt; easier?: boolean; samen?: string; workTry?: WorkTryLine }
+   *  on the way (samen, certificate, pocket, colleague) carries what is left in `after`. */
+  | { name: 'result'; play?: PlayOutcome; right: number; total: number; newWords: number; words: number; remember?: string; after: AfterStep[]; repeated?: number; stronger?: number; kept?: { right: number; of: number }; waiting?: number; next?: string; nextMinutes?: number; skipped?: number; kind?: 'lesson' | 'daily' | 'review'; askFaster?: boolean; feel?: FeelAt; easier?: boolean; samen?: string; workTry?: WorkTryLine }
   /** "Oefen samen" (src/components/Samen.tsx): a lesson's chats, two people on one phone, from its
    *  result; after: the certificate or the streak milestone still follows. */
   | { name: 'samen'; lessonId: string; after?: AfterStep[] }
+  /** "Een gesprek" (src/components/Gesprek.tsx): a topic's conversation, after its last lesson
+   *  (`after`: what still follows) or from the topic's page. */
+  | { name: 'gesprek'; unit: string; after?: AfterStep[] }
   /** "Certificaat behaald": once, after the result of a unit's last lesson (then the streak, if it went up). */
   | { name: 'cert-earned'; unit: string; after?: AfterStep[] }
   /** A unit's certificate; after: opened from "Certificaat behaald", the streak milestone still follows. */
@@ -115,14 +121,16 @@ export type View =
   /** A unit's pocket card ("Spiekkaartje"): its five most useful phrases. */
   | { name: 'pocket'; unit: string; after?: AfterStep[] }
   | { name: 'streak'; streak: number }
+  /** "Het verhaal" (src/components/Verhaal.tsx): today's part, after the day's first lesson or review
+   *  (`after`: the streak milestone still follows); `again`: read again from the list. */
+  | { name: 'story'; part: number; after?: AfterStep[]; again?: boolean }
+  /** The parts read so far, from the Hulp tab. */
+  | { name: 'stories' }
   /** The reminder and home-screen offer, once, at the end of the first lesson with the code (G4 r5). */
   | { name: 'keep' }
   | { name: 'words' }
   /** "Mijn woorden" (src/components/MyWords.tsx): from the word count at the top of the home. */
   | { name: 'mywords' }
-  /** The emergency phrases. after: opened from the first lesson's result, so the
-   *  certificate or the streak milestone still follows. */
-  | { name: 'phrasebook'; after?: AfterStep[] }
   | { name: 'tips' }
   /** after: opened from the first "Certificaat behaald" (also when nothing is left: an empty
    *  list), so the day-streak milestone still follows; without it: opened from the Hulp tab. */
@@ -146,7 +154,7 @@ export type View =
   /** "Alle onderwerpen": every unit as one long path (from the link at the foot of the home). */
   | { name: 'all' }
   /** A topic page (from All topics, or a coach link to a finished or locked topic). */
-  | { name: 'topic'; unit: string; focus?: boolean }
+  | { name: 'topic'; unit: string; focus?: boolean; /** Opened from All topics: its row to All topics is a step back. */ fromAll?: boolean }
   | { name: 'admin' }
   /** "Wat ken je al?" (src/components/Toets.tsx): the test, its result, its page under Settings. */
   | { name: 'toets'; moment: ToetsMoment }
@@ -154,6 +162,8 @@ export type View =
   | { name: 'toets-page' }
   /** The test offered (Doe de toets, Later), from its line under the next lesson on the home. */
   | { name: 'toets-offer'; moment: ToetsMoment }
+  /** One of the home's own questions on its page (src/components/HomeOffer.tsx), from its line under the next lesson. */
+  | { name: 'offer'; card: HomeCard }
   /**
    * "Gelukt?" (src/components/GeluktCard.tsx), from its line under the next lesson on the home, or
    * as the first card of "Herhaal vandaag" (`daily`: after the answer, the review starts).
@@ -185,8 +195,8 @@ const current = (): Entry | null => {
 };
 /** A screen a reload would not bring back: a lesson, its result and what follows it (the reminder
  *  offer too: its calendar file sends the learner away and back), the admin page. */
-const passing = (v: View) => v.name === 'lesson' || v.name === 'result' || v.name === 'check' || v.name === 'check-result' || v.name === 'toets' || v.name === 'toets-result' || v.name === 'streak' || v.name === 'cert-earned' || v.name === 'keep' || v.name === 'admin'
-  || (v.name === 'phrasebook' && Boolean(v.after?.length)) || v.name === 'samen';
+const passing = (v: View) => v.name === 'lesson' || v.name === 'result' || v.name === 'check' || v.name === 'check-result' || v.name === 'toets' || v.name === 'toets-result' || v.name === 'streak' || v.name === 'cert-earned' || (v.name === 'story' && !v.again) || v.name === 'keep' || v.name === 'admin'
+  || v.name === 'samen' || (v.name === 'gesprek' && Boolean(v.after));
 /** After a reload: back on the screen you were on, but a lesson or its result starts over at home. */
 const restored = (): View => {
   const v = current()?.view;
@@ -222,22 +232,26 @@ function startProgress() {
 const STALLED_MS = 15_000;
 /** The first visit: how long (from the page's start) the start screen shows before the language page. */
 const INTRO_MS = 1800;
+/** After the tap on the start button: the colleagues are up and Bram has waved. */
+const WELCOME_MS = 1900;
 
 export default function App() {
   const [start] = useState(startProgress);
   const [progress, setProgress] = useState(start.progress);
   const progressRef = useRef(progress);
   progressRef.current = progress;
-  // The work-rules course of the learner's country (src/content/rulesCourse.ts): set before
-  // anything below reads the course.
-  setRulesCountry(progress.country);
+  // The countries the learner works and lives in (src/content/country.ts): set before anything
+  // below reads the course.
+  setRulesCountry(progress.country, homeOf(progress));
   // The start, counted once per device and without anything else (src/lib/count.ts): the first
-  // open of a device that has not begun the first run. Not the coaches' page or the owner's
-  // (#begeleiders, #beheer): a coach's look is not a new learner.
+  // tap on a device that has not begun the first run (a robot only opens the page). Not the
+  // coaches' page or the owner's (#begeleiders, #beheer): a coach's look is not a new learner.
   useEffect(() => {
-    if (!coachesRequested() && !adminRequested()) countFirstOpen(!start.progress.onboarded);
     // Opened through a link someone shared ("?via=collega", src/lib/count.ts countArrival).
     countArrival(typeof location === 'undefined' ? '' : location.search);
+    if (coachesRequested() || adminRequested()) return;
+    if (start.progress.onboarded) countFirstOpen(false);
+    else return onFirstTap(() => countFirstOpen(true));
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   /** "Je reeks is gestopt bij N": shown once on this open, before the path. */
   const [stopped, setStopped] = useState<number | null>(start.stopped);
@@ -323,6 +337,8 @@ export default function App() {
   const calmRef = useRef(false);
   /** Set while the app itself goes back out of a lesson, so that Back is not intercepted. */
   const leaving = useRef(false);
+  /** "Waar woon je?" is shown in the place of a lesson: Back then just goes back, there is no lesson to pause. */
+  const beforeLesson = useRef(false);
   /** The check on screen ("Ik ken dit al"): its questions, made once per start (view.seed). */
   const checkRun = useRef<{ key: string; exercises: Exercise[]; lesson: ReturnType<typeof checkLesson> } | null>(null);
 
@@ -470,7 +486,7 @@ export default function App() {
     const onPop = () => {
       goingBack.current = false;
       if (adminRequested()) return; // #beheer: the hashchange handler opens the admin page
-      if ((viewRef.current.name === 'lesson' || viewRef.current.name === 'check' || viewRef.current.name === 'toets') && !leaving.current) {
+      if ((viewRef.current.name === 'lesson' || viewRef.current.name === 'check' || viewRef.current.name === 'toets') && !leaving.current && !beforeLesson.current) {
         // Stay in the lesson or the test (put its entry back) and open its pause sheet.
         const lesson = viewRef.current;
         history.pushState({ view: lesson, depth: (current()?.depth ?? 0) + 1 } satisfies Entry, '');
@@ -486,7 +502,7 @@ export default function App() {
       }
       const v = current()?.view ?? HOME;
       // A finished lesson's entry was replaced by its result; never step back into a lesson.
-      setView(v.name === 'lesson' || v.name === 'result' || v.name === 'streak' || v.name === 'cert-earned' || v.name === 'check' || v.name === 'check-result' ? HOME : v);
+      setView(v.name === 'lesson' || v.name === 'result' || v.name === 'streak' || v.name === 'cert-earned' || (v.name === 'story' && !v.again) || v.name === 'check' || v.name === 'check-result' ? HOME : v);
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -575,27 +591,27 @@ export default function App() {
     return () => window.removeEventListener('online', back);
   }, [langFailed]);
   // The learner's region (src/content/regio): its own file and its texts in the help language load
-  // on demand, only while the regions are on (src/lib/region.ts); the texts also while Settings is
-  // open (its row "Waar woon je?"). Until they are here the app works without them: the path
+  // on demand, only while the regions are on (src/lib/region.ts). Until they are here the app works without them: the path
   // without the region's unit, the Hulp tab without the map. At start main.tsx waits for them.
   const [, setRegionTry] = useState(0);
   /** Bumped when the connection comes back after the region's file failed: it is asked again. */
   const [regionRetry, setRegionRetry] = useState(0);
-  const askingRegion = view.name === 'settings';
-  const regionHere = regionReady(progress.region, progress.helpLang, askingRegion);
+  const regionHere = regionReady(progress.region, progress.helpLang);
   useEffect(() => {
     if (regionHere) return;
     let live = true;
     const again = () => { if (live) setRegionRetry((n) => n + 1); };
-    ensureRegionFor(progress.region, progress.helpLang, askingRegion).then(
+    ensureRegionFor(progress.region, progress.helpLang).then(
       () => { if (live) setRegionTry((n) => n + 1); },
       // Not loaded (offline, a bad connection): asked again when the connection comes back.
       () => { if (live) window.addEventListener('online', again, { once: true }); },
     );
     return () => { live = false; window.removeEventListener('online', again); };
-  }, [progress.region, progress.helpLang, askingRegion, regionHere, regionRetry]);
-  // The word pictures (their own file, loading since the start): every screen after the language page has them.
-  const picsReady = usePicturesLoaded();
+  }, [progress.region, progress.helpLang, regionHere, regionRetry]);
+  // The word pictures (their own files, loading since the start): every screen after the language page
+  // has them. A new learner only waits for the small file of the first topics (src/pictures/firstTopics.ts).
+  const picsHere = usePicturesHere();
+  const picsReady = picsHere === 'all' || (picsHere === 'first' && firstPicturesEnough(progress.completed, view.name === 'lesson' ? view.lessonId : undefined));
   useEffect(() => {
     if (picsReady || !progress.onboarded) return;
     setLangFailed(false);
@@ -619,17 +635,27 @@ export default function App() {
     loadLessonTexts().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
   }, [textsReady, langTry]);
   // The Belgian lessons (their own file, src/content/taalBe loadBeTaal): only for a learner in
-  // Belgium (or with cards of the Belgian course from before a move), and every screen after the
+  // Belgium, who works or lives there (or with cards of the Belgian course from before a move), and every screen after the
   // first-run pages waits for them, so the Belgian course never shows as the Dutch one meanwhile.
   // main.tsx starts them for a returning learner in Belgium.
   const beHere = useSyncExternalStore(onBeTaal, beTaalLoaded, beTaalLoaded);
-  const beWanted = progress.onboarded && ((progress.country === 'be' && beTaalOn()) || Object.keys(progress.cards ?? {}).some(isTaalBeId));
+  const beWanted = progress.onboarded && (beTaalWanted() || Object.keys(progress.cards ?? {}).some(isTaalBeId));
   const beReady = beHere || !beWanted;
   useEffect(() => {
     if (beReady) return;
     setLangFailed(false);
     loadBeTaal().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
   }, [beReady, langTry]);
+  // A lesson about living, before the learner said where they live (src/lib/home.ts), and after the
+  // answer the same lesson as it is in that country: its entry takes the place of the one asked for.
+  const ownLesson = view.name === 'lesson' && !view.admin && view.lessonId !== DAILY_ID ? view.lessonId : null;
+  const askHome = ownLesson !== null && asksHome(progress, ownLesson);
+  beforeLesson.current = askHome;
+  const here = ownLesson !== null && !askHome && beReady ? lessonHere(ownLesson) : ownLesson;
+  const lessonTwin = here !== ownLesson ? here : null;
+  useEffect(() => {
+    if (lessonTwin && view.name === 'lesson') replace({ ...view, lessonId: lessonTwin });
+  }, [lessonTwin]);
   // The work translations of the sectors' own units (a file per sector in the build,
   // scripts/workSectors.ts): the home waits for the learner's own sector and the sectors of the
   // lessons they finished (loaded with the first screen, src/main.tsx), a lesson, a list or a
@@ -677,6 +703,13 @@ export default function App() {
     const t = window.setTimeout(() => setIntroDone(true), Math.max(0, INTRO_MS - performance.now()));
     return () => window.clearTimeout(t);
   }, [introDone]);
+  // The first open of the day in a browser that holds sound back until a tap (index.html, data-tap):
+  // the name with a start button. The tap lets the colleagues come up, with the welcome sound.
+  const [tapFirst, setTapFirst] = useState(() => document.documentElement.dataset.tap === '1');
+  const startWelcome = () => {
+    delete document.documentElement.dataset.tap;
+    window.setTimeout(() => setTapFirst(false), WELCOME_MS);
+  };
   const lang = getHelpLanguage(progress.helpLang, progress.gender);
   // The page's language is the help language (Dutch without one). The direction is set where the
   // layout is mirrored (the lesson player and the path), so Dutch never inherits right-to-left.
@@ -843,10 +876,11 @@ export default function App() {
   // "No code?": the sneak preview (the first lesson of each theme), without a code; the code
   // for the full version can still be entered later (Settings, or a locked topic).
   const startFree = () => { typedCode.current = ''; grant('sample'); };
-  /** Set when a lesson is finished with the code and the reminder offer was never shown. The
-   *  streak-1 milestone offers it on day 1, but a learner who tried lesson 1.1 first already has
-   *  that day's streak: for them it comes at the end of the first lesson with the code. */
-  const keepDue = useRef(false);
+  /** Set when a lesson is finished with the code: is the reminder offer due (src/lib/keepOffered.ts)?
+   *  The streak-1 milestone offers it on day 1 (so it is asked again at the end), but a learner who
+   *  tried lesson 1.1 first already has that day's streak: for them it comes at the end of the
+   *  first lesson with the code. Later: from the third day of practising, or with a certificate. */
+  const keepDue = useRef<Parameters<typeof keepDueNow>[0] | null>(null);
   /** "Wat ken je al?" due when today's review ended: offered as one question after its result
    *  (the UX round, 19 December 2026: on day 2 "Herhaal vandaag" filled the home, so the test's
    *  line under the lesson had no room and the start test never came). */
@@ -855,35 +889,83 @@ export default function App() {
    *  Left the screens after a lesson another way (Back, the keep offer): forgotten. */
   const toRoute = useRef(false);
   // Left the screens after a lesson another way (the phone's Back): offered after the next one.
-  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = false; toRoute.current = false; toetsAfterReview.current = null; } }, [view.name]);
+  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = null; toRoute.current = false; toetsAfterReview.current = null; } }, [view.name]);
   /** The end of the screens after a lesson (result, certificate, milestone): home, or the offer. */
   const afterLesson = () => {
     const toets = toetsAfterReview.current;
     toetsAfterReview.current = null;
-    if (toets && stopped === null && toetsOffer(progress, new Date()) === toets) { replace({ name: 'toets-offer', moment: toets }); return; }
-    if (keepDue.current && !keepOffered()) { keepDue.current = false; replace({ name: 'keep' }); return; }
-    keepDue.current = false;
+    if (toets && stopped === null && !askedToday(dayKey(new Date())) && toetsOffer(progress, new Date()) === toets) { replace({ name: 'toets-offer', moment: toets }); return; }
+    const keep = keepDue.current;
+    keepDue.current = null;
+    if (keep && keepDueNow(keep)) { replace({ name: 'keep' }); return; }
     const route = toRoute.current;
     toRoute.current = false;
     if (route) tab('route'); else back();
   };
   /** On from a screen after a lesson: the next of the list (src/lib/afterLesson.ts), which takes
-   *  the rest along, or the end. Also the way back of a certificate, pocket card or emergency
-   *  phrases opened from elsewhere: nothing waits then, so it is the end (afterLesson: back). */
+   *  the rest along, or the end. Also the way back of a certificate or pocket card
+   *  opened from elsewhere: nothing waits then, so it is the end (afterLesson: back). */
   const onward = (after?: AfterStep[]) => {
     const step = nextAfter(after);
     if (!step) return afterLesson();
-    replace(step.next.name === 'cert-earned' ? { ...step.next, after: step.rest } : step.next);
+    replace(step.next.name === 'streak' ? step.next : { ...step.next, after: step.rest });
   };
   /** "Wat ken je al?" starts (counted without any result: only that it started, and which version).
    *  `instead`: from the offer's own page, which the test replaces (its end goes back home). */
   const startToets = (moment: ToetsMoment, instead = false) => {
+    markAsked(dayKey(new Date()));
     count('toets-start', { lesson: versionOf(moment).toLowerCase() });
     (instead ? replace : go)({ name: 'toets', moment });
   };
+  /** The home's question due now (HOME_CARDS), or null: at most one answered a day. */
+  const homeCard = (): HomeCard | null => {
+    if (askedToday(dayKey(new Date()))) return null;
+    const lessonsDone = knownLessons(progress.completed);
+    return firstDue(HOME_CARDS, {
+      notice: () => noticeFor(progress, new Date()),
+      bridge: () => bridgeDue(progress),
+      // Only where the phone may lose the progress.
+      nudge: () => nudgeDue(lessonsDone, nudgeRecord(), progressAtRisk(nudgeEnv())),
+      reason: () => reasonDue(progress, lessonsDone),
+    });
+  };
+  /** The page of a home question: the card with its answers. Each answer marks the day. */
+  const offerCard = (card: HomeCard) => {
+    const answered = (then: () => void) => () => { markAsked(dayKey(new Date())); then(); };
+    if (card === 'notice') {
+      const notice = noticeFor(progress, new Date());
+      const seen = () => { if (notice) setProgress((p) => seeNotice(p, notice.id, new Date())); };
+      return notice && <NoticeCard notice={notice} lang={lang} onMore={answered(() => { seen(); replace({ name: 'news' }); })} onOk={answered(() => { seen(); back(); })} />;
+    }
+    if (card === 'bridge') {
+      const beside = me.rulesBeside && rulesHere;
+      return (
+        <BridgeOffer
+          lang={lang}
+          one={beside}
+          // "Eén app": no switch of track, but a topic with its "Zo werkt het hier" lessons.
+          onGo={answered(() => { setProgress((p) => seeBridge(p)); const unit = beside ? bridgeTopic(progress.completed) : undefined; replace(unit ? { name: 'topic', unit } : { name: 'settings', page: 'route' }); })}
+          onLater={answered(() => { setProgress((p) => seeBridge(p)); back(); })}
+        />
+      );
+    }
+    const lessonsDone = knownLessons(progress.completed);
+    if (card === 'nudge') {
+      return (
+        <BackupNudge
+          lang={lang}
+          onKeep={answered(() => { nudgeClosed(lessonsDone); replace({ name: 'settings', page: 'backup' }); })}
+          onLater={answered(() => { nudgeClosed(lessonsDone); back(); })}
+        />
+      );
+    }
+    return <ReasonCard lang={lang} onDone={(ids, own) => answered(() => { setProgress((p) => withReasons(p, ids, own)); back(); })()} />;
+  };
   const setSector = (sector: SectorChoice) => setProgress((p) => ({ ...p, sector }));
-  /** "Waar woon je?" (Settings only): the region's lessons come in or go out of the path. */
-  const setRegion = (region: RegionChoice) => setProgress((p) => ({ ...p, region }));
+  /** "Waar woon je?": the lessons about living become that country's, and the region's come in or go out of the path. */
+  const setHome = (choice: HomeChoice) => setProgress((p) => ({ ...p, ...homeFields(choice) }));
+  /** Who learns for daily life says at the start where they live, not where they work: that country counts for both. */
+  const setLifeHome = (choice: HomeChoice) => setProgress((p) => ({ ...p, ...homeFields(choice), country: homeFields(choice).home }));
   const setCountry = (country: Country) => setProgress((p) => ({ ...p, country }));
   /** The learner's region (src/content/regio), for its Sociale kaart on the Hulp tab (once its file is here). */
   const region = regionOf(progress.region);
@@ -891,6 +973,7 @@ export default function App() {
   /** Below the Hulp tab's own content (both tracks): "Meer Nederlands, buiten de app", then the region's map. */
   const hubAfter = (
     <>
+      {me.learnsDutch && Boolean(progress.story?.n) && isStoryTextsLoaded(progress.helpLang) && <StoryLink lang={lang} onOpen={() => go({ name: 'stories' })} />}
       <MoreDutchLink lang={lang} onOpen={() => go({ name: 'moredutch' })} />
       {mapLink}
     </>
@@ -904,6 +987,18 @@ export default function App() {
       <BottomNav current="words" onTab={tab} lang={lang} />
     </>
   );
+
+  // "Het verhaal" in the help language: asked for when a lesson starts on a day with a new part, and
+  // on the Hulp tab and the story's own screens (its row there comes once the texts are here).
+  const [, setStoryHere] = useState(0);
+  const wantStory = me.learnsDutch && Boolean(access) && !isStoryTextsLoaded(progress.helpLang)
+    && (view.name === 'lesson' ? storyDue(progress, dayKey(new Date())) !== undefined : view.name === 'words' || view.name === 'story' || view.name === 'stories' ? Boolean(progress.story?.n) : false);
+  useEffect(() => {
+    if (!wantStory) return;
+    let on = true;
+    ensureStoryTexts(progress.helpLang).then(() => { if (on) setStoryHere((n) => n + 1); }, () => {});
+    return () => { on = false; };
+  }, [wantStory, progress.helpLang]);
 
   // "Keep lessons on this phone" (Settings → This phone): the current topic is kept by itself.
   useAutoOffline(progress, access);
@@ -919,10 +1014,23 @@ export default function App() {
     return cancel;
   }, []);
 
+  // The warm welcome, with the first tap of the day (src/lib/welcome.ts).
+  useEffect(() => {
+    const stop = welcomeOnFirstTap();
+    return stop;
+  }, []);
+
   if (coachDirect && view.name !== 'admin') {
     // Back leaves the coaches' page for the app itself (a learner on this phone, or its first run).
     const leave = () => { history.replaceState({ view: HOME, depth: 0 } satisfies Entry, '', location.pathname + location.search); setCoachDirect(false); setView(HOME); };
     return <Coaches onBack={leave} lang={langReady && progress.onboarded ? lang : undefined} />;
+  }
+  if (tapFirst && !langFailed && !stalled && view.name !== 'admin') {
+    return (
+      <Splash enter lang={progress.helpLang}>
+        <button type="button" className="boot-start" aria-label="Start" lang="nl" onClick={startWelcome}><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden><path d="M8 4.5v15l12-7.5z" fill="currentColor" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg></button>
+      </Splash>
+    );
   }
   if ((!langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady || !beReady)) || !introDone) && view.name !== 'admin') return <Splash failed={langFailed || stalled} onRetry={() => location.reload()} lang={progress.helpLang} />;
   // The admin page opens lessons too: it waits for the lesson texts (a moment, they load from the start).
@@ -986,7 +1094,12 @@ export default function App() {
   // The colour is not asked here: Settings > Weergave. The country is the last question, and the
   // end of the start as it is counted, once per device (src/lib/count.ts countStartDone; the
   // privacy statement says "tot en met het land").
-  if (step === 'country') return <CountryScreen lang={lang} onDone={(country) => { setCountry(country); countStartDone(); }} onBack={onbBack} />;
+  if (step === 'country') {
+    const ended = <T,>(save: (choice: T) => void) => (choice: T) => { save(choice); countStartDone(); };
+    return progress.sector === 'life'
+      ? <HomeCountryScreen lang={lang} onDone={ended(setLifeHome)} onBack={onbBack} />
+      : <CountryScreen lang={lang} onDone={ended(setCountry)} onBack={onbBack} />;
+  }
   // Not a question: "use this one phone", a page with one button (there is no back end, so what a
   // learner does lives on this device). Not counted.
   if (step === 'phone') {
@@ -998,7 +1111,9 @@ export default function App() {
     return <GenderScreen lang={lang} onDone={(gender) => setProgress((p) => ({ ...p, gender, genderAsked: true }))} />;
   }
   // A learner from before the country question: asked once on opening the home, without a way back.
-  if (view.name === 'home' && shouldAskCountry(progress)) return <CountryScreen lang={lang} onDone={setCountry} />;
+  if (view.name === 'home' && shouldAskCountry(progress)) {
+    return progress.sector === 'life' ? <HomeCountryScreen lang={lang} onDone={setLifeHome} /> : <CountryScreen lang={lang} onDone={setCountry} />;
+  }
   // The work-rules track, the first time it opens: "Goed om te weten" on its own page, once.
   if (view.name === 'home' && me.learnsRules && !progress.rulesNotice) {
     return <RulesNoticeScreen country={progress.country} lang={lang} onDone={() => setProgress((p) => ({ ...p, rulesNotice: true }))} />;
@@ -1011,18 +1126,23 @@ export default function App() {
   switch (view.name) {
     case 'lesson': {
       const daily = view.lessonId === DAILY_ID;
+      // The first lesson about living: "Waar woon je?" comes first, once (src/lib/home.ts). Then the
+      // lesson as it is where they live (a Belgian or a Dutch one).
+      if (askHome) return <HomeCountryScreen lang={lang} onDone={setHome} onBack={() => { leaving.current = true; back(); }} />;
+      if (lessonTwin) return null;
       // Today's review of the learner's track: words (the language course) or questions (the rules course).
       const found = daily
         ? { lesson: me.review === 'rules' ? dailyRuleLesson(view.ids ?? []) : (me.review === 'both' ? oneDailyLesson : dailyLesson)(view.ids ?? [], progress.cards ?? {}, dayKey(new Date()), { extra: progress.reviewDay === dayKey(new Date()) }) }
         : playLesson(view.lessonId, progress.completed, dayNumber(dayKey(new Date())));
       // A preview never plays a later unit, whatever the progress or history says.
       if (!found || !isPlayable(found.lesson) || !lessonAllowed(view.lessonId, acc)) return null;
-      const finish = ({ accuracy, review, right, total, words: results, skipped, made, almost, written, points }: LessonResult) => {
+      const finish = ({ accuracy, review, right, total, words: results, skipped, made, almost, written, warm, points }: LessonResult) => {
         // Opened from #beheer: a look-through, so nothing is saved or counted; back to the list.
         if (view.admin) { leaving.current = true; back(); return; }
         const now = practisedAt(lessonStarted.current, new Date(), progress.lastDay);
         const today = dayKey(now);
-        const cards = progress.cards ?? {};
+        // The warm-up's cards first, as a review moves them; then the lesson's own words.
+        const cards = warm ? applyReview(progress.cards ?? {}, reviewResults(results, warm), today, made, almost, written) : progress.cards ?? {};
         const next = earnCertificates(daily
           // (Its review day is the day it was started for, with that day's words: one begun at
           // 23:58 and finished after midnight leaves today's own review to do.)
@@ -1037,10 +1157,6 @@ export default function App() {
         if (!daily && !progress.completed[view.lessonId] && trackOfId(view.lessonId) === track) next.currentUnit = blockAfterLesson(progress.currentUnit, view.lessonId, next.completed);
         // "Wat ken je al?" left on its line under the lesson until its last day on offer: passed over (as "Later").
         if (!daily) { const passed = toetsAfterLesson(progress, next, now); if (passed !== next) next.toets = passed.toets; }
-        // The very first lesson: its result shows, once, where the emergency phrases are.
-        // (A phone that did the old trial lesson before a code shows it after its next lesson.)
-        const phrases = !daily && !progress.phrasesShown && Object.keys(progress.completed).every((id) => trialLessonAllowed(id, track));
-        if (phrases) next.phrasesShown = true;
         // The pace (src/lib/pace.ts): a lesson of the language track, not today's review.
         const paced = !daily && me.learnsDutch && !found.lesson.steps?.length ? paceAfterLesson(progress.pace, right, total, today) : undefined;
         if (paced) {
@@ -1048,13 +1164,11 @@ export default function App() {
           // Many mistakes: what went wrong comes back in today's review already.
           if (paced.easier) next.cards = reviewSoon(next.cards ?? {}, results, today);
         }
-        // "Wil je sneller?" is not asked on the result that shows the emergency phrases (one more thing to tap).
         // "Wat vind je van Vloertaal?" (src/lib/feel.ts): after the 3rd and the 15th finished lesson,
-        // a lesson done for the first time; not with the emergency phrases or "Wil je sneller?".
+        // a lesson done for the first time; not with "Wil je sneller?".
         // One question a screen: the first that is due, in the order of src/lib/momentOrder.ts.
         const due: { feel?: FeelAt } = {};
         const question = firstDue(RESULT_QUESTIONS, {
-          phrases: () => phrases,
           faster: () => paced?.ask,
           feel: () => (due.feel = !daily && !progress.completed[view.lessonId] ? feelDue(Object.keys(next.completed).length) : undefined),
         });
@@ -1067,10 +1181,10 @@ export default function App() {
         const played = points !== undefined ? finishPlayLesson(next, points, total > 0 && right === total, today) : undefined;
         setProgress(played?.next ?? next);
         if (played && (played.outcome.levelUp || played.outcome.dayGoal)) playSounds.levelUp();
-        keepDue.current = Boolean(access) && !keepOffered();
         toetsAfterReview.current = daily ? toetsOffer(played?.next ?? next, now) : null;
         // The unit this lesson finished (its last open lesson): a certificate, shown after the result.
         const unitDone = daily ? undefined : unitJustDone(progress.completed, next.completed, view.lessonId, progress.certs);
+        keepDue.current = access ? { days: next.days?.length ?? 0, cert: Boolean(unitDone) } : null;
         const minutes = clockMinutes(lessonClock.current);
         count(daily ? 'review-done' : 'lesson-done', daily ? { minutes } : { lesson: view.lessonId, minutes });
         if (unitDone) count('unit-done');
@@ -1086,9 +1200,15 @@ export default function App() {
         // Words learned, or in the rules track rules learned (the rule cards of finished lessons).
         const before = learnedItems(track, progress.completed);
         const words = learnedItems(track, next.completed);
+        // "Het verhaal": today's part, when its texts are here (asked for when the lesson started;
+        // offline without them it simply comes another day).
+        const storyReady = Boolean(access) && me.learnsDutch && isStoryTextsLoaded(progress.helpLang);
+        // The finished topic's conversation. The story then waits for the next lesson: one of the two.
+        const talk = me.learnsDutch && unitDone && hasGesprek(unitDone.id) ? unitDone.id : undefined;
         // The next lesson of the current block, for "Volgende:" on the result (none when the block
         // is finished: the home offers the choice of the next one).
         const upNext = daily ? undefined : routeNextLesson(next, acc);
+        const nextWarm = upNext && me.learnsDutch && !lessonPace(next).easy ? warmUpFor(upNext, next.cards ?? {}, today) : undefined;
         // A lesson outside the current block (a finished topic, practised again): "Volgende" names
         // the route's lesson, so the screens after the result end on the route, not on that topic,
         // and the home's "just done" stamp (a lesson of the route) is left out.
@@ -1100,7 +1220,7 @@ export default function App() {
         // not "+0 new words", under a review title.
         const reviewing = daily || view.review || isMixLesson(found.lesson) || Boolean(found.lesson.repeat);
         replace({
-          name: 'result', right, total, newWords: words - before, words, ...(played ? { play: played.outcome } : {}), after: afterLessonSteps({ cert: unitDone?.id, streakUp }),
+          name: 'result', right, total, newWords: words - before, words, ...(played ? { play: played.outcome } : {}), after: afterLessonSteps({ talk, cert: unitDone?.id, story: storyReady && !talk ? storyDue(progress, today) : undefined, streakUp }),
           kind: daily ? 'daily' : reviewing ? 'review' : 'lesson',
           repeated: daily ? wordResultCount(results) || (found.lesson.steps?.length ?? found.lesson.words.length) : reviewing ? wordResultCount(results) || found.lesson.words.length : undefined,
           stronger: daily ? strongerCount(cards, next.cards) : undefined,
@@ -1113,20 +1233,19 @@ export default function App() {
           next: upNext?.id,
           // About how long that lesson takes ("± 6 min", src/lib/lessonTime.ts), built as it will be
           // played: sound, sector, speaking practice and the pace after this lesson.
-          nextMinutes: upNext ? lessonMinutes(upNext, { quiet: Boolean(next.quiet), sector: next.sector, speak: me.learnsDutch && speakingOn(), ...(me.learnsDutch ? lessonPace(next) : {}) }) : undefined,
+          nextMinutes: upNext ? lessonMinutes(upNext, { quiet: Boolean(next.quiet), sector: next.sector, speak: me.learnsDutch && speakingOn(), ...(me.learnsDutch ? lessonPace(next) : {}), warm: nextWarm && warmUpLesson(nextWarm) }) : undefined,
           skipped: skipped || undefined,
-          phrases: phrases || undefined,
           askFaster: askFaster || undefined,
           feel,
           easier: paced?.easier || undefined,
-          // "Oefen samen": after a lesson of the language track with chats (not after the first
-          // lesson: its row to the emergency phrases is enough for one screen).
-          samen: !daily && rowFits('samen', question) && me.learnsDutch && hasSamen(found.lesson) ? view.lessonId : undefined,
+          // "Oefen samen": after a lesson of the language track with chats (not after the very
+          // first lesson: that result stays calm, Xavier, 23 December 2026).
+          samen: !daily && Object.keys(progress.completed).length > 0 && rowFits('samen', question) && me.learnsDutch && hasSamen(found.lesson) ? view.lessonId : undefined,
           // A rules lesson: its "Onthoud" line under the numbers.
           remember: daily ? undefined : found.lesson.rule?.remember,
           // "Probeer het vandaag op je werk": after a lesson's first time, once a day, in both
           // tracks (lib/workTry.ts); not while "Wil je sneller?" needs the room.
-          workTry: daily || reviewing || !rowFits('workTry', question) ? undefined : workTryFor(view.lessonId, !progress.completed[view.lessonId], today),
+          workTry: daily || reviewing || !rowFits('workTry', question) ? undefined : workTryFor(view.lessonId, !progress.completed[view.lessonId], today, progress.sector === 'life'),
         });
       };
       return (
@@ -1146,6 +1265,9 @@ export default function App() {
           }}
           onFinish={finish}
           resumable={!daily}
+          breather={daily && me.learnsDutch}
+          // Many old words waiting: a new lesson starts with a few of them (not the shorter lesson after many mistakes).
+          warm={!daily && me.learnsDutch && !view.review && !view.admin && !progress.completed[view.lessonId] && !lessonPace(progress).easy ? warmUpFor(found.lesson, progress.cards ?? {}, dayKey(new Date())) : undefined}
           fresh={Boolean(view.fresh)}
           sector={progress.sector}
           sayings={Boolean(progress.completed[SAYINGS_FROM])}
@@ -1176,7 +1298,6 @@ export default function App() {
           next={view.next ? nextTitle(view.next, lang, view.nextMinutes) : undefined}
           lang={lang}
           onDone={() => onward(view.after)}
-          onPhrases={view.phrases ? () => replace({ name: 'phrasebook', after: view.after }) : undefined}
           easier={view.easier}
           onFaster={view.askFaster ? (yes) => setProgress((p) => setFaster(p, yes, dayKey(new Date()))) : undefined}
           onFeel={view.feel ? (face) => countFeel(view.feel!, face) : undefined}
@@ -1184,6 +1305,29 @@ export default function App() {
           workTry={view.workTry}
           play={view.play}
         />
+      );
+    case 'story': {
+      const today = dayKey(new Date());
+      const on = view.again ? back : () => onward(view.after);
+      return (
+        <StoryScreen
+          key={view.part}
+          n={view.part}
+          again={view.again}
+          lang={lang}
+          onSeen={() => setProgress((p) => storyRead(p, view.part, today))}
+          onLater={view.again ? undefined : () => { setProgress((p) => storyLater(p, today)); on(); }}
+          onDone={on}
+          onBack={view.again ? back : undefined}
+        />
+      );
+    }
+    case 'stories':
+      return (
+        <>
+          <StoryList read={progress.story?.n ?? 0} lang={lang} onBack={back} onOpen={(part) => go({ name: 'story', part, again: true })} />
+          <BottomNav current="words" onTab={tab} lang={lang} />
+        </>
       );
     case 'streak':
       return (
@@ -1221,7 +1365,7 @@ export default function App() {
     case 'all':
       return (
         <>
-          <AllTopics progress={progress} lang={lang} access={acc} onBack={back} onOpen={(unit) => go({ name: 'topic', unit })} />
+          <AllTopics progress={progress} lang={lang} access={acc} onBack={back} onOpen={(unit) => go({ name: 'topic', unit, fromAll: true })} />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>
       );
@@ -1239,13 +1383,14 @@ export default function App() {
             access={acc}
             focus={view.focus}
             onBack={back}
+            onAll={view.fromAll ? back : () => go({ name: 'all' })}
             onStart={(lessonId, review) => go({ name: 'lesson', lessonId, review })}
             onRestart={(lessonId) => go({ name: 'lesson', lessonId, review: false, fresh: true })}
-            onPocket={(id) => go({ name: 'pocket', unit: id })}
             onCertificate={(id) => go({ name: 'certificate', unit: id })}
             onUpgrade={() => go({ name: 'settings', upgrade: true })}
             onCheck={(id) => go({ name: 'check', unit: id, seed: Date.now() >>> 0 })}
             onUndoCheck={(id) => setProgress((p) => { const u = findUnit(id); return u ? undoCheck(p, u) : p; })}
+            onTalk={me.learnsDutch && hasGesprek(unit.id) ? () => go({ name: 'gesprek', unit: unit.id }) : undefined}
             onScene={(id, url) => go({ name: 'scene', id, url })}
             unlocked={unlockedShown}
           />
@@ -1286,20 +1431,16 @@ export default function App() {
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>
       );
+    case 'gesprek': {
+      const on = () => (view.after ? onward(view.after) : back());
+      return <Gesprek key={view.unit} unitId={view.unit} lang={lang} onBack={on} onDone={on} />;
+    }
     case 'samen': {
       // From a lesson's result: back and "Klaar" go on to the certificate or the streak milestone.
       const on = () => onward(view.after);
       const dialogues = samenDialogues(findLesson(view.lessonId, 'taal')?.lesson);
       if (!dialogues.length) return null;
       return <Samen dialogues={dialogues} lang={lang} onBack={on} onDone={on} />;
-    }
-    case 'phrasebook': {
-      // From the first lesson's result: back goes on to the certificate or the streak milestone.
-      const on = () => onward(view.after);
-      // The work-rules track: its Hulp page ("Wie bel je?") instead of the emergency phrases.
-      return me.help === 'whoToCall'
-        ? <RulesHelp lang={lang} country={progress.country} onBack={on} onShelf={() => go({ name: 'tips' })} />
-        : <Phrasebook lang={lang} onBack={on} />;
     }
     case 'settings': {
       const up = view.up ?? 0;
@@ -1314,12 +1455,12 @@ export default function App() {
             onLang={setLang}
             onGender={(gender) => setProgress((p) => ({ ...p, gender, genderAsked: true }))}
             onSector={setSector}
-            onRegion={setRegion}
+            onHome={setHome}
             onCountry={setCountry}
             onTheme={(theme) => setProgress((p) => ({ ...p, theme }))}
             onSfeer={(sfeer) => setProgress((p) => withSfeer(p, sfeer))}
             onTextSize={(textSize) => setProgress((p) => ({ ...p, textSize }))}
-            onReadAloud={(on) => setProgress((p) => ({ ...p, readAloud: on ? true : undefined }))}
+            onReadAloud={(on) => { if (on) setSayHidden(false); setProgress((p) => ({ ...p, readAloud: on ? true : undefined })); }}
             onVoice={(voice) => setProgress((p) => ({ ...p, voice }))}
             onQuiet={setQuiet}
             onTempo={(tempo) => setProgress((p) => ({ ...p, tempo }))}
@@ -1335,7 +1476,7 @@ export default function App() {
               void forgetFirstVoices();
               setProgress((p) => ({
                 ...emptyProgress, onboarded: p.onboarded, helpLang: p.helpLang, theme: p.theme, voice: p.voice, quiet: p.quiet,
-                sector: p.sector, region: p.region, country: p.country, rulesNotice: p.rulesNotice, textSize: p.textSize, tempo: p.tempo, gender: p.gender, genderAsked: p.genderAsked,
+                sector: p.sector, region: p.region, country: p.country, home: p.home, rulesNotice: p.rulesNotice, textSize: p.textSize, tempo: p.tempo, gender: p.gender, genderAsked: p.genderAsked,
                 // "Voorlezen" is a setting too (src/lib/readAloud.ts).
                 readAloud: p.readAloud, readAsked: p.readAsked,
                 // The first day and the notices seen stay: wiping the lessons does not make old notices new.
@@ -1466,6 +1607,7 @@ export default function App() {
       );
     case 'toets-offer':
     case 'gelukt':
+    case 'offer':
     default:
       if (view.name === 'toets-offer' && stopped === null) {
         const moment = toetsOffer(progress, new Date());
@@ -1477,12 +1619,20 @@ export default function App() {
                 lang={lang}
                 onBack={back}
                 onDo={() => startToets(moment, true)}
-                onLater={() => { setProgress((p) => toetsLater(p, moment, new Date())); back(); }}
+                onLater={() => { markAsked(dayKey(new Date())); setProgress((p) => toetsLater(p, moment, new Date())); back(); }}
               />
               <BottomNav current="route" onTab={tab} lang={lang} />
             </>
           );
         }
+      }
+      if (view.name === 'offer' && stopped === null && homeCard() === view.card) {
+        return (
+          <>
+            <HomeOfferPage lang={lang} onBack={back}>{offerCard(view.card)}</HomeOfferPage>
+            <BottomNav current="route" onTab={tab} lang={lang} />
+          </>
+        );
       }
       if (view.name === 'gelukt') {
         const line = geluktDue(dayKey(new Date()));
@@ -1522,28 +1672,20 @@ export default function App() {
       // "Gelukt?" never came), so "Gelukt?" is also the first card of the review: a tap on
       // "Herhaal vandaag" asks it first, the review starts after the answer.
       // "Wat ken je al?" likewise comes after the review's result, as one question (toetsAfterReview).
-      const offered = stopped === null ? toetsOffer(progress, new Date()) : null;
-      const gelukt = geluktDue(dayKey(new Date()));
+      const today = dayKey(new Date());
+      const gelukt = geluktDue(today);
+      // The home's own questions (src/lib/momentOrder.ts HOME_CARDS) are a line too, one at a time and
+      // at most one a day (the owner, 23 December 2026): the next lesson always stays in sight. The
+      // start of "Wat ken je al?" (until lesson 3 only) goes before all but a notice.
+      const asked = askedToday(today);
+      const offered = asked ? null : toetsOffer(progress, new Date());
+      const due = homeCard();
+      const card = offered === 'instap' && due !== 'notice' ? null : due;
       const lines = [
-        ...(gelukt ? [{ id: 'gelukt', node: <GeluktLine line={gelukt} lang={lang} onOpen={() => go({ name: 'gelukt' })} /> }] : []),
-        ...(offered ? [{ id: 'toets', node: <ToetsHomeLine moment={offered} lang={lang} onOpen={() => go({ name: 'toets-offer', moment: offered })} /> }] : []),
+        ...(gelukt && !card ? [{ id: 'gelukt', node: <GeluktLine line={gelukt} lang={lang} onOpen={() => go({ name: 'gelukt' })} /> }] : []),
+        ...(offered && !card ? [{ id: 'toets', node: <ToetsHomeLine moment={offered} lang={lang} onOpen={() => go({ name: 'toets-offer', moment: offered })} /> }] : []),
         ...(dutchUi(lang) ? [{ id: 'rules', node: <RulesPathNote lang={lang} country={progress.country} /> }] : []),
       ];
-      // The cards in the block's place, one at a time (each with two buttons): "Er is iets
-      // veranderd" (src/lib/notice.ts) once; "Wil je ook de werkregels leren?" (src/lib/bridge.ts)
-      // once, most of the course done; "Bewaar je voortgang" (src/lib/backupNudge.ts) only where the
-      // phone may lose the progress, after 3 lessons, once. (No longer after the test and "Gelukt?":
-      // a line can wait for days, a card is closed with one tap.)
-      const notice = noticeFor(progress, new Date());
-      const lessonsDone = knownLessons(progress.completed);
-      // "Waarom leer jij Nederlands?" (src/lib/reason.ts): after 3 lessons, once, when no other card waits.
-      // Which goes first: the order of src/lib/momentOrder.ts (HOME_CARDS).
-      const card = firstDue(HOME_CARDS, {
-        notice: () => notice,
-        bridge: () => bridgeDue(progress),
-        nudge: () => nudgeDue(lessonsDone, nudgeRecord(), progressAtRisk(nudgeEnv())),
-        reason: () => reasonDue(progress, lessonsDone),
-      });
       // "Eén app": the language course's review counts the rule questions of "Zo werkt het hier" too.
       const daily = Object.keys(progress.completed).length || progress.reviewDay
         ? (me.review === 'both' ? oneDailyCard(progress.cards ?? {}, dayKey(new Date()), progress.reviewDay) : dailyCard(progress.cards ?? {}, dayKey(new Date()), progress.reviewDay, track))
@@ -1578,31 +1720,8 @@ export default function App() {
             note={<NoVoiceNote lang={lang} once />}
             lines={lines}
             unlocked={unlockedShown}
-            offer={card === 'notice' && notice ? (
-              <NoticeCard
-                notice={notice}
-                lang={lang}
-                onMore={() => { setProgress((p) => seeNotice(p, notice.id, new Date())); go({ name: 'news' }); }}
-                onOk={() => setProgress((p) => seeNotice(p, notice.id, new Date()))}
-              />
-            ) : card === 'bridge' ? (
-              <BridgeOffer
-                lang={lang}
-                one={me.rulesBeside && rulesHere}
-                // "Eén app": no switch of track, but a topic with its "Zo werkt het hier" lessons.
-                onGo={() => { setProgress((p) => seeBridge(p)); const unit = me.rulesBeside && rulesHere ? bridgeTopic(progress.completed) : undefined; go(unit ? { name: 'topic', unit } : { name: 'settings', page: 'route' }); }}
-                onLater={() => setProgress((p) => seeBridge(p))}
-              />
-            ) : card === 'nudge' ? (
-              <BackupNudge
-                lang={lang}
-                lessons={lessonsDone}
-                onKeep={() => { nudgeClosed(lessonsDone); go({ name: 'settings', page: 'backup' }); }}
-                onLater={() => { nudgeClosed(lessonsDone); setNudgeTick((n) => n + 1); }}
-              />
-            ) : card === 'reason' ? (
-              <ReasonCard lang={lang} onDone={(ids, own) => setProgress((p) => withReasons(p, ids, own))} />
-            ) : undefined}
+            offer={card ? <HomeOfferLine card={card} lang={lang} onOpen={() => go({ name: 'offer', card })} /> : undefined}
+            offerWaits={card === 'reason' || card === 'bridge'}
           />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>

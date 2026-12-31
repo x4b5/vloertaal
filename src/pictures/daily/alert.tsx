@@ -1,0 +1,152 @@
+import { donkereKamer } from '../echt/negenentwintigste';
+import { draagradio } from '../echt/tweeentwintigste';
+import { vloed } from '../echt/slotronde4';
+import { wervelwind } from '../echt/slotronde2';
+import { Blad } from '../zitten';
+import { noodtas } from '../echt/spulletjes';
+import { uitslaandeVlam } from '../echt/achter';
+import { Rook } from '../echt/rook';
+import { openHuis } from '../echt/gebouwen';
+import { deken } from '../echt/huisraad';
+import type { JSX } from 'react';
+import { Bust } from '../bust';
+import { Arrow } from '../kitMeer';
+import { Ground, Motion, PAL, r1 } from '../kit';
+import { Auto } from '../echt/voertuigen';
+import { House, Phone } from './parts';
+import { Loopt } from '../loopt';
+import { Film } from '../film';
+import { Valt } from '../film';
+import { zacht } from '../gang';
+
+/** A tin with a band. */
+const Tin = ({ x, y, c, sh }: { x: number; y: number; c: string; sh: string }) => (
+  <g><path d={`M${x} ${y - 28}H${x + 24}V${y}Q${x + 12} ${y + 5} ${x} ${y}Z`} fill={PAL.silver} /><path d={`M${x} ${y - 22}H${x + 24}V${y - 5}Q${x + 12} ${y} ${x} ${y - 5}Z`} fill={c} /><path d={`M${x + 18} ${y - 22}H${x + 24}V${y - 5}L${x + 18} ${y - 3.4}Z`} fill={sh} /><ellipse cx={x + 12} cy={y - 28} rx="12" ry="4" fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4" /></g>
+);
+
+export default {
+  // "de NL-Alert": the government's warning on your phone — the phone shakes, a yellow triangle with a
+  // black mark fills the screen.
+  'w.nlalert': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <path d="M24 34Q14 50 24 66M12 28Q-1 50 12 72" transform="translate(3 8)" fill="none" stroke={PAL.red} strokeWidth="5" />
+      <path d="M96 34Q106 50 96 66M108 28Q121 50 108 72" transform="translate(-3 8)" fill="none" stroke={PAL.red} strokeWidth="5" />
+      <Phone x={33} y={10} w={54} h={98}>
+        <path d="M60 28L80 62H40Z" fill={PAL.yellow} stroke={PAL.ink} strokeWidth="3.4" /><path d="M60 40V50" stroke={PAL.ink} strokeWidth="4.6" /><circle cx="60" cy="56.6" r="2.5" fill={PAL.ink} />
+        <path d="M43 74H77M43 83H77M43 92H66" stroke={PAL.steel} strokeWidth="3.4" />
+      </Phone>
+    </g>
+  ),
+
+  // "binnenblijven": to stay inside (memory picture) — a cut-open house with the door shut and Amina on
+  // the inside; the grey cloud stays outside.
+  'w.binnenblijven': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={107} rx={50} ry={3.5} />
+      <path d="M8 46Q4 34 16 32Q18 20 30 24Q40 18 46 28Q54 30 50 38Q48 46 38 46Z" fill={PAL.steel} opacity=".85" /><path d="M10 58Q18 52 26 58M6 70Q14 64 22 70" stroke={PAL.steel} strokeWidth="4" fill="none" />
+      <g transform="translate(22 14) scale(0.79)">{openHuis()}</g>
+      <rect x="33" y="66" width="7" height="40" rx="1" fill={PAL.green} /><circle cx="43" cy="86" r="2" fill={PAL.brass} />
+      <Bust who="amina" x={70} y={105} scale={0.5} expr="neutral" bold />
+    </g>
+  ),
+
+  // "het nieuws": the news — a newsreader on the television and a folded newspaper in front.
+  'w.nieuws': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={107} rx={46} ry={3.5} />
+      <rect x="10" y="12" width="100" height="66" rx="4" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" /><rect x="15" y="17" width="90" height="56" fill={PAL.blueLight} />
+      <circle cx="86" cy="36" r="13" fill={PAL.sky} /><path d="M77 32Q82 24 88 30Q92 36 84 40Q78 40 77 32ZM90 42Q96 38 98 42Q94 48 90 42Z" fill={PAL.leaf} />
+      <Bust who="jada" x={48} y={74} scale={0.5} expr="neutral" talk bold />
+      <rect x="15" y="64" width="90" height="9" fill={PAL.red} /><path d="M22 68.6H66" stroke={PAL.white} strokeWidth="3" />
+      <path d="M34 80L92 74L98 104L40 110Z" fill={PAL.mist} transform="translate(0 2)" /><path d="M34 78L92 72L98 100L40 107Z" fill={PAL.white} /><path d="M41 85L88 80" stroke={PAL.ink} strokeWidth="5" />
+      <path d="M66 89L90 86.6L92 97L68 99.6Z" fill={PAL.steel} /><path d="M43 93L60 91M45 100L61 98.4" stroke={PAL.line} strokeWidth="2.6" />
+    </g>
+  ),
+
+  // "evacueren": to evacuate — (memory picture): people leave a building with smoke, along the arrow.
+  'w.evacueren': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={107} rx={52} ry={3.5} />
+      <g transform="translate(14 85) scale(1.3) translate(-14 -85)"><Rook x={26} y={62} h={60} />
+      <House x={28} y={106} w={42} />{uitslaandeVlam()}</g>
+      <Loopt n={3} ms={2600} who="jada" x={74} y={109} s={0.52} step={1.15} expr="neutral" />
+      <Loopt n={3} ms={2600} who="stranger" trui={[PAL.navyLight, PAL.navy]} x={90} y={109} s={0.54} step={1.1} />
+      <Loopt n={3} ms={2600} who="bram" x={106} y={109} s={0.54} step={1.15} expr="neutral" />
+      <Arrow from={[58, 13]} to={[108, 13]} color={PAL.ok} width={6} head={11} />
+    </g>
+  ),
+
+  // "de ramp": the disaster (memory picture) — a whirlwind takes a street: one house leans, one has lost its roof.
+  'w.ramp': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={107} rx={52} ry={3.5} />
+      {/* The whirlwind: one funnel, with the wind round it */}
+      <Film ms={4200} draw={(t) => {
+        const a = Math.sin(t * Math.PI * 6);
+        return (
+          <>
+            <g transform={`translate(${r1(-5 * Math.sin(t * Math.PI * 2))} 0) skewX(${r1(3.500 * a)}) translate(${r1(-6.500 * a)} 0)`}>{wervelwind()}</g>
+            <g transform={`rotate(${r1(-15 + 3 * Math.sin(t * Math.PI * 8))} 26 106)`}><House x={34} y={106} w={44} /></g>
+          </>
+        );
+      }} />
+    </g>
+  ),
+
+  // "de overstroming": the flood — brown-blue water up to the window of a house, a car half under, rain.
+  'w.overstroming': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Valt h={60} dx={-24} n={4} vak={[4, 2, 112, 66]}><path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" /></Valt>
+      <House x={46} y={104} w={68} />
+      <Auto kleur="#b92a21" x={88} y={94} s={0.46} spiegel />
+      {/* The water comes up against the house */}
+      <Film ms={4000} draw={(t) => <g transform={`translate(0 ${r1(17 * (1 - zacht(t, 0.05, 0.9)))})`}>{vloed()}</g>} />
+    </g>
+  ),
+
+  // "het noodpakket": the emergency kit — a red rucksack with water, a torch, tins and a first-aid pouch in front.
+  'w.noodpakket': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {noodtas()}
+    </g>
+  ),
+  'w.stroomuitval': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {donkereKamer()}
+    </g>
+  ),
+
+  // "de radio": the radio — a portable set with a long aerial, a round speaker and a dial; music and talk come out.
+  'w.radio': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {draagradio()}
+      <Motion x={20} y={34} dir={-120} spread={60} n={3} len={9} gap={8} color={PAL.sky} width={4} />
+    </g>
+  ),
+
+  // "de deken": the blanket — a thick woollen checked blanket, folded, with its fringe hanging down.
+  'w.deken': deken,
+
+  // "houdbaar": that keeps for a long time (memory picture) — tins on a shelf, and one calendar leaf after
+  // the other with a green tick: next year it is still good.
+  'w.houdbaar': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Blad x0={8} x1={112} y={95.6} h={5} />
+      <Tin x={12} y={96} c={PAL.red} sh={PAL.redShade} /><Tin x={40} y={96} c={PAL.green} sh={PAL.greenShade} /><Tin x={26} y={68} c={PAL.orange} sh={PAL.orangeShade} />
+      {[[78, 14], [72, 20], [66, 26]].map(([x, y]) => <g key={x}><rect x={x} y={y} width="36" height="40" rx="2" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.8" /><rect x={x} y={y} width="36" height="9" rx="2" fill={PAL.red} /></g>)}
+      <path d="M74 50L82 58L95 42" stroke={PAL.ok} strokeWidth="6.4" fill="none" />
+      <path d="M72 84H100M92 76L102 84L92 92" stroke={PAL.sky} strokeWidth="5" fill="none" />
+    </g>
+  ),
+
+  // "de powerbank": the power bank — the battery block with its little lights, a cable to the phone, which charges.
+  'w.powerbank': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={107} rx={48} ry={3.5} />
+      <Phone x={12} y={14} w={42} h={78}><rect x="22" y="38" width="22" height="34" rx="2.4" fill="none" stroke={PAL.ok} strokeWidth="3" /><rect x="28" y="33" width="10" height="5" fill={PAL.ok} /><rect x="24.6" y="54" width="16.8" height="15.4" fill={PAL.ok} /><path d="M35 41L28 53H33L31 63L39 50H34Z" fill={PAL.yellow} /></Phone>
+      <path d="M33 92Q34 106 54 104Q66 102 64 88Q62 26 84 26V38" fill="none" stroke={PAL.steelDark} strokeWidth="4" /><rect x="29" y="91" width="8" height="6" rx="1" fill={PAL.steel} /><rect x="80" y="34" width="8" height="8" rx="1" fill={PAL.steel} />
+      <rect x="70" y="42" width="40" height="64" rx="5" fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="1.6" /><rect x="70" y="42" width="34" height="64" rx="5" fill={PAL.navyLight} />
+      <path d="M90 52L79 70H87L84 84L97 65H89Z" fill={PAL.yellow} />{[78, 85, 92].map((x) => <circle key={x} cx={x} cy="96" r="2.4" fill={PAL.lime} />)}<circle cx="99" cy="96" r="2.4" fill={PAL.steelDark} />
+    </g>
+  ),
+} as Record<string, () => JSX.Element>;

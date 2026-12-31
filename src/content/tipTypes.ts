@@ -36,6 +36,8 @@ export interface CultureTip {
    * stays on the "Zo werkt het hier" page.
    */
   lead?: readonly number[];
+  /** Only the lead shows on the lesson's page; the other sentences are under "Meer uitleg" (BRIEF_TIPS). */
+  brief?: true;
   /** The Dutch key terms shown in bold on the tip's page (TIP_TERMS). */
   terms?: readonly string[];
 }

@@ -119,9 +119,10 @@ export const ziekUnit: RuleUnit = {
         // ⚖️ check: In het eerste jaar krijg je minstens het minimumloon ⚖️.
         // ⚖️ check: Heb je een tijdelijk contract? Dan stopt je loon op de einddatum ⚖️. Vraag dan
         //   UWV naar de Ziektewet (art. 7:629 BW, Ziektewet art. 29).
-        // ⚖️ check: Werk je via een uitzendbureau? Soms stopt je contract dan al als je ziek wordt ⚖️
-        //   (uitzendbeding, art. 7:691 lid 2 BW). Ook dan: Ziektewet via UWV. Zo zegt de tip c.illness
-        //   het ook.
+        // ⚖️ check: Een bureau van de ABU of NBBU mag je contract niet stoppen omdat je ziek bent, ook niet
+        //   met een uitzendbeding ⚖️ (UWV, "Uitzendkracht en ziek", 30 juni 2025; Cao voor Uitzendkrachten
+        //   2026-2028, art. 18). Bij een ander bureau kan het met een uitzendbeding wel ⚖️ (art. 7:691 lid 2
+        //   BW). Na het einde: Ziektewet via UWV. Zo zegt de tip c.illness het ook.
         {
           kind: 'rule',
           id: 'r.l.ziek.2.ru1',
@@ -132,8 +133,8 @@ export const ziekUnit: RuleUnit = {
             'Dat kan tot 2 jaar duren.',
             'In het eerste jaar krijg je minstens het minimumloon. Een cao geeft vaak meer. In een cao staan afspraken over loon voor jouw soort werk.',
             'Heb je een tijdelijk contract? Dan stopt je loon op de einddatum.',
-            'Werk je via een uitzendbureau? Soms stopt je contract dan al als je ziek wordt. Kijk in je contract.',
-            'Vraag dan UWV naar de Ziektewet.',
+            'Werk je via een uitzendbureau van de ABU of de NBBU? Dan stopt je contract niet omdat je ziek bent. Bij een ander bureau kan dat soms wel.',
+            'Is je contract gestopt en ben je nog ziek? Vraag UWV naar de Ziektewet.',
           ],
           rule: 'geschreven',
         },
@@ -189,7 +190,7 @@ export const ziekUnit: RuleUnit = {
             { id: 'b', who: 'bedrijfsarts', best: false, feedback: 'De bedrijfsarts helpt bij herstel. Geld vraag je ergens anders aan.' },
             { id: 'c', who: 'uwv', best: true, feedback: 'Goed. Vraag bij UWV naar de Ziektewet.' },
           ],
-          why: 'Geen werkgever meer, of werk je via een uitzendbureau? Vraag UWV naar de Ziektewet.',
+          why: 'Heb je geen werkgever meer en ben je ziek? Vraag UWV naar de Ziektewet.',
         },
         { kind: 'model', id: 'r.l.ziek.2.mo1', context: 'Je leidinggevende belt om te vragen hoe het gaat.', nl: 'Ik denk dat ik 6 weken niet kan werken. Ik houd u op de hoogte.' },
       ],

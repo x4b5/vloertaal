@@ -2,7 +2,7 @@ import type { UiKey } from '../i18n/types';
 import type { ThemeId } from './themes';
 import { THEME_UNITS } from './themes';
 import { nlId } from './regels/be/ids';
-import { beTaalOf, taalBeActive } from './taalBe';
+import { beTaalOf, taalBeUnit } from './taalBe';
 
 /**
  * "Wat kun je nu?": per onderwerp 2 of 3 korte can-do-zinnen in de ik-vorm (werkplan stap 2.6,
@@ -63,8 +63,6 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.firstday', 'Eerste werkdag', [
     ['Ik kan mezelf voorstellen aan een collega.', 'A1', 'gesprekken', 'I can introduce myself to a colleague.'],
     ['Ik kan vragen bij wie ik me moet melden.', 'A1', 'spreken', 'I can ask who I need to report to.'],
-    // l.firstweeks "Inwerken" (26 November 2026).
-    ['Ik kan vragen of iemand het opnieuw laat zien.', 'A1', 'spreken', 'I can ask someone to show it again.'],
   ]),
   onderwerp('u.help', 'Hulp vragen', [
     ['Ik kan zeggen dat ik het niet begrijp.', 'A1', 'gesprekken', 'I can say that I do not understand.'],
@@ -380,6 +378,56 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.caseworker', 'De klantmanager', [
     ['Ik kan een afspraak bij de gemeente verzetten.', 'A2', 'spreken', 'I can move an appointment at the town hall.'],
     ['Ik kan vertellen in welke branche ik werk zoek.', 'A2', 'gesprekken', 'I can say in which sector I am looking for work.'],
+  ]),
+  // Jezelf en je familie (23 December 2026).
+  onderwerp('u.family', 'Jezelf en je familie', [
+    ['Ik kan mijn land en mijn woonplaats noemen.', 'A1', 'spreken', 'I can say where I come from and where I live.'],
+    ['Ik kan iets vertellen over mijn familie.', 'A1', 'gesprekken', 'I can say something about my family.'],
+  ]),
+  // Boodschappen en kleren (23 December 2026).
+  onderwerp('u.groceries', 'Boodschappen en kleren', [
+    ['Ik kan in de winkel vragen waar iets ligt.', 'A1', 'spreken', 'I can ask in a shop where something is.'],
+    ['Ik kan vragen om een andere maat.', 'A1', 'gesprekken', 'I can ask for another size.'],
+  ]),
+  // Tijd, maanden en getallen (23 December 2026).
+  onderwerp('u.clock', 'Tijd, maanden en getallen', [
+    ['Ik kan zeggen hoe laat het is.', 'A1', 'spreken', 'I can say what time it is.'],
+    ['Ik kan een datum met dag en maand verstaan.', 'A1', 'luisteren', 'I can understand a date with the day and the month.'],
+    ['Ik kan getallen tot duizend verstaan.', 'A1', 'luisteren', 'I can understand numbers up to a thousand.'],
+  ]),
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  onderwerp('u.peoplebody', 'Mensen, gevoel en lichaam', [
+    ['Ik kan vertellen wie iemand is.', 'A1', 'spreken', 'I can say who someone is.'],
+    ['Ik kan zeggen waar het pijn doet.', 'A1', 'spreken', 'I can say where it hurts.'],
+  ]),
+  onderwerp('u.dayandtown', 'Dag, stad en vrije tijd', [
+    ['Ik kan zeggen wanneer ik werk: dag, middag of nacht.', 'A1', 'spreken', 'I can say when I work: in the day, in the afternoon or at night.'],
+    ['Ik kan zeggen wat ik in mijn vrije tijd doe.', 'A1', 'spreken', 'I can tell what I like to do in my free time.'],
+  ]),
+  // Bij de dokter (23 December 2026).
+  onderwerp('u.doctor', 'Bij de dokter', [
+    ['Ik kan bij de dokter zeggen wat mijn klacht is.', 'A2', 'spreken', 'I can tell the doctor what is wrong.'],
+    ['Ik kan een afspraak met de huisarts maken.', 'A2', 'gesprekken', 'I can make an appointment with the GP.'],
+  ]),
+  // Een huis zoeken en houden (23 December 2026).
+  onderwerp('u.findhome', 'Een huis zoeken en houden', [
+    ['Ik kan zeggen wat er kapot is in mijn woning.', 'A2', 'spreken', 'I can say what is broken in my home.'],
+    ['Ik kan vragen of ik in delen mag betalen.', 'A2', 'gesprekken', 'I can ask if I can pay in parts.'],
+  ]),
+  // DigiD en toeslagen (23 December 2026).
+  onderwerp('u.digid', 'DigiD en toeslagen', [
+    ['Ik kan vertellen dat mijn inkomen is veranderd.', 'A2', 'spreken', 'I can say that my income has changed.'],
+    ['Ik kan zeggen dat ik mijn code niet deel.', 'A2', 'gesprekken', 'I can say that I do not share my code.'],
+  ]),
+  // Veilig thuis (23 December 2026).
+  onderwerp('u.safehome', 'Veilig thuis', [
+    ['Ik kan zeggen dat ik hulp nodig heb.', 'A1', 'spreken', 'I can say that I need help.'],
+    ['Ik kan vragen of een gesprek geheim is.', 'A2', 'gesprekken', 'I can ask if a talk is secret.'],
+  ]),
+  // Noodsituaties (23 December 2026).
+  onderwerp('u.alert', 'Noodsituaties', [
+    ['Ik kan vragen wat er in een waarschuwing staat.', 'A2', 'spreken', 'I can ask what a warning says.'],
+    ['Ik kan zeggen wat er in een noodpakket zit.', 'A2', 'gesprekken', 'I can say what is in an emergency kit.'],
   ]),
   // Op de vrachtwagen (19 December 2026, the fourth own unit of Logistiek): two lines.
   onderwerp('u.truck', 'Op de vrachtwagen', [
@@ -722,7 +770,7 @@ export function kunOnderwerpenNu(lijst: KunOnderwerp[], cursus: { id: string; ti
     const zinnen = kunJeNu(o.unit);
     // A B unit with a Belgian Dutch title ("Elektrisch, de keuring en de fiets", `titleNl` in
     // src/content/taalBe) keeps its id and shows that title.
-    const titel = (!o.unit.startsWith('r.') && taalBeActive() && beTaalOf(o.unit)?.titleNl) || o.titel;
+    const titel = (!o.unit.startsWith('r.') && taalBeUnit(o.unit) && beTaalOf(o.unit)?.titleNl) || o.titel;
     return zinnen.some((z, i) => z !== o.zinnen[i]) || titel !== o.titel ? { ...o, titel, zinnen } : o;
   });
 }
@@ -778,7 +826,7 @@ export function kunGlossIds(): string[] {
  * Flemish sentence. Read at call time, so the Belgian files load first.
  */
 function beKun(unitId: string, zinnen: KunZin[]): KunZin[] {
-  if (unitId.startsWith('r.') || !taalBeActive()) return zinnen;
+  if (unitId.startsWith('r.') || !taalBeUnit(unitId)) return zinnen;
   const kun = beTaalOf(unitId)?.kun;
   return kun ? zinnen.map((z) => (kun[z.id] ? { ...z, nl: kun[z.id] } : z)) : zinnen;
 }

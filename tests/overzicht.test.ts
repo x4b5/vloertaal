@@ -70,6 +70,7 @@ describe('what the phone remembers', () => {
         "KEYS.firstTimes": "vloertaal:first-times",
         "KEYS.goKnown": "vloertaal:go-known",
         "KEYS.greeted": "vloertaal:greeted",
+        "KEYS.homeAsked": "vloertaal:home-asked",
         "KEYS.keepOffered": "vloertaal.keepOffered",
         "KEYS.learnWriting": "vloertaal:learn-writing",
         "KEYS.linkOpened": "vloertaal:link-opened",
@@ -90,6 +91,7 @@ describe('what the phone remembers', () => {
         "KEYS.resume": "vloertaal:resume",
         "KEYS.rules": "vloertaal:rules",
         "KEYS.samenHelp": "vloertaal:samen-help",
+        "KEYS.sayOff": "vloertaal:say-off",
         "KEYS.showEnglish": "vloertaal:show-english",
         "KEYS.shownHow": "vloertaal:shown-how",
         "KEYS.speaking": "vloertaal:speaking",
@@ -97,6 +99,7 @@ describe('what the phone remembers', () => {
         "KEYS.topicsOrder": "vloertaal:topicsOrder",
         "KEYS.updateFor": "vloertaal:update-for",
         "KEYS.updateReload": "vloertaal:update-reload",
+        "KEYS.welcomed": "vloertaal:welkom",
         "KEYS.wordTime": "vloertaal:word-time",
         "KEYS.workTry": "vloertaal:work-try",
         "KEYS.workTryAsk": "vloertaal:work-try-ask",
@@ -149,11 +152,11 @@ describe('what the app shows of its own accord', () => {
     expect(momentsAt('uitslag').map((m) => m.key)).toEqual([...RESULT_QUESTIONS, ...Object.keys(RESULT_ROW_HIDDEN_BY)]);
     // Each of those names is one moment, and a row says which questions it makes room for.
     for (const key of [...HOME_CARDS, ...RESULT_QUESTIONS, ...Object.keys(RESULT_ROW_HIDDEN_BY)]) expect(MOMENTS.filter((m) => m.key === key), key).toHaveLength(1);
-    expect(momentsAt('uitslag').find((m) => m.key === 'samen')!.wanneer).toMatch(/Maakt plaats voor "Naar de noodzinnen" en "Wat vind je van Vloertaal\?"\.$/);
+    expect(momentsAt('uitslag').find((m) => m.key === 'samen')!.wanneer).toMatch(/Maakt plaats voor "Wat vind je van Vloertaal\?"\.$/);
   });
 
   it('the screens after the result are in the order of src/lib/afterLesson.ts', () => {
-    const steps = afterLessonSteps({ cert: 'u.pay', streakUp: 3 }).map((s) => AFTER_RESULT_STEP[s.name]);
+    const steps = afterLessonSteps({ talk: 'u.pay', cert: 'u.pay', story: 1, streakUp: 3 }).map((s) => AFTER_RESULT_STEP[s.name]);
     const listed = MOMENTS.filter((m) => m.plek === 'na-uitslag').map((m) => m.id);
     expect(steps.every(Boolean)).toBe(true);
     expect(listed.slice(0, steps.length)).toEqual(steps);

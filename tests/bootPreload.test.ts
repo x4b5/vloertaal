@@ -9,7 +9,8 @@ describe('index.html asks for a returning learner’s files at once (vite.config
     'assets/pl-b.js': chunk('assets/pl-b.js', '/app/src/i18n/packs/pl.ts'),
     'assets/ar-c.js': chunk('assets/ar-c.js', '/app/src/i18n/packs/ar.ts'),
     'assets/regio-pl-d.js': chunk('assets/regio-pl-d.js', '/app/src/i18n/packs/regio-pl.ts'),
-    'assets/words-e.js': chunk('assets/words-e.js', '/app/src/pictures/words.ts'),
+    'assets/wordsFirst-d.js': chunk('assets/wordsFirst-d.js', '/app/src/pictures/wordsFirst.ts'),
+    'assets/words-e.js': chunk('assets/words-e.js', '/app/src/pictures/wordsRest.ts'),
   };
   const script = bootPreloadScript(bundle);
   const run = (saved: unknown) => {
@@ -27,8 +28,8 @@ describe('index.html asks for a returning learner’s files at once (vite.config
   });
 
   it('asks for the learner’s language and the pictures, and nothing for a new visitor', () => {
-    expect(run({ onboarded: true, helpLang: 'pl' })).toEqual(['./assets/pl-b.js', './assets/words-e.js']);
-    expect(run({ onboarded: true, helpLang: null })).toEqual(['./assets/words-e.js']);
+    expect(run({ onboarded: true, helpLang: 'pl' })).toEqual(['./assets/pl-b.js', './assets/wordsFirst-d.js', './assets/words-e.js']);
+    expect(run({ onboarded: true, helpLang: null })).toEqual(['./assets/wordsFirst-d.js', './assets/words-e.js']);
     expect(run(undefined)).toEqual([]);
     expect(run({ onboarded: false, helpLang: 'ar' })).toEqual([]);
   });

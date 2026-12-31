@@ -1,0 +1,174 @@
+import { theeglas } from '../echt/tweeentwintigste';
+import { jaarpijl, jaarring } from '../echt/zeventiende';
+import { Auto } from '../echt/voertuigen';
+import { sportspullen } from '../echt/veertiende';
+import { suikerpot } from '../echt/dertiende';
+import { waslijn } from '../echt/negende';
+import { appelkist } from '../echt/dagding';
+import { Blad } from '../zitten';
+import { winkeltje } from '../echt/panden';
+import { landDag, landMiddag, landNacht } from '../echt/maanden';
+import { Thermometer } from '../echt/thermometer';
+import { Zon } from '../echt/vast';
+import { kraamAchter, kraamDoek, kraamVoor } from '../echt/bijplekken';
+import { roodBoek } from '../echt/boek';
+import { Clock } from '../kitMeer';
+import { filmpubliek, filmzaal } from '../echt/zestiende';
+import { lunch } from '../echt/allerlei';
+import { tuin } from '../echt/buiten';
+import { stad } from '../echt/plekken';
+import { vogel } from '../echt/huishoud';
+import { water } from '../echt/dagelijks';
+import { zout } from '../echt/huisraad';
+import type { JSX, ReactNode } from 'react';
+import { Bust } from '../bust';
+import { Coin, House } from '../daily/parts';
+import { CalPage } from '../kitMeer';
+import { Hand, PAL, SKIN, Move } from '../kit';
+import { dorpFietser } from './cyclist';
+import { herfst, lente, winter, zomer } from '../echt/achttiende';
+import { koken } from '../echt/vuur';
+
+/** A window on the sky over a field with a house, for the parts of the day. */
+const View = ({ land, children }: { land: () => JSX.Element; children?: ReactNode }) => <g strokeLinejoin="round" strokeLinecap="round">{land()}{children}</g>;
+
+/** A calendar page; a tick is a day it happens. */
+const Row = ({ on }: { on: readonly number[] }) => (
+  <g strokeLinejoin="round" strokeLinecap="round">
+    <CalPage y={18} h={86} cell={(i, x, y) => (on.includes(i) ? (
+      <><circle cx={x} cy={y} r="8.6" fill={PAL.yellow} /><path d={`M${x - 4.4} ${y}L${x - 1} ${y + 4}L${x + 5} ${y - 4.4}`} fill="none" stroke={PAL.slate} strokeWidth="3" /></>
+    ) : null)} />
+  </g>
+);
+
+export default {
+  // "de dag", "de middag", "de nacht": the same view with the sun low, high, and the moon.
+  'w.dag': () => (
+    <View land={landDag}><Zon x={86} y={36} r={12} /><House x={44} y={94} w={44} /></View>
+  ),
+  // The clock says three: the afternoon.
+  'w.middag': () => (
+    <View land={landMiddag}>
+      <Zon x={35} y={41} r={12} />
+      <Clock cx={76} cy={62} r={25} hour={3} minute={0} rim={PAL.orange} rimShade={PAL.orangeShade} />
+    </View>
+  ),
+  'w.nacht': () => (
+    <View land={landNacht}>
+      <House x={44} y={96} w={48} wall={PAL.slate} wallShade={PAL.slateDark} roof="#1b2329" door="#1b2329" />
+      <path d="M70 60H78L70 69H78M83 47H92L83 57H92" fill="none" stroke={PAL.white} strokeWidth="3" />
+    </View>
+  ),
+  // "het jaar" (memory picture): the twelve months in one circle, in the colours of the seasons.
+  'w.jaar': () => (
+    <g>
+      {jaarring()}
+      {jaarpijl()}
+    </g>
+  ),
+  // "soms" and "vaak" (memory pictures): a calendar with a tick now and then, and one nearly full.
+  'w.soms': () => <Row on={[2, 9]} />,
+  'w.vaak': () => <Row on={[0, 1, 2, 4, 5, 6, 7, 9, 10]} />,
+
+  // The four seasons: one tree on one field, in blossom, in full leaf, losing its leaves, bare in the snow.
+  'w.lente': lente,
+  'w.zomer': zomer,
+  'w.herfst': herfst,
+  'w.winter': winter,
+  // "warm": the thermometer is high, the sun beside it.
+  'w.warm': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Zon x={91} y={42} r={14} />
+      <Thermometer x={40} y={112} h={108} stand={0.88} />
+    </g>
+  ),
+  // "droog": (memory picture): dry laundry on the line in the sun.
+  'w.droog': () => (
+    <g>
+      <Zon x={101} y={17} r={9} />
+      {waslijn()}
+    </g>
+  ),
+
+  // "kopen" (memory picture): money on the counter, the apple comes back.
+  // On the intro card the hand gives the money.
+  'w.kopen': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Blad x0={4} x1={116} y={84} />
+      <g transform="translate(-3 -4)">{appelkist()}</g>
+      <Move kind="from" dx={-24} once>
+      <Hand pose="pinch" x={18} y={70} rotate={64} scale={0.8} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+      <Coin x={52} y={56} r={13} />
+      </Move>
+      <path d="M40 20H76M68 12L77 20L68 28" fill="none" stroke={PAL.sky} strokeWidth="6" />
+    </g>
+  ),
+  // "de winkel": the shop with its awning and window.
+  'w.winkel': () => winkeltje(),
+  // "de markt": a stall with fruit under a striped cloth.
+  'w.markt': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {kraamAchter()}
+      <g transform="translate(0 -3)"><Bust who="amina" x={60} y={86} scale={0.4} expr="joy" bold /></g>
+      {kraamVoor()}
+      {kraamDoek()}
+    </g>
+  ),
+  // "de stad": tall buildings close together. "het dorp": a few houses round a church, in the green.
+  'w.stad': stad,
+  'w.dorp': () => (
+    <g strokeLinejoin="round">
+      <path d="M4 92Q32 78 60 88T116 88V106H4Z" fill={PAL.leaf} />
+      <path d="M52 38L60 10L68 38Z" fill={PAL.slate} /><path d="M52 38H68V92H52Z" fill={PAL.paper} /><path d="M62 38H68V92H62Z" fill={PAL.paperShade} /><circle cx="59" cy="48" r="4.4" fill={PAL.navy} />
+      <path d="M66 70L78 58L90 70V92H66Z" fill={PAL.paper} /><path d="M62 72L78 55L94 72Z" fill={PAL.slate} />
+      <House x={28} y={98} w={42} /><House x={94} y={100} w={38} wall={PAL.paper} wallShade={PAL.paperShade} door={PAL.red} />
+      <path d="M58 106Q56 98 60 92H64Q66 98 72 106Z" fill={PAL.tape} />
+    </g>
+  ),
+  // "fietsen": someone rides a bike.
+  // On the intro card she rides in.
+  'w.fietsen': dorpFietser,
+
+  // "koken": a pan on the fire, someone stirs.
+  'w.koken': koken,
+  // "het water": a glass of water.
+  'w.water': water,
+  // "de thee": a cup with the tea bag's label hanging out.
+  'w.thee': theeglas,
+  // "de suiker": sugar cubes and a spoon full.
+  'w.suiker': () => suikerpot(),
+  // "het zout": the salt shaker, grains fall out.
+  'w.zout': zout,
+  // "de lunch": a sandwich, an apple and a glass at noon.
+  'w.lunch': () => (
+    <g>
+      {lunch()}
+      <Clock cx={24} cy={24} r={19} hour={12} minute={0} />
+    </g>
+  ),
+
+  // "het boek": an open book.
+  'w.boek': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(-16 -58) scale(1.27)">
+        {roodBoek()}
+        {/* The ribbon out of the pages */}
+        <path d="M80 107L80.6 119L82.8 116.4L85.2 118.6L84.6 106.6Z" fill={PAL.yellow} />
+      </g>
+    </g>
+  ),
+  // "de film": the screen in the dark, with people watching it from their seats.
+  'w.film': () => (
+    <g>
+      {filmzaal()}
+      <Auto kleur="#c23a2e" x={57} y={57} s={0.26} />
+      {filmpubliek()}
+    </g>
+  ),
+  // "de sport": a ball, a racket and a shoe's track: things to play with.
+  'w.sport': sportspullen,
+  // "de vogel": a small blue bird on a branch.
+  'w.vogel': vogel,
+  // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
+  'w.tuin': tuin,
+} as Record<string, () => JSX.Element>;

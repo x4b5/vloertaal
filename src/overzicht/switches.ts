@@ -26,7 +26,7 @@ export const SWITCHES: Switch[] = [
   { naam: 'Eén app', on: ONE_APP_LIVE, file: 'src/lib/oneApp.ts (ONE_APP_LIVE)', aan: 'Bij elk Taal-onderwerp staat ook "Zo werkt het hier", en de hulptaal is één rij in Instellingen.', uit: 'Taal en Werkregels zijn twee aparte sporen.', proef: 'vloertaal.nl/?nieuw=1 (uit met ?nieuw=0)' },
   { naam: 'België: spoor Taal', on: BE_TAAL_LIVE, file: 'src/content/taalBe/live.ts (BE_TAAL_LIVE)', aan: 'Wie België kiest, krijgt Vlaamse woorden en tips.', uit: 'Iedereen krijgt de Nederlandse woorden.' },
   { naam: 'België: spoor Werkregels', on: BE_RULES_LIVE, file: 'src/content/regels/be/live.ts (BE_RULES_LIVE)', aan: 'Wie België kiest, krijgt de Belgische regels.', uit: 'Iedereen krijgt de Nederlandse regels.' },
-  { naam: 'Regio Zuid-Limburg', on: REGIONS_LIVE, file: 'src/content/regio/index.ts (REGIONS_LIVE)', aan: 'In Instellingen is de regio te kiezen, met de sociale kaart.', uit: 'De regio is niet te kiezen. Wacht op controle (docs/regio-controle.md).' },
+  { naam: 'Regio Zuid-Limburg', on: REGIONS_LIVE, file: 'src/content/regio/index.ts (REGIONS_LIVE)', aan: 'In Instellingen is de regio te kiezen, met de sociale kaart.', uit: 'De regio is niet te kiezen.' },
 ];
 
 /** What an address can switch on or open, on vloertaal.nl. */

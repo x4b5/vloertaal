@@ -1,22 +1,17 @@
+import { sleutelInSlot } from './echt/ambacht';
+import { Sweat } from './gedeeld';
 import type { JSX } from 'react';
-import { Box, Clock, ExclaimMark, Ground, Hand, Motion, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
+import { ExclaimMark } from './kitMeer';
+import { Box, Ground, Hand, Motion, PAL, r1, Shade, Shine, SKIN } from './kit';
+import { Clock } from './kitMeer';
 import { Bust } from './bust';
+import { Film, Langs } from './film';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch A of 12 December 2026: words that were abstract
  * (picture: false) but have one plain scene from working life to hang the word on (the owner: "maak
  * zelf de afweging"). See docs/tekenstijl.md "Geheugenplaatjes" and group34.tsx.
  */
-
-/** A bead of sweat, its tip at (x, y). */
-function Sweat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M0 0Q6 9 6 13A6 6 0 0 1 -6 13Q-6 9 0 0Z" fill={PAL.ice} />
-      <path d="M-2.5 12.5A3 3 0 0 0 -1 15" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".8" />
-    </g>
-  );
-}
 
 /** The hourglass of "duren" (group20), standing still, its box 60 x 96 from (x, y), scaled. */
 function Hourglass({ x, y, s }: { x: number; y: number; s: number }) {
@@ -99,27 +94,17 @@ export default {
       <rect x="4" y="36" width="62" height="5" rx="1.4" fill={PAL.steel} />
       <rect x="4" y="40" width="62" height="2.6" fill={PAL.steelDark} />
       <rect x="8" y="41" width="4" height="66" rx="1" fill={PAL.steelDark} />
+      <rect x="57" y="41" width="4" height="66" rx="1" fill={PAL.steelDark} />
+      <path d="M12 88H57" stroke={PAL.steelDark} strokeWidth="3" />
       <Box x={14} y={18} w={20} h={18} depth={7} />
       {/* The box on its way down, tipping, the lines above it where it came from */}
       <path d="M64 44V54M74 42V54M84 46V56" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".75" />
-      <g transform="rotate(24 74 74)">
+      <Langs ms={2200} at={[73, 74]} weg={[[0, -26, -50, -24], [0.3, -26, -50, -24], [0.48, -12, -50, -22], [0.62, -4, -38, -8]]}><g transform="rotate(24 74 74)">
         <Box x={60} y={64} w={26} h={22} depth={9} />
-      </g>
+      </g></Langs>
       <circle cx="96" cy="34" r="17" fill={PAL.redShade} />
       <circle cx="96" cy="31" r="17" fill={PAL.red} />
       <ExclaimMark x={96} y={31} size={22} color={PAL.white} />
-    </g>
-  ),
-
-  // "twijfelen": to doubt — Jada between two boxes, looking from one to the other: which one? A "?"
-  // over her head.
-  'w.twijfelen': () => (
-    <g>
-      <Bust who="jada" x={60} y={128} scale={0.66} expr="thinking" tilt={6} bold />
-      <QuestionMark x={60} y={16} size={24} color={PAL.sky} />
-      <Box x={2} y={78} w={24} h={24} depth={8} />
-      <Box x={88} y={78} w={24} h={24} depth={8} label />
-      <path d="M30 32Q16 40 16 62M90 32Q104 40 100 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
     </g>
   ),
 
@@ -127,7 +112,7 @@ export default {
   'w.vriendelijk': () => (
     <g>
       <Bust who="bram" x={26} y={128} scale={0.74} expr="pleased" />
-      <Bust who="jada" x={94} y={128} scale={0.76} expr="joy" flip reach={[{ side: 'l', pose: 'grip', x: 68, y: 100, rotate: -90, scale: 0.54, elbow: [86, 122], mirror: true, hold: <Mug x={62} y={103} s={0.95} /> }]} />
+      <Bust who="jada" x={94} y={128} scale={0.76} expr="joy" flip reach={[{ side: 'l', pose: 'grip', x: 81, y: 98, rotate: -50, scale: 0.5, elbow: [84, 126], mirror: true, hold: <Mug x={66} y={97} s={0.68} /> }]} />
     </g>
   ),
 
@@ -166,12 +151,14 @@ export default {
       <rect x="94" y="40" width="16" height="40" rx="4" fill={PAL.steel} />
       <circle cx="102" cy="56" r="3.4" fill={PAL.slateDark} />
       <path d="M100.6 57H103.4L104.4 66H99.6Z" fill={PAL.slateDark} />
-      {/* The key being tried, pointing at the keyhole; the other keys of the bunch hang from its ring */}
-      <circle cx="50" cy="72" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
-      <Key x={46} y={88} rotate={100} s={0.7} />
-      <Key x={54} y={86} rotate={68} s={0.7} />
-      <Key x={54} y={60} rotate={-2} s={0.9} />
-      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} />
+      {/* The key being tried goes into the lock, away from us; the other keys of the bunch hang from its bow */}
+      <Film ms={3800} draw={(t) => <g transform={`rotate(${r1(t >= 1 ? 0 : 8 * Math.sin(t * Math.PI * 8) * (t > 0.44 && t < 0.56 ? 0.2 : 1))} 100 63)`}>
+      <circle cx="78" cy="83" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
+      <Key x={73} y={98} rotate={100} s={0.62} />
+      <Key x={82} y={97} rotate={70} s={0.62} />
+      <g transform="translate(27.25 -13)">{sleutelInSlot()}</g>
+      <Hand pose="pinch" x={56} y={76} rotate={64} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={110} />
+      </g>} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -7,16 +7,20 @@
 import { KEYS } from './storageKeys';
 import type { Track } from './track';
 
-/** Bram, the mascot, says it: calm, one line, the time it takes. */
-export const REMINDER_TITLE = 'Bram: tijd voor je Nederlands (10 minuten)';
+/** Every title starts with the app's name: in the calendar, between other appointments, the
+ *  learner knows "Vloertaal" but not the name Bram (the owner, 24 December 2026). */
+const APP = 'Vloertaal: ';
+/** Calm, one line, the time it takes. In Dutch when the screens are in Dutch; else the help
+ *  language takes its place (firstEvent). */
+export const REMINDER_TITLE = `${APP}tijd voor je Nederlands (10 minuten)`;
 /** The same in the work-rules track (src/lib/track.ts): a rules lesson takes about 5 minutes. */
-export const REMINDER_TITLE_RULES = 'Bram: tijd voor de werkregels (5 minuten)';
+export const REMINDER_TITLE_RULES = `${APP}tijd voor de werkregels (5 minuten)`;
 
 /** What the calendar event says, per track: its title, the line under it and how long it lasts. */
 export function reminderText(track: Track = 'taal'): { title: string; description: string; minutes: number } {
   return track === 'regels'
-    ? { title: REMINDER_TITLE_RULES, description: 'Bram van Vloertaal: leer in 5 minuten hoe het werk in Nederland gaat.', minutes: 5 }
-    : { title: REMINDER_TITLE, description: 'Bram van Vloertaal: oefen 10 minuten Nederlands voor je werk.', minutes: 10 };
+    ? { title: REMINDER_TITLE_RULES, description: 'Leer in 5 minuten hoe het werk in Nederland gaat.', minutes: 5 }
+    : { title: REMINDER_TITLE, description: 'Oefen 10 minuten Nederlands voor je werk.', minutes: 10 };
 }
 
 /** The quick choices: before work and after work. Never in the break: a break is for rest, not
@@ -78,12 +82,13 @@ export function reminderCancelIcs(time: string, appUrl: string, now: Date, track
   return calendar('CANCEL', time, appUrl, now, track, help, event);
 }
 
-/** The first event: its title (with the help language), start (today if `time` is still to come, else tomorrow) and end. */
+/** The first event: its title (in the help language, if any), start (today if `time` is still to come, else tomorrow) and end. */
 function firstEvent(time: string, now: Date, track: Track, help: string | undefined) {
   const text = reminderText(track);
-  // The help language too (the learner may not read the Dutch yet): "Bram: tijd voor je
-  // Nederlands (10 minuten) · Czas na niderlandzki (10 minut)".
-  const title = help ? `${text.title} · ${help}` : text.title;
+  // In the learner's own language (they may not read the Dutch yet), and nothing after it: a
+  // phone cuts a long title off. "Vloertaal: Czas na niderlandzki (10 minut)". The Dutch line
+  // is in the description.
+  const title = help ? `${APP}${help}` : text.title;
   const [h, m] = parseTime(time);
   const start = new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m);
   if (start <= now) start.setDate(start.getDate() + 1);

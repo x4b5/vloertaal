@@ -8,24 +8,20 @@ export default {
   // rest behind the child. (Not the big toilet with the child's seat: that is "zindelijk".)
   'w.potje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={58} cy={103} rx={40} ry={4} />
-      {/* The high back rest behind the child */}
-      <path d="M32 86V70Q32 62 40 62H76Q84 62 84 70V86Z" fill={PAL.skyShade} />
-      {/* The bowl, shaded on the right, and its white rim */}
-      <Shade color={PAL.skyShade} opacity={1} at={[90, 96, 14, 20]}>
-        <path d="M26 84H90L84 98Q82 103 76 103H40Q34 103 32 98Z" fill={PAL.sky} />
+      <Ground cx={58} cy={105} rx={42} ry={4} />
+      {/* The low potty from the side: the back, the bowl, the rim */}
+      <path d="M27 70Q27 64 32.6 64Q38 64 38.6 70L41 92H29Z" fill={PAL.skyShade} />
+      <Shade color={PAL.skyShade} opacity={1} at={[64, 100, 8, 14]}>
+        <path d="M29 90H60L58 102Q57.6 105 54 105H35Q31.4 105 31 102Z" fill={PAL.sky} />
       </Shade>
-      <ellipse cx="58" cy="84" rx="33" ry="5" fill={PAL.white} />
-      <Shine d="M32 90Q34 96 38 99" width={3} opacity={0.6} />
-      {/* The toddler on it: the long T-shirt over its knees, its bare feet on the floor */}
+      <rect x="27" y="87.6" width="35" height="4.8" rx="2.4" fill={PAL.white} />
+      {/* The toddler sits on the rim: the bare thighs forward, the feet on the floor */}
       <Child
-        x={58} y={103} s={1.4} age="toddler" sit="front" skin={SKIN.bram} hair="bob" tone="brown" expr="pleased"
-        top={[PAL.red, PAL.redShade]} sleeves="short" legs={[SKIN.bram[0], SKIN.bram[1]]} shoes={SKIN.bram[1]}
-        near={[[9.6, -19.4], [10.8, -13.2]]} far={[[-9.6, -19.4], [-10.8, -13.2]]}
-      >
-        <path d="M-9.4 -13H9.4L9.8 -8.4Q9.8 -6.6 8 -6.6H-8Q-9.8 -6.6 -9.8 -8.4Z" fill={PAL.red} />
-        <path d="M5.4 -13H9.4L9.8 -8.4Q9.8 -6.6 8 -6.6H5.4Z" fill={PAL.redShade} />
-      </Child>
+        x={49} y={105} s={1.72} age="toddler" sit="side" skin={SKIN.bram} hair="bob" tone="brown" expr="pleased"
+        top={[PAL.red, PAL.redShade]} sleeves="short" legs={[SKIN.bram[0], SKIN.bram[1]]} shoes={PAL.white}
+        near={[[4.6, -17.6], [9.6, -13.6]]} far={[[3, -19], [9.600, -14.200]]}
+      />
+      <Shine d="M36 95L37 101" width={2.6} opacity={0.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -6,6 +6,7 @@ import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { linkRows } from './linkRows';
 import { appLink, TOPICS_PATH } from './paths';
 import { SECTOR_PAGES } from './sectorPages';
+import { wordAlternates } from './learnPages';
 import { unitItems, unitSections } from './unitContent';
 
 /**
@@ -57,6 +58,16 @@ export const HEADINGS: Readonly<Record<string, string>> = {
   'u.parent': 'Kind ziek melden, schoolapp, juf: ouder en werk',
   'u.feast': 'Feestdagen, ramadan en de borrel op je werk',
   'u.caseworker': 'Gesprek met de gemeente: bijstand en inburgering',
+  'u.family': 'Jezelf voorstellen en je familie',
+  'u.groceries': 'Boodschappen en kleren: woorden en zinnen',
+  'u.clock': 'Klokkijken, maanden en getallen: Nederlands',
+  'u.peoplebody': 'Mensen, gevoel, lichaam en kleuren: woorden',
+  'u.dayandtown': 'Dag, seizoenen, stad en vrije tijd: woorden',
+  'u.doctor': 'Bij de huisarts, in het ziekenhuis en een baby',
+  'u.findhome': 'Huis zoeken, huurproblemen en energierekening',
+  'u.digid': 'DigiD, toeslagen en kinderbijslag: woorden',
+  'u.safehome': 'Veilig thuis: woorden om hulp te vragen',
+  'u.alert': 'NL-Alert, noodpakket en stroomuitval: woorden',
   'u.papers': 'BSN, wonen en papieren: Nederlandse woorden',
   'u.pay': 'Loon en loonstrook: Nederlandse woorden',
   'u.house': 'Huisregels op het werk: telefoon, roken, op tijd',
@@ -158,7 +169,7 @@ export function topicPage(page: TopicPage): string {
     breadcrumbs({ name: 'Onderwerpen', path: TOPICS_PATH }, { name: unit.titleNl, path: page.path }),
   ];
   return plainPage(
-    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', data },
+    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', links: wordAlternates(page.path), data },
     `<h1>${esc(heading)}</h1>
 <p class="lead">Dit is het onderwerp ‘${esc(unit.titleNl)}’ van Vloertaal, de gratis app om Nederlands te leren voor je werk. Het hoort bij het thema <a href="${TOPICS_PATH}#${theme.id.slice(6)}">‘${esc(theme.titleNl)}’</a> en heeft ${COUNT[lessons] ?? lessons} korte lessen. Je luistert, tikt het goede antwoord aan, maakt zinnen en oefent korte gesprekjes, met uitleg in je eigen taal.</p>
 <a class="cta" href="${appLink(unit.id)}">Oefen in Vloertaal →</a>

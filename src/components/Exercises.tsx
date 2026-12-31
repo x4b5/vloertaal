@@ -1,5 +1,6 @@
 import { createContext, Fragment, type RefObject, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ChatLine } from '../content/types';
+import type { CultureTip } from '../content/tipTypes';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
@@ -7,6 +8,7 @@ import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMar
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { wordTimeFactor } from '../lib/wordTime';
+import { stillMotion } from '../lib/calm';
 import { dutchUi } from '../lib/track';
 import { allTiles, buildSteps, endMark, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
@@ -19,19 +21,22 @@ import { useSpeakSpeed } from './useSpeakSpeed';
 import { tilesMatchLine } from '../lib/wordLight';
 import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
+import { SourceNote } from './SourceNote';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
-import { PointingHand } from './ShowHow';
+import { CheckIcon, ChevronDownIcon, CloseIcon, RestartIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
+import { TapHere } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
+import { klankMarkDue, type WordKlank } from '../lib/wordKlank';
 import { WordPicture } from '../pictures';
 import { hasPicture, introPicture } from '../lib/wordPicture';
 import { PlayName, SpeakButton } from './SpeakButton';
 import { letterSteps } from '../lib/letters';
 import { createRng } from '../lib/random';
 import { typeAsPick, writingInput } from '../lib/writing';
-import { HelpSay } from './HelpSay';
+import { HelpSay, useVoiceTip } from './HelpSay';
+import { cutDutch } from '../lib/tips';
 import { SituationText } from './SituationText';
 import { useFitText } from './useFitText';
 import { BeNote } from './BeNote';
@@ -254,7 +259,11 @@ export function wordAfterMeaningMs(factor = wordTimeFactor()): number {
   return Math.round(WORD_AFTER_MEANING_MS * factor);
 }
 
-export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false }: Props<'intro'> & {
+export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false, ask = false, reading = false }: Props<'intro'> & {
+  /** The Dutch word waits for the learner's tap on "Luister", the footer button (LessonPlayer). */
+  ask?: boolean;
+  /** The word is there to be read first; its voice waits (LessonPlayer, src/lib/wordTime.ts readMs). */
+  reading?: boolean;
   /** The example in Settings ("Tijd per woord", src/components/WordTimeSetting.tsx): no "tap to hear"
    *  hint, and it does not count as one of the hint's first times. */
   demo?: boolean;
@@ -271,29 +280,49 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   const [hint] = useState(() => !demo && firstTimes('tap-to-hear', TAP_TO_HEAR_TIMES));
   // A moving picture (docs/tekenstijl.md "Beweging", the owner's trial of 5 November 2026) moves
   // once with the word's sound; a tap on the speaker says the word again and draws the picture
-  // anew (a new key), so it moves again with it. No button of its own (max. 3 per screen).
+  // anew (a new key), so it moves again with it. "Nog een keer" beside the picture (Xavier, 28 December 2026) does that
+  // without the sound.
   const [play, setPlay] = useState(0);
+  // In steps (Xavier, 28 December 2026: picture, two words and the voice at once was too much, and
+  // the learner decides when to go on): first the picture moves, with the meaning; a tap on "Luister"
+  // brings the Dutch word and its voice, over a picture that stands `still`. A tap on the speaker
+  // moves it again. Without `ask` (Settings' example, a word seen before) the word comes by itself.
+  const [paced] = useState(ask);
+  const [still, setStill] = useState(false);
+  // A hard Dutch sound in the word (ui in "huis"): its letters are marked (src/lib/wordKlank.ts).
+  const [klank] = useState(() => (demo || dutchUi(lang) ? undefined : klankMarkDue(word.nl)));
   // First the meaning, then the Dutch word (WORD_AFTER_MEANING_MS).
   const [nlShown, setNlShown] = useState(false);
   // "Tijd per woord" on the card itself (the owner, 20 December 2026: the time is set where it is
-  // felt, docs/ontwerpprincipes.md 3): the turtle in the card's corner opens the slider under it.
+  // felt, docs/ontwerpprincipes.md 3): the turtle ("Meer tijd") in the card's corner opens the slider.
   // A new step plays the card again with that time (`run`), so the learner feels the change at once.
   const [timeOpen, setTimeOpen] = useState(false);
   const [run, setRun] = useState(0);
   const timeHere = !demo && !dutchUi(lang);
+  const timePanel = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (timeOpen) timePanel.current?.scrollIntoView?.({ block: 'nearest', behavior: stillMotion() ? 'auto' : 'smooth' });
+  }, [timeOpen]);
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
+    if (ask) return undefined;
+    if (paced && run === 0) { setStill(true); setNlShown(true); return undefined; }
     const t = window.setTimeout(() => setNlShown(true), wordAfterMeaningMs());
     return () => window.clearTimeout(t);
-  }, [word, run]);
+  }, [word, run, ask, paced]);
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
   // follow the word, so its start is never missed. The picture is drawn anew then, so a moving
   // picture moves with the sound. Without that line (the Dutch-only track has no word cards) here.
+  // Bram beside "Zeg het hardop" (Xavier, 23 December 2026): he says the word, opens his hands to the
+  // learner for as long as the bar runs, then says it once more.
+  const [myTurn, setMyTurn] = useState(false);
+  const bramTalks = useTalking([word.nl], false);
+  useEffect(() => { setMyTurn(false); }, [word, run]);
   const sayWord = useCallback(() => {
-    setPlay((n) => n + 1);
+    if (!paced) setPlay((n) => n + 1);
     autoSpeak(word.nl);
-  }, [word]);
+  }, [word, paced]);
   const noLine = dutchUi(lang);
   useEffect(() => { if (nlShown && noLine) sayWord(); }, [nlShown, noLine, sayWord]);
   return (
@@ -303,7 +332,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       {/* A moving picture waits at its start until the word is said (`pic-wait`, styles.css), so it
           moves once, with the word: drawn at once with the card, it would start moving before
           the word and start again when the word is said (the owner, 20 December 2026). */}
-      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${play === 0 || !nlShown ? ' pic-wait' : ''}`}>
+      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${paced ? (still ? ' pic-still' : '') : play === 0 || !nlShown ? ' pic-wait' : ''}`}>
         {timeHere && (
           <button
             type="button" className={`icon-btn intro-time-btn${timeOpen ? ' is-open' : ''}`}
@@ -311,9 +340,17 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
             onClick={() => setTimeOpen((o) => !o)}
           >
             <SlowIcon size={26} />
+            {/* What it gives, in words (Xavier, 23 December 2026: a turtle alone did not say it). */}
+            <span className="intro-time-text"><NlPair nl="Meer tijd" nlClass="intro-time-nl" text={ui('wordTimeMore', lang)} /></span>
           </button>
         )}
-        {introPicture(word) && <WordPicture key={play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
+        {introPicture(word) && <WordPicture key={still ? 'still' : play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
+        {/* Shown only while the picture has a moving part (styles.css); nothing to play with less motion. */}
+        {introPicture(word) && !stillMotion() && (
+          <button type="button" className="icon-btn intro-again" aria-label={`Bekijk nog een keer${ui('watchAgain', lang).help ? ` (${ui('watchAgain', lang).help})` : ''}`} onClick={() => { setStill(false); setPlay((n) => n + 1); }}>
+            <RestartIcon size={24} />
+          </button>
+        )}
         {word.literal ? (
           // A saying: what the words say (the picture shows that too), then what it means.
           <SayingLines literal={gloss(`${word.id}.lit`, word.literal, lang)} meaning={gloss(word.id, word.en, lang)} lang={lang} />
@@ -326,23 +363,30 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
         )}
         {/* The Dutch word, under its meaning, once the meaning has been seen; its place kept until then. */}
         <div className={`intro-nl ${wordSize(word.nl)} ${nlShown ? 'is-in' : 'is-waiting'}`} aria-hidden={nlShown ? undefined : true}>
-          <span lang="nl">{breakable(word.nl)}</span>
+          <span lang="nl">{klank ? <KlankWord nl={word.nl} klank={klank} /> : breakable(word.nl)}</span>
           {/* One speaker: normal speed, then slowly on the next tap (SpeakButton). */}
-          <span className="intro-sounds" onClickCapture={() => setPlay((n) => n + 1)}>
+          <span className="intro-sounds" inert={reading} onClickCapture={() => { setStill(false); setPlay((n) => n + 1); }}>
             <SpeakButton text={word.nl} help={lang} />
           </span>
         </div>
       </div>
+      {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
+          once the Dutch word is there (before, its place is kept). */}
+      {!dutchUi(lang) && (
+        <div className={`intro-say${myTurn ? ' is-mine' : ''}`}>
+          <Character who="bram" className="intro-bram" mood={myTurn ? 'yourTurn' : 'tells'} talking={bramTalks && !myTurn} size={104} />
+          {nlShown && !reading
+            ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} onTurn={setMyTurn} />
+            : <SayAloudLine shown={null} pulse={0} lang={lang} />}
+        </div>
+      )}
+      {/* Under "Zeg het hardop", so the bar that gets more time stays in view (23 December 2026; it
+          stood above it and pushed it under the footer). */}
       {timeHere && timeOpen && (
-        <div className="wt intro-time" id="intro-time">
+        <div ref={timePanel} className="wt intro-time" id="intro-time">
           <WordTimeSlider lang={lang} onStep={() => setRun((n) => n + 1)} />
         </div>
       )}
-      {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
-          once the Dutch word is there (before, its place is kept). */}
-      {!dutchUi(lang) && (nlShown
-        ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} />
-        : <SayAloudLine shown={null} pulse={0} lang={lang} />)}
       {/* No "Neem jezelf op" on a word card since 12 December 2026 (the owner: the screen got too
           busy, and the word said once more after the bar, "Klopte het?", lets the learner compare
           without a recording). It stays on a tip's "Zeg het zo": a whole sentence. */}
@@ -350,18 +394,35 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   );
 }
 
+/** The word with the letters of its hard sound marked, broken at its seams as without the mark. */
+function KlankWord({ nl, klank }: { nl: string; klank: WordKlank }) {
+  const shown = breakable(nl);
+  // Where the letters are in the shown text: past the soft hyphens before them.
+  let at = 0;
+  for (let n = 0; n < klank.at || shown[at] === '\u00ad'; at++) if (shown[at] !== '\u00ad') n++;
+  const end = at + klank.letters.length;
+  return <>{shown.slice(0, at)}<b className="intro-klank-mark">{shown.slice(at, end)}</b>{shown.slice(end)}</>;
+}
+
 /**
  * "Zeg het hardop" under a word card, from the moment the Dutch word is there (IntroCard). `onStart`
  * says the word: called here, right after the line starts to follow it (the effects of one
  * component run in order), so the line always hears the word start, also when an effect runs twice.
  */
-export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart }: { text: string; soundOff: boolean; card: RefObject<HTMLDivElement | null>; lang?: HelpLanguage; onSayDone?: () => void; onStart?: () => void }) {
+export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart, onTurn }: { text: string; soundOff: boolean; card: RefObject<HTMLDivElement | null>; lang?: HelpLanguage; onSayDone?: () => void; onStart?: () => void; onTurn?: (mine: boolean) => void }) {
   const mode = sayMode(soundOff, surelySilent(text));
   // "Tijd per woord" (src/lib/wordTime.ts): the turn and the pause before the echo, read once per card.
   const [factor] = useState(wordTimeFactor);
   const say = useSayAloud(text, mode, () => stillInMs(card.current?.querySelector('.word-pic')), false, factor);
   useEffect(() => { onStart?.(); }, [text]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (say.done) onSayDone?.(); }, [say.done]); // eslint-disable-line react-hooks/exhaustive-deps
+  // The learner's turn: from the "your turn" sign until the bar is full (Bram's open hands, IntroCard).
+  useEffect(() => {
+    if (!say.pulse) return undefined;
+    onTurn?.(true);
+    const id = setTimeout(() => onTurn?.(false), say.turn);
+    return () => clearTimeout(id);
+  }, [say.pulse]); // eslint-disable-line react-hooks/exhaustive-deps
   return <SayAloudLine {...say} lang={lang} />;
 }
 
@@ -374,6 +435,7 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
   // once, and the "your turn" sign plays after the learner has heard it (the owner, 5 November 2026).
   const [shown, setShown] = useState<SayMode | null>(mode === 'quiet' || atOnce ? mode : null);
   const [pulse, setPulse] = useState(0);
+  const [echoOver, setEchoOver] = useState(false);
   const still = useRef(stillIn);
   still.current = stillIn;
   const up = useRef(shown !== null);
@@ -384,18 +446,20 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
     // The sound switched on or off while the line is up: it keeps its place, its text follows.
     const was = (atOnce && before.current === null) || (up.current && before.current !== null && before.current !== mode);
     before.current = mode;
-    return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1) }, { stillIn: () => still.current(), factor }, was);
+    return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1), echoOver: () => setEchoOver(true) }, { stillIn: () => still.current(), factor }, was);
   }, [text, mode, atOnce, factor]);
-  // Done: the bar of the first "your turn" is full (Continue starts to fill then, src/lib/goHold.ts).
+  // Done: the bar of the first "your turn" is full and the word was said once more ("Klopte het?"),
+  // or no echo comes (Continue starts to fill then, src/lib/goHold.ts). Until 23 December 2026 the
+  // full bar was enough: Continue came while the voice was speaking, and a quick tap cut it off.
   // A replay (a new pulse) does not start it again.
-  const [done, setDone] = useState(false);
+  const [barFull, setBarFull] = useState(false);
   const turned = pulse > 0;
   useEffect(() => {
-    if (!turned || done) return undefined;
-    const id = setTimeout(() => setDone(true), turnMs(text, factor));
+    if (!turned || barFull) return undefined;
+    const id = setTimeout(() => setBarFull(true), turnMs(text, factor));
     return () => clearTimeout(id);
-  }, [turned, done, text, factor]);
-  return { shown, pulse, turn: turnMs(text, factor), done };
+  }, [turned, barFull, text, factor]);
+  return { shown, pulse, turn: turnMs(text, factor), done: barFull && echoOver };
 }
 
 /** The Dutch of the two lines, written here (as NlPair's nl elsewhere): importing src/i18n/nl.ts
@@ -925,7 +989,45 @@ export function frontGiven(nl: string, front: { phrase: string } | undefined): n
   return fits ? phrase.length : 0;
 }
 
-export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
+/** A sentence to build. With `preview` it is seen and heard first; a tap goes on to the tiles. */
+export function BuildExercise(props: Props<'build'>) {
+  const [seen, setSeen] = useState(!props.ex.preview);
+  return seen || props.verdict || props.locked
+    ? <BuildSteps {...props} />
+    : <BuildPreview ex={props.ex} lang={props.lang} onReady={() => setSeen(true)} />;
+}
+
+/**
+ * The sentence before it is built (the first one of the course): the Dutch, its meaning and its
+ * voice, played once by itself. Then "Make this sentence" shows the tiles.
+ */
+function BuildPreview({ ex, lang, onReady }: Pick<Props<'build'>, 'ex' | 'lang'> & { onReady: () => void }) {
+  const { sentence } = ex;
+  const who = sentenceCast(sentence);
+  const pic = useMemo(() => sentencePicture(sentence), [sentence]);
+  useEffect(() => { autoSpeak(sentence.nl, false, 'nl', voiceFor(who)); }, [sentence, who]);
+  return (
+    <div className="exercise build-preview">
+      <Prompt text={ui('tagListen', lang)} />
+      <div className="speaker speaker-build">
+        <Speaker who={who} lines={[sentence.nl]} />
+        <div className="speaker-bubble build-bubble">
+          {pic && <WordPicture className="build-pic" id={pic.id} emoji={pic.emoji} size={56} />}
+          <span className="tip-phrase">
+            <NlPair content nlFirst nl={<SpokenWords text={sentence.nl} />} nlClass="tip-phrase-nl" text={gloss(sentence.id, sentence.en, lang)} />
+          </span>
+          <SpeakButton glyph text={sentence.nl} help={lang} voice={voiceFor(who)} />
+        </div>
+      </div>
+      <button type="button" className="btn situation-show" onClick={onReady}>
+        <Bi text={ui('buildSentence', lang)} />
+        <ChevronDownIcon size={24} />
+      </button>
+    </div>
+  );
+}
+
+function BuildSteps({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
   // One voice per exercise: the speaker says the words and, when it is done, the whole sentence.
   const who = sentenceCast(ex.sentence);
   const pic = useMemo(() => sentencePicture(ex.sentence), [ex.sentence]);
@@ -1040,6 +1142,7 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   return (
     // data-nl: the sentence, for the tap counter (scripts/max3) now that its speaker waits.
     <div className="exercise build-steps" data-nl={ex.sentence.nl}>
+      {ex.earlier && <p className="build-earlier"><NlPair nl="Uit een eerdere les" nlClass="build-earlier-nl" text={ui('fromEarlier', lang)} /></p>}
       <Prompt text={ui(front ? 'buildFront' : past ? 'buildPast' : byEar ? 'buildListen' : 'buildSentence', lang)} />
       <div className={`speaker speaker-build ${byEar ? 'build-by-ear' : ''} ${known ? 'build-front' : ''}`}>
         <Speaker who={who} lines={[bubbleSay, ...words]} verdict={verdict} run={run} misses={misses} />
@@ -1338,7 +1441,7 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
               {prompt.nl ? <SituationText text={moment} said={prompt.nl} who={them} lang={lang} /> : (
                 <span className="help-say-row">
                   <Bi text={moment} />
-                  <HelpSay text={moment.help} lang={lang} />
+                  <HelpSay text={moment.help} en={moment.en} lang={lang} cut={cutDutch()} />
                 </span>
               )}
             </div>
@@ -1683,9 +1786,19 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
     const id = setTimeout(() => setRecordReady(true), sayLine.turn);
     return () => clearTimeout(id);
   }, [heard, recordReady, sayLine.turn]);
-  // "Zeg het hardop" is done when its bar is full, the moment "Neem jezelf op" comes (recordReady).
-  useEffect(() => { if (part === 'say' && recordReady) onSayDone?.(); }, [part, recordReady]); // eslint-disable-line react-hooks/exhaustive-deps
+  // "Zeg het hardop" is done when its bar is full ("Neem jezelf op" comes then, recordReady) and the
+  // phrase was said once more; without sound there is no echo to wait for.
+  const sayDone = recordReady && (!listenFirst || sayLine.done);
+  useEffect(() => { if (part === 'say' && sayDone) onSayDone?.(); }, [part, sayDone]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
+  // Said: the colleague opens a hand to the learner while the bar runs, as Bram does on a word card.
+  const [myTurn, setMyTurn] = useState(false);
+  useEffect(() => {
+    if (part !== 'say' || !sayLine.pulse) return undefined;
+    setMyTurn(true);
+    const id = setTimeout(() => setMyTurn(false), sayLine.turn);
+    return () => clearTimeout(id);
+  }, [part, sayLine.pulse, sayLine.turn]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
   // On its own page the explanation grows into the room above Continue (src/components/useFitText.ts).
   const fitRef = useRef<HTMLDivElement>(null);
@@ -1704,7 +1817,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
     <div className={`tip-say ${part === 'say' ? 'tip-say-page' : ''}`}>
       <span className="tip-say-label"><Bi text={ui('sayThis', lang)} /></span>
       <div className="tip-say-row">
-        <span className="tip-char"><Character who={tipCast(tip, lang?.gender)} talking={talking} size={part === 'say' ? 120 : 96} /></span>
+        <span className="tip-char"><Character who={tipCast(tip, lang?.gender)} mood={myTurn ? 'yourTurn' : 'idle'} talking={talking && !myTurn} size={part === 'say' ? 120 : 96} /></span>
         <div className="speaker-bubble tip-bubble">
           <span className="tip-phrase">
             <NlPair content nlFirst nl={<SpokenWords text={tip.phrase.nl} />} nlClass="tip-phrase-nl" text={gloss(tip.phrase.id, tip.phrase.en, lang)} />
@@ -1712,7 +1825,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
           <span className="tip-speak">
             <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
             {/* "Tap here first": until the phrase is played, on the "Zeg het zo" page with sound. */}
-            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-hand" aria-hidden><PointingHand width={38} /></span>}
+            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <TapHere className="tip-speak-hand" width={38} />}
           </span>
         </div>
       </div>
@@ -1737,6 +1850,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
   // A tip about rights: "not checked by an expert yet" with who can help, and once the law check is
   // more than 90 days old, how old it is (src/lib/tipText.ts rightsTipNotes; fase 4).
   const notes = rightsTipNotes(tip, lang);
+  const rest = tip.brief && part === 'read' ? noEllipsis(shortTip(text.body, TIP_SENTENCES, sentences(text.body.en).map((_, i) => i).filter((i) => !tip.lead?.includes(i)))) : null;
   return (
     <div ref={fitRef} className={`exercise tip ${part === 'read' ? 'tip-page-read' : ''}`}>
       {badge}
@@ -1749,7 +1863,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
       {isTaalBeId(tip.id) && <BeNote lang={lang} kind="beta" />}
       {/* The first sentences (the lead); the whole tip is in Hulp › Zo werkt het hier. On a page of
           its own (part 'read') without the "…": that only made the learner look for more here. */}
-      <TipBody text={say ? shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl) : noEllipsis(shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl))} lang={lang} terms={tip.terms} />
+      <TipBody text={say ? shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl) : noEllipsis(shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl))} lang={lang} tip={tip} />
       {/* For who came from another country (src/content/abroad.ts): sick and home, WW abroad, A1. */}
       <AbroadLine tip={tip} lang={lang} />
       {say && phrase}
@@ -1757,11 +1871,14 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
       {notes.stale && <p className="be-note be-note-beta tip-law-stale" role="note"><Bi text={notes.stale} /></p>}
       {/* Who can help (the tip's closing line, cut off above) or else what these tips are; with a
           tip about rights also that no expert has checked it yet. Text only: nothing more to tap. */}
-      <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}>
+      <InfoMore className="tips-note-more" label={ui(rest ? 'infoMore' : 'tipsAbout', lang)}>
+        {/* The very first tip shows one sentence (tip.brief); the others are here. */}
+        {rest && <TipBody text={rest} lang={lang} tip={tip} />}
         {/* Read aloud in the help language too, as on the "Zo werkt het hier" page. */}
-        <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} lang={lang} /></p>
+        <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} en={(text.closing ?? ui('tipsNote', lang)).en} lang={lang} cut={cutDutch({ tip })} /></p>
         {notes.notChecked && <p className="tips-note tips-not-checked"><Bi text={notes.notChecked} /></p>}
       </InfoMore>
+      <SourceNote id={tip.id} lang={lang} />
     </div>
   );
 }
@@ -1879,9 +1996,11 @@ export function shortTip(text: Bilingual, n = TIP_SENTENCES, lead?: readonly num
 }
 
 /** The tip's text (no "more" button: Continue is the only choice on a tip). */
-function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLanguage; terms?: readonly string[] }) {
+function TipBody({ text, lang, tip }: { text: Bilingual; lang?: HelpLanguage; tip: CultureTip }) {
+  const terms = tip.terms ?? [];
   // The Dutch key terms in bold, once on the page, in the large text only (not in the small English).
   const seen = new Set<string>();
+  const voiceTip = useVoiceTip(lang);
   return (
     <div className="tip-body">
       <div className="help-say-row">
@@ -1911,8 +2030,9 @@ function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLangu
             </span>
           )}
         </p>
-        <HelpSay text={text.help} lang={lang} />
+        <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ tip })} onSay={voiceTip.onSay} />
       </div>
+      {voiceTip.line}
     </div>
   );
 }
@@ -1969,7 +2089,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
             // Much help-language text: the device reads it aloud when it has a voice for it.
             <span className="help-say-row">
               <Bi text={text} />
-              <HelpSay text={text.help} lang={lang} />
+              <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ tip })} />
             </span>
           )}
         </div>
@@ -1988,7 +2108,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
             // voice; HelpSay), beside the card and outside its tap area, as the Dutch speakers of
             // a chat: a learner who reads little can follow three answers of ten words each. A
             // tap on it only reads; it never picks the answer (the UX evaluation, 4 November 2026).
-            side={(o) => <HelpSay text={gloss(o.id, o.en, lang).help} lang={lang} />}
+            side={(o) => <HelpSay text={gloss(o.id, o.en, lang).help} en={o.en} lang={lang} cut={cutDutch({ tip })} />}
             render={(o) => <Bi text={gloss(o.id, o.en, lang)} />}
           />
         </div>

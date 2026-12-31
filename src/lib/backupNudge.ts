@@ -8,8 +8,8 @@ import { isInAppBrowser, isInstalled, isIos, persistAnswer, type PersistAnswer }
  *    after 7 days without a visit; webkit.org/blog/10218);
  *  - a browser inside another app (Facebook, Instagram …), whose storage is short-lived;
  *  - a browser that said no to keeping the storage (src/lib/install.ts persistStorage).
- * It comes after NUDGE_FIRST finished lessons, once. Tapped away (or the backup made, or simply
- * left for the next lesson), it only comes back after NUDGE_AGAIN more lessons.
+ * It comes after NUDGE_FIRST finished lessons, once. Tapped away (or the backup
+ * made), it only comes back after NUDGE_AGAIN more lessons.
  * Pure, apart from the small record on this phone (tests/backupNudge.test.ts).
  */
 
@@ -36,7 +36,7 @@ export function progressAtRisk(env: NudgeEnv): boolean {
 }
 
 /**
- * The record on this phone: the number of lessons when the card was shown (or a backup was made),
+ * The record on this phone: the number of lessons when the card was answered (or a backup was made),
  * and whether it was closed. Kept apart from the progress: it says something about this phone,
  * not about the learner, and does not travel in the backup file.
  */
@@ -66,22 +66,15 @@ function writeRecord(r: NudgeRecord): void {
  * Does the card show now, with `lessons` finished lessons?
  *  - not at risk: never;
  *  - never shown: from NUDGE_FIRST lessons;
- *  - shown and not closed, with the same number of lessons: still (the same visit to the home,
- *    or back on the home before the next lesson);
- *  - else only from NUDGE_AGAIN lessons after the last time.
+ *  - not answered yet: still, until it is (it never takes the next lesson's place);
+ *  - answered: only from NUDGE_AGAIN lessons after that.
  */
 export function nudgeDue(lessons: number, record: NudgeRecord | null, risk: boolean): boolean {
   if (!risk) return false;
   if (!record) return lessons >= NUDGE_FIRST;
-  if (!record.closed && lessons === record.at) return true;
+  // Shown before and never answered (a record from before 23 December 2026): still due.
+  if (!record.closed) return lessons >= NUDGE_FIRST;
   return lessons >= record.at + NUDGE_AGAIN;
-}
-
-/** The card is on the home: remembered once (not again for the same number of lessons). */
-export function nudgeShown(lessons: number): void {
-  const r = nudgeRecord();
-  if (r && r.at === lessons) return;
-  writeRecord({ at: lessons, closed: false });
 }
 
 /** The card was tapped (to the backup, or Later), or a backup file was made: not again for a long while. */

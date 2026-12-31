@@ -24,9 +24,12 @@ function pageSignature(): string {
 
 /** Taps until the page changes (a few tries: see the top of this file). */
 export async function tapUntilChanged(page: Page, target: Locator, tries = 8): Promise<void> {
+  const before = await page.evaluate(pageSignature);
   for (let i = 0; i < tries; i++) {
-    const before = await page.evaluate(pageSignature);
-    await target.click();
+    // On a slow machine the first tap may only show after the wait below, and take the button away:
+    // a tap again then has nothing to tap, and the page has changed after all.
+    if (i === 0) await target.click();
+    else await target.click({ timeout: 2000 }).catch(() => {});
     const changed = await page
       .waitForFunction(`(${pageSignature.toString()})() !== ${JSON.stringify(before)}`, undefined, { timeout: 600, polling: 50 })
       .then(() => true, () => false);
@@ -53,7 +56,9 @@ export async function openAsLearner(page: Page, extra: Record<string, unknown> =
     localStorage.setItem('vloertaal.access', 'full');
     localStorage.setItem('vloertaal:v1', JSON.stringify({
       onboarded: true, helpLang: 'tr', sector: 'none', country: 'nl', phoneNotice: true, colourAsked: true, completed: {},
-      toets: { v: 1, skipped: day, start: day, unitsAt: 0 }, ...x,
+      toets: { v: 1, skipped: day, start: day, unitsAt: 0 },
+      // "Het verhaal" read already; e2e/story.flow.ts starts it (story: null).
+      story: { n: 10, day }, ...x,
     }));
   }, [extra, today()] as const);
   await page.goto('/');
@@ -77,6 +82,9 @@ export async function lessonPlace(page: Page): Promise<number> {
  */
 export async function lessonStep(page: Page): Promise<void> {
   const body = page.locator('.player-body > .ex-slide');
+  // The rest halfway "Herhaal vandaag" (src/lib/breather.ts): go on.
+  const rest = page.locator('.breather-go');
+  if (await rest.isVisible()) return tapUntilChanged(page, rest);
   const go = page.locator('.player-foot .btn-go:not([disabled]):not([aria-disabled="true"])');
   if (await go.isVisible()) return tapUntilChanged(page, go);
   // "Schrijf wat je hoort": a word typed (right or wrong, as above); then Check is Continue's button.
@@ -130,7 +138,7 @@ export async function lessonStep(page: Page): Promise<void> {
   if (await choice.isVisible()) return tapUntilChanged(page, choice);
   // Nothing to tap yet (a screen still coming in, or Continue waiting for "Zeg het hardop" to be
   // done: GO_HOLD_MAX_MS, 15 s, at the longest): wait until something is.
-  await expect(page.locator('.player-foot .btn-go:not([disabled]):not([aria-disabled="true"]), .player-body > .ex-slide .choice, .player-body > .ex-slide .tile-with-say, .player-body > .ex-slide .say-aloud-instead, .player-body > .ex-slide .situation-show, .player-body > .ex-slide .klank-step .klank-word .speak, .result-screen').first()).toBeVisible({ timeout: 16_000 });
+  await expect(page.locator('.breather-go, .player-foot .btn-go:not([disabled]):not([aria-disabled="true"]), .player-body > .ex-slide .choice, .player-body > .ex-slide .tile-with-say, .player-body > .ex-slide .say-aloud-instead, .player-body > .ex-slide .situation-show, .player-body > .ex-slide .klank-step .klank-word .speak, .result-screen').first()).toBeVisible({ timeout: 16_000 });
 }
 
 /** Plays the open lesson to its end (the result screen). */

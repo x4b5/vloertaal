@@ -1,22 +1,19 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
-import { Figure } from '../bust';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
+import { BustBody } from '../bustBody';
+import { VreemdeKop } from '../leven/vreemde';
+import { Reikt } from '../reikt';
 
 export default {
-  // "wegwijzen": to show someone the way — Bram stands with his arm stretched out, pointing ahead;
-  // a visitor (the stranger in the suit) stands just behind him and looks the same way; a small
-  // blue arrow goes on from Bram's hand.
+  // "wegwijzen": to show someone the way — a new colleague on the site (a hard hat and a vest as well: the owner,
+  // 23 December 2026) asks Bram the way; he points it out, the elbow a little bent, and both look there. A blue arrow goes on from his hand.
+  // On the intro card the arrow goes on from his hand.
   'w.wegwijzen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={42} cy={106} rx={38} ry={3.4} />
-      {/* The visitor, a step behind, looking where Bram points */}
-      <Figure who="stranger" x={22} y={106} s={0.88} step={0.1} />
-      {/* Bram, his near arm straight out at shoulder height */}
-      <Figure who="bram" x={47} y={106} s={0.94} step={0.15} expr="pleased" near={[[21, -73], [33, -73.5]]} />
-      {/* His pointing hand: the kit's index finger straight out (5 December 2026, pose "press"), over
-          the figure's own small hand */}
-      <Hand pose="press" x={78} y={36.9} rotate={90} scale={0.3} skin={SKIN.bram} />
-      <Arrow from={[92, 37]} to={[111, 37]} color={PAL.sky} width={5.4} head={10} />
+      <BustBody who="bram" x={20} y={122} scale={0.58} look="r" kop={(look) => <VreemdeKop look={look} expr="neutral" helm />} />
+      <Reikt ms={2800} momenten={[[0, { x: 80, y: 116, rotate: 20, elbow: [82, 128] }], [0.2, { x: 80, y: 116, rotate: 20, elbow: [82, 128] }], [0.62, {}]]} who="bram" x={54} y={122} scale={0.68} look="r" expr="pleased" reach={[{ side: 'r', pose: 'press', x: 92, y: 80, rotate: 70, scale: 0.46, elbow: [84, 101] }]} />
+      <Move kind="grow" once><Arrow from={[82, 40]} to={[116, 40]} color={PAL.sky} width={6} head={11} /></Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

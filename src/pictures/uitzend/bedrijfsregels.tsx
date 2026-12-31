@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Cross, PAL, Shade, Tick } from '../kit';
+import { Cross, Tick } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 import { HardHat } from '../gear';
 
 /** One rule on the board: an icon in a round frame at (x, y), two text lines, and a tick or a cross. */

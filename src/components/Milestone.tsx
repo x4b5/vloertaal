@@ -1,7 +1,7 @@
-import { KEYS } from '../lib/storageKeys';
 import { WordPicture } from '../pictures';
 import { stillMotion } from '../lib/calm';
-import { useEffect, useState } from 'react';
+import { keepOffered, markKeepOffered } from '../lib/keepOffered';
+import { useEffect, useRef, useState } from 'react';
 import { fillCount, ui, uiCount, said, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
 import { STREAK_TIERS, dayKey, emptyProgress, workWeek, type WeekDayState } from '../lib/progress';
@@ -136,15 +136,6 @@ export function WeekRow({ days, lang }: {
   );
 }
 
-/** The reminder and home-screen cards are offered once, after the first day's milestone. */
-const KEEP_OFFERED = KEYS.keepOffered;
-export function keepOffered(): boolean {
-  try { return localStorage.getItem(KEEP_OFFERED) === '1'; } catch { return false; }
-}
-function markKeepOffered() {
-  try { localStorage.setItem(KEEP_OFFERED, '1'); } catch { /* private mode: offered again next time */ }
-}
-
 /** The bilingual Continue at the foot of these screens (it points left in right-to-left text). */
 function ContinueButton({ lang, onClick }: { lang?: HelpLanguage; onClick: () => void }) {
   // Shown at once, but a tap meant for the screen before is ignored for a moment.
@@ -164,13 +155,19 @@ function ContinueButton({ lang, onClick }: { lang?: HelpLanguage; onClick: () =>
 }
 
 /**
- * With the first day's milestone, once (or, for a learner who tried lesson 1.1 before the code,
- * after the first lesson finished with the code: App.tsx): the reminder and the home-screen offer, a few small
+ * With the first day's milestone (or, for a learner who tried lesson 1.1 before the code,
+ * after the first lesson finished with the code: App.tsx), and at most twice more later
+ * (src/lib/keepOffered.ts): the reminder and the home-screen offer, a few small
  * pages with at most 3 choices each (KeepFlow in Keep.tsx; both also in Settings). `head`: above
  * the question, in Bram's place (the first day's streak, FirstDayHead).
  */
 export function KeepScreen({ lang, onDone, head }: { lang?: HelpLanguage; onDone: () => void; head?: React.ReactNode }) {
-  useEffect(() => { markKeepOffered(); window.scrollTo(0, 0); }, []);
+  const marked = useRef(false);
+  useEffect(() => {
+    // Counted once a screen (the dev server's StrictMode runs an effect twice).
+    if (!marked.current) { marked.current = true; markKeepOffered(); }
+    window.scrollTo(0, 0);
+  }, []);
   return <KeepFlow lang={lang} onDone={onDone} head={head} />;
 }
 

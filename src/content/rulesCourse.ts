@@ -1,4 +1,5 @@
-import { learnerCountry, setLearnerCountry } from './country';
+import { countryOfUnit, homeCountry, learnerCountry, setLearnerCountry } from './country';
+import { nlId } from './regels/be/ids';
 import { beRulesOn } from './regels/be/live';
 import type { Unit } from './types';
 
@@ -11,7 +12,8 @@ import type { Unit } from './types';
  * one ('be', Vlaanderen: its own units with ids "r.be.…", and the Dutch unit where there is no
  * Belgian one yet). Which one plays follows `progress.country` (App.tsx calls setRulesCountry on
  * every render): 'be' plays the Belgian course when it is registered and switched on
- * (src/content/regels/be/live.ts), anything else the Dutch one.
+ * (src/content/regels/be/live.ts), anything else the Dutch one. The units about living (the money,
+ * DigiD, taking part: src/content/country.ts LIVING_UNITS) follow the country the learner lives in.
  */
 let rules: Unit[] = [];
 let rulesBe: Unit[] | null = null;
@@ -20,22 +22,31 @@ let rulesBe: Unit[] | null = null;
 export function setRulesUnits(units: Unit[], be: Unit[] | null = null): void {
   rules = units;
   rulesBe = be;
+  mixed = {};
 }
 
-/** The country the learner works in (progress.country; undefined = 'nl'). */
-export function setRulesCountry(c: 'nl' | 'be' | undefined): void {
-  // One country for both tracks (src/content/country.ts): the language track's Belgian version follows it too.
-  setLearnerCountry(c);
+/** The country the learner works in (progress.country; undefined = 'nl') and lives in (not given: the same). */
+export function setRulesCountry(c: 'nl' | 'be' | undefined, home?: 'nl' | 'be'): void {
+  // The same two countries for both tracks (src/content/country.ts): the language track's Belgian version follows them too.
+  setLearnerCountry(c, home ?? c);
 }
 
-/** The country whose course plays now: 'be' only with a Belgian course registered. */
+/** The country whose rules about work play now: 'be' only with a Belgian course registered. */
 export function rulesCountry(): 'nl' | 'be' {
   return learnerCountry() === 'be' && rulesBe && beRulesOn() ? 'be' : 'nl';
 }
 
-/** The course of the learner's country (see rulesCountry). */
+/** The course of a learner who lives in one country and works in the other, by the country they work in. */
+let mixed: { nl?: Unit[]; be?: Unit[] } = {};
+
+/** The course of the learner's countries: a unit about living from where they live, any other from where they work. */
 export function rulesCourseUnits(): Unit[] {
-  return rulesCountry() === 'be' ? rulesBe! : rules;
+  if (!rulesBe || !beRulesOn()) return rules;
+  const work = learnerCountry();
+  const base = work === 'be' ? rulesBe : rules;
+  if (homeCountry() === work) return base;
+  const other = work === 'be' ? rules : rulesBe;
+  return (mixed[work] ??= base.map((u) => (countryOfUnit(u.id) === work ? u : other.find((o) => nlId(o.id) === nlId(u.id)) ?? u)));
 }
 
 /**

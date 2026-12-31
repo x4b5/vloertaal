@@ -1,12 +1,13 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, Shade } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL, Shade } from '../kit';
 
 export default {
   // "de ophaaldag": the collection day — a wall calendar with one day ringed in green, and in front of it a
   // small green wheelie bin put out at the kerb for that day.
   'w.ophaaldag': () => (
     <g strokeLinejoin="round">
-      <Calendar x={12} y={18} w={74} h={72} mark={6} header={PAL.green} headerShade={PAL.greenShade} />
+      <Calendar x={12} y={18} w={74} h={72} mark={6} header={PAL.green} />
       {/* The bin in front, to the right */}
       <Ground cx={90} cy={106} rx={20} ry={3.5} />
       <path d="M100 66L108 63L106 102L98 104Z" fill={PAL.greenShade} />

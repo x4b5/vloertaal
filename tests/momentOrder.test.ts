@@ -38,25 +38,22 @@ describe('the cards on the home', () => {
 
 describe('the result of a lesson', () => {
   const question = (due: Partial<Record<(typeof RESULT_QUESTIONS)[number], boolean>>) =>
-    firstDue(RESULT_QUESTIONS, { phrases: () => due.phrases, faster: () => due.faster, feel: () => due.feel });
+    firstDue(RESULT_QUESTIONS, { faster: () => due.faster, feel: () => due.feel });
 
-  it('one question a screen: the emergency phrases, then "Wil je sneller?", then the faces', () => {
-    expect(question({ phrases: true, faster: true, feel: true })).toBe('phrases');
+  it('one question a screen: "Wil je sneller?", then the faces', () => {
     expect(question({ faster: true, feel: true })).toBe('faster');
     expect(question({ feel: true })).toBe('feel');
     expect(question({})).toBeNull();
   });
 
-  it('"Oefen samen" makes room for the emergency phrases and the faces, not for "Wil je sneller?"', () => {
+  it('"Oefen samen" makes room for the faces, not for "Wil je sneller?"', () => {
     expect(rowFits('samen', null)).toBe(true);
     expect(rowFits('samen', 'faster')).toBe(true);
-    expect(rowFits('samen', 'phrases')).toBe(false);
     expect(rowFits('samen', 'feel')).toBe(false);
   });
 
-  it('"Probeer het vandaag op je werk" makes room for "Wil je sneller?" and the faces, not for the emergency phrases', () => {
+  it('"Probeer het vandaag op je werk" makes room for "Wil je sneller?" and the faces', () => {
     expect(rowFits('workTry', null)).toBe(true);
-    expect(rowFits('workTry', 'phrases')).toBe(true);
     expect(rowFits('workTry', 'faster')).toBe(false);
     expect(rowFits('workTry', 'feel')).toBe(false);
   });

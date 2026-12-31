@@ -83,9 +83,11 @@ describe('the new sectors Techniek and Garage', () => {
     expect(isOtherSector('u.tech', 'garage')).toBe(true);
     expect(isOtherSector('u.tech', 'technical')).toBe(false);
     expect(isOtherSector('r.werkplaats', 'care')).toBe(true);
-    // With no sector (or "Weet ik nog niet") the whole course, in its own order.
-    expect(coursePlan('none').main).toEqual(units);
-    expect(isOtherSector('u.tech', 'none')).toBe(false);
+    // Before the choice the whole course; with "Weet ik nog niet" every sector is under "Andere sectoren".
+    expect(coursePlan(undefined).main).toEqual(units);
+    expect(isOtherSector('u.tech', undefined)).toBe(false);
+    expect(isOtherSector('u.tech', 'none')).toBe(true);
+    expect(isOtherSector('u.tech', 'life')).toBe(true);
   });
 
   it('sit under "Jouw sector" for their sector and under "Andere sectoren" for another', () => {

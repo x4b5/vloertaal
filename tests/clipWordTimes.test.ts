@@ -1,5 +1,6 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { clipKey, createWordTimes } from '../src/lib/clipWordTimes';
+import { clipKey, createWordTimes, packTimes } from '../src/lib/clipWordTimes';
 
 /*
  * The times measured in each recording (scripts/voices/word-times.py, 30 November 2026) live in one
@@ -89,5 +90,28 @@ describe('createWordTimes: the measured times per clip', () => {
     store.prepare(HELLO);
     await settle();
     expect(store.pairsFor(HELLO)).toBeUndefined();
+  });
+});
+
+describe('packTimes: the short form in the build', () => {
+  it('a word is its length, a silence before it a negative number', () => {
+    expect(packTimes([[0, 140], [220, 600]])).toEqual([7, -4, 19]);
+  });
+
+  it('keeps times that do not fit the steps of 20 ms as they are', () => {
+    expect(packTimes([[0, 145]])).toEqual([[0, 145]]);
+  });
+
+  it('gives back every measured time of every voice exactly', async () => {
+    for (const voice of readdirSync('public/audio-el', { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) {
+      let text: string;
+      try { text = readFileSync(`public/audio-el/${voice}/word-times.json`, 'utf8'); } catch { continue; }
+      const long = JSON.parse(text) as Record<string, [number, number][]>;
+      const store = createWordTimes(net({ [`./audio-el/${voice}/word-times.json`]: Object.fromEntries(Object.entries(long).map(([id, v]) => [id, packTimes(v)])) }).fetchJson);
+      store.prepare(`./audio-el/${voice}/x.mp3`);
+      await settle();
+      const back = Object.fromEntries(Object.keys(long).map((id) => [id, store.pairsFor(`./audio-el/${voice}/${id}.mp3`)]));
+      expect(back).toEqual(long);
+    }
   });
 });

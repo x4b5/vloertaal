@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Entschuldige dich für dein Niederländisch und fang an zu arbeiten.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Vorgesetzte erwarten hier Fragen. Lieber zweimal fragen als einen Fehler machen.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Sicherheitsregeln gelten für alle',
-    'c.gear.b': 'Regeln für Helm, Schuhe und Handschuhe sind kein Vorschlag: Alle halten sich daran, auch der Chef. Dein Arbeitgeber muss dir die Schutzausrüstung, die du brauchst, kostenlos geben. Ausrüstung, die nicht passt, schützt dich nicht gut. Frag also nach deiner Größe: „Heb je dit ook in mijn maat?“',
+    'c.gear.b': 'Regeln für Helm, Schuhe und Handschuhe sind kein Vorschlag: Alle halten sich daran, auch der Chef. Nimm Ringe, Ketten und Ohrringe ab, bevor du an einer Maschine arbeitest: Sie können hängen bleiben. Dein Arbeitgeber muss dir die Schutzausrüstung, die du brauchst, kostenlos geben. Ausrüstung, die nicht passt, schützt dich nicht gut. Frag also nach deiner Größe: „Heb je dit ook in mijn maat?“', // sieraden: nieuw, nalezen
     'c.gear.p': 'Meine Handschuhe sind kaputt. Wo bekomme ich neue?',
     'c.gear.s': 'Deine Handschuhe sind gerissen. Was machst du?',
     'c.gear.o1': 'Frag deinen Vorgesetzten nach neuen Handschuhen.',
@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Hol erst deine Jacke und dein Handy aus dem Spind.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'Rauch breitet sich schnell aus, darum gehst du sofort. Deine Sachen können warten. Am Sammelplatz wird jeder gezählt: Dann muss niemand dich drinnen suchen.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Melde jeden Unfall',
-    'c.accident.b': 'Sag deinem Vorgesetzten oder dem BHV’er (dem betrieblichen Ersthelfer) Bescheid, bei jedem Unfall, auch bei einem kleinen. Arbeitest du über eine Zeitarbeitsfirma? Sag es auch dort. Im Notfall ruf zuerst 112 an. Die Firma, in der der Unfall passiert ist, muss einen schweren Unfall der Nederlandse Arbeidsinspectie melden (auch wenn du über eine Zeitarbeitsfirma arbeitest): wenn jemand stirbt, für immer verletzt ist oder im Krankenhaus bleiben muss. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
+    'c.accident.b': 'Sag deinem Vorgesetzten oder dem BHV’er (dem betrieblichen Ersthelfer) Bescheid, bei jedem Unfall, auch bei einem kleinen. Arbeitest du über eine Zeitarbeitsfirma? Sag es auch dort. Im Notfall ruf zuerst 112 an. Die Firma, in der der Unfall passiert ist, muss einen schweren Unfall der Nederlandse Arbeidsinspectie melden (auch wenn du über eine Zeitarbeitsfirma arbeitest): wenn jemand stirbt, für immer verletzt ist oder im Krankenhaus bleiben muss, auch nur für ein paar Stunden. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.', // nieuw, nalezen
     'c.accident.p': 'Mein Kollege ist verletzt. Wo ist der Ersthelfer?',
     'c.accident.s': 'Du hast dir beim Heben den Rücken verletzt. Du hast Angst, deine Arbeit zu verlieren. Was machst du?',
     'c.accident.o1': 'Melde es deinem Vorgesetzten am selben Tag.', // nagelezen (2e lezing) // nagelezen AI 22 nov

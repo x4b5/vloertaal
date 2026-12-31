@@ -5,8 +5,6 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
 import { screenChunkFiles } from '../vite.config';
 import { Coaches, warmScreens } from '../src/lazyScreens';
-import { keepOffered } from '../src/lib/keepOffered';
-import { keepOffered as milestoneKeepOffered } from '../src/components/Milestone';
 import { shellUrls } from '../src/lib/offline';
 
 /**
@@ -47,7 +45,7 @@ function staticGraph(entry: string): Set<string> {
   return new Set([...seen].map((f) => relative(ROOT, f).split('\\').join('/')));
 }
 
-const LAZY = ['Settings', 'PocketCard', 'Milestone', 'Keep', 'Coaches', 'Admin', 'Certificate', 'Scene'];
+const LAZY = ['Settings', 'PocketCard', 'Milestone', 'Keep', 'Coaches', 'Admin', 'Certificate', 'Scene', 'Verhaal', 'Toets', 'Samen'];
 
 describe('screens in files of their own', () => {
   it('are not in the main file: no static import reaches them from the entry', () => {
@@ -57,13 +55,13 @@ describe('screens in files of their own', () => {
     expect(main.has('src/lazyScreens.tsx')).toBe(true);
     for (const name of LAZY) expect(main.has(`src/components/${name}.tsx`), name).toBe(false);
     // Nor what only they use.
-    for (const lib of ['src/lib/pocketCanvas.ts', 'src/lib/pocket.ts', 'src/lib/keep.ts', 'src/lib/reminder.ts', 'src/lib/certCanvas.ts', 'src/lib/kaartCanvas.ts', 'src/content/geluidsscenes.ts']) expect(main.has(lib), lib).toBe(false);
+    for (const lib of ['src/lib/pocketCanvas.ts', 'src/lib/pocket.ts', 'src/lib/keep.ts', 'src/lib/reminder.ts', 'src/lib/certCanvas.ts', 'src/lib/kaartCanvas.ts', 'src/content/geluidsscenes.ts', 'src/content/verhaal.ts']) expect(main.has(lib), lib).toBe(false);
   });
 
   it('are loaded with import() of a src/components/ file (how the build finds them for offline use)', () => {
     const code = readFileSync(join(ROOT, 'src/lazyScreens.tsx'), 'utf8');
     const targets = [...code.matchAll(/import\('([^']+)'\)/g)].map((m) => m[1]);
-    expect(targets.sort()).toEqual(['./components/Admin', './components/Certificate', './components/Coaches', './components/Milestone', './components/PocketCard', './components/Scene', './components/Settings']);
+    expect(targets.sort()).toEqual(['./components/Admin', './components/Certificate', './components/Check', './components/Coaches', './components/ColleagueCard', './components/FitScreen', './components/GesprekScreen', './components/Milestone', './components/MyWords', './components/News', './components/PocketCard', './components/Samen', './components/Scene', './components/Settings', './components/Toets', './components/Verhaal']);
   });
 
   it('render at once, without the waiting screen, once their file is here', async () => {
@@ -71,25 +69,6 @@ describe('screens in files of their own', () => {
     const html = renderToStaticMarkup(createElement(Coaches, { onBack: () => {} }));
     expect(html).not.toContain('screen-wait');
     expect(html).toContain('coach');
-  });
-});
-
-describe('the reminder offer, asked without the Milestone file', () => {
-  const g = globalThis as { localStorage?: unknown };
-  const before = g.localStorage;
-  afterEach(() => { g.localStorage = before; });
-
-  it('gives the same answer as Milestone.tsx (the same key)', () => {
-    const store = new Map<string, string>();
-    g.localStorage = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => store.set(k, v) };
-    expect(keepOffered()).toBe(false);
-    expect(milestoneKeepOffered()).toBe(false);
-    store.set('vloertaal.keepOffered', '1');
-    expect(keepOffered()).toBe(true);
-    expect(milestoneKeepOffered()).toBe(true);
-    // Blocked storage: not offered yet, in both.
-    g.localStorage = { getItem: () => { throw new Error('blocked'); } };
-    expect(keepOffered()).toBe(milestoneKeepOffered());
   });
 });
 

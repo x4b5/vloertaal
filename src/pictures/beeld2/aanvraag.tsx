@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, QuestionMark, Shade, Shine } from '../kit';
+import { QuestionMark, PAL, Shade, Shine } from '../kit';
 
 /**
  * The leave form of l.holiday: a sheet with a title bar, a small calendar on which three days in a

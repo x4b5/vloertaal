@@ -3,7 +3,6 @@
  * PLACEHOLDERS for now (./placeholder.tsx); illustrators replace them one by one in the house style.
  */
 import wond from './basis/wond';
-import verband from './basis/verband';
 import koelen from './basis/koelen';
 import snee from './basis/snee';
 import flauwvallen from './basis/flauwvallen';
@@ -62,7 +61,6 @@ import kaartje from './basis/kaartje';
 import checklist from './basis/checklist';
 import afvinken from './basis/afvinken';
 import terugzetten from './basis/terugzetten';
-import vegen from './basis/vegen';
 import vloer from './basis/vloer';
 import uitdoen from './basis/uitdoen';
 import stageplek from './basis/stageplek';
@@ -88,7 +86,6 @@ import usbstick from './basis/usbstick';
 
 export default {
   ...wond,
-  ...verband,
   ...koelen,
   ...snee,
   ...flauwvallen,
@@ -147,7 +144,6 @@ export default {
   ...checklist,
   ...afvinken,
   ...terugzetten,
-  ...vegen,
   ...vloer,
   ...uitdoen,
   ...stageplek,

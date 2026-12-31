@@ -190,7 +190,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Я можу сказати, що тиск занадто високий.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Я можу розповісти на передачі зміни, що сталося.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Я можу попросити когось показати ще раз.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Я можу сказати, що до мене ставляться інакше.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Я можу попросити про розстрочку.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Я можу сказати, що без навчання не керую річтраком.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -245,6 +244,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Я можу перенести зустріч у мерії.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Я можу сказати, у якій галузі я шукаю роботу.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Я можу сказати, звідки я і де я живу.", // nieuw, nalezen
+    'kjn.u.family.2': "Я можу розповісти щось про свою родину.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Я можу запитати в магазині, де щось є.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Я можу попросити інший розмір.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Я можу сказати, котра година.", // nieuw, nalezen
+    'kjn.u.clock.2': "Я можу зрозуміти дату з днем і місяцем.", // nieuw, nalezen
+    'kjn.u.clock.3': "Я можу зрозуміти числа до тисячі.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Я вмію сказати, хто це.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Я вмію сказати, де болить.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Я вмію сказати, коли працюю: вдень, після обіду чи вночі.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Я вмію розповісти, що люблю робити у вільний час.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Я можу сказати лікарю, що в мене болить.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Я можу записатися до лікаря.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Я можу сказати, що зламалося в моєму житлі.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Я можу запитати, чи можна платити частинами.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Я можу сказати, що мій дохід змінився.", // nieuw, nalezen
+    'kjn.u.digid.2': "Я можу сказати, що не даю свій код іншим.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Я можу сказати, що мені потрібна допомога.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Я можу запитати, чи розмова таємна.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Я можу запитати, що написано в попередженні.", // nieuw, nalezen
+    'kjn.u.alert.2': "Я можу сказати, що є в аварійному наборі.", // nieuw, nalezen
   },
 };
 

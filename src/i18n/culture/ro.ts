@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Îți ceri scuze pentru olandeza ta și te apuci de lucru.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Aici, șefii se așteaptă la întrebări. E mai bine să întrebi de două ori decât să greșești.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Regulile de siguranță sunt pentru toți',
-    'c.gear.b': 'Regulile despre cască, încălțăminte și mănuși nu sunt doar o sugestie: toți le respectă, și șeful. Angajatorul trebuie să-ți dea gratuit echipamentul de protecție de care ai nevoie. Echipamentul care nu ți se potrivește nu te protejează bine. Așa că cere mărimea ta: „Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Regulile despre cască, încălțăminte și mănuși nu sunt doar o sugestie: toți le respectă, și șeful. Scoate-ți inelele, lanțurile și cerceii înainte să lucrezi la o mașină: se pot agăța. Angajatorul trebuie să-ți dea gratuit echipamentul de protecție de care ai nevoie. Echipamentul care nu ți se potrivește nu te protejează bine. Așa că cere mărimea ta: „Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Mi s-au stricat mănușile. De unde iau altele noi?',
     'c.gear.s': 'Mănușile tale sunt rupte. Ce faci?',
     'c.gear.o1': 'Îi ceri șefului mănuși noi.',
@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Îți iei întâi geaca și telefonul din dulap.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'Fumul se întinde repede, așa că ieși imediat. Lucrurile tale pot aștepta. La punctul de adunare se numără toți: atunci nimeni nu trebuie să te caute înăuntru.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Raportează orice accident',
-    'c.accident.b': 'Spune-i șefului sau BHV’er-ului (persoanei de prim ajutor din firmă) despre orice accident, chiar și unul mic. Lucrezi printr-o agenție? Anunță și agenția. În caz de urgență, sună întâi la 112. Firma unde s-a petrecut accidentul trebuie să raporteze un accident grav la Nederlandse Arbeidsinspectie (și dacă lucrezi printr-o agenție): când cineva moare, rămâne cu o vătămare permanentă sau trebuie să stea în spital. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.',
+    'c.accident.b': 'Spune-i șefului sau BHV’er-ului (persoanei de prim ajutor din firmă) despre orice accident, chiar și unul mic. Lucrezi printr-o agenție? Anunță și agenția. În caz de urgență, sună întâi la 112. Firma unde s-a petrecut accidentul trebuie să raporteze un accident grav la Nederlandse Arbeidsinspectie (și dacă lucrezi printr-o agenție): când cineva moare, rămâne cu o vătămare permanentă sau trebuie să stea în spital, chiar și doar câteva ore. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.', // nieuw, nalezen
     'c.accident.p': 'Colegul meu e rănit. Unde e persoana de prim ajutor?',
     'c.accident.s': 'Îți accidentezi spatele când ridici ceva. Ți-e frică să nu-ți pierzi locul de muncă. Ce faci?',
     'c.accident.o1': 'Îi raportezi șefului în aceeași zi.', // nagelezen (2e lezing) // nagelezen AI 22 nov

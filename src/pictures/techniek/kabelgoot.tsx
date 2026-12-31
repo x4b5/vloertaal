@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { PAL, Shine, r1 } from '../kit';
 
@@ -56,7 +57,7 @@ export default {
   'w.kabelgoot': () => (
     <g strokeLinejoin="round">
       {/* Shadow on the ground under the duct */}
-      <path d={quad(iso(-2, -2, -1), iso(W + 3, -2, -1), iso(W + 3, LEN + 1, -1), iso(-2, LEN + 1, -1))} fill="#000" opacity="0.14" />
+      <Slag d={quad(iso(-2, -2, -1), iso(W + 3, -2, -1), iso(W + 3, LEN + 1, -1), iso(-2, LEN + 1, -1))} />
       {/* Behind it all: the cables leaving the far end and bending up the wall, each with a bare copper tip */}
       {CABLES.map((c, i) => band(outside(c), c, `o${i}`))}
       {CABLES.map((c, i) => (

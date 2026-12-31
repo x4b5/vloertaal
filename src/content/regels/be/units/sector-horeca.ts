@@ -8,7 +8,7 @@ import type { BeUnit } from '../types';
  * `// ⚖️ check:` = een feit dat de deskundige nakijkt, met de bron. Opgezocht op 30 okt 2026, alleen
  * via zoekresultaten: favv-afsca.be, fin.belgium.be en werk.belgie.be waren in deze sessie niet te
  * openen (netwerk geblokkeerd, 30 okt 2026).
- * Redactie: de Nederlandse les zegt "fooi telt niet mee voor je minimumloon". In België kan het loon
+ * Redactie: de Nederlandse les zegt "fooi telt alleen mee voor je minimumloon als je dat hebt afgesproken". In België kan het loon
  *   in de horeca deels uit bedieningsgeld bestaan (securex.be "werknemers betaald met fooien en
  *   bedieningsgeld"). Daarom zegt deze les dat niet, maar: je loon mag niet onder het barema. ⚖️
  */

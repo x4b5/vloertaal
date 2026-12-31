@@ -24,6 +24,7 @@ export default {
       <path d="M68 80H18" stroke={PAL.steelDark} strokeWidth="10" />
       <path d="M68 78.6H18" stroke={PAL.mist} strokeWidth="7" />
       {/* The key card held to the reader */}
+      <Hand pose="pinch" x={8.4} y={60} rotate={82} scale={0.78} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
       <g transform="rotate(-8 52 46)">
         <rect x="30" y="31" width="44" height="28" rx="2" fill={PAL.blueShade} transform="translate(1.6 2)" />
         <rect x="30" y="31" width="44" height="28" rx="2" fill={PAL.blue} />
@@ -34,7 +35,7 @@ export default {
         <path d="M65.4 40H71M69 40V43" stroke={PAL.white} strokeWidth="2" />
       </g>
       {/* The card between thumb and index finger, at its left edge (hands of 5 December 2026, pose "pinch") */}
-      <Hand pose="pinch" x={8.4} y={60} rotate={82} scale={0.78} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
+      <Hand pose="knijp" x={8.4} y={60} rotate={82} scale={0.78} skin={SKIN.henk} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

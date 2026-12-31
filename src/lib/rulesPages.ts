@@ -3,6 +3,8 @@ import { beRulesUnits, beSectorRulesUnits } from '../content/regels/be';
 import { LAW_CHECKED } from '../content/lawChecked';
 import { RULES_CHECKED, RULES_DISCLAIMER, RULES_DISCLAIMER_BE } from '../content/regels/disclaimer';
 import type { RuleUnit } from '../content/regels/types';
+import { sourcesOf } from '../content/sources';
+import { updateDate } from '../content/updateDate';
 import { linkRows } from './linkRows';
 import { BELGIUM_PATH, RULES_PATH } from './paths';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
@@ -37,6 +39,14 @@ export const RULES_TOPIC_PAGES: readonly RulesTopicPage[] = [
 export const rulesTopicPath = (unitId: string): string | undefined => RULES_TOPIC_PAGES.find((p) => p.unit.id === unitId)?.path;
 
 const COUNTRY = { nl: 'Nederland', be: 'België' } as const;
+
+/** "Bron" under a rule, closed as in the app (src/components/SourceNote.tsx): the page, its date and ours. */
+const sourceNote = (ruleId: string): string => {
+  const sources = sourcesOf(ruleId);
+  if (!sources.length) return '';
+  const rows = sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(`${s.org}: ${s.title}`)}</a>. ${s.updated ? `Pagina bijgewerkt: ${updateDate(s.updated)}. ` : ''}Door ons nagekeken: ${updateDate(s.checked)}.</li>`);
+  return `<details><summary>Bron</summary><ul class="lines">${rows.join('')}</ul></details>`;
+};
 
 export function rulesTopicPage(page: RulesTopicPage): string {
   const { unit, country } = page;
@@ -94,7 +104,7 @@ export function rulesTopicPage(page: RulesTopicPage): string {
     const facts = l.steps.flatMap((s) => (s.kind === 'truefalse' ? [s] : []));
     return `<section aria-labelledby="l${i}"><h2 id="l${i}">${esc(l.title)}</h2>
 <p class="lead">${esc(l.goal)}</p>
-${rules.map((r) => `<h3>${esc(r.title)}</h3>${r.body.map((b) => `<p>${esc(b)}</p>`).join('')}`).join('\n')}
+${rules.map((r) => `<h3>${esc(r.title)}</h3>${r.body.map((b) => `<p>${esc(b)}</p>`).join('')}${sourceNote(r.id)}`).join('\n')}
 ${facts.length ? `<h3>Waar of niet waar?</h3><ul class="lines">${facts.map((f) => `<li><strong>${esc(f.statement)}</strong> ${f.answer ? 'Waar.' : 'Niet waar.'} ${esc(f.why)}</li>`).join('')}</ul>` : ''}
 <p class="remember">Onthoud: ${esc(l.remember)}</p></section>`;
   }).join('\n');

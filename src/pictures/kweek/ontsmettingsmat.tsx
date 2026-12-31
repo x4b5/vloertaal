@@ -1,5 +1,7 @@
+import { laarzen } from '../echt/spullen';
+import {  } from '../echt/tiende';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Ground, Move, PAL } from '../kit';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -15,8 +17,8 @@ const oy = D * DY;
 
 export default {
   // "de ontsmettingsmat": the disinfection mat — a wet blue mat in a shallow grey tray on the floor in
-  // front of an open doorway, with a green rubber boot stepping onto it and small splashes.
-  // On the intro card it plays once and slowly (it happens once: one step onto the mat).
+  // front of an open doorway, with green rubber boots stepping onto it and small splashes. On the intro
+  // card it plays once and slowly (it happens once: one step onto the mat).
   'w.ontsmettingsmat': () => (
     <g strokeLinejoin="round">
       <Ground cx={58} cy={104} rx={50} ry={4} />
@@ -36,14 +38,7 @@ export default {
       </Move>
       {/* The boot: shaft, foot and the dark sole on the mat */}
       <Move kind="from" dy={-26}>
-      <g transform="translate(62 84) scale(0.82) translate(-60 -88)">
-      <Shade color={PAL.greenShade} opacity={1} at={[76, 60, 12, 40]}>
-        <path d="M42 36H66V68C66 72 70 74 76 75C82 76 84 80 84 84V86H38V40C38 37 40 36 42 36Z" fill={PAL.green} />
-      </Shade>
-      <rect x="40" y="33" width="28" height="7" rx="2.5" fill={PAL.greenShade} />
-      <rect x="36" y="84" width="50" height="5" rx="2.2" fill={PAL.slateDark} />
-      <Shine d="M44 46V64" color={PAL.white} width={3.4} opacity={0.5} />
-      </g>
+      <g transform="translate(31 38) scale(.46)">{laarzen()}</g>
       </Move>
       {/* Splashes */}
       <Move kind="show">

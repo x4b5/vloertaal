@@ -1,33 +1,24 @@
+import { winkelpui } from '../echt/werkdingen';
+import { verbodenBord } from '../veilig2/verbodentoegang';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Capuchon } from '../leven/vreemde';
+import { Figure } from '../bust';
+import { Ground, PAL } from '../kit';
 
 export default {
-  // "het huisverbod": the ban (you may not come in here any more) — a shop's glass entrance door with a
-  // big red no-entry sign on it, and a person in a grey hood, turned away, sent off from it.
+  // "het huisverbod": the ban — the front of a shop with a big "no entry for people" sign on it, and a
+  // person in a grey hood who walks away from it.
   'w.huisverbod': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={52} ry={4} />
       {/* The door */}
-      <rect x="12" y="14" width="56" height="90" rx="3" fill={PAL.slate} />
-      <rect x="18" y="20" width="44" height="84" rx="2" fill={PAL.ice} />
-      <path d="M22 26L34 22M22 36L44 28" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".8" />
-      <rect x="54" y="56" width="5" height="18" rx="2.5" fill={PAL.slateDark} />
+      <g transform="translate(-4 0)">{winkelpui()}</g>
       {/* The no-entry sign */}
-      <circle cx="40" cy="52" r="20" fill={PAL.redShade} transform="translate(0 2)" />
-      <circle cx="40" cy="52" r="20" fill={PAL.red} />
-      <rect x="27" y="47" width="26" height="10" rx="2" fill={PAL.white} />
-      <Shine d="M25 44Q28 36 35 33" width={2.6} opacity={0.5} />
+      <g transform="translate(5 42) scale(.38)">{verbodenBord()}</g>
       {/* The banned person walks off */}
-      <path d="M86 76L80 102M92 76L100 102" stroke={PAL.slateDark} strokeWidth="8.5" strokeLinecap="round" />
-      <ellipse cx="79" cy="103" rx="6" ry="3" fill={PAL.ink} />
-      <ellipse cx="103" cy="103" rx="6" ry="3" fill={PAL.ink} />
-      <Shade color={PAL.slate} opacity={0.5} at={[104, 62, 8, 24]}>
-        <path d="M76 56Q76 44 89 44Q102 44 102 56V80H76Z" fill={PAL.steel} />
-      </Shade>
-      <Shade color={PAL.slate} opacity={0.45} at={[100, 34, 6, 14]}>
-        <circle cx="89" cy="34" r="11" fill={PAL.steel} />
-      </Shade>
-      <path d="M78 58L74 76" stroke={PAL.steel} strokeWidth="7" strokeLinecap="round" />
+      <Figure who="stranger" x={93} y={104} s={0.76} step={0.8} clothes={['#8a96a1', '#5d6a76', '#8a96a1', '#5d6a76', PAL.slate, PAL.slateDark]} headSize={0.34}
+        head={<Capuchon c={['#8a96a1', '#5d6a76']} emotion="sad" />}
+      />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

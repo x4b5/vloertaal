@@ -2,7 +2,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { KeepFlow } from '../src/components/Keep';
-import { Onboarding, Result } from '../src/components/Screens';
+import { Onboarding, Result, WordsHub } from '../src/components/Screens';
 import { ToetsOffer } from '../src/components/Toets';
 import { getHelpLanguage } from '../src/i18n/all';
 import { languageMeta } from '../src/i18n/meta';
@@ -53,12 +53,11 @@ describe('the route page asks a question', () => {
 
 describe('the first lesson\'s result', () => {
   const next = { en: 'People at work', lang: pl, id: 'l.people' };
-  it('leaves out the next lesson\'s line while the row to the emergency phrases shows (room above Verder)', () => {
-    const first = html(createElement(Result, { right: 4, total: 13, newWords: 6, words: 6, lang: pl, onDone: noop, next, onPhrases: noop }));
-    expect(first).toContain('result-phrases');
-    expect(first).not.toContain('result-next');
-    const later = html(createElement(Result, { right: 4, total: 13, newWords: 6, words: 12, lang: pl, onDone: noop, next }));
-    expect(later).toContain('result-next');
+  it('shows no emergency phrases: they are on the Hulp tab (Xavier, 23 December 2026: "te druk")', () => {
+    const first = html(createElement(Result, { right: 4, total: 13, newWords: 6, words: 6, lang: pl, onDone: noop, next }));
+    expect(first).not.toContain('Noodzinnen');
+    expect(first).toContain('result-next');
+    expect(html(createElement(WordsHub, { lang: pl, onTips: noop }))).toContain('Noodzinnen');
   });
 });
 

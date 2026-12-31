@@ -8,7 +8,7 @@
 //  - start: everything the first screen downloads before it can draw (the start file, the files it
 //    imports, the stylesheet);
 //  - first home: the start plus the files the home waits for after the language is picked, or that
-//    come right behind it: the word pictures, the lesson texts, the tips, and the biggest help
+//    come right behind it: the word pictures of the first topics (the other pictures come after it), the lesson texts, the tips, and the biggest help
 //    language (without its sector files). Counted since 22 December 2026: 'start' alone hid that a
 //    first visit is about three times as much. The recorded sound comes on top (the current topic
 //    is saved on the phone, src/lib/offline.ts: about 4 MB for the first one);
@@ -16,7 +16,10 @@
 //    recording and is fetched per clip), so also the help languages, pictures and site pages;
 //  - tip pages: the workplace tips as web pages in every language (/pl/tip/…, src/lib/tipPages.ts),
 //    over a thousand small pages for search engines. No phone downloads them with the app (the
-//    service worker does not keep them), so they have a limit of their own and do not count in dist.
+//    service worker does not keep them), so they have a limit of their own and do not count in dist;
+//  - web pictures: the pictures only the site pages use (woorden/*.webp on the word lists, each loaded
+//    when it scrolls into view, src/lib/wordMedia.ts; delen/*.png, the share picture per language). As
+//    with the tip pages, no phone downloads them with the app. 25 December 2026: 967 + 15 of them.
 //
 // Raising a limit is allowed, but on purpose: say why in the pull request. The owner's request,
 // 4 November 2026 (fase 3, "snel op een goedkope telefoon").
@@ -144,27 +147,57 @@ import { gzipSync } from 'node:zlib';
  * werken; Zorg, kinderen en dieren; Service en veiligheid; Winkel, horeca en recreatie: 12 topics in
  * 14 help languages, with their pictures) add about 150 kB of dist each. Raised once for the four
  * of them; a phone loads one help language, never all of dist.
+ * dist 7600 -> 7900 (23 December 2026): the eight topics about daily life the owner asked for (22 lessons
+ * with tips in 14 help languages, 121 word pictures, docs/dagelijks-leven.md) put dist at 7703.7 kB.
+ * The start came to 400.3 kB with them, 0.3 kB over: instead of raising that limit, the test "Wat ken
+ * je al?" (src/components/Toets.tsx) is a file of its own now (src/lazyScreens.tsx): 396.0 kB.
+ * start 400 -> 402 and first home 1450 -> 1455 (23 December 2026): the one-line tip about a hard sound
+ * on the word card (src/lib/wordKlank.ts) put them at 400.5 and 1450.4 kB; the start was 399.7 before.
+ * The next step is to move something out of the start again, not to raise these once more.
+ * (24 December 2026: the privacy link on the first page, in 14 languages, came to 402.1 kB; "Wat is er
+ * nieuw?" and the card for a colleague are files of their own now, src/lazyScreens.tsx.)
+ * dist 7900 -> 8000 (26 December 2026, the owner's choice): the round that redraws the weaker word pictures,
+ * people and hands first, put dist at 7897.9 kB. The limits of the start and the first home stay.
+ * dist 8000 -> 8100 (27 December 2026, the owner's choice): the people at a table are drawn again, with
+ * shoulders, arms and hands that are right. The limits of the start and the first home stay.
+ * dist 8100 -> 8200 (28 December 2026, the owner's choice): every picture was judged one by one and some 250
+ * got a film where that shows the word better. The limits of the start and the first home stay.
+ * dist 8200 -> 8300 (29 December 2026, the owner's choice): the hands are drawn again grip by grip, each traced from
+ * a hand in 3D; a grip is about 2 kB. The limits of the start and the first home stay.
+ * first home 1455 -> 975 (24 December 2026, the owner's choice): a new learner waits only for the
+ * word pictures of the first topics (src/pictures/wordsFirst.ts); all the others (about 530 kB) come
+ * behind them. Lowered to about 5% above what it is now, so it stays that way.
  */
 export const LIMITS = {
   'start file': 280,
-  start: 400,
-  // 22 December 2026: measured for the first time, about 5% above what it was.
-  'first home': 1450,
-  dist: 7600,
+  start: 402,
+  // 24 December 2026: only the pictures of the first topics (see above).
+  'first home': 975,
+  dist: 8300,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).
   // 21 November 2026: room for about five more sector units (see above).
   // 23 November 2026: six new sectors, 48 tips more (see above); later that day 46 more.
   // 4 December 2026: two new sectors, Dieren and Hotel en recreatie (see above).
-  'tip pages': 14500,
+  // 25 December 2026: 14500 → 15000, pictures and sound on the 495 word lists (about 1.5 kB a page), at 14637 kB.
+  'tip pages': 15000,
+  // 25 December 2026: about 6 MB, room for new words.
+  'web pictures': 8000,
 };
 
 /** The files behind 'first home' (assets/<name>-*.js): the word pictures, the lesson texts, the tips. */
-export const FIRST_HOME = ['words', 'work', 'culture'];
+export const FIRST_HOME = ['wordsFirst', 'work', 'culture'];
 
-/** A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. */
-export const isTipPage = (file) => /^[a-z]{2,3}\/tip\//.test(file);
+/**
+ * A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. Also the word
+ * lists for search (/pl/learn-dutch/…, src/lib/learnPages.ts, 23 December 2026): site pages too, that no
+ * phone downloads with the app.
+ */
+export const isTipPage = (file) => /^[a-z]{2,3}\/(tip|learn-dutch)\//.test(file);
+
+/** A picture only the site pages use: see 'web pictures' above. */
+export const isWebPicture = (file) => /^(woorden|delen)\//.test(file);
 
 const gz = (buf) => gzipSync(buf, { level: 9 }).length;
 const kb = (n) => (n / 1024).toFixed(1);
@@ -191,7 +224,17 @@ export function measure(dist) {
   for (const m of html.matchAll(/<link rel="(?:stylesheet|modulepreload)"[^>]*href="\.\/(assets\/[^"]+)"/g)) start.add(m[1]);
   const size = (file) => gz(readFileSync(join(dist, file)));
   const chunks = readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.js'));
-  const biggest = (re) => Math.max(0, ...chunks.filter((f) => re.test(f)).map((f) => size(`assets/${f}`)));
+  /** A file with the files it imports, each file once (and none of the start). */
+  const seen = new Set();
+  const withImports = (file) => {
+    if (seen.has(file) || start.has(file)) return 0;
+    seen.add(file);
+    return staticImports(readFileSync(join(dist, file), 'utf8')).reduce((n, dep) => n + withImports(join(file, '..', dep).replace(/\\/g, '/')), size(file));
+  };
+  const biggest = (re) => {
+    const [top] = chunks.filter((f) => re.test(f)).map((f) => `assets/${f}`).sort((a, b) => size(b) - size(a));
+    return top ? withImports(top) : 0;
+  };
   const startSize = [...start].reduce((a, f) => a + size(f), 0);
   // One file each, and one help language ("ar-HmQBE_fM.js"; its sector files are "ar-care-….js").
   const home = FIRST_HOME.map((name) => [name, [...start].some((f) => f.startsWith(`assets/${name}-`)) ? 0 : biggest(new RegExp(`^${name}-[\\w-]{8}\\.js$`))]);
@@ -199,6 +242,7 @@ export function measure(dist) {
   let all = 0;
   let audio = 0;
   let tips = 0;
+  let web = 0;
   const files = [];
   const visit = (dir) => {
     for (const name of readdirSync(dir)) {
@@ -206,9 +250,10 @@ export function measure(dist) {
       if (statSync(path).isDirectory()) visit(path);
       else if (name.endsWith('.mp3')) audio += statSync(path).size;
       else {
-        const n = /\.(png|ico|woff2?|mp3)$/.test(name) ? statSync(path).size : gz(readFileSync(path));
+        const n = /\.(png|webp|ico|woff2?|mp3)$/.test(name) ? statSync(path).size : gz(readFileSync(path));
         const file = relative(dist, path).replace(/\\/g, '/');
         if (isTipPage(file)) tips += n;
+        else if (isWebPicture(file)) web += n;
         else {
           all += n;
           files.push([file, n]);
@@ -220,7 +265,7 @@ export function measure(dist) {
   return {
     entry,
     startFiles: [...start].sort(),
-    sizes: { 'start file': size(entry), start: startSize, 'first home': startSize + home.reduce((a, [, n]) => a + n, 0), dist: all, 'tip pages': tips },
+    sizes: { 'start file': size(entry), start: startSize, 'first home': startSize + home.reduce((a, [, n]) => a + n, 0), dist: all, 'tip pages': tips, 'web pictures': web },
     home,
     audio,
     largest: files.sort((a, b) => b[1] - a[1]).slice(0, 12),

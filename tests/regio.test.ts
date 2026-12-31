@@ -67,8 +67,8 @@ describe('regions: the model', () => {
     for (const id of ['rg.zl.u', 'rg.zl.l.1', 'rg.zl.w.grens', 'rg.zl.c.1.p', 'rg.zl.k.ggd', 'u.pay', 'l.hello']) expect(trackOfId(id), id).toBe('taal');
   });
 
-  it('is offered in Settings only where it is on (off in production until the map is checked)', () => {
-    expect(REGIONS_LIVE).toBe(false);
+  it('is offered in Settings only where it is on (on for everyone since 23 December 2026)', () => {
+    expect(REGIONS_LIVE).toBe(true);
     const ctx = { helpLang: true, gender: true, preview: false, install: false, offline: false };
     expect(settingsRows('me', ctx)).not.toContain('region');
     expect(settingsRows('me', { ...ctx, region: true })).toEqual(['language', 'gender', 'sector', 'region', 'country', 'english', 'certificates', 'kaart']);
@@ -138,7 +138,7 @@ describe('regions: the path', () => {
     expect(tipForLesson('rg.zl.l.2')?.id).toBe('rg.zl.c.2');
     // Numbered in the region's path (pocket card): right after u.travel.
     const travel = units.findIndex((u) => u.id === 'u.travel');
-    expect(unitIndex(zlTaalUnit, 'none')).toBe(travel + 1);
+    expect(unitIndex(zlTaalUnit, undefined)).toBe(travel + 1);
     // A unit after it, for a learner of the region: the number on their path (certificate, pocket card).
     for (const sector of ['none', 'construction'] as const) {
       const order = routeOrder(sector, 'taal', 'zl');
@@ -340,8 +340,8 @@ describe('Sociale kaart Zuid-Limburg', () => {
     expect(by('rg.zl.k.refugeeteam')).toMatchObject({ area: ['mh'] });
     expect(by('rg.zl.k.refugeeteam').when).toContain('Maastricht en het Heuvelland');
     expect(by('rg.zl.k.buurtteamsheerlen').name).toBe('Buurtteams Heerlen');
-    expect(by('rg.zl.k.adelante')).toMatchObject({ category: 'zorg' });
-    expect(by('rg.zl.k.adelante').when).toMatch(/alleen met een verwijzing/i);
+    // Not on the map while their sites cannot be opened to check them (docs/regio-controle.md, fourth round).
+    for (const id of ['rg.zl.k.adelante', 'rg.zl.k.domijnen']) expect(by(id), id).toBeUndefined();
     // No corporation by name (the map sends to thuisinlimburg.nl), no "Werkplein".
     const all = zlSocialMap.map((e) => `${e.name} ${e.when}`).join(' ');
     for (const name of ['Maasvallei', 'Wonen Limburg', 'ZOwonen', 'Woonpunt', 'Servatius', 'HEEMwonen', 'Weller', 'Krijtland', 'Werkplein']) expect(all).not.toContain(name);
@@ -364,9 +364,8 @@ describe('Sociale kaart Zuid-Limburg', () => {
     ).toEqual([]);
   });
 
-  it('only goes live when every row is checked on its own site', () => {
-    if (REGIONS_LIVE) expect(zlSocialMap.filter((e) => e.source !== 'official').map((e) => e.id)).toEqual([]);
-    else expect(zlSocialMap.some((e) => e.source === 'other')).toBe(true);
+  it('has only rows that were checked on their own site', () => {
+    expect(zlSocialMap.filter((e) => e.source !== 'official').map((e) => e.id)).toEqual([]);
   });
 });
 
@@ -377,8 +376,8 @@ describe('the screens', () => {
   it('the map: a list of category headers (never a button) and rows of at most one tap, dated at the top', () => {
     for (const lang of [pl(), nl()]) {
       const m = html(createElement(SocialMap, { region: zuidLimburg, lang, onBack: () => {} }));
-      expect(m).toContain(`Gecontroleerd: 15 oktober 2026`);
-      expect(mapChecked(zuidLimburg)).toBe('2026-10-15');
+      expect(m).toContain(`Gecontroleerd: 14 november 2026`);
+      expect(mapChecked(zuidLimburg)).toBe('2026-11-14');
       expect(m.match(/<ul /g)).toHaveLength(1);
       for (const li of m.match(/<li class="sm-head[\s\S]*?<\/li>/g) ?? []) expect(li).not.toMatch(/<(button|a)\b/);
       expect(m.match(/<li class="sm-head/g)).toHaveLength(SOCIAL_CATEGORIES.length);
@@ -403,27 +402,26 @@ describe('the screens', () => {
     expect(m).toContain('Gdzie szukać pomocy');
   });
 
-  it('Settings › "Waar woon je?": two cards, the name never translated', () => {
+  it('Settings › "Waar woon je?": three cards, the name never translated', () => {
     setRegionsOn(true);
     const page = (lang = pl(), region?: Progress['region']) => html(createElement(Settings, {
       progress: { ...emptyProgress, onboarded: true, helpLang: lang.code, sector: 'none', region },
       lang, page: 'region', onPage: () => {}, onReturn: () => {}, onLang: () => {}, onGender: () => {}, onSector: () => {},
-      onRegion: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
+      onHome: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
       onRestore: () => {}, onCertificate: () => {},
     }));
     const m = page(pl(), 'zl');
-    expect(m.match(/class="max3-card /g)).toHaveLength(2);
+    expect(m.match(/class="max3-card /g)).toHaveLength(3);
     expect(m).toContain('Gdzie mieszkasz?');
-    expect(m).toContain('>Zuid-Limburg<');
-    expect(m).toContain('Gdzie indziej / wolę nie mówić');
+    expect(m).toContain('Nederland, in Zuid-Limburg');
     expect(m).toMatch(/aria-checked="true"[^>]*>[\s\S]*?Zuid-Limburg/);
     const d = page(nl());
-    expect(d).toContain('Andere plek / zeg ik liever niet');
+    expect(d).toContain('België (Vlaanderen)');
     expect(d).not.toContain('lang="en"');
     const list = html(createElement(Settings, {
       progress: { ...emptyProgress, onboarded: true, helpLang: 'pl', sector: 'none', region: 'zl' },
       lang: pl(), page: 'me', onPage: () => {}, onReturn: () => {}, onLang: () => {}, onGender: () => {}, onSector: () => {},
-      onRegion: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
+      onHome: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
       onRestore: () => {}, onCertificate: () => {},
     }));
     expect(list).toContain('Waar woon je?');

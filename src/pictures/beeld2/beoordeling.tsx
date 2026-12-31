@@ -1,17 +1,7 @@
+import { star } from '../gedeeld';
 import type { JSX } from 'react';
 import { Box, Ground, PAL } from '../kit';
 import { Bust, Figure } from '../bust';
-
-/** A five-pointed star centred on (cx, cy), outer radius r (as in "het beoordelingsgesprek"). */
-function star(cx: number, cy: number, r: number) {
-  const p: string[] = [];
-  for (let i = 0; i < 10; i++) {
-    const a = (Math.PI / 5) * i - Math.PI / 2;
-    const k = i % 2 ? r * 0.46 : r;
-    p.push(`${(cx + Math.cos(a) * k).toFixed(1)} ${(cy + Math.sin(a) * k).toFixed(1)}`);
-  }
-  return `M${p.join('L')}Z`;
-}
 
 /** Henk's clipboard: a dark board with a clip, the sheet with three stars (two yellow) and a line. */
 const CLIPBOARD = (
@@ -35,11 +25,11 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={34} cy={105} rx={26} ry={3.5} />
       <Figure who="jada" x={26} y={104} s={0.86} step={0.5} expr="pleased" gaze={[1, 0.1]}
-        near={[[13, -55], [21, -45]]} far={[[5, -56], [15, -48]]}>
-        <Box x={8} y={-66} w={26} h={22} depth={8} />
+        near={[[7, -58], [15.4, -48.6]]} far={[[5, -57], [13, -50]]}>
+        <Box x={5} y={-68} w={26} h={22} depth={8} />
       </Figure>
-      <Bust who="henk" x={92} y={122} scale={0.62} expr="thinking" flip bold reach={[
-        { side: 'l', pose: 'hold', x: 64, y: 98, rotate: -10, scale: 0.46, mirror: true, elbow: [76, 118], keep: true, hold: CLIPBOARD },
+      <Bust who="henk" x={95} y={122} scale={0.62} expr="thinking" flip bold reach={[
+        { side: 'l', pose: 'vel', x: 60, y: 104, rotate: -10, scale: 0.46, mirror: true, elbow: [76, 118], keep: true, hold: <g transform="translate(-5 6)">{CLIPBOARD}</g> },
       ]} />
     </g>
   ),

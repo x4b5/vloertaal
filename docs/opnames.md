@@ -76,6 +76,19 @@ gesprekje, chat en losse tegels). `check` schatte 2.336, werkelijk 1.072 (46%). 
 19.354, daarna 18.282. Per Nederlandse stem ontbreekt nu alleen nog `t.ze` (Simon en Iris),
 plus de `be.`-clips die we daar niet opnemen.
 
+**27 december 2026:** alle ontbrekende woorden, tegels en zinnen (`w.`, `t.`, `s.`) in twee stemmen,
+Thijmen en Sandrine (elk 581 clips), en hun regels van Het verhaal (`v.`), en die van Simon. Het tegoed (8.463)
+was te klein voor vier stemmen. Mist Simon of Iris een regel, dan speelt de app Thijmen of Sandrine
+(`clipFor` in `src/lib/audio.ts`), dus de telefoonstem is voor deze regels niet meer nodig.
+Werkelijk ±49% van de schatting. **Nog open:**
+
+- de gesprekken (`c.`): ±4.200 tekens per stem, ±2.050 credits; begin met `voices=thijmen,ariel` en `clips=^c\.`;
+- de regels van Jada in Het verhaal (`voices=noa`, `clips=^v\.`): 19 clips, ±300 credits;
+- dezelfde woorden, tegels en zinnen in Simon en Iris: ±3.900 credits per stem (niet dringend).
+
+Let op bij werkwoorden voor een geluid: "hoesten." los werd een kuch en "lachen." een lach. Zulke
+woorden staan in `RECORD_CUT` (`src/lib/sayAs.ts`) en worden uit een zin geknipt.
+
 **Vlaamse stemmen** (alleen voor wie in België werkt; zie `src/lib/voices.ts`). Wat een Vlaamse
 stem nog niet heeft, speelt eerst een andere Vlaamse stem van hetzelfde geslacht (zo spreekt
 Philip voorlopig ook voor Henk, en Evie voor Jada), en anders de Nederlandse stem van hetzelfde personage.
@@ -104,6 +117,8 @@ node scripts/voices/missing.mjs --counts --voice philip    # één Vlaamse stem
 - Klinkt een tegel fout door de spelling, geef hem een uitspraak in `src/lib/sayAs.ts`
   (`ALONE`: "tot" → "tot!", want "tot." werd "total"). Was het pech, zet hem in `REDO`.
   Beide verhogen de take, zodat de volgende run hem opnieuw maakt en de oude niet meer speelt.
+- De tegel "de" wordt geknipt uit een zinnetje dat eindigt op een losse "De." (`RECORD_CUT` in
+  `src/lib/sayAs.ts`). Alleen dat laatste woord blijft, zoals het is ingesproken.
 - Controleren zonder credits: laat Whisper de mp3's uitschrijven en luister alleen wat afwijkt.
   Reken op veel vals alarm bij losse woordjes (van 70 verdachte tegels waren er 6 echt fout).
 - Een Vlaamse stem neemt alleen op als je hem noemt: `voices` = `philip,hans,evie,sare`. Een run
@@ -204,12 +219,22 @@ Een nieuwe zin zonder opname? Zet hem in `PENDING_RECORDING`, anders faalt de ee
 
 De eerste schermen hebben een luisterknop in de hulptaal (de wereldbol met een tekstballon):
 de route ("Wat wil je leren?"), de taalraad ("Polski?") en de vragen en uitleg bij
-"Vrouw of man?", "Waar werk je?" en "In welk land werk je?".
+"Vrouw of man?", "In welke sector werk je?" en "In welk land werk je?".
 
 De knop speelt eerst een **opname** af. Is er geen opname, dan leest **de stem van de telefoon**
 het voor. Heeft de telefoon geen stem voor die taal (Tigrinya bijna altijd, Perzisch en Dari soms),
 dan is er **geen knop**. Een opname is er pas als de eigenaar hem maakt. Zonder opnames werkt
 alles zoals vroeger.
+
+De tips van "Zo werkt het hier" (in de les en in Hulp) hebben dezelfde knop, ook voor wie alleen
+Engels koos. De eigenaar koos op 23 december 2026 voor de tips alleen de stem van de telefoon: ze
+worden niet opgenomen. Een Nederlands woord in een tip ("referentie") zegt de Nederlandse stem van de
+telefoon. Op Android toont de browser ook talen waarvan de stem nog niet is gedownload; daarom staat
+bij de eerste tik onder de tip waar je de stem vindt (`voiceTip`).
+
+Nederlandse woorden en zinnen in zo'n tekst zegt de telefoon met haar **Nederlandse stem**. Welke dat zijn
+staat in `src/content/tipDutch.ts`. Citeert een nieuwe tip Nederlands dat daar nog niet in staat, dan faalt
+`tests/tipDutch.test.ts` met de woorden die erbij moeten.
 
 - De lijst: `public/audio-help/clips.json` (per taal 12 tot 19 korte zinnen, ongeveer 5.800 tekens).
   Maken: `npm run help:clips` (geen sleutel nodig). De teksten komen uit `scripts/help-clips-list.ts`.

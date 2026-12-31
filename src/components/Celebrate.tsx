@@ -62,12 +62,14 @@ interface Outfit {
 const slimTorso = (sh: number, hip: number, top: number, bottom: number) =>
   `M${-hip} ${bottom}L${-sh} ${top + 10}Q${-sh + 0.6} ${top + 1.5} ${-sh + 9} ${top}H${sh - 9}` +
   `Q${sh - 0.6} ${top + 1.5} ${sh} ${top + 10}L${hip} ${bottom}Z`;
-const BRAM_TORSO = slimTorso(21.5, 16, -47, 11);
-const JADA_TORSO = slimTorso(18, 14, -41, 10);
+const BRAM_TORSO = slimTorso(24, 16.5, -47, 11);
+const JADA_TORSO = slimTorso(19.5, 14, -41, 10);
 /** The one crisp shade on the right of the clothes (light from the top left). */
 const torsoShade = (x0: number, x1: number) => <path d={`M${x0} -60H34V20H${x1}Z`} fill="#000" opacity=".13" />;
 
 const OUTFITS: Record<HeadId, Outfit> = {
+  // Smaller heads, broader shoulders, longer legs (28 December 2026, the owner: "de verhoudingen kloppen
+  // nog niet"): the head is a good fifth of the height, not a quarter.
   bram: {
     skin: SKIN.bram[0],
     shade: SKIN.bram[1],
@@ -77,11 +79,11 @@ const OUTFITS: Record<HeadId, Outfit> = {
     arm: [24, 22, 10],
     // Longer legs (12 December 2026, the owner: "verbeter de poppetjes"): with 17 + 15 the
     // trousers were a fifth of his height and he looked short and stocky; now about a third.
-    legs: [29, 27, 12.5],
-    shoulder: [18.5, -39],
+    legs: [33, 31, 13],
+    shoulder: [20.5, -39],
     hip: [8, 4],
-    neck: -44,
-    headScale: 0.92,
+    neck: -46,
+    headScale: 0.7,
     torsoPath: BRAM_TORSO,
     torso: (
       <>
@@ -109,11 +111,11 @@ const OUTFITS: Record<HeadId, Outfit> = {
     // Taller (12 December 2026): longer legs and a larger head, so she stands as an adult colleague
     // beside Bram (about nine tenths of his height), not as a child.
     arm: [20, 19, 8.5],
-    legs: [25, 23, 11],
-    shoulder: [15.5, -33.5],
+    legs: [29, 27, 11.5],
+    shoulder: [16.5, -33.5],
     hip: [6.5, 4],
-    neck: -38,
-    headScale: 0.86,
+    neck: -39.6,
+    headScale: 0.66,
     torsoPath: JADA_TORSO,
     torso: (
       <>
@@ -135,7 +137,7 @@ const OUTFITS: Record<HeadId, Outfit> = {
  * A hand's size against the arm (12 December 2026): the thumb up was nearly as big as the head and
  * read as a lump, and the hanging flat hands as long leaves. About as long as the face now.
  */
-const HAND_SIZE: Record<HandPose, number> = { thumb: 0.8, side: 0.7, open: 0.88, point: 0.85, fist: 0.85, hold: 0.85, press: 0.85, pinch: 0.85, grip: 0.85 };
+const HAND_SIZE: Partial<Record<HandPose, number>> = { thumb: 0.8, side: 0.7, open: 0.88, point: 0.85, fist: 0.85, hold: 0.85, slaap: 0.85, press: 0.85, pinch: 0.85, grip: 0.85 };
 
 /** `flip` puts the thumb on the other side of the forearm. */
 type ArmSpec = { a: number; e: number; hand: HandPose; flip?: boolean };
@@ -183,7 +185,7 @@ function Arm({ o, pose, side, cls, seg }: { o: Outfit; pose: ActionPose; side: '
       <g className="fig-hand" style={origin(W)}>
         <g transform={`translate(${r1(W[0])} ${r1(W[1])}) rotate(${spec.e}) scale(1 ${spec.flip ? -1 : 1})`}>
           {/* The word pictures' hand: along the forearm, thumb up for a thumb up whatever the arm does */}
-          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * HAND_SIZE[spec.hand])} skin={[o.skin, o.shade]} mirror />
+          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * (HAND_SIZE[spec.hand] ?? 1))} skin={[o.skin, o.shade]} mirror={spec.hand !== 'thumb'} />
         </g>
       </g>
     </g>
@@ -253,7 +255,7 @@ function Figure({ who, pose, blink }: { who: HeadId; pose: ActionPose; blink?: n
  * the fist of before read as a loose paw (owner, 6 December 2026).
  */
 const BRAM_STAND: ActionPose = {
-  pelvis: [100, 179],
+  pelvis: [100, 171],
   tilt: 0,
   head: 3,
   gaze: [0.4, 0],
@@ -267,7 +269,7 @@ const BRAM_STAND: ActionPose = {
 
 /** Jada stands beside him and raises an open hand: a small, friendly wave. */
 const JADA_STAND: ActionPose = {
-  pelvis: [178, 188],
+  pelvis: [178, 180],
   tilt: 0,
   head: -4,
   gaze: [-0.6, 0],
@@ -286,7 +288,15 @@ export function LessonCelebration({ className }: { className?: string }) {
       {/* Room above the taller figures for Bram's bubble (12 December 2026): the scene is drawn 1.1
           times smaller in the same box (the same 320 : 260 shape, the floor where it was). */}
       <svg className="cel-svg" viewBox="-16 -26 352 286" focusable="false">
-        <rect className="cel-floor" x="34" y="246" width="252" height="7" rx="3.5" fill="var(--line)" />
+        {/* Where they stand: the hall, with a rack of boxes and the roller door (22 December 2026). */}
+        <g className="cel-place" fill="currentColor">
+          <rect x="-12" y="78" width="344" height="172" rx="18" opacity=".2" />
+          <path opacity=".2" d="M8 250V112h5v138zM74 250V112h5v138zM16 126h24v18H16zM44 120h22v24H44zM20 172h26v18H20zM50 176h18v14H50zM16 214h22v22H16zM42 208h28v28H42z" />
+          <path opacity=".34" d="M8 144h71v5H8zM8 190h71v5H8zM8 236h71v5H8zM26 126h4v7h-4zM53 120h4v8h-4zM31 172h4v7h-4zM54 208h4v8h-4z" />
+          <path opacity=".2" d="M236 250V118h80v132z" />
+          <path opacity=".34" d="M236 118h80v6h-80zM242 138h68v3h-68zM242 154h68v3h-68zM242 170h68v3h-68zM242 186h68v3h-68zM242 202h68v3h-68zM242 218h68v3h-68zM242 234h68v3h-68z" />
+        </g>
+        <rect className="cel-floor" x="-12" y="246" width="344" height="7" rx="3.5" fill="var(--line)" />
         <ellipse className="lv-shadow" cx="100" cy="247" rx="28" ry="4" fill="#000" opacity=".16" />
         <ellipse className="lv-shadow" cx="178" cy="247" rx="22" ry="3.4" fill="#000" opacity=".16" />
         <g className="lv-jada">
@@ -301,7 +311,7 @@ export function LessonCelebration({ className }: { className?: string }) {
 }
 
 /** On the podium: the same calm stance, thumb up, turned a little towards the flame. */
-const BRAM_PODIUM: ActionPose = { ...BRAM_STAND, pelvis: [158, 118], head: -3, gaze: [-0.4, 0] };
+const BRAM_PODIUM: ActionPose = { ...BRAM_STAND, pelvis: [158, 110], head: -3, gaze: [-0.4, 0] };
 
 /** Day-streak milestone: Bram stands on the podium next to the streak flame, thumb up. */
 export function StreakHero({ lit = false, className }: { lit?: boolean; className?: string }) {

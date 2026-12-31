@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, PAL, r1 } from '../kit';
+import { PAL, r1 } from '../kit';
+import { Clock } from '../kitMeer';
 
 const R = 46;
 const pt = (a: number) => [60 + Math.cos((a * Math.PI) / 180) * R, 60 + Math.sin((a * Math.PI) / 180) * R] as const;

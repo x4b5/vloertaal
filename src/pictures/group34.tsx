@@ -1,5 +1,12 @@
+import { reistrolley } from './echt/dertigste';
+import { belastingkantoor } from './echt/negenentwintigste';
+import { Payslip } from './beeld2/tekort';
+import { Munt, MuntStapel } from './echt/vast';
+import { eenPinda } from './echt/thuis';
+import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
-import { Arrow, Calendar, CurveArrow, ExclaimMark, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Calendar, CurveArrow, ExclaimMark } from './kitMeer';
+import { Ground, Hand, PAL, SKIN } from './kit';
 import { StrangerBust } from './bust';
 
 /**
@@ -33,69 +40,21 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-/** A gold euro coin seen from the front, centred on (cx, cy). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
-  );
-}
-
-/** A stack of `n` coins seen from the side, bottom centred on (cx, base). `ghost`: faded (gone). */
-function CoinStack({ cx, base, n = 4, rx = 13, ghost = false }: { cx: number; base: number; n?: number; rx?: number; ghost?: boolean }) {
-  const ry = rx * 0.38;
-  const h = 7;
-  return (
-    <g opacity={ghost ? 0.28 : 1}>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${y - h}V${y}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}Z`} fill={PAL.yellowShade} />
-            <path d={`M${cx + rx * 0.45} ${y + ry * 0.9}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}H${cx + rx * 0.45}Z`} fill="#c48f00" opacity=".6" />
-            <ellipse cx={cx} cy={y - h} rx={rx} ry={ry} fill={PAL.yellow} />
-            {/* The edge between two coins, so the stack reads as coins, not as a tube */}
-            {i > 0 && <path d={`M${cx - rx} ${y - h + 0.2}A${rx} ${ry} 0 0 0 ${cx + rx} ${y - h + 0.2}`} fill="none" stroke="#b07f00" strokeWidth="1.6" />}
-          </g>
-        );
-      })}
-    </g>
-  );
-}
 
 /** A small house, its base centred on (x, y): `s` = 1 is 42 wide. */
-function House({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.paperShade} opacity={1} at={[30, -18, 14, 30]}>
-        <rect x="-21" y="-32" width="42" height="32" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M-27 -29L0 -54L27 -29Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M0 -54L27 -29H0Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="-6" y="-19" width="12" height="19" rx="2" fill={PAL.wood} />
-      <rect x="-17" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-      <rect x="9" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-    </g>
-  );
-}
+const House = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={PAL.wood} />;
 
 export default {
-  // "de huur": the rent — a house, and in front of it the landlord (the faceless stranger, not one of the
+  // "de huur": the rent — a house, and in front of it the landlord (the stranger, not one of the
   // cast) holding out his open hand; a coin drops into it: you pay him for living in the house.
   'w.huur': () => (
     <g>
       <Ground cx={34} cy={105} rx={30} ry={4} />
-      <House x={34} y={104} s={1.3} />
+      <House x={38} y={104} s={1.16} />
       <StrangerBust x={90} y={124} scale={0.52} />
-      <Hand pose="side" x={94} y={100} rotate={-90} scale={0.5} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={14} />
-      <Coin cx={72} cy={88} r={8} />
-      <path d="M72 68V76M66 70L68 77M78 70L76 77" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
+      <Hand pose="pinch" x={74} y={112} rotate={-24} scale={0.46} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={26} />
+      <Munt cx={67.4} cy={95} r={7} />
+      <Hand pose="knijp" x={74} y={112} rotate={-24} scale={0.46} skin={SKIN.henk} />
     </g>
   ),
 
@@ -104,7 +63,7 @@ export default {
     <g>
       <Ground cx={86} cy={105} rx={22} ry={3.5} />
       <House x={86} y={104} s={0.95} />
-      <Coin cx={26} cy={70} r={16} />
+      <Munt cx={26} cy={70} r={16} />
       <CurveArrow from={[38, 46]} to={[66, 44]} bend={-14} color={PAL.sky} width={6} head={10} />
       <CurveArrow from={[66, 96]} to={[38, 94]} bend={-14} color={PAL.green} width={6} head={10} />
     </g>
@@ -124,22 +83,16 @@ export default {
   // "het verlof": the leave — a calendar and a suitcase: days off work, approved.
   'w.verlof': () => (
     <g>
-      <Ground cx={78} cy={106} rx={26} ry={4} />
-      <Calendar x={12} y={16} w={62} h={64} mark={6} header={PAL.green} headerShade={PAL.greenShade} />
-      <rect x="70" y="56" width="16" height="10" rx="4" fill="none" stroke={PAL.slate} strokeWidth="4" />
-      <rect x="56" y="64" width="46" height="40" rx="6" fill={PAL.orangeShade} />
-      <Shade color={PAL.orangeShade} opacity={1} at={[104, 84, 8, 24]}>
-        <rect x="56" y="62" width="46" height="40" rx="6" fill={PAL.orange} />
-      </Shade>
-      <path d="M68 62V102M90 62V102" stroke={PAL.orangeShade} strokeWidth="3" />
+      <Calendar x={12} y={16} w={62} h={64} mark={6} header={PAL.green} />
+      {reistrolley()}
     </g>
   ),
 
   // "de wachtdag": the waiting day (no pay) — a calendar day and a coin that is struck out.
   'w.wachtdag': () => (
     <g>
-      <Calendar x={12} y={14} w={64} h={66} mark={5} header={PAL.sky} headerShade={PAL.skyShade} />
-      <Coin cx={82} cy={82} r={17} />
+      <Calendar x={12} y={14} w={64} h={66} mark={5} header={PAL.sky} />
+      <Munt cx={82} cy={82} r={17} />
       <circle cx="82" cy="82" r="23" fill="none" stroke={PAL.red} strokeWidth="6" />
       <path d="M66 66L98 98" stroke={PAL.red} strokeWidth="6" strokeLinecap="round" />
     </g>
@@ -156,20 +109,22 @@ export default {
       <path d="M16 29H50" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
       <path d="M16 48H42M16 60H38M16 72H44" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <Ground cx={86} cy={106} rx={24} ry={4} />
-      <CoinStack cx={86} base={106} n={11} rx={18} />
+      <MuntStapel cx={86} base={106} n={11} rx={18} />
       <CurveArrow from={[56, 22]} to={[76, 18]} bend={-6} color={PAL.sky} width={4.4} head={8} />
     </g>
   ),
 
-  // "netto": net — the same stack, but the top part has gone (faded, an arrow takes it away).
+  // "netto": net — the payslip with a red line that goes off and the green line that is left; that money
+  // lies in your hand.
   'w.netto': () => (
     <g>
-      <Ground cx={52} cy={106} rx={34} ry={4} />
-      <CoinStack cx={52} base={106} n={7} rx={22} />
-      <g transform="translate(0 -49)">
-        <CoinStack cx={52} base={106} n={4} rx={22} ghost />
-      </g>
-      <Arrow from={[82, 34]} to={[106, 18]} color={PAL.red} width={6} head={10} />
+      <Payslip x={2} y={4} s={0.9}>
+        {/* What goes off: the red line with the minus */}
+        <path d="M36 76H48M72 76H84" stroke={PAL.red} strokeWidth="4.400" strokeLinecap="round" />
+      </Payslip>
+      {/* What is left comes into your hand */}
+      <Hand pose="palm" x={110} y={98} rotate={-84} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <MuntStapel cx={83} base={93} n={2} rx={11} />
     </g>
   ),
 
@@ -187,17 +142,7 @@ export default {
   // "de allergie": the allergy — a peanut with a red warning badge: some food can make you ill.
   'w.allergie': () => (
     <g>
-      <Ground cx={52} cy={104} rx={30} ry={4} />
-      <g transform="rotate(-28 52 72)">
-        <Shade color={PAL.cardShade} opacity={1} at={[78, 72, 12, 30]}>
-          <g fill={PAL.card}>
-            <ellipse cx="52" cy="52" rx="19" ry="23" />
-            <ellipse cx="52" cy="90" rx="19" ry="23" />
-            <rect x="40" y="56" width="24" height="30" />
-          </g>
-        </Shade>
-        <path d="M44 42Q52 46 60 42M44 98Q52 102 60 98M42 70Q52 74 62 70" fill="none" stroke={PAL.cardShade} strokeWidth="2" strokeLinecap="round" />
-      </g>
+      <g transform="translate(-6 0)">{eenPinda()}</g>
       <circle cx="90" cy="34" r="20" fill={PAL.redShade} />
       <circle cx="90" cy="31" r="20" fill={PAL.red} />
       <ExclaimMark x={90} y={31} size={26} color={PAL.white} />
@@ -208,14 +153,9 @@ export default {
   'w.belasting': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
-      <CoinStack cx={26} base={106} n={6} rx={16} />
-      <CurveArrow from={[30, 50]} to={[62, 38]} bend={-10} color={PAL.sky} width={6} head={10} />
-      <path d="M62 44L86 28L110 44Z" fill={PAL.mist} />
-      <rect x="64" y="44" width="44" height="7" fill={PAL.paperShade} />
-      {[68, 80, 92, 104].map((x) => (
-        <rect key={x} x={x - 3} y="51" width="7" height="44" fill={PAL.paper} />
-      ))}
-      <rect x="60" y="95" width="52" height="10" rx="2" fill={PAL.mist} />
+      {belastingkantoor()}
+      <MuntStapel cx={26} base={106} n={6} rx={16} />
+      <CurveArrow from={[30, 44]} to={[62, 27]} bend={-10} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 

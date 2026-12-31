@@ -11,8 +11,6 @@ export default {
       <path d="M54 80H66L68 98H52Z" fill={PAL.steel} />
       <rect x="38" y="96" width="44" height="8" rx="3" fill={PAL.slate} />
       <rect x="66" y="96" width="16" height="8" rx="3" fill={PAL.slateDark} />
-      {/* The frame, its depth edge */}
-      <path d="M12 18H104L110 22V84L104 86H12Z" fill={PAL.slateDark} />
       <Shade color={PAL.slateDark} opacity={0.6} at={[108, 52, 8, 40]}>
         <rect x="10" y="16" width="96" height="68" rx="5" fill={PAL.slate} />
       </Shade>

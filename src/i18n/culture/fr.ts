@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Excuse-toi pour ton néerlandais et commence à travailler.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Ici, les responsables s’attendent à des questions. Mieux vaut demander deux fois que faire une erreur.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Les règles de sécurité sont pour tout le monde',
-    'c.gear.b': 'Les règles sur les casques, les chaussures et les gants ne sont pas des conseils : tout le monde les suit, même le patron. Ton employeur doit te donner gratuitement l’équipement de protection dont tu as besoin. Un équipement qui ne te va pas te protège mal. Alors demande ta taille : “Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Les règles sur les casques, les chaussures et les gants ne sont pas des conseils : tout le monde les suit, même le patron. Enlève tes bagues, colliers et boucles d’oreilles avant de travailler sur une machine : ils peuvent se coincer. Ton employeur doit te donner gratuitement l’équipement de protection dont tu as besoin. Un équipement qui ne te va pas te protège mal. Alors demande ta taille : “Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Mes gants sont abîmés. Où est-ce que j’en trouve de nouveaux ?',
     'c.gear.s': 'Tes gants sont déchirés. Que fais-tu ?',
     'c.gear.o1': 'Demande des gants neufs à ton responsable.',
@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Va d’abord chercher ta veste et ton téléphone au casier.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'La fumée se répand vite, donc tu sors tout de suite. Tes affaires peuvent attendre. Au point de rassemblement, on compte tout le monde : ainsi, personne n’a besoin d’aller te chercher à l’intérieur.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Signale chaque accident',
-    'c.accident.b': 'Parle de chaque accident à ton responsable ou au BHV’er (le secouriste de l’entreprise), même d’un petit. Tu travailles via une agence ? Préviens aussi l’agence. En cas d’urgence, appelle d’abord le 112. L’entreprise où l’accident a eu lieu doit déclarer un accident grave à la Nederlandse Arbeidsinspectie (même si tu travailles via une agence) : quand quelqu’un meurt, est blessé pour toute sa vie ou doit rester à l’hôpital. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
+    'c.accident.b': 'Parle de chaque accident à ton responsable ou au BHV’er (le secouriste de l’entreprise), même d’un petit. Tu travailles via une agence ? Préviens aussi l’agence. En cas d’urgence, appelle d’abord le 112. L’entreprise où l’accident a eu lieu doit déclarer un accident grave à la Nederlandse Arbeidsinspectie (même si tu travailles via une agence) : quand quelqu’un meurt, est blessé pour toute sa vie ou doit rester à l’hôpital, même pour quelques heures. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.', // nieuw, nalezen
     'c.accident.p': 'Mon collègue est blessé. Où est le secouriste ?',
     'c.accident.s': 'Tu t’es fait mal au dos en soulevant quelque chose. Tu as peur de perdre ton travail. Que fais-tu ?',
     'c.accident.o1': 'Signale-le à ton responsable le jour même.', // nagelezen (2e lezing) // nagelezen AI 22 nov

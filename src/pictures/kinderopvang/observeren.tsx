@@ -1,5 +1,6 @@
+import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, SKIN, Shine } from '../kit';
+import { Ground, PAL, SKIN, Move } from '../kit';
 import { Child } from '../child';
 import { Bust } from '../bust';
 
@@ -9,32 +10,32 @@ export default {
   // On the intro card the pen writes along the line (three rounds).
   'w.observeren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={88} cy={106} rx={22} ry={3} />
-      <Bust who="henk" x={44.9} y={116} scale={0.74} expr="thinking" bold />
-      {/* The clipboard */}
-      <rect x="14" y="70" width="38" height="44" rx="4" fill={PAL.cardDark} transform="rotate(-8 33 92)" />
-      <rect x="12" y="68" width="38" height="44" rx="4" fill={PAL.card} transform="rotate(-8 31 90)" />
-      <g transform="rotate(-8 31 90)">
-        <rect x="16" y="74" width="30" height="34" rx="1.5" fill={PAL.white} />
-        <rect x="24" y="64" width="14" height="7" rx="2.5" fill={PAL.steel} />
-        <path d="M20 82H42M20 90H42M20 98H34" stroke={PAL.line} strokeWidth="2.2" />
-        {/* The pen, writing along the last line */}
-        <Move kind="fast" dx={-20}>
-          <path d="M36 98L52 82" stroke={PAL.sky} strokeWidth="4.4" />
-          <path d="M36 98L33.6 100.6" stroke={PAL.ink} strokeWidth="2.2" />
-        </Move>
-      </g>
-      {/* The toddler (child.tsx) sitting on the floor, putting a block on its stack */}
+      <Ground cx={96} cy={106} rx={20} ry={3} />
+      {/* Henk watches, the clipboard in his hand */}
+      {/* The clipboard on his forearm in front of him, his other hand writes down what he sees */}
+      <Bust who="henk" look="r" x={32} y={124} scale={0.74} expr="neutral" bold reach={[
+        { side: 'l', pose: 'vel', x: 25, y: 126, rotate: 24, scale: 0.42, mirror: true, elbow: [6, 130], hold: (
+          <g transform="rotate(4 36 104)">
+            <rect x="22" y="90" width="30" height="36" rx="3" fill={PAL.card} />
+            <rect x="25" y="95" width="24" height="30" rx="1.5" fill={PAL.white} />
+            <rect x="31" y="87" width="12" height="6.4" rx="2" fill={PAL.steel} />
+            <path d="M28 100H46M28 106H40" stroke={PAL.line} strokeWidth="2.2" />
+          </g>
+        ) },
+        { side: 'r', x: 62, y: 114, elbow: [70, 126], ownHand: <WritingHand x={40} y={111} scale={0.4} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={20} /> },
+      ]} />
+      <g transform="translate(19 0)">
+            {/* The toddler (child.tsx) sitting on the floor, putting a block on its stack */}
       <rect x="88" y="88" width="11" height="11" rx="1.6" fill={PAL.red} />
       <rect x="88" y="88" width="11" height="2.8" rx="1" fill={PAL.redLight} opacity=".6" />
       <Child
         x={73} y={106} s={1.08} age="toddler" sit skin={SKIN.amina} hair="curls" tone="dark"
         top={[PAL.green, PAL.greenShade]} legs={[PAL.blue, PAL.blueShade]} expr="pleased" look={[1, 0.6]}
-        near={[[12.6, -15.6], [17.6, -21]]}
+        near={[[12.6, -15.6], [17.6, -21]]} wrapNear={(arm) => <Move kind="from" dy={-8} dx={-3}>{arm}</Move>}
       >
         <rect x="13.6" y="-29.4" width="9.6" height="9.6" rx="1.6" fill={PAL.yellow} />
       </Child>
-      <Shine d="M18 72L28 70.6" width={2.4} opacity={0.6} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

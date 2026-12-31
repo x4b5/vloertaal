@@ -1,6 +1,8 @@
 import type { JSX } from 'react';
-import { Motion, PAL, Shine } from '../kit';
+import { Motion, PAL, r1, Shine } from '../kit';
 import { Bust } from '../bust';
+import { Film } from '../film';
+import { recht } from '../gang';
 
 /** A claw hammer, its head at (x, y), the handle hanging down, turned by `rotate`. */
 function Hammer({ x, y, rotate = 0, s = 1 }: { x: number; y: number; rotate?: number; s?: number }) {
@@ -22,11 +24,19 @@ export default {
   // picture ('hook'), one family with "voorkomen" and "de veiligheid" (the same Bram, the same place).
   'w.beschermen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="bram" x={74} y={128} scale={0.7} expr="pleased" bold />
-      {/* The hammer bounces off the top of the hard hat: short grey lines where it hits */}
-      <Motion x={62} y={44} dir={-140} spread={100} n={3} len={7} gap={8} color={PAL.line} width={3.2} />
-      <Hammer x={40} y={26} rotate={-58} s={1.15} />
-      <path d="M22 50Q16 40 18 28" fill="none" stroke={PAL.line} strokeWidth="3" />
+      <Bust who="bram" x={70} y={130} scale={0.7} expr="pleased" bold />
+      {/* The hammer falls on the hard hat and bounces off it: short grey lines where it hits */}
+      <Film ms={2600} draw={(t) => {
+        const val = recht(t, 0.12, 0.44) ** 2;
+        const stuit = Math.sin(Math.PI * recht(t, 0.44, 0.66)) * 9 + Math.sin(Math.PI * recht(t, 0.66, 0.78)) * 2;
+        return (
+          <>
+      {t > 0.44 && <Motion x={78} y={46} dir={-20} spread={70} n={3} len={7} gap={8} color={PAL.line} width={3.2} />}
+      <g transform={`translate(${r1(-stuit * 0.4)} ${r1(-52 * (1 - val) - stuit)}) rotate(${r1(-30 * (1 - val) - stuit * 1.2)} 62 30)`}><Hammer x={58} y={36} rotate={222} s={1} /></g>
+          </>
+        );
+      }} />
+      <path d="M40 14Q34 22 35 32M50 10Q47 13 46 17" fill="none" stroke={PAL.line} strokeWidth="3" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

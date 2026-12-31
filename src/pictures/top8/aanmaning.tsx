@@ -1,10 +1,11 @@
 import type { JSX } from 'react';
+import { EuroSign } from '../beeld2/lening';
 import { PAL, Shine } from '../kit';
 
 export default {
   // "de aanmaning": the final reminder (pay before a date, or extra costs may come) — a letter with a
   // broad red band across its top, and in front of it a small calendar page with one day ringed in
-  // red: the last day to pay. No text: grey lines only.
+  // red: the last day to pay. An exclamation mark in the band, the amount to pay (€) in a red box.
   'w.aanmaning': () => {
     // The calendar page: 4 x 3 days; the ringed day is the third of the second row.
     const cx = 60;
@@ -21,7 +22,13 @@ export default {
           <rect x="14" y="16" width="62" height="84" rx="4" fill={PAL.white} />
           <path d="M14 20Q14 16 18 16H72Q76 16 76 20V32H14Z" fill={PAL.red} />
           <path d="M56 16H72Q76 16 76 20V32H56Z" fill={PAL.redShade} opacity=".6" />
-          <path d="M22 44H62M22 52H56M22 60H62M22 68H44M22 76H40" stroke={PAL.line} strokeWidth="2.6" />
+          <path d="M45 19.500V24.500M45 28.800V29" stroke={PAL.white} strokeWidth="3.4" />
+          <path d="M22 41H62M22 49H50" stroke={PAL.line} strokeWidth="2.6" />
+          {/* The amount to pay, in a red box */}
+          <rect x="21" y="56" width="37" height="17" rx="2.5" fill="#fdeceb" stroke={PAL.red} strokeWidth="2" />
+          <EuroSign cx={29} cy={64.500} s={4.600} color={PAL.redShade} width={2.4} />
+          <path d="M39 64.500H52" stroke={PAL.redShade} strokeWidth="4" />
+          <path d="M22 82H46" stroke={PAL.line} strokeWidth="2.6" />
           <Shine d="M19 25Q19 21 23 20.5" width={2.6} opacity={0.6} />
         </g>
         {/* The calendar page with the last day ringed */}

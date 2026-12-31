@@ -35,7 +35,7 @@ export default {
       {/* The finger above, pointing down, just lifted off */}
       <Move kind="from" dy={22} once>
         {/* The index finger seen from the side (hands of 5 December 2026, pose "press"), its pad just above the glass */}
-        <Hand pose="press" x={76} y={4} rotate={180} scale={0.8} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+        <Hand pose="press" x={66} y={30} rotate={180} scale={0.8} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
       <Shine d="M30 58L27 68" opacity={0.6} width={2.4} />
     </g>

@@ -17,6 +17,7 @@ const chats = [...allLessons, ...allRegionUnits('taal').flatMap((u) => u.lessons
  *  Zuid-Limburg": recorded on the next 'Record ElevenLabs voices' run (the phone voice says them meanwhile). */
 const PENDING_RECORDING = new Set<string>([
   // Add a new reply here until the next 'Record ElevenLabs voices' run.
+  'De scanner is gevallen. Hij is kapot.', // l.breaking (28 December 2026)
   // Every sector unit at four lessons (17 new lessons, 14 November 2026):
   'Negentig centimeter. Ik schrijf het op.',
   'Ja. De band stond een half uur stil.',
@@ -362,10 +363,44 @@ const PENDING_RECORDING = new Set<string>([
   'Ik vast. Ik eet vanavond, als de zon onder is.',
   'Liever om half twee. Ik ga eerst naar de moskee.',
   'Ja, even. Ik drink geen alcohol.',
+  // Daily life (eight units, 23 December 2026):
+  'Uit Marokko. Nu woon ik in Breda.',
+  'Ja, één broer en twee zussen.',
+  'Ik ga naar een vriend. Hij heeft een baby.',
+  'Brood met kaas. En jij?',
+  'Ja, graag. En een tas, alstublieft.',
+  'Ja, ik zoek een warme trui.',
+  'Om half acht. Ik kom met de bus.',
+  'In april. En jij?',
+  'In juli, twee weken.',
+  'Tachtig. Ik heb ze twee keer geteld.',
+  'Sinds drie dagen. Het wordt erger.',
+  'Ja, elke ochtend één pil.',
+  'In september. Het is onze eerste.',
+  'Ja, sinds vorig jaar.',
+  'Er is schimmel in de slaapkamer. Ik heb foto\'s.',
+  'Het was een koude winter.',
+  'Nee, die is alleen van mij.',
+  'Ik weet het niet precies. Ik schat het.',
+  'Nee, niet goed. Ik wil graag praten.',
+  'Ja, graag. Ik ga liever niet alleen.',
+  'Dat is een NL-Alert. Lees het bericht.',
+  'Ja, met water, eten en een radio.',
   'Ik was ziek. Ik heb de afspraak die ochtend afgezegd.',  // "De klantmanager" (u.caseworker, 21 December 2026):
   'Goed. Spreken gaat al beter, maar schrijven is nog moeilijk.',
   'In de techniek. In mijn land was ik elektricien.',
   'Ja. Sinds maandag werk ik tien uur per week.',
+  // Common words: "Mensen, gevoel en lichaam" and "Dag, stad en vrije tijd" (24 December 2026):
+  'Dat is mijn vriendin. Zij heet Dewi.',
+  'We zijn blij. Het werk is klaar.',
+  'Nee, maar het doet wel pijn.',
+  'Nee, hij is te dun. Buiten is het koud.',
+  'Grijs, met een witte deur.',
+  'Nee, ik werk vaak in de middag.',
+  'Ja, soms met sneeuw.',
+  'In de stad, naast de markt.',
+  'Nee, zonder suiker, dank je.',
+  'Voetbal. En ik wandel graag.',
 ]);
 
 

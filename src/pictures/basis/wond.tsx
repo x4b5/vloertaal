@@ -1,5 +1,7 @@
+import { schaafwond } from '../echt/plaatsen';
 import type { JSX } from 'react';
-import { Hand, Motion, PAL, SKIN, Shade, Shine } from '../kit';
+import { Motion, PAL, SKIN } from '../kit';
+import { Mouw, Onderarm } from '../onderarm';
 
 const SK = SKIN.henk;
 
@@ -8,25 +10,13 @@ export default {
   // right), with one red, sore patch in a pink rim on it and short red pain lines above; no blood.
   'w.wond': () => (
     <g>
-      {/* The hand at the end of the arm, flat, seen from the side, palm down, fingers to the right
-          (5 December 2026, pose "side") */}
-      <Hand pose="side" x={80} y={66} rotate={90} scale={0.76} skin={SK} />
-      {/* The forearm, tapering to the wrist */}
-      <Shade color={SK[1]} opacity={0.9} at={[56, 84, 66, 9]}>
-        <path d="M22 50Q52 50 82 58L82 74Q52 82 22 82Z" fill={SK[0]} />
-      </Shade>
-      {/* Sleeve with cuff */}
-      <path d="M6 44H26V88H6Z" fill={PAL.blue} />
-      <rect x="22" y="44" width="9" height="44" rx="2.4" fill={PAL.blueShade} />
-      <Shine d="M36 54Q52 52 70 56" opacity={0.45} width={3} />
-      {/* The wound: a pink rim, a red patch, a darker middle */}
-      <g transform="translate(-4 0)">
-        <ellipse cx="57" cy="66" rx="17" ry="10" fill={PAL.redLight} />
-        <path d="M44 66Q46 59 55 60Q66 58 70 64Q71 71 61 73Q48 74 44 66Z" fill={PAL.red} />
-        <path d="M51 66Q55 63 62 64Q65 67 60 69Q54 70 51 66Z" fill={PAL.redShade} />
-      </g>
+      {/* The bare forearm out of its sleeve, the wound on it */}
+      <Onderarm from={[14, 66]} to={[78, 70]} scale={1.05} skin={SK}>
+        {schaafwond()}
+      </Onderarm>
+      <Mouw from={[-4, 65]} to={[25, 66.5]} w={31} cloth={[PAL.blue, PAL.blueShade]} />
       {/* It hurts */}
-      <Motion x={53} y={42} dir={-90} spread={70} n={3} len={8} gap={8} color={PAL.red} width={3.4} />
+      <Motion x={50} y={44} dir={-90} spread={70} n={3} len={8} gap={8} color={PAL.red} width={3.4} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,10 +1,17 @@
-import { useId, type JSX } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
-import type { Expr } from '../components/Faces';
-import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Tick, Cross, type Pt } from './kit';
+import { pijpmoer, pijpsleutel } from './echt/figspul2';
+import { type JSX } from 'react';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
+import { Arrow, CurveArrow, Tick, Cross } from './kitMeer';
+import { Box, Ground, Hand, Motion, Move, PAL, type Pt, r1, Shade, SKIN } from './kit';
 import { HardHat } from './gear';
-import { BUST_TORSO } from './kit';
-import { Figure } from './bust';
+import { BustBody } from './bustBody';
+import { Figure, Bust, type FigureArm } from './bust';
+import { Vuist } from './vuist';
+import { Film, Langs } from './film';
+import { pose } from './gang';
+
+/** Henk's far arm on the heavy spanner ("voordoen"), near the nut. */
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -17,23 +24,12 @@ import { Figure } from './bust';
  * word's voice stays the default one (pictureCast finds no bust).
  */
 
-/** A cast member's head, centred on (x, y), `s` times its own size. */
-function Head({ who, x, y, s, expr = 'pleased', collar = false }: { who: CharacterId; x: number; y: number; s: number; expr?: Expr; collar?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>
-      <CastHead who={who} expr={expr} gaze={[0, 0]} collar={collar} />
-    </g>
-  );
-}
-
 /**
- * The cast member's own shoulders and clothes (style B, the same as on a bust) under a head centred
- * on (x, y) at scale `s` (give the head `collar`). Not a `Bust`, so the word's voice stays the
- * default one (pictureCast).
+ * A cast member down to the chest under a head centred on (x, y) at scale `s`. Not a `Bust`, so the word's
+ * voice stays the default one (pictureCast).
  */
 function Shoulders({ who, x, y, s }: { who: CharacterId; x: number; y: number; s: number }) {
-  const id = `sh-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>{BUST_TORSO[who](id)}</g>;
+  return <BustBody who={who} x={x} y={y + 76 * s} scale={s} look={x > 60 ? 'l' : 'r'} kop={(look) => <Kop who={who} gaze={[0, 0]} look={look} collar />} />;
 }
 
 /** A shift card, centred on (x, y): a day shift (a sun) or an evening shift (a moon). */
@@ -104,10 +100,8 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one swap).
   'w.ruilen': () => (
     <g>
-      <Shoulders who="bram" x={30} y={30} s={0.32} />
-      <Head who="bram" x={30} y={30} s={0.32} collar />
-      <Shoulders who="jada" x={90} y={30} s={0.32} />
-      <Head who="jada" x={90} y={30} s={0.32} collar />
+      <Shoulders who="bram" x={30} y={30} s={0.4} />
+      <Shoulders who="jada" x={90} y={30} s={0.4} />
       <Move kind="show" once>
         <CurveArrow from={[46, 98]} to={[74, 98]} bend={-8} color={PAL.sky} width={4.6} head={8} />
         <CurveArrow from={[74, 64]} to={[48, 64]} bend={-8} color={PAL.sky} width={4.6} head={8} />
@@ -153,31 +147,31 @@ export default {
   // between her pinching fingers and his, and a blue arrow from her to him over it.
   'w.doorgeven': () => (
     <g>
-      <Shoulders who="jada" x={35.8} y={70} s={0.56} />
-      <Head who="jada" x={35.8} y={70} s={0.56} collar />
-      <Shoulders who="henk" x={84.2} y={70} s={0.56} />
-      <Head who="henk" x={84.2} y={70} s={0.56} collar />
-      <CurveArrow from={[44, 36]} to={[78, 36]} bend={10} color={PAL.sky} width={6} head={10} />
-      <Move kind="from" dx={-22} dy={2} once>
-        <g>
-          <rect x="49" y="70" width="22" height="30" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
-          <rect x="49" y="70" width="22" height="30" rx="1.5" fill={PAL.white} />
-          <path d="M53.4 77.6H66.6M53.4 84.6H66.6M53.4 91.6H62.6" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        </g>
-      </Move>
-      {/* Her fingers on the left edge, his on the right (the kit's pinch) */}
-      <Hand pose="pinch" x={28} y={104} rotate={60} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={24} />
-      <Hand pose="pinch" x={92} y={104} rotate={-60} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={24} mirror />
+      <CurveArrow from={[42, 26]} to={[78, 26]} bend={10} color={PAL.sky} width={6} head={10} />
+      {/* Both arms from the shoulders, a hand on each side of the sheet */}
+      <Bust who="jada" x={25} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 51, y: 99, rotate: 4, scale: 0.44, elbow: [50, 119] }]} />
+      <Bust who="henk" x={95} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'l', pose: 'vel', mirror: true, x: 69, y: 99, rotate: -4, scale: 0.44, elbow: [70, 119], keep: true, hold: (
+        <Move kind="from" dx={-10} dy={2} once>
+          <rect x="45" y="51" width="30" height="38" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
+          <rect x="45" y="51" width="30" height="38" rx="1.5" fill={PAL.white} />
+          <path d="M50 59H70M50 66.6H70M50 74.200H63" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+        </Move>
+      ) }]} />
+      <Hand pose="velduim" x={51} y={99} rotate={4} scale={0.49} skin={SKIN.jada} />
     </g>
   ),
 
 
-  // "automatisch": automatic, by itself — a sliding door has opened with nobody near it; the
-  // sensor over it is lit. On the intro card the two glass panels slide apart on their own.
-  // On the intro card it plays once and slowly (it happens once: the door opens).
+  // "automatisch": automatic, by itself — glass sliding doors with a sensor above: they open by
+  // themselves for somebody whose hands are full.
   'w.automatisch': () => (
     <g>
-      <rect x="28" y="30" width="64" height="76" fill={PAL.paperShade} />
+      <rect x="28" y="30" width="64" height="76" fill="#e6f2f8" />
+      <path d="M28 92H92V106H28Z" fill={PAL.mist} />
+      {/* Somebody with full hands: the door opens by itself */}
+      <Figure who="amina" x={60} y={104} s={0.72} step={0.5} near={[[6, -56], [17, -54]]} far={[[8, -56], [18, -53]]}>
+        <Box x={8} y={-66} w={17} h={14} depth={4} />
+      </Figure>
       <Ground cx={60} cy={106} rx={50} ry={3.5} />
       <Move kind="from" dx={24} once>
         <rect x="8" y="30" width="32" height="76" rx="2" fill={PAL.slate} />
@@ -241,7 +235,7 @@ export default {
       <CheckBox x={28} y={80} />
       <path d="M44 80H70" stroke={PAL.mist} strokeWidth="4" strokeLinecap="round" />
       <Move kind="show" once>
-        <Tick x={28} y={37} r={10} />
+        <Tick x={28} y={37} r={12.5} />
       </Move>
       <Move kind="from" dx={30}>
         {/* The index finger on the top row (hands of 5 December 2026, pose "press") */}
@@ -258,12 +252,12 @@ export default {
     <g>
       <Sheet x={10} y={14} w={84} h={90} />
       <rect x="14" y="63" width="76" height="34" rx="5" fill={PAL.yellowShine} />
-      <Tick x={28} y={37} r={10} />
+      <Tick x={28} y={37} r={12.5} />
       <path d="M44 37H76" stroke={PAL.mist} strokeWidth="4" strokeLinecap="round" />
       <CheckBox x={28} y={80} />
       <path d="M44 80H70" stroke={PAL.cardShade} strokeWidth="4" strokeLinecap="round" />
       <Move kind="show" once>
-        <Tick x={28} y={80} r={10} />
+        <Tick x={28} y={80} r={12.5} />
       </Move>
       <Move kind="from" dy={-43}>
         {/* The index finger on the bottom row (pose "press") */}
@@ -282,21 +276,25 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
       {/* The pipe on its foot, with the nut */}
-      <rect x="62" y="16" width="9" height="88" rx="1.6" fill={PAL.steel} />
-      <rect x="67.4" y="16" width="3.6" height="88" rx="1" fill={PAL.steelDark} />
-      <rect x="56" y="98" width="21" height="7" rx="1.4" fill={PAL.slate} />
-      <path d="M60.2 51L66.5 46.6L72.8 51V58L66.5 62.4L60.2 58Z" fill={PAL.slate} />
-      <Figure who="henk" x={28} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[[14, -52], [21, -55]]}>
-        {/* The spanner in his hand (drawn in card units), its open end round the nut */}
-        <g transform={`scale(${1 / 0.86}) translate(-28 -105)`}>
-          <Move kind="turn" turn={-24} at={[66.5, 54.5]} once>
-            <path d="M44 56.4L57 55.2" stroke={PAL.steelDark} strokeWidth="7.4" />
-            <path d="M44 56.4L57 55.2" stroke={PAL.silver} strokeWidth="4.6" />
-            <path d="M72.5 46.2A10 10 0 1 0 72.5 62.8" fill="none" stroke={PAL.steelDark} strokeWidth="6.4" />
-            <path d="M72.5 46.2A10 10 0 1 0 72.5 62.8" fill="none" stroke={PAL.silver} strokeWidth="3.8" />
-          </Move>
+      {pijpmoer()}
+      <Film ms={3400} draw={(t) => {
+        // He pulls the spanner round the nut, both hands on it, takes it off, goes back and pulls again
+        const [h, op] = pose(t, [0, { p: [-26, 0] }], [0.34, { p: [0, 0] }], [0.42, { p: [-4, 4] }], [0.54, { p: [-26, 4] }], [0.62, { p: [-26, 0] }], [1, { p: [0, 0] }]).p;
+        const mee = ([x, y]: Pt, k = 1): Pt => {
+          const [px, py, a] = [(66.5 - 33) / 0.86, (54.5 - 105) / 0.86, (h * k * Math.PI) / 180];
+          return [r1(px + (x - px) * Math.cos(a) - (y - py) * Math.sin(a) - (op * k) / 0.86), r1(py + (x - px) * Math.sin(a) + (y - py) * Math.cos(a))];
+        };
+        const ver: FigureArm = [mee([13, -58], 0.5), mee([21, -56.5])];
+        return (
+      <Figure who="henk" x={33} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[mee([0, -58], 0.4), mee([11, -54.5])]} far={ver}>
+        {/* The heavy spanner in both hands (drawn in card units), its open end round the nut */}
+        <g transform={`scale(${1 / 0.86}) translate(-33 -105)`}>
+          <g transform={`translate(${r1(-op)} 0) rotate(${r1(h)} 66.5 54.5)`}>{pijpsleutel()}</g>
         </g>
+        <Vuist arm={ver} skin={SKIN.henk[1]} />
       </Figure>
+        );
+      }} />
       {/* The turn */}
       <CurveArrow from={[80, 70]} to={[54, 72]} bend={10} color={PAL.orange} width={4} head={8} />
       {/* Jada watches his hands, empty-handed: a dotted line from her eyes to the spanner on the nut */}
@@ -368,10 +366,10 @@ export default {
     <g>
       <Ground cx={60} cy={104} rx={54} ry={3.5} />
       {[8, 44, 80].map((x) => <Box key={x} x={x} y={74} w={26} h={28} depth={8} />)}
-      <Move kind="steps" dx={-72} once>
+      <Langs ms={3800} weg={[[0, -72, -12], [0.14, -72, 0], [0.22, -72, 0], [0.34, -54, -10], [0.46, -36, 0], [0.54, -36, 0], [0.66, -18, -10], [0.78, 0, 0]]}>
         {/* The index finger taps the box (pose "press") */}
-        <Hand pose="press" x={93.8} y={40.6} rotate={180} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      </Move>
+        <Hand pose="press" x={93.8} y={40.6} rotate={180} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={82} />
+      </Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

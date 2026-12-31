@@ -1,6 +1,10 @@
+import { taaltrap } from '../echt/vakdingen';
 import type { JSX } from 'react';
+import { blauwBoek } from '../echt/boek';
 import { Bust } from '../bust';
-import { Bubble, Dots, Ground, PAL, SKIN, Shade, Shine, Sparkle, Tick } from '../kit';
+import { Dots, Tick } from '../kitMeer';
+import { Sparkle, Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { Bubble } from '../kitMeer';
 
 /** A flag on its pole, the foot of the pole at (x, y); `c` is the cloth's [colour, shade]. */
 const flag = (x: number, y: number, c: [string, string], s = 1) => (
@@ -67,7 +71,11 @@ export default {
       <rect x="9.6" y="13.6" width="32.8" height="34.8" rx="1" fill={PAL.ok} />
       <path d="M15 21H33M15 29H28M15 37H24" stroke={PAL.white} strokeWidth="2.8" opacity=".9" />
       {/* Jada, pointing at the board */}
-      <Bust who="jada" x={56} y={94} scale={0.52} expr="pleased" talk bold reach={[{ side: 'l', pose: 'press', x: 38, y: 60, rotate: -30, scale: 0.44, mirror: true, elbow: [35, 78] }]} />
+      
+      <Bust who="jada" x={56} y={94} scale={0.52} expr="pleased" talk bold reach={[{ side: 'l', pose: 'press', x: 31, y: 58.5, rotate: -10, scale: 0.44, mirror: true, elbow: [28.5, 71] }]} />
+      {/* Her desk */}
+      <rect x="34" y="91" width="46" height="27" fill={PAL.woodShade} />
+      <rect x="32" y="88.500" width="50" height="6" rx="1" fill={PAL.wood} />
       {/* The learners from behind */}
       <path d="M5 118L6.6 104Q8 96.6 16 95.4H38Q46 96.6 47.4 104L49 118Z" fill={PAL.green} />
       <path d="M38 95.4Q46 96.6 47.4 104L49 118H40Q42 105 38 95.4Z" fill={PAL.greenShade} />
@@ -100,10 +108,7 @@ export default {
       <path d="M67.4 85C69 68 96 74 91 43" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeDasharray="5 6" />
       {flag(90, 41, [PAL.red, PAL.redShade], 1.15)}
       {/* The open book where they start */}
-      <path d="M30 88L34 84Q48 82 60 88Q72 82 86 84L90 88V106Q74 102 60 108Q46 102 30 106Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" />
-      <path d="M34 83Q48 80 60 86V104Q48 98 34 101Z" fill={PAL.white} />
-      <path d="M86 83Q72 80 60 86V104Q72 98 86 101Z" fill={PAL.paperShade} />
-      <path d="M39 87.6Q47 86.4 54 89.4M39 93.4Q47 92.2 54 95.2M81 87.6Q73 86.4 66 89.4M81 93.4Q73 92.2 66 95.2" fill="none" stroke={PAL.steel} strokeWidth="2.2" />
+      <g transform="translate(19.2 32) scale(.68)">{blauwBoek()}</g>
     </g>
   ),
 
@@ -119,9 +124,9 @@ export default {
       <path d="M110 40H80L73 48L80 56H110Z" fill={PAL.orange} />
       <path d="M106 40H110V56H106Z" fill={PAL.orangeShade} />
       <path d="M76 62H104L111 69L104 76H76Z" fill={PAL.steel} />
-      <Bust who="jada" x={40} y={118} scale={0.72} expr="pleased" bold reach={[
-        { side: 'l', pose: 'hold', x: 13, y: 107, rotate: 10, scale: 0.5, mirror: true, elbow: [12, 122], keep: true },
-        { side: 'r', pose: 'hold', x: 70, y: 107, rotate: -8, scale: 0.5, elbow: [72, 122], keep: true, under: (
+      <Bust who="jada" x={40} y={112} scale={0.72} expr="pleased" bold reach={[
+        { side: 'r', pose: 'pinch', samen: true, x: 73, y: 110, rotate: -40, scale: 0.5, mirror: true, elbow: [80, 121] },
+        { side: 'l', pose: 'pinch', samen: true, x: 9, y: 113, rotate: 40, scale: 0.5, elbow: [6, 124], keep: true, hold: (
           <g transform="translate(0 4) rotate(-3 40 94)">
             <rect x="15" y="76" width="52" height="38" rx="1.6" fill={PAL.line} transform="translate(1 2)" />
             <rect x="15" y="76" width="52" height="38" rx="1.6" fill={PAL.white} />
@@ -141,13 +146,7 @@ export default {
   // bigger and says more. A hook picture for the intro card. (Not "het niveau": the gauge on a tank.)
   'w.taalniveau': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={107} rx={52} ry={3.4} />
-      {/* The steps, each one higher and a tone deeper */}
-      <path d="M8 90H40V106H8Z" fill={PAL.blueLight} />
-      <path d="M40 76H74V106H40Z" fill={PAL.sky} />
-      <path d="M74 62H112V106H74Z" fill={PAL.blue} />
-      <path d="M8 90H40V94H8ZM40 76H74V80H40ZM74 62H112V66H74Z" fill={PAL.ice} />
-      <path d="M105 66H112V106H105Z" fill={PAL.blueShade} />
+      {taaltrap()}
       {/* The bubbles: a dot, two lines, a full story */}
       <g transform="translate(13 60) scale(0.62)"><Bubble x={0} y={0} w={34} h={25} tail="left"><circle cx="17" cy="12.5" r="5" fill={PAL.sky} /></Bubble></g>
       <g transform="translate(39 36) scale(0.78)"><Bubble x={0} y={0} w={40} h={33} tail="left" fill={PAL.yellowLight} depth={PAL.yellowShade}>{talkLines(8, 11.6, 24, 2, PAL.yellowDark, 9.6, 4)}</Bubble></g>

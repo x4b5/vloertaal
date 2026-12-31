@@ -12,6 +12,7 @@ import { KlankCard, klankText, MarkedWord, soundText, SPEED_MIN, speedLabel } fr
 import { RIDGE, sideGeometry, tonguePoints, VELUM } from '../src/components/MouthSide';
 import { KlankOverview, KlankPage } from '../src/components/KlankScreens';
 import { KlankStep } from '../src/components/KlankStep';
+import { markShown } from '../src/components/ShowHow';
 import { WordsHub } from '../src/components/Screens';
 import { exerciseLines } from '../src/components/lessonLines';
 import { getHelpLanguage, helpLanguageSources } from '../src/i18n/all';
@@ -314,6 +315,17 @@ describe('in the Klanken lessons', () => {
     expect(exerciseLines({ kind: 'klank', klank: 'a' }).map((l) => l.text)).toEqual(['man']);
     setRecordedIndex(index, null);
     expect(exerciseLines({ kind: 'klank', klank: 'uu' }).map((l) => l.text)).toEqual(['u', 'muur']);
+  });
+
+  it('points a hand at the word\'s speaker on the first card only, and not with the sound off', () => {
+    const el = (soundOff: boolean) => createElement(KlankStep, { ex: { kind: 'klank', klank: 'oe' }, onAnswer: () => {}, soundOff });
+    const first = html(el(false));
+    // With the word's own speaker, not the mouth's (the owner, 23 December 2026).
+    expect(first.indexOf('tap-here')).toBeGreaterThan(first.indexOf('klank-word-say'));
+    expect(first.split('tap-here"').length + first.split('tap-here ').length).toBe(3);
+    expect(html(el(true))).not.toContain('tap-here');
+    markShown('klank');
+    expect(html(el(false))).not.toContain('tap-here');
   });
 
   it('in Belgium the same: the Klanken unit has no Belgian version (the vowels are the same)', () => {

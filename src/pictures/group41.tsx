@@ -1,8 +1,18 @@
+import { Doet, HANGT } from './doet';
+import { bouwplan } from './echt/veertiende';
+import { houtschroef } from './echt/dertiende';
+import { houtplank } from './echt/huisspul';
+import { bouwplaats } from './echt/werkspul';
+import { keet } from './echt/gebouwtjes';
+import { Arrow } from './kitMeer';
+import { meetlintUit } from './echt/werkplaats';
+import { balk } from './echt/werkplaats';
+import { rolmaat } from './echt/dagelijks';
 import type { JSX } from 'react';
-import { Bust } from './bust';
-import { Pose } from './poses';
-import { ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
-import { HardHat } from './gear';
+import { Bust, HelmOp } from './bust';
+import { ExclaimMark } from './kitMeer';
+import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
+import { container } from './echt/heffen';
 
 /**
  * Word pictures, group 41 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -27,87 +37,12 @@ import { HardHat } from './gear';
  *    "vallen" and no ice as "glad").
  */
 
-
-/** A piece of brick wall: `rows` courses of `rh` high, the joints in the shade colour. */
-function Bricks({ x, y, w, rows, rh = 10, bw = 16 }: { x: number; y: number; w: number; rows: number; rh?: number; bw?: number }) {
-  const joints: string[] = [];
-  for (let r = 0; r < rows; r += 1) {
-    if (r > 0) joints.push(`M${x} ${y + r * rh}H${x + w}`);
-    for (let jx = x + (r % 2 ? bw / 2 : bw); jx < x + w - 2; jx += bw) joints.push(`M${jx} ${y + r * rh}V${y + (r + 1) * rh}`);
-  }
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={rows * rh} rx="1.5" fill={PAL.clay} />
-      <path d={joints.join('')} stroke={PAL.clayShade} strokeWidth="1.6" />
-    </g>
-  );
-}
-
-/** The yellow case of a tape measure, (x, y) its top-left corner, `s` its size. */
-function TapeCase({ x, y, s }: { x: number; y: number; s: number }) {
-  return (
-    <g>
-      <rect x={x + s * 0.56} y={y - s * 0.08} width={s * 0.3} height={s * 0.2} rx={s * 0.05} fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[x + s * 1.1, y + s * 0.5, s * 0.3, s]}>
-        <rect x={x} y={y} width={s} height={s} rx={s * 0.22} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={x + s * 0.5} cy={y + s * 0.5} r={s * 0.28} fill={PAL.yellowShade} />
-      <circle cx={x + s * 0.5} cy={y + s * 0.5} r={s * 0.12} fill={PAL.slate} />
-    </g>
-  );
-}
-
-/** A strip of measuring tape from x0 to x1 (top at y), with short and long marks. */
-function Tape({ x0, x1, y, h = 12 }: { x0: number; x1: number; y: number; h?: number }) {
-  const marks: string[] = [];
-  for (let x = x0 + 6, i = 0; x < x1 - 3; x += 6, i += 1) marks.push(`M${x} ${y}V${y + (i % 2 ? h * 0.38 : h * 0.62)}`);
-  return (
-    <g>
-      <rect x={x0} y={y} width={x1 - x0} height={h} fill={PAL.yellowShine} />
-      <rect x={x0} y={y + h - 2.4} width={x1 - x0} height="2.4" fill={PAL.yellowLight} />
-      <path d={marks.join('')} stroke={PAL.ink} strokeWidth="1.8" />
-    </g>
-  );
-}
-
-
 export default {
   // "de rolmaat": the tape measure — a square yellow case, the tape pulled out to the right with
   // its marks and a metal hook at the end.
   'w.rolmaat': () => (
     <g>
-      <Ground cx={58} cy={104} rx={48} ry={4} />
-      {/* On the intro card the tape comes out of the case (it slides out from under it) */}
-      <Move kind="from" dx={-40}>
-        <Tape x0={56} x1={106} y={82} h={15} />
-        <rect x="104" y="78" width="5.5" height="24" rx="1.5" fill={PAL.slate} />
-      </Move>
-      <TapeCase x={12} y={42} s={58} />
-      <Shine d="M21 62Q23 53 33 50" color={PAL.yellowShine} width={4.5} opacity={0.85} />
-    </g>
-  ),
-
-  // "de waterpas": the spirit level — a long blue bar; in the middle a green glass with the
-  // bubble between two lines, a round glass at each end.
-  'w.waterpas': () => (
-    <g>
-      <Ground cx={60} cy={86} rx={50} ry={4} />
-      <rect x="10" y="42" width="100" height="38" rx="5" fill={PAL.blue} />
-      <rect x="10" y="68" width="100" height="12" rx="5" fill={PAL.blueShade} />
-      <rect x="10" y="66" width="100" height="6" fill={PAL.blueShade} />
-      {/* The middle glass */}
-      <rect x="40" y="46" width="40" height="20" rx="8" fill={PAL.lime} />
-      <path d="M52 47.5V64.5M68 47.5V64.5" stroke={PAL.greenShade} strokeWidth="2.4" />
-      {/* On the intro card the bubble comes to rest between the lines: level */}
-      <Move kind="from" dx={13}>
-        <ellipse cx="60" cy="56" rx="5.2" ry="5.8" fill={PAL.white} />
-      </Move>
-      {/* The end glasses */}
-      <circle cx="24" cy="56" r="7.5" fill={PAL.lime} />
-      <circle cx="96" cy="56" r="7.5" fill={PAL.lime} />
-      <circle cx="24" cy="54" r="2.8" fill={PAL.white} />
-      <circle cx="96" cy="54" r="2.8" fill={PAL.white} />
-      <Shine d="M15 46H34" color={PAL.blueLight} width={2.6} opacity={0.9} />
+      {rolmaat()}
     </g>
   ),
 
@@ -116,145 +51,35 @@ export default {
   // the tape runs out of it along the plank.
   'w.meten': () => (
     <g>
-      <Ground cx={58} cy={104} rx={50} ry={4} />
-      {/* The double arrow */}
-      <path d="M22 30H78" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" />
-      <path d="M24 20L12 30L24 40ZM76 20L88 30L76 40Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" strokeLinejoin="round" />
-      {/* The plank */}
-      <rect x="10" y="70" width="98" height="30" rx="2" fill={PAL.card} />
-      <rect x="10" y="90" width="98" height="10" rx="2" fill={PAL.cardShade} />
-      <path d="M18 78H52M64 83H98" stroke={PAL.cardShade} strokeWidth="1.8" strokeLinecap="round" />
-      {/* The tape, hooked over the end */}
-      <Move kind="grow" grow={0.4}>
-        <Tape x0={11} x1={78} y={59} h={11} />
+      {balk()}
+      <Move kind="grow" grow={0.5}>
+        <Arrow from={[70, 41.700]} to={[34, 34]} color={PAL.sky} width={6} head={12} />
+        <Arrow from={[70, 41.700]} to={[110, 50]} color={PAL.sky} width={6} head={12} />
       </Move>
-      <rect x="8" y="57" width="4.5" height="19" rx="1.5" fill={PAL.slate} />
-      <Move kind="slow" dx={-40}>
-        <TapeCase x={70} y={42} s={30} />
-        {/* The flat hand on the case, palm down (5 December 2026, pose "side"), the arm from the right */}
-        <Hand pose="side" x={114} y={46} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} mirror />
-      </Move>
+      {meetlintUit()}
     </g>
   ),
 
-  // "recht": straight, not crooked — a brick wall standing perfectly upright, a plumb line
-  // hanging exactly along it, and a tick.
-  'w.rechtlijn': () => (
-    <g>
-      <Ground cx={46} cy={105} rx={32} ry={4} />
-      <Bricks x={22} y={24} w={36} rows={8} bw={18} />
-      <rect x="46" y="24" width="12" height="80" fill="#000" opacity=".12" />
-      {/* The plumb line */}
-      <rect x="40" y="13" width="34" height="6" rx="2" fill={PAL.slate} />
-      <path d="M68 18V78" stroke={PAL.slate} strokeWidth="2.2" />
-      <path d="M62 76H74L68 96Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2.4" strokeLinejoin="round" />
-      <Tick x={95} y={52} r={14} />
-    </g>
-  ),
 
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.
-  'w.plank': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={58} cy={103} rx={46} ry={4} />
-      <polygon points="32,86 106,34 106,48 32,100" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
-      <polygon points="12,74 32,86 32,100 12,88" fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
-      <polygon points="12,74 86,22 106,34 32,86" fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
-      <path d="M24 73L60 48M44 74L92 40M66 44L84 31" stroke={PAL.cardShade} strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="52" cy="60" rx="4.6" ry="2.8" fill={PAL.cardDark} transform="rotate(-35 52 60)" />
-      <path d="M18 82Q22 86 19 90M25 85Q28 90 26 94" fill="none" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "de schroef": the screw — one big grey screw, slanting: a flat head with a cross, a shaft
-  // with a thread, a sharp point.
-  'w.schroef': () => (
-    <g>
-      <Ground cx={48} cy={104} rx={26} ry={3.5} />
-      <g transform="rotate(28 60 60)">
-        <Shade color={PAL.slate} opacity={0.55} at={[76, 60, 12, 60]}>
-          <g>
-            <path d="M34 20H86L70 40H50Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-            <path d="M51 38H69V88L60 108L51 88Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-            {/* The thread: slanting ridges that stick out on both sides */}
-            <path d="M46 52L74 45M46 64L74 57M46 76L74 69M47 88L73 81" stroke={PAL.mist} strokeWidth="5" strokeLinecap="round" />
-          </g>
-        </Shade>
-        <ellipse cx="60" cy="19" rx="27" ry="8" fill={PAL.mist} />
-        <path d="M46 19H74M60 14V24" stroke={PAL.slate} strokeWidth="3.4" strokeLinecap="round" />
-      </g>
-    </g>
-  ),
+  'w.plank': () => houtplank(),
+  'w.schroef': () => houtschroef(),
 
   // "de bouwplaats": the building site — a half-built brick wall and a heap of sand with a
   // shovel, behind a red and white barrier.
-  'w.bouwplaats': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The wall, built up in steps */}
-      <Bricks x={12} y={26} w={24} rows={2} />
-      <Bricks x={12} y={46} w={44} rows={2} />
-      <Bricks x={12} y={66} w={64} rows={4} />
-      {/* Sand and a shovel */}
-      <path d="M58 106Q84 18 110 106Z" fill="#f0c48a" />
-      <path d="M88 66Q100 80 110 106H94Z" fill={PAL.card} />
-      <path d="M98 26L90 62" stroke={PAL.wood} strokeWidth="4" strokeLinecap="round" />
-      <path d="M93 24H103" stroke={PAL.wood} strokeWidth="4.4" strokeLinecap="round" />
-      {/* The barrier */}
-      <rect x="20" y="80" width="6" height="26" rx="2" fill={PAL.slate} />
-      <rect x="94" y="80" width="6" height="26" rx="2" fill={PAL.slate} />
-      <rect x="10" y="78" width="100" height="16" rx="3" fill={PAL.paper} />
-      {[12, 46, 80].map((x) => (
-        <path key={x} d={`M${x} 94L${x + 10} 78H${x + 26}L${x + 16} 94Z`} fill={PAL.red} />
-      ))}
-      <rect x="10" y="90" width="100" height="4" rx="2" fill="#000" opacity=".12" />
-    </g>
-  ),
-
-  // "de uitvoerder": the site manager, the boss on the building site — Henk in a yellow hard hat,
-  // holding a blue building plan.
+  'w.bouwplaats': () => bouwplaats(),
   'w.uitvoerder': () => (
     <g>
-      {/* The plan: a blue sheet with the white lines of a floor plan. His hand holds the sheet by its
-          edge, between finger and thumb (pose "pinch"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 69.7, y: 124.5, rotate: -8, scale: 0.62, elbow: [84, 138], hold: (
-        <g transform="rotate(-6 84 82)">
-          <rect x="58" y="62" width="52" height="42" rx="3" fill={PAL.blueShade} />
-          <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />
-          <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
-        </g>
-      ) }]} />
-      <HardHat x={44} y={60.5} s={0.42} worn />
+      {/* He reads the plan, a hand at each side: the fingers behind the sheet, the thumbs in front */}
+      <Bust who="henk" x={60} y={112} scale={0.74} expr="pleased" emotion="leest" reach={[{ side: 'r', pose: 'vel', x: 92.5, y: 119, rotate: -34, scale: 0.42, elbow: [88, 126], samen: true }, { side: 'l', pose: 'vel', x: 27.5, y: 119, rotate: 34, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: <g transform="translate(9.6 19) scale(.84)">{bouwplan()}</g> }]} />
+      <HelmOp x={60} y={112} scale={0.74} />
     </g>
   ),
 
   // "de keet": the site cabin — a blue cabin like a container, on blocks, with a white door, a
   // step and a window.
-  'w.keet': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="18" y="96" width="16" height="9" rx="2" fill={PAL.slate} />
-      <rect x="86" y="96" width="16" height="9" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={0.7} at={[112, 66, 16, 50]}>
-        <rect x="10" y="36" width="100" height="62" rx="3" fill={PAL.blue} />
-      </Shade>
-      <path d="M54 46V94M104 46V94M60 82H98M60 88H98" stroke={PAL.blueShade} strokeWidth="1.8" strokeLinecap="round" />
-      <rect x="7" y="30" width="106" height="10" rx="3" fill={PAL.navy} />
-      {/* Door and step */}
-      <rect x="20" y="50" width="26" height="48" rx="2" fill={PAL.paper} />
-      <rect x="39" y="50" width="7" height="48" rx="2" fill={PAL.paperShade} />
-      <rect x="23" y="55" width="13" height="13" rx="2" fill={PAL.ice} />
-      <rect x="36" y="74" width="3" height="8" rx="1.5" fill={PAL.slate} />
-      <rect x="16" y="97" width="34" height="6" rx="2" fill={PAL.steel} />
-      {/* Window */}
-      <rect x="60" y="50" width="40" height="26" rx="3" fill={PAL.paper} />
-      <rect x="63.5" y="53.5" width="33" height="19" rx="1.5" fill={PAL.ice} />
-      <path d="M80 53.5V72.5" stroke={PAL.paper} strokeWidth="3" />
-    </g>
-  ),
-
-  // "het afval": the waste — a full, tied rubbish bag with broken wood and pieces of stone
-  // lying beside it.
+  'w.keet': () => keet(),
   'w.afval': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={50} ry={4.5} />
@@ -275,25 +100,7 @@ export default {
 
   // "de container": the skip — a very big green open bin, wide at the top, on two feet, with
   // rubble and wood sticking out.
-  'w.container': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      {/* What is in it */}
-      <path d="M30 46L44 16L52 20L48 46Z" fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
-      <path d="M64 46L84 20L92 26L80 46Z" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
-      <path d="M22 46Q30 30 46 34Q58 24 70 36Q88 32 98 46Z" fill={PAL.steel} />
-      <rect x="52" y="28" width="16" height="10" rx="2" fill={PAL.clay} transform="rotate(12 60 33)" />
-      {/* The bin */}
-      <rect x="26" y="98" width="12" height="7" rx="2" fill={PAL.slate} />
-      <rect x="82" y="98" width="12" height="7" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.greenShade} opacity={0.75} at={[108, 72, 22, 44]}>
-        <path d="M8 46H112L96 100H24Z" fill={PAL.green} stroke={PAL.green} strokeWidth="3" />
-      </Shade>
-      <path d="M38 56L44 94M60 56V94M82 56L76 94" stroke={PAL.greenShade} strokeWidth="3" strokeLinecap="round" />
-      <rect x="6" y="42" width="108" height="10" rx="4" fill={PAL.greenShade} />
-      <Shine d="M12 45.5H52" color={PAL.lime} width={2.6} opacity={0.6} />
-    </g>
-  ),
+  'w.container': container,
 
   // "struikelen": to trip over something — Bram, walking, catches his front foot on a cable lying across
   // the floor and pitches forward, arms out; lines at the foot and a warning mark. On the intro card he
@@ -305,12 +112,16 @@ export default {
       {/* The cable on the floor */}
       <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
       <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.orange} strokeWidth="1.6" strokeLinecap="round" />
-      <Move kind="turn" turn={-30} at={[72, 100]} once>
-        <Pose who="bram" x={52} y={66} s={0.94} lean={48} expr="disappointed" gaze={[1, 0.4]}
+      <Doet ms={2900} loopt={2} deel={0.42}
+        momenten={[
+          [0.42, { x: 42, y: 62.6, lean: 3, tilt: 0, near: [52, 100.6], far: [30, 98.6], farFoot: 20, ...HANGT }],
+          [0.56, { x: 48, y: 63, lean: 14, near: [61, 98], farFoot: 24, far: [31, 97], nearArm: [[12, -16], [21, -13]], farArm: [[16, -18], [25, -18]] }],
+          [0.82, { x: 53, y: 67, lean: 55, near: [71.7, 99.8], far: [28, 80], nearArm: [[31, -9], [40, 1]], farArm: [[32, -17], [43, -12]] }],
+        ]}
+        who="bram" x={52} y={66} s={0.94} lean={48} open emotion="afraid" gaze={[1, 0.4]}
           near={[[14, 18], [21, 36]]} far={[[-12, 14], [-28, 20]]} farFoot={-30}
-          nearArm={[[36, -10], [46, 0]]} farArm={[[30, -20], [44, -18]]}
-        />
-      </Move>
+        nearArm={[[29, -13], [38.6, -5]]} farArm={[[30, -21], [42, -18.6]]}
+      />
       <Move kind="show">
         <Motion x={74} y={94} dir={-60} spread={80} n={3} len={7} gap={5} color={PAL.orange} width={3.2} />
         <ExclaimMark x={100} y={30} size={28} />

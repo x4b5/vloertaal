@@ -1,39 +1,28 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { oogDichtbij } from '../echt/bijplekken';
+import { blikje, tasAchter, tasVoor } from '../echt/handdingen';
+import { Figure } from '../bust';
+import { Ground, Move, PAL } from '../kit';
+import { JAS } from '../leven/vreemde';
 
 export default {
   // "op heterdaad": in the act (you see it happen) — a big watching eye (top left) looks along a dashed
-  // line straight at a hand that is just slipping a red can into an open bag.
-  // On the intro card the hand with the can goes down into the bag. Once (it happens once, and you see it).
+  // line straight at a stranger who is just slipping a red can into a bag.
+  // On the intro card the can goes down into the bag. Once (it happens once, and you see it).
   'w.heterdaad': () => (
     <g strokeLinejoin="round">
-      {/* The eye that sees it */}
-      <path d="M10 30Q30 10 54 30Q30 50 10 30Z" fill={PAL.paperShade} transform="translate(0 2)" />
-      <path d="M10 30Q30 10 54 30Q30 50 10 30Z" fill={PAL.white} />
-      <circle cx="33" cy="30" r="10" fill={PAL.sky} />
-      <circle cx="33" cy="30" r="5" fill={PAL.ink} />
-      <circle cx="30" cy="27" r="2.2" fill={PAL.white} />
-      <path d="M12 26Q30 6 52 26" fill="none" stroke={PAL.ink} strokeWidth="3" strokeLinecap="round" />
-      {/* Its look */}
-      <path d="M48 40L66 56" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
-      {/* The open bag */}
-      <Shade color={PAL.purpleShade} opacity={1} at={[110, 90, 14, 30]}>
-        <path d="M54 72H106L102 106H58Z" fill={PAL.purple} />
-      </Shade>
-      <path d="M64 72Q64 58 80 58Q96 58 96 72" fill="none" stroke={PAL.purpleShade} strokeWidth="4.5" strokeLinecap="round" />
-      <path d="M56 72H104" stroke={PAL.purpleLight} strokeWidth="4" strokeLinecap="round" />
-      {/* The hand slipping the can in */}
-      <Move kind="from" dy={-24} once>
-        <rect x="72" y="60" width="16" height="26" rx="3" fill={PAL.red} />
-        <rect x="83" y="60" width="5" height="26" rx="2" fill={PAL.redShade} />
-        <rect x="72" y="70" width="16" height="6" fill={PAL.white} opacity=".85" />
-        <Shine d="M75 76V82" width={2.2} opacity={0.5} />
-        {/* The fingers closed round the top of the can, from above (the hold pose over the can) */}
-        <Hand pose="hold" x={80} y={40} rotate={180} scale={0.74} skin={SKIN.bram} sleeve={[PAL.steel, PAL.slate]} />
-      </Move>
-      {/* The bag's front edge over the can */}
-      <path d="M56 84H104L102 106H58Z" fill={PAL.purple} />
-      <path d="M90 84H104L102 106H90Z" fill={PAL.purpleShade} />
+      {/* The eye that sees it, and its look */}
+      <g transform="translate(2 0) scale(.44)">{oogDichtbij()}</g>
+      <path d="M50 38L60 48" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="1 6" />
+      <Ground cx={88} cy={110} rx={26} ry={3.500} />
+      {/* A stranger, not one of the cast: one hand holds the bag, the other has the can in its fist, just above the opening */}
+      <Figure who="stranger" x={92} y={110} s={1.02} step={0.35} left gaze={[-0.6, 0.2]} emotion="worried" trui={JAS} far={[[14, -60], [18.600, -51]]} near={[[5, -61], [16.500, -61]]}>
+        <g transform="translate(52 -76.500) scale(-.42 .42)">
+          {tasAchter()}
+          <Move kind="from" dy={-8} once><g transform="translate(24.4 -13) scale(.92)">{blikje()}</g></Move>
+          {tasVoor()}
+        </g>
+      </Figure>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

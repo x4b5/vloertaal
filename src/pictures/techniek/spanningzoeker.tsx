@@ -1,39 +1,30 @@
+import { BRAM, Vat } from '../vak/delen';
+import { spanningstester, neonlicht } from '../echt/klusspul';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from '../kit';
+import { PAL, r1 } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 export default {
   // "de spanningzoeker": the voltage tester — a small screwdriver lying on a slant, its red see-through
   // handle with a little lamp glowing orange inside, a steel shaft and a flat tip.
   'w.spanningzoeker': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={40} ry={4} />
-      {/* On the intro card the tip comes forward (to the contact), then the lamp lights up */}
-      <Move kind="from" dx={-16} dy={12}>
-      <g transform="translate(58 63) rotate(-38) scale(1.1)">
-        {/* The steel shaft and the flat blade: lit top half, darker bottom half */}
-        <rect x="16" y="-3.2" width="31" height="6.4" rx="1.5" fill={PAL.steel} />
-        <rect x="16" y="-3.2" width="31" height="3" rx="1.5" fill={PAL.mist} />
-        <path d="M45 -3.2L54 -5L54 5L45 3.2Z" fill={PAL.steel} />
-        <path d="M45 -3.2L54 -5L54 0L45 0Z" fill={PAL.mist} />
-        {/* The metal cap at the end you touch */}
-        <rect x="-53" y="-6.5" width="10" height="13" rx="3" fill={PAL.steel} />
-        <rect x="-53" y="-6.5" width="10" height="5" rx="2.5" fill={PAL.mist} />
-        {/* The red handle, darker underneath */}
-        <Shade color={PAL.redShade} opacity={1} at={[-16, 13, 44, 9]}>
-          <rect x="-46" y="-10" width="64" height="20" rx="9" fill={PAL.red} />
-        </Shade>
-        {/* The see-through window with the glowing lamp */}
-        <rect x="-37" y="-6" width="32" height="12" rx="5.5" fill={PAL.redLight} />
-        <Move kind="show">
-          <circle cx="-21" cy="0" r="15" fill={PAL.yellow} opacity="0.35" />
-          <ellipse cx="-21" cy="0" rx="9" ry="4.6" fill={PAL.orange} />
-          <ellipse cx="-21" cy="-0.4" rx="4.6" ry="2.4" fill={PAL.yellowShine} />
-          {/* Glow rays */}
-          <path d="M-21 -17V-24M-33 -14L-37 -20M-9 -14L-5 -20" stroke={PAL.orange} strokeWidth="3" strokeLinecap="round" />
-        </Move>
-        <Shine d="M-40 -6.5H-38" width={3} opacity={0.7} />
-      </g>
-      </Move>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The end of a wire: its copper is bare */}
+      <path d="M124 4Q113 5 110 14L107.500 21" fill="none" stroke={PAL.woodShade} strokeWidth="7" />
+      <path d="M123 3Q112 4 109 13L107 20" fill="none" stroke={PAL.wood} strokeWidth="3" />
+      <path d="M107 22L103.500 33" stroke="#c9742c" strokeWidth="3.600" />
+      {/* The tip goes to the copper; only when it touches it the lamp lights up */}
+      <Film ms={2800} draw={(t) => {
+        const ver = 1 - zacht(t, 0.08, 0.5);
+        return (
+          <g transform={`translate(${r1(-16 * ver)} ${r1(12.500 * ver)})`}>
+            {spanningstester()}
+            <Vat op={[32, 90]} as={148} s={1.8} arm={[-40, -50]} wie={BRAM} />
+            {(t > 0.62 || (t > 0.52 && t < 0.56)) && <g transform="translate(10 -7.6)">{neonlicht()}</g>}
+          </g>
+        );
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

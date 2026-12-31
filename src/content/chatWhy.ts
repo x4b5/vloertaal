@@ -228,6 +228,7 @@ const reasons: Record<string, string> = {
   'c.hirer.a': 'Asked to start somewhere new: yes, and a question about the time.',
   'c.phases.a': 'Told the job stops: okay, and you ask for other work.',
   'c.deductions.a': 'Told about a deduction: you ask if it is allowed, and check.',
+  'c.breaking.a': 'Asked what happened: you say what fell, and that it is broken.',
   'c.agencyhome.a': 'Told to leave soon: that is short, and you get advice first.',
   'c.size.a': 'Asked how big the floor is: the sum, and the answer.',
   'c.vancheck.a': 'Asked if the van is fine: no, and what is broken.',
@@ -417,6 +418,47 @@ const reasons: Record<string, string> = {
   'c.langroute.a': 'Asked how school is going: what goes well, and what is hard.',
   'c.towork.a': 'Asked in which sector: technical work, and the job you had before.',
   'c.passon.a': 'Asked if anything changed: yes, you work now, and how many hours.',
+  // "Jezelf en je familie" (u.family, 23 December 2026).
+  'c.aboutme.a': 'Asked where you come from: your country, and where you live now.',
+  'c.myfamily.a': 'Asked about brothers or sisters: yes, and how many.',
+  'c.together.a': 'Asked about your weekend: who you will visit, and the news.',
+  // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+  'c.foodday.a': 'Asked what you eat: name it, and ask the same back.',
+  'c.supermarket.a': 'Asked if you want the receipt: yes, and you ask for a bag.',
+  'c.clothes.a': 'Asked if you need help: yes, and what you are looking for.',
+  // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+  'c.clocktime.a': 'Asked what time you start: the time, and how you come.',
+  'c.months1.a': 'Asked about your birthday: the month, and you ask it back.',
+  'c.months2.a': 'Asked when your holiday is: the month, and how long.',
+  'c.bignumbers.a': 'Asked how many: the number, and that you checked it.',
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  'c.peoplearound.a': 'Asked who she is: what she is to you, and her name.',
+  'c.feelings.a': 'Asked why you are laughing: you give the reason.',
+  'c.headtotoe.a': 'Asked if it is broken: no, but you say that it hurts.',
+  'c.howitlooks.a': 'Asked if it is thick enough: no, and why.',
+  'c.whatcolour.a': 'Asked about the colour: you say the colour.',
+  'c.daynight.a': 'Asked about the night: no, and when you do work.',
+  'c.seasons.a': 'Asked about the winter: yes, and one thing more.',
+  'c.intown.a': 'Asked where: you name the place.',
+  'c.lunchtime.a': 'Asked if you want sugar: no, said politely.',
+  'c.freetime.a': 'Asked about your sport: you name it, and say one thing more.',
+  // "Bij de dokter" (u.doctor, 23 December 2026).
+  'c.symptoms.a': 'Asked since when: how many days, and that it is getting worse.',
+  'c.gpvisit.a': 'Asked about medicines: yes, how many and when.',
+  'c.pregnancy.a': 'Asked when the baby is due: the month, and that it is the first.',
+  // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+  'c.homesearch.a': 'Asked if you are on the list: yes, and since when.',
+  'c.rentproblem.a': 'Asked what the problem is: what you see and where, with photos.',
+  'c.energybill.a': 'Asked why the bill is high: you give the reason.',
+  // "DigiD en toeslagen" (u.digid, 23 December 2026).
+  'c.digidlogin.a': 'Asked for your DigiD: no, because it is only yours.',
+  'c.childmoney.a': 'Asked about your income: you do not know exactly, so you estimate.',
+  // "Veilig thuis" (u.safehome, 23 December 2026).
+  'c.homesafe.a': 'Asked how things are at home: not good, and you want to talk.',
+  'c.safehelp.a': 'Asked if someone should come along: yes, you do not want to go alone.',
+  // "Noodsituaties" (u.alert, 23 December 2026).
+  'c.nlalert.a': 'Asked what the noise is: a warning, and what to do now.',
+  'c.emergencykit.a': 'Asked about an emergency kit: yes, and what is in it.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

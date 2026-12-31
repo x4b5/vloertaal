@@ -1,23 +1,7 @@
-import type { JSX, ReactNode } from 'react';
+import { Telefoon } from '../echt/vast';
+import type { JSX } from 'react';
 import { PAL, r1 } from '../kit';
 import { Coin } from './lening';
-
-const SCREEN = '#e3f5ff';
-
-/** The smartphone of "het bericht" (group11, as beeld2/update.tsx); the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, children }: { x: number; y: number; w?: number; h?: number; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={SCREEN} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** A round "again and again" arrow: an arc of `sweep` degrees round (cx, cy), clockwise from `start`, with a head. */
 function RepeatArrow({ cx, cy, r, start = -60, sweep = 290, color = PAL.sky, width = 6, head = 10 }: {
@@ -50,11 +34,11 @@ export default {
   // ('hook'); "per maand" is two month sheets with a coin, "de update" the round arrows on the screen.
   'w.abonnement': () => (
     <g strokeLinecap="round">
-      <Phone x={12} y={18} w={44} h={82}>
+      <Telefoon x={12} y={18} w={44} h={82}>
         <rect x={20} y={32} width={28} height={20} rx="3" fill={PAL.sky} />
         <path d="M31 37V47L39 42Z" fill={PAL.white} strokeLinejoin="round" stroke={PAL.white} strokeWidth="2" />
         <path d="M21 62H46M21 70H40M21 78H44" stroke={PAL.mist} strokeWidth="3.4" />
-      </Phone>
+      </Telefoon>
       <RepeatArrow cx={84} cy={58} r={25} />
       <Coin cx={84} cy={58} r={15} />
     </g>

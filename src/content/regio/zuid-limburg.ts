@@ -129,23 +129,15 @@ export const zlTaalTips: CultureTip[] = [
 ];
 
 /**
- * When the Sociale kaart was last checked as a whole: the oldest `checked` of its rows. Every row
- * was found in search results on 15 October 2026; none was read on its own site yet, so every row
- * is `source: 'other'` (doc, section 7: "Open elke site één keer zelf"). A row may only go live
- * as 'official' (tests/regio.test.ts, REGIONS_LIVE).
- *
- * Second round, 16 October 2026 (docs/regio-controle.md): every row was searched again, this time
- * only in the search index of the organisation's own domain. The official sites themselves could
- * still not be opened from here (the network refused every host), so no row became 'official' and
- * `checked` stays C. Where the own domain clearly said something else, the row was corrected; the
- * comment "16-10: …" says what the search result of which site showed. A person must still open
- * each site once and then set `source: 'official'` with that day's date.
+ * The Sociale kaart. Every row was read on the organisation's own site (`source: 'official'`, with
+ * the day in `checked`); docs/regio-controle.md has the four rounds. The comments "16-10: …" say what
+ * the search results of the second round showed. A row that cannot be checked is not on the map
+ * (tests/regio.test.ts).
  *
  * Rules for a row (doc, section 5): a number only when it is national (0800, 088, 112) or 14 + the
- * area code of the gemeente; no guessed web address (Impuls has none until it is checked: the row
- * then has no tap); no commercial brands, agencies by name or loose addresses.
+ * area code of the gemeente; no guessed web address; no commercial brands, agencies by name or
+ * loose addresses.
  */
-const C = '2026-10-15';
 /** 14 November 2026: the day each row was opened on the organisation's own site (docs/regio-controle.md, third round). */
 const N = '2026-11-14';
 
@@ -378,15 +370,9 @@ export const zlSocialMap: SocialMapEntry[] = [
     when: 'Gratis hulp bij Nederlands, lezen en de computer.',
     url: 'https://www.schunck.nl', area: ['parkstad'], checked: N, source: 'official',
   },
-  {
-    // 16-10 (doc 7.20): dedomijnen.nl is the own site (search result, "De Domijnen - Dé culturele instelling in
-    //   Sittard-Geleen"), so the row has a web address now. Its Taalhuis is in Bibliotheek Ligne in Sittard,
-    //   with a taalcafé on Thursday morning.
-    id: 'rg.zl.k.domijnen', category: 'taal', emoji: '📚',
-    name: 'De Domijnen: bibliotheek Sittard en Geleen',
-    when: 'Bibliotheek in Sittard, Geleen, Born, Beek en Stein. Hulp bij Nederlands: het Taalhuis in de bibliotheek in Sittard.',
-    url: 'https://www.dedomijnen.nl', area: ['wm'], checked: C, source: 'other',
-  },
+  // Not listed: De Domijnen, the library of Sittard and Geleen (dedomijnen.nl). Its site gave error 500 on every
+  //   page on 14 November, 5 December and 23 December 2026, so the row could not be checked and its link would
+  //   not work. Put it back once the site opens (the old row: docs/regio-controle.md, fourth round).
   // ---- Zorg ----
   {
     id: 'rg.zl.k.112', category: 'zorg', emoji: '🚨',
@@ -440,15 +426,9 @@ export const zlSocialMap: SocialMapEntry[] = [
     when: 'Ziekenhuis op twee plekken. Meestal ga je erheen met een verwijzing.',
     url: 'https://www.zuyderland.nl', tel: '088-459 7777', area: ['parkstad', 'wm'], checked: N, source: 'official',
   },
-  {
-    // A rehabilitation centre, not a neighbourhood team (doc 7.5): under Zorg, only with a referral.
-    // 16-10: adelante-zorggroep.nl is the own site (search result: main location Hoensbroek, also Heerlen,
-    //   Maastricht and Venlo; Adelante Arbeid), so the row has a web address now.
-    id: 'rg.zl.k.adelante', category: 'zorg', emoji: '🦽',
-    name: 'Adelante (Hoensbroek en andere plekken)',
-    when: 'Revalidatie na een ongeluk of een ziekte, of met een beperking. Ook hulp om weer te gaan werken. Alleen met een verwijzing van je arts.',
-    url: 'https://www.adelante-zorggroep.nl', area: ['all'], checked: C, source: 'other',
-  },
+  // Not listed: Adelante, rehabilitation, only with a referral (adelante-zorggroep.nl). Its site could not be
+  //   opened on 14 November, 5 December and 23 December 2026. Put it back once it is checked (the old row:
+  //   docs/regio-controle.md, fourth round).
   // ---- Grens ----
   // ⚖️ check: the numbers of doc 7.13. 16-10: grenzinfo.eu/emrm/en and /emra/en (search result): GIP Maastricht
   //   +31 (0)43 350 5020, free advice on tax and social security by phone or in person; Aachen-Eurode only by

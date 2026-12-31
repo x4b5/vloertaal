@@ -1,30 +1,38 @@
+import { Film } from '../film';
+import { loop, pose } from '../gang';
+import { PolitiePet } from '../echt/streng';
+import { straat } from '../echt/werktuig';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
-import { Bust, StrangerBust } from '../bust';
+import { politie } from '../echt/voertuigen';
+import { JAS } from '../leven/vreemde';
+import { Figure, type FigureArm } from '../bust';
+import { Ground, Hand, SKIN } from '../kit';
+import { Kop } from '../leven/kop';
 
 export default {
   // "aanhouden": to hold someone (until the police come) — Henk, the guard in his navy uniform (right),
-  // holds a man in a dark suit (left; the faceless stranger, StrangerBust) firmly by the upper arm; a blue police light
+  // holds a man in a dark jumper (left; the stranger, StrangerBust) firmly by the upper arm; a blue police light
   // (top left) says the police are on their way.
   // On the intro card Henk's hand comes to the person's arm and takes hold. Once (it happens once).
-  'w.aanhouden': () => {
-    return (
-      <g strokeLinejoin="round">
-        {/* The police light: the police are coming */}
-        <path d="M22 8V12M12 14L15 17M32 14L29 17" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-        <path d="M14 30V24Q14 17 22 17Q30 17 30 24V30Z" fill={PAL.sky} />
-        <path d="M23 17Q30 18 30 24V30H23Z" fill={PAL.skyShade} />
-        <rect x="11" y="29" width="22" height="6" rx="2" fill={PAL.slate} />
-        {/* Henk, the guard */}
-        <Bust who="henk" x={84} y={122} scale={0.65} expr="neutral" bold />
-        {/* The person he holds: a stranger (no face), not one of the cast */}
-        <StrangerBust x={36} y={124} scale={0.64} />
-        {/* Henk's arm and hand round the upper arm */}
-        <Move kind="from" dx={24} once>
-          {/* The kit's gripping hand (5 December 2026), the fingers round the person's upper arm */}
-          <Hand pose="grip" x={76.2} y={101} rotate={-80} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={30} />
-        </Move>
-      </g>
-    );
-  },
+  'w.aanhouden': () => (
+    <g strokeLinejoin="round">
+      {/* The police are coming */}
+      <g transform="translate(0 7)">{straat()}</g>
+      <g transform="translate(4 2) scale(.5)">{politie()}</g>
+      <Ground cx={74} cy={113} rx={42} ry={4} />
+      {/* The person he holds: a stranger, not one of the cast */}
+      <Figure who="stranger" x={56} y={113} s={0.9} step={0.35} left emotion="worried" trui={JAS} />
+      {/* Henk, the guard, one step behind: his fist round the person's upper arm */}
+      <Film ms={2000} draw={(t) => {
+        const arm = pose(t, [0.45, { near: [[12, -58], [15, -46]] }], [0.9, { near: [[17, -58.500], [25, -62]] }]) as { near: FigureArm };
+        return (
+          <>
+            <Figure who="henk" y={113} s={0.9} step={0.5} left expr="neutral" {...loop(Math.min(1, t / 0.7), { x: 92, s: 0.9, step: 0.5, n: 2, left: true })} near={arm.near} hand={t < 0.9} head={<><Kop who="henk" expr="neutral" /><g transform="translate(120 0) scale(-1 1)"><PolitiePet x={60} y={134} scale={1} links /></g></>} />
+            {/* His hand round the arm: the fingers over the front of the sleeve */}
+            {t >= 0.9 && <Hand pose="rand" x={73.500} y={57.200} rotate={-84} scale={0.3} skin={SKIN.henk} />}
+          </>
+        );
+      }} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Umiem powiedzieć, że ciśnienie jest za wysokie.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Umiem przy przekazaniu zmiany opowiedzieć, co się stało.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Umiem poprosić, żeby ktoś pokazał mi coś jeszcze raz.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Umiem powiedzieć, że traktują mnie inaczej.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Umiem poprosić o plan spłaty.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Umiem powiedzieć, że bez szkolenia nie jeżdżę wózkiem wysokiego składowania.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -246,6 +245,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Umiem przełożyć wizytę w urzędzie gminy.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Umiem powiedzieć, w jakiej branży szukam pracy.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Umiem powiedzieć, skąd jestem i gdzie mieszkam.", // nieuw, nalezen
+    'kjn.u.family.2': "Umiem opowiedzieć coś o swojej rodzinie.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Umiem zapytać w sklepie, gdzie coś jest.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Umiem poprosić o inny rozmiar.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Umiem powiedzieć, która jest godzina.", // nieuw, nalezen
+    'kjn.u.clock.2': "Umiem zrozumieć datę z dniem i miesiącem.", // nieuw, nalezen
+    'kjn.u.clock.3': "Umiem zrozumieć liczby do tysiąca.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Umiem powiedzieć, kim ktoś jest.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Umiem powiedzieć, gdzie boli.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Umiem powiedzieć, kiedy pracuję: w dzień, po południu czy w nocy.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Umiem opowiedzieć, co lubię robić w wolnym czasie.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Umiem powiedzieć lekarzowi, co mi dolega.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Umiem umówić się na wizytę u lekarza.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Umiem powiedzieć, co jest zepsute w moim mieszkaniu.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Umiem zapytać, czy mogę płacić w ratach.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Umiem powiedzieć, że mój dochód się zmienił.", // nieuw, nalezen
+    'kjn.u.digid.2': "Umiem powiedzieć, że nikomu nie daję swojego kodu.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Umiem powiedzieć, że potrzebuję pomocy.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Umiem zapytać, czy rozmowa jest tajna.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Umiem zapytać, co jest w ostrzeżeniu.", // nieuw, nalezen
+    'kjn.u.alert.2': "Umiem powiedzieć, co jest w zestawie awaryjnym.", // nieuw, nalezen
   },
 };
 

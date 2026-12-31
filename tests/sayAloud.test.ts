@@ -12,7 +12,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
 import { uiNl } from '../src/i18n/nl';
 import { buildLesson, type Exercise } from '../src/lib/exercises';
-import { CLIP_TAIL_MS, ECHO_GAP_MS, echoAfterMs, followSayAloud, VOICE_STILL_MS, voiceStillMs, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, turnMs } from '../src/lib/sayAloud';
+import { CLIP_TAIL_MS, ECHO_GAP_MS, ECHO_START_MS, echoAfterMs, followSayAloud, VOICE_STILL_MS, voiceStillMs, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -291,13 +291,14 @@ describe('on the word card', () => {
     expect(out).toContain(ar!.ui.sayItQuietly!);
   });
 
-  it('adds no button: the card keeps its one speaker (and the turtle of "Tijd per woord", 20 December 2026)', () => {
+  it('adds no button: the card keeps its one speaker (and the turtle of "Tijd per woord", 20 December 2026; "Nog een keer" beside the picture, 28 December 2026)', () => {
     for (const soundOff of [false, true]) {
       const html = card({ lang: pl, soundOff });
       expect(line(html)).not.toMatch(/<button|tabindex|role="button"|<a /);
-      expect(html.match(/<button/g)?.length, String(soundOff)).toBe(2);
+      expect(html.match(/<button/g)?.length, String(soundOff)).toBe(3);
       expect(html.match(/<button[^>]*class="speak /g)?.length, String(soundOff)).toBe(1);
       expect(html).toContain('intro-time-btn');
+      expect(html).toContain('intro-again');
     }
   });
 
@@ -585,5 +586,115 @@ describe('"Zeg het hardop" under "Zeg het zo" and "Zo zeg je het" too (the owner
     expect(out).toContain('say-aloud is-waiting');
     expect(out).toContain(uiNl.sayItAloud as string);
     expect(out).not.toContain('bi-help');
+  });
+});
+
+describe('Continue waits until the voice has said the word again (Xavier, 23 December 2026)', () => {
+  function followEcho(mode: SayMode, wasShown = false) {
+    const f = fakeEnv();
+    let over = 0;
+    const stop = followSayAloud('het hesje', mode, { shown: () => {}, pulse: () => {}, echoOver: () => { over++; } }, f.env, wasShown);
+    /** The word sounds and is still, and the bar runs full: the echo is asked for. */
+    const toEcho = () => {
+      f.say('het hesje', true);
+      f.say('het hesje', false);
+      vi.advanceTimersByTime(SAY_SETTLE_MS + echoAfterMs('het hesje'));
+    };
+    return { ...f, over: () => over, stop, toEcho };
+  }
+
+  it('told once, when the echo\'s voice is still', () => {
+    vi.useFakeTimers();
+    const t = followEcho('aloud');
+    t.toEcho();
+    expect(t.echoes).toEqual(['het hesje']);
+    expect(t.over()).toBe(0);
+    t.say('het hesje', true);
+    t.length('het hesje', 1.2, 1, [[0, 800]]);
+    vi.advanceTimersByTime(800 + VOICE_STILL_MS - 1);
+    expect(t.over()).toBe(0);
+    vi.advanceTimersByTime(1);
+    expect(t.over()).toBe(1);
+    t.say('het hesje', false);
+    vi.advanceTimersByTime(SAY_FALLBACK_MS);
+    expect(t.over()).toBe(1);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('nobody is stuck: an echo that never starts, or never ends', () => {
+    vi.useFakeTimers();
+    const silent = followEcho('aloud');
+    silent.toEcho();
+    vi.advanceTimersByTime(ECHO_START_MS);
+    expect(silent.over()).toBe(1);
+    silent.stop();
+    const endless = followEcho('aloud');
+    endless.toEcho();
+    endless.say('het hesje', true);
+    vi.advanceTimersByTime(ECHO_START_MS);
+    expect(endless.over()).toBe(0);
+    vi.advanceTimersByTime(SAY_FALLBACK_MS);
+    expect(endless.over()).toBe(1);
+    endless.stop();
+    vi.useRealTimers();
+  });
+
+  it('no echo to wait for: the learner taps, there is no sound, or no internet', () => {
+    vi.useFakeTimers();
+    const tapped = followEcho('aloud');
+    tapped.say('het hesje', true);
+    tapped.say('het hesje', false);
+    vi.advanceTimersByTime(SAY_SETTLE_MS);
+    tapped.tap();
+    expect(tapped.over()).toBe(1);
+    tapped.stop();
+    const off = followEcho('quiet', true);
+    expect(off.over()).toBe(1);
+    off.stop();
+    const quiet = followEcho('quiet');
+    vi.advanceTimersByTime(SAY_FALLBACK_MS);
+    expect(quiet.over()).toBe(1);
+    quiet.stop();
+    const net = followEcho('aloud');
+    net.noNet();
+    expect(net.over()).toBe(1);
+    net.stop();
+    vi.useRealTimers();
+  });
+});
+
+describe('Bram on the word card (Xavier, 23 December 2026)', () => {
+  const src = readFileSync('src/components/Exercises.tsx', 'utf8');
+  it('stands beside "Zeg het hardop" from the start, arms at rest, in place of the lips', () => {
+    const word = findLesson('l.gear')!.lesson.words[0];
+    const out = renderToStaticMarkup(createElement(IntroCard, { ex: { kind: 'intro', word }, lang: getHelpLanguage('pl'), onAnswer: () => {} } as never));
+    expect(out).toMatch(/<div class="intro-say"><svg class="ch ch-bram ch-tells/);
+    expect(readFileSync('src/styles.css', 'utf8')).toMatch(/\.intro-say > \.say-aloud > \.icon \{ display: none; \}/);
+  });
+  it('opens his hands exactly as long as the bar runs, and never talks meanwhile', () => {
+    expect(src).toMatch(/onTurn\?\.\(true\);\s+const id = setTimeout\(\(\) => onTurn\?\.\(false\), say\.turn\);/);
+    expect(src).toContain('talking={bramTalks && !myTurn}');
+  });
+  it('the colleague of "Zeg het zo" and of "Wat zeg je?" makes the same sign, each in a pose of their own', () => {
+    expect(src).toContain("mood={myTurn ? 'yourTurn' : 'idle'} talking={talking && !myTurn}");
+    const speaking = readFileSync('src/components/Speaking.tsx', 'utf8');
+    expect(speaking).toContain("asked && !revealed ? 'yourTurn' : 'idle'");
+    const poses = readFileSync('src/components/Characters.tsx', 'utf8').split('const POSES:')[1].split('function poseFor')[0];
+    expect(poses.match(/yourTurn: \{/g)).toHaveLength(4);
+  });
+  it('steps back on the learner\'s turn, and the line comes forward (Xavier: "een stap terug")', () => {
+    const css = readFileSync('src/styles.css', 'utf8');
+    expect(src).toContain("intro-say${myTurn ? ' is-mine' : ''}");
+    expect(css).toMatch(/\.intro-say\.is-mine > \.intro-bram \{ transform: [^}]*scale\(0\.7\)/);
+    expect(css).toMatch(/\n\.ch-yourTurn \{ filter: brightness\(0\.7\)/);
+    // The word card is his speech balloon: its point goes on the learner's turn (Xavier).
+    expect(css).toContain(".intro-say::before { content: ''");
+    expect(css).toContain('.intro-say.is-mine::before { scale: 0; }');
+    // The line itself is full yellow then (Xavier: "wat meer kleur"), with the ink that belongs on it.
+    expect(css).toMatch(/\.intro-say\.is-mine > \.say-aloud \{[^}]*background: var\(--yellow\)/);
+    expect(css).toContain('8%, 80% { background: var(--yellow); }');
+    expect(css).toContain('.intro-say.is-mine .say-aloud-text { color: var(--on-yellow); }');
+    expect(css).toMatch(/\.intro-say:not\(\.is-mine\) > \.say-aloud \{ scale: 0\.92/);
   });
 });

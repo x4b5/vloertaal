@@ -1,36 +1,45 @@
+import { verschonen } from '../echt/zesde';
+import { luier, verschoonkussen } from '../echt/bijplekken';
+import { ChildHead } from '../child';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Sparkle } from '../kit';
-import { Child } from '../child';
-
-const TINT = '#e3f5ff';
-
-/** A clean nappy held open, seen from the side: the back half with its tape, the front half folding up. */
-const NAPPY = 'M58 44Q58 36 66 36H90Q96 36 96 42V48Q90 56 78 56Q64 56 58 50Z';
+import { PAL, SKIN, limb } from '../kit';
 
 export default {
   // "verschonen": to change (a nappy) — round 8, 5 December 2026: seen from the side, a baby lies on
-  // its back on a padded green changing mat, head on the left, legs up a little; a hand brings a
+  // its back on a padded green changing mat, head on the left; Henk holds both ankles up, his other hand brings a
   // clean white nappy down to it, a sparkle on it. Before, only the mat and the nappies: the
   // perspective was strange and nobody was being changed.
   // On the intro card the hand brings the clean nappy down (once: one change).
-  'w.verschonen': () => (
+  'w.verschonen': () => verschonen(
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The changing mat from the side: padded, with raised ends */}
-      <path d="M4 82Q4 72 12 72Q18 72 18 80H102Q102 72 108 72Q116 72 116 82V94Q116 98 112 98H8Q4 98 4 94Z" fill={PAL.green} />
-      <path d="M4 90H116V94Q116 98 112 98H8Q4 98 4 94Z" fill={PAL.greenShade} />
-      <rect x="10" y="98" width="100" height="8" rx="1.6" fill={PAL.wood} />
-      {/* The baby on its back, head to the left */}
-      <g transform="rotate(-90 96 80)">
-        <Child x={96} y={80} s={1.24} age="toddler" skin={SKIN.bram} hair="short" tone="blond" expr="joy" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.white, PAL.paperShade]} sleeves="short" />
-      </g>
-      {/* The clean nappy and the hand bringing it */}
-      <Move kind="from" dy={-26} once>
-        <path d={NAPPY} fill={PAL.paperShade} transform="translate(0 3)" />
-        <path d={NAPPY} fill={TINT} />
-        <path d="M90 37L98 34L99 42L92 43Z" fill={PAL.sky} />
-        <Hand pose="pinch" x={112} y={12} rotate={-130} scale={0.62} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={24} />
-        <Sparkle x={66} y={26} r={6} color={PAL.yellow} />
-      </Move>
-    </g>
+      {verschoonkussen()}
+      {/* The far leg and foot, plump, the knee bent (25 December 2026: a baby has hardly a neck, short round legs) */}
+      <path d={limb([80, 75], [92, 62], 13, 11)} fill={SKIN.bram[1]} />
+      <path d={limb([92, 62], [87, 48], 10, 7.4)} fill={SKIN.bram[1]} />
+      {/* The body, close under the chin */}
+      <path d="M41 68Q46 60 60 60.4L78 62Q87 64 87 75Q87 84 78 85H48Q40 84 39 77Q39 71 41 68Z" fill={PAL.yellow} />
+      <path d="M40 79Q58 82 80 79Q80 84 78 85H48Q42 84 40 79Z" fill={PAL.yellowShade} />
+      {/* The near leg over it, and its foot */}
+      <path d={limb([81, 76], [97, 64], 14, 12)} fill={SKIN.bram[0]} />
+      <path d={limb([97, 64], [93, 48], 11, 8)} fill={SKIN.bram[0]} />
+      <path className="pic-fine" d="M92 58.6Q95.6 60.6 100.6 58.4M89.6 50.8Q92.6 52.6 96.6 51" fill="none" stroke={SKIN.bram[1]} strokeWidth="1.2" />
+      {[[86.6, 41, 0], [92.6, 40, 1]].map(([x, y, k]) => (
+        <g key={x} transform={`translate(${x} ${y + 2}) scale(.72)`}>
+          <path d="M-4 8Q-5.6 2 -5 -3Q-4.6 -9.6 -1 -10Q3.6 -9.8 4.6 -5Q5 1 4.2 8Z" fill={SKIN.bram[k ? 0 : 1]} />
+          {k ? <path className="pic-fine" d="M-2.8 -9Q-2 -6.4 .4 -7Q2.4 -6 3.8 -7.2" fill="none" stroke={SKIN.bram[1]} strokeWidth="1.1" /> : null}
+        </g>
+      ))}
+      {/* The clean nappy, white, round its bottom and hips, with the tape */}
+      {luier()}
+      {/* The near arm, short and round, the hand on its belly */}
+      <path d={limb([47, 71], [55, 79], 11, 9)} fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1" />
+      <path d={limb([55, 79], [60, 75], 7, 5.6)} fill={SKIN.bram[0]} />
+      <path d="M57.6 72.6Q59 68.6 62.6 68.4Q64 67.2 65.4 68.6Q67.4 68.4 67.6 70.6Q69 71.6 68 73.4Q68.4 75.6 66 76.4Q63 79.4 59.6 78Z" fill={SKIN.bram[0]} />
+      <path className="pic-fine" d="M65.4 68.6Q64.6 70.4 62.8 70.8M67.6 70.6Q66.6 72.4 64.6 72.6M68 73.4Q66.8 74.6 65 74.4M60 71.6Q62.4 72 62 74.6" fill="none" stroke={SKIN.bram[1]} strokeWidth=".9" />
+      <ChildHead x={43.6} y={73} s={0.6} rot={-78} age="baby" hair="baby" tone="blond" skin={SKIN.bram} expr="joy" bold />
+      <path d="M41 66Q46.6 71 43 83" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
+    </g>,
+    <path d="M70 67.4L81.4 65.4L82.4 72L71 73.4Z" fill={PAL.sky} />,
   ),
 } as Record<string, () => JSX.Element>;

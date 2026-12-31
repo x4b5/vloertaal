@@ -44,6 +44,115 @@ A sign and the thing it stands for get different pictures: "de EHBO" is the gree
 running to the door; "pas op" is the warning triangle, "gevaarlijk" the skull on a plate with hazard
 stripes.
 
+## "Echt licht" (24 December 2026)
+
+The owner: "maak alle tekeningen iets realistischer, zodat de gebruiker ze makkelijker herkent en het er
+volwassener uitziet", then "geef de voertuigen en alle objecten een 3D-effect, dus niet van de platte
+zijkant", and on people: no flat profiles, a head of the right shape, hands that are right. It replaces
+"Inkt en kleur" (23 December 2026): no ink line, no `?inkt=`. Four parts:
+
+- **Light on every picture** (`src/pictures/licht.ts`). A drawing keeps its flat palette colours in the
+  code; when it comes on screen each plain `fill` becomes a soft run from lighter (top left) to darker
+  (bottom right), with one set of gradients for the whole page. So keep drawing with flat colours and
+  shade shapes; no gradients of your own in a normal picture, and no gloss on top (`<Shine>` is hidden).
+- **Depth for flat things** (`src/pictures/platen.ts`). A phone, a sheet, a clock, a calendar, a cupboard
+  turns a little away from us and gets a side. The table says which shape is the slab.
+  `node scripts/platen.cjs` makes it (with the dev server on); run it after a change to one of those
+  drawings, `--add w.x` for a new flat thing, `--deep w.x` for a deep one. `tests/echtLicht.test.ts`
+  fails until then. Not for a thing with depth of its own, a scene, or something lying down.
+- **Things drawn again** (`src/pictures/echt/`), for what the light alone does not make real: vehicles,
+  food, a drill, a ladder, shoes. Draw them with `teken` (a box of 480, gradients allowed: `lin`, `rad`,
+  `vol`, `buis`). A solid thing is seen from a corner, never flat from the side: `kijk` in `ruimte.ts`
+  gives the faces of a box in perspective, and `op` draws on such a face. The van, the car and the lorry
+  there are the ones to use in other pictures (`Auto`, `Bus`, `Koelauto`, ...). The parts to build with are in
+  `bouw.tsx` (`stang` a tube, `wiel` a wheel, `prisma` a solid with one side shape, `vel` a sheet) and `doos`
+  in `achterkant.tsx`; ready to use: `Forklift`, `Rek`, `Hond`, `Koe`, `Kat`, `Kruin` (a tree's leaves), `Glove`,
+  and `bovenstuk` and `broek` for clothes (`textiel.tsx`).
+- **People**: one face for everyone (`src/components/Kop.tsx`), at three quarters: both eyes, one ear, the
+  nose with a light and a shade side, two lips, a cheekbone and a jaw as soft light and shade. A feeling
+  is brows, lids and mouth together (`Face`; the mouth is a `Mond`). Skin gets warmer in the shade, not
+  grey (`huid`). `echt/gezicht.tsx` has a part of a face large on a card (`Uitsnede`) and grandma's head.
+
+**Safety signs stay as they are** (`SIGNS` in `src/pictures/borden.ts`): flat, in the real colours, because a
+learner has to know the sign on the wall. A new picture that is a sign goes in that list.
+
+**A new drawing keeps the movement of the old one**: the same `<Move>` with the same meaning (the bit of the
+drill still turns, the van still drives in).
+
+### Real proportions, real things (25 December 2026)
+
+The owner: "de voertuigen lijken teveel op speelgoed", "de trein lijkt een tram", "het hoofd iets groter, maar
+niet te veel", "de helm zit niet goed", "handen kloppen niet".
+
+- **Heads**: a little larger than life, no more: `HOOFD` in `leven/lijf.tsx` for grown-ups, 0.272 (toddler) and
+  0.255 (child) of the figure in `child.tsx`. A helmet sits on the head, its brim over the brow, never on top.
+- **Vehicles** keep the measures of the real ones (length against height, size of wheels and windows): use
+  `echt/voertuigen.tsx` (`Bus open` has its sliding door open), do not stretch one. The train is an intercity.
+  Their nose and tail go round in one curve from wheel to wheel (`ronding`, `rondom`), the roof is a little
+  round across (`dakbogen`), the paint has one run of light (`lak`): a box with flat faces reads as blocks
+  (the owner, 25 December 2026: "de auto's zien er nog te blokkerig uit"). The police cap is `PolitiePet`.
+- **Arms and hands**: a bare forearm is `Onderarm` (with `Mouw`), fingers round a handle are `Greep`, a hand seen
+  from its back (flat on something, or round an apple) is `HandRug`. The kit's `open` hand shows its palm.
+- **Things** come in 3D from their front corner. Ready ones: `echt/werkvloer.tsx` (conveyor, crane, load),
+  `loods.tsx` (pallets, dock door, control box, school), `snijden.tsx` (saws, garden machines, knife),
+  `klein.tsx`, `schuur.tsx`, `huisraad.tsx`, `leiding.tsx`; the racking is `Rek`, a house is `Huis`.
+- **First topics**: their things go in `echt/eerste.tsx`: `wordsFirst.ts` takes every file it touches as a whole.
+- `Clock` adds the minutes to the hour itself: half past eight is `hour={8} minute={30}`.
+
+### Things that come back in many pictures (25 December 2026)
+
+Draw these once, so they are the same everywhere; do not make a second one in a topic's own file.
+
+- **Coin, phone, sun, moon, cloud**: `src/pictures/echt/vast.tsx` (`Munt`, `Telefoon`, `Zon`, `Maan`, `Wolk`).
+- **Stack of coins**: `MuntStapel` in the same file; never a pile of plain yellow discs.
+- **Arrow**: `Arrow` and `CurveArrow` in `src/pictures/kitMeer.tsx`: one slim shape that widens to a swept head.
+- **"No" and "stop"**: `<Hand pose="stop">`, the fingers closed and the thumb along the palm. `open` has spread
+  fingers and reads as waving (the owner about "nee", 25 December 2026).
+- **Wall calendar**: `KalenderBlad` in `src/pictures/kitMeer.tsx`; `Calendar` and `CalPage` stand on it.
+- **Paper**: `src/pictures/stof.ts` makes every sheet thin with sharp corners, and turns the grey lines of
+  `PAL.line` or `PAL.mist` on it into words. A line that is not text (the floor, speed lines) takes another grey.
+- **Phones and screens in older drawings**: `src/pictures/toestel.ts` gives a slate frame with a screen in it a thin
+  metal edge. `data-dik` on a shape says how thick it is.
+- **Tools and fittings**: `src/pictures/echt/ambacht.tsx`, `metaal.tsx`, `werkdingen.tsx` and `werktuig.tsx`.
+- **Machines**: `src/pictures/echt/apparaten.tsx`; `kast` draws a cabinet of sheet steel with its side and top.
+
+A thing drawn for one of the first topics goes in `echt/eerste.tsx` or a file of its own: a file that one of the first
+groups imports comes whole with the first screen.
+
+### One level for every picture (25 December 2026)
+
+The owner: "je ziet nog teveel dat het opgebouwd is door standaard vormen", "realistischer zonder dat de tekening te
+complex wordt", "niets mag zweven", "vooral de poppetjes, vooral de handen". Check a picture at 220 px or more.
+
+- **No standard shapes that you can see.** A plain circle, a rounded bar or a row of equal curls reads as made up. Give a
+  thing its own outline, and scatter grain, curls or grit (`(i * 0.618) % 1`), never in rows or chains.
+- **Nothing floats.** A thing stands on its shadow (`p.grond`), hangs from something, or is in a hand. A lock goes through
+  what it locks, water comes out of the crack, a shovel stands in the heap.
+- **Parts of a machine show how it works**, seen from the same corner: no flat gear on the side of a solid block.
+- **Hands**: `stang` for fingers round a pole or handle, `vel` and `velduim` for a sheet of paper (the thumb in front, the
+  fingers behind), `rand` for the edge of a tray or box. The thumb is short: it ends at the first joint of the index
+  finger, its tip is flat and a little wider than round, and it starts low at the wrist. With a phone it stays behind it.
+- **Faces**: eyes halfway down the head, so not a high forehead; brows close above the eyes; the mouth no wider than from
+  pupil to pupil; an ear from brow to nose with its folds. No single hairs that stick out.
+- **Speech balloon** (`Bubble`): a short tail, the balloon close to the mouth of the one who talks.
+- **Children** are `Child`, `ChildBust` and `KindArm` (their arm), a baby is `baby.tsx`: not a small grown-up.
+- **Clothes are not metal**: `stof.ts` makes the greys of `PAL` (steel, silver, line) shine. For grey cloth take
+  `'#8a96a1'` or `'#5d6a76'`.
+- **Bank notes** are `Biljet` (`echt/biljet.tsx`), brickwork is `metselwerk`, corridors, warehouses and bedrooms are in
+  `echt/gangen.tsx`, doors and stairs in `echt/vakdingen.tsx`, everyday things in `echt/dagding.tsx` and
+  `echt/slotronde.tsx` to `slotronde4.tsx`, small things beside people in `echt/mensspul.tsx`.
+- **Small files for the first topics**: `echt/buis.tsx` and `echt/sleutel.tsx` stand alone, because an import from a big file
+  there makes the first screen too large. The limits are in `scripts/bundle-size.mjs`; do not raise them.
+
+- **The strict round of the evening** (25 December 2026). A flat thing (paper, card, phone, clipboard) is held at its lower edge
+  with the pose `vel`: the thumb in front, the fingers behind. A hand on somebody's far shoulder is `Fingers`, small, at the
+  outer edge of the upper arm. An arm that leans on a table is `Tafelarm`, both arms are `Armen` (`echt/tafelmens.tsx`). Cloth, fur, gauze and paint
+  flakes are never a row of the same shape: folds, uneven edges, hairs close to the colour below them (`echt/streng.tsx`).
+- **Shoulders and arms** (25 December 2026). Jada and Amina have narrower, sloping shoulders, a waist and thinner arms
+  (`bouwVan` in `leven/lijf.tsx`, `breedte` in `bustBody.tsx`). The shoulder line runs on over the sleeve in one curve
+  (`kap`): no ball beside the body. From the shoulder to the hand a whole figure's arm is at most about 29 units: bring the
+  thing nearer, do not stretch the arm. No earrings and no necklace on anybody: many workplaces forbid them.
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.
@@ -82,7 +191,7 @@ Style B: the cast's colour families, a little calmer. Use the tokens, not hex va
 | Paper / metal | `paper` `#eef2f4`, `mist` `#cfd8de` | `paperShade` `#d6dee3`, `steel` `#8a96a0`, `steelDark` `#5d6a75` (forks, chain) | `white` |
 | Dark metal / plastic, tyres | `slate` `#3c4a56`, `tyre` `#38444f` | `slateDark` `#26313a` | – |
 | Coffee / hair brown | `brown` `#6b3f22` | – | – |
-| Brass (buttons, Jada's earrings) | `brass` `#c9a23a` | – | – |
+| Brass (buttons, fittings) | `brass` `#c9a23a` | – | – |
 | Ink (eyes, clock hands) | `ink` `#2f2a28` | – | – |
 
 Skin `[base, shade]` (`SKIN`): Bram `#f0c19c/#d8a079`, Amina `#b47b55/#976244`, Henk `#ebb590/#cf9470`, Jada `#8a5739/#6b4129`. Vary the skin tones across pictures. Don't add new hues. If you need another tone, mix a lighter or darker step of a palette colour.
@@ -121,7 +230,13 @@ Light comes from the **top left**.
 
 ## People, hands and faces
 
-- People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (from `CastHead`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
+- **People large, one thing per picture** (23 December 2026, the owner chose this for every picture with
+  small people): two people talking are at a scale of about 0.7 (heads from y 50, the shoulders cut off by the
+  sides of the card), one person about 0.8, people behind a table about 0.62. Above them comes **one** thing:
+  a bubble, a sign or an object, in y 4–45. No loose sparkles, no second symbol that says the same, and
+  nothing in front of a face.
+
+- People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (`Kop`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
 - Hands come from `<Hand pose="open|point|thumb|fist|hold|side|press|pinch|grip" />`, with an optional sleeve in a cast colour. A hand is the main way to show a gesture. See "Handen" below.
 - Feelings come from the cast expressions (`neutral`, `thinking`, `pleased`, `disappointed`, `joy`), with `squint` for laughing. Don't use emoji-style yellow smiley heads.
 
@@ -144,7 +259,9 @@ hand of your own.
 | `thumb` | the front | thumbs up: the curled fingers as in `hold` (round tips left, knuckle bumps right), the thumb straight up |
 | `fist` | the fingers' side | a fist: anger, the union, a knock. The curled fingers side by side, each with a round knuckle on top (a row of bumps, the middle one highest), the thumb across the front with a shadow under it |
 | `hold` | the front | a hand round something held up (a phone, a cup, a radio), and **a handle along the forearm** (a phone at the ear, a torch, a brush held up): draw the thing first, over the gap at y −20, then the hand over it. The fingers lie across its front (knuckle bumps on its right edge, round tips on the left, the middle finger longest); the thumb stands up on the left, apart from them, so the thing shows between thumb and fingertips and above the index finger |
+| `slaap` | its back | a hand at one's own temple (a headache): the bent fingertips to the right, on the head, the thumb behind them |
 | `side` | the side, a little from above | **a flat hand**: giving, receiving, laying down, letting go, washing, a hand on a shoulder, hands stacked ("samen"). The four fingers together as one shape, the thumb apart on the palm side |
+| `palm` | the palm, open and up | **a hand that carries or receives**: money, a box, a pass; the arms of `shrug`. Same place and turn as `side`, so they can be swapped. Not for a hand under a tray or lying on something |
 | `press` | the side | **a finger on something**: a button, a mouse, a screen, pointing at a thing ("aanwijzen"). The index finger straight, its pad at (−5, −46); the other fingers curled, the thumb along them |
 | `pinch` | the side | **something small between index finger and thumb**: a pen, a card, a peeler blade. Draw the thing first, through `PINCH` (in the hand's box), then the hand over it |
 | `grip` | the fingers' side | **a fist round a bar across the hand**: a steering wheel, a rail, a tool handle, a peeler. Draw the bar first, along the hand's x through `GRIP`, then the hand over it; the bar shows on both sides. The same fist as `fist` (knuckle row on top), the thumb over the front of the bar. A handle along the forearm is `hold` |
@@ -152,6 +269,38 @@ hand of your own.
 - **Which way round** (`side`, `press`, `pinch`): unmirrored the palm is on the hand's right. So
   `rotate={90}` (fingers to the right) is palm down and `rotate={-90}` (fingers to the left) palm up;
   `mirror` turns that round. The shade goes by itself to the side that ends up below or right.
+- **Redrawn (23 December 2026**, the owner: the hands look strange and the proportions are off): every
+  finger that bends and every thumb is one curve (`digit` in the kit), and the palm runs in a curve into
+  the wrist: no cut corners there, no thick stripes past the edge. The poses, boxes and holding points
+  are the same.
+- **A hand that writes** is `<WritingHand>` and a **thumbs-up** is `<ThumbUp>` (`src/pictures/handwerk.tsx`,
+  23 December 2026), not a turned `Hand`: the owner found the pen in a `pinch` held in a strange way. Give
+  `WritingHand` the place of the pen's point; it brings its own pen.
+- **Bram's hard hat** (23 December 2026, the owner: "het lijkt meer op een pet"): a raised ridge over the shell
+  that shows in the outline, and a rim all round, not a long peak to one side (`Helm` in `src/components/Kop.tsx`).
+- **The moving figures' hands** (23 December 2026): a hand held up shows its palm, so the index finger and the
+  thumb are on the head's side (`m: true` in `POSES`, guarded by `tests/handSides.test.ts`).
+- **Clear at a glance** (23 December 2026, all 2334 pictures looked through, 22 redrawn): the outline alone
+  must not read as another thing. A splash with fat lobes was a bush, a progress bar with an end line a hammer,
+  a dug hole in a ring of earth a toilet seat, smoke as one thick tube a trunk. Smoke is see-through and stops
+  short of the nose. The colour words share one splash (`Splash` in `src/pictures/verf.tsx`).
+- **Left or right hand** (23 December 2026, the owner, on a thumb up: "dit lijkt de linkerhand maar moet
+  rechterhand zijn"): an unmirrored `Hand` is a **left** hand, `mirror` makes a right one. We see people from
+  the front, so a `reach` with `side: 'r'` (the person's left arm) stays unmirrored and `side: 'l'` gets
+  `mirror`: the thumb of a raised hand is on the side of the head. `tests/handSides.test.ts` checks this for
+  `open`, `hold`, `point`, `press`, `fist` and `grip`; `side` and `pinch` can turn either way with the palm.
+  `ThumbUp` with the fingers in sight is a left hand too; an arm that crosses the own chest shows the back
+  of the hand (`back`), and so does a thumb down.
+- **An arm grows out of the shoulder and stays whole** (23 December 2026, the owner: "laat iemand kritisch
+  kijken naar alle armen"). Use `reach` on a `Bust`; no loose `Hand` or `limb` beside a bust whose own arm
+  still hangs, because that makes a third arm. The elbow is beside or below the body, not on the chest, and
+  the hand bends at most about 45 degrees against the forearm. A hand on one's own body or face is `side`
+  (its back to us), not `open`. An arm round someone goes behind their back: draw the holder first, then the
+  other, then `Fingers` on the far shoulder; two people shake hands with `ShakeHands` (`samen.tsx`).
+- **A heart only for love** (23 December 2026, the owner): a couple, parents and children, a wedding. Not for
+  friendship, colleagues, care or thanks. A heart that is meant literally (the organ, a like) may stay.
+- **A tool in use shows what it works on**, away from the person's own body: the hammer comes down on a
+  nail ("werk"), never over his own shoulder.
 - **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face
   of the person it belongs to (the face of a `Bust` at scale 0.76 is about 32: a hand at scale about
   0.65–0.75). A hand that comes in from the edge of the card on its own is about 40–55 long (scale
@@ -175,7 +324,7 @@ hand of your own.
   other hand's thumb over its top and its four fingers round under it, curled up onto its back.
   The body language of `Bust arms` uses hands of about the size of the face: `forehead` a flat
   `side` hand across the forehead, `clutch` a `hold` round the other upper arm, `crossed` one hand
-  tucked away and a `grip` fist round the other upper arm, `shrug` two flat `side` hands palm up
+  tucked away and a `grip` fist round the other upper arm, `shrug` two open `palm` hands
   beside the shoulders.
 - The trial sheet of 5 December 2026 (w.samen, w.leggen, w.loslaten, w.koelen, w.aanraken,
   w.krabben, w.nee, w.schillen, w.aanwijzen, w.rijden, w.klikken, w.opnemen) uses the new poses; the
@@ -185,8 +334,11 @@ hand of your own.
 
 The owner approved the four from the comparison sheet: adult proportions, a small head on broad
 shoulders, the palette above, and the detail that tells who it is. One drawing everywhere: the rigged
-`Character` in the lessons, `CastHead` and `Bust` in the pictures, the celebrations, the logo, the
-splash and the app icons.
+`Character` in the lessons, `Kop` and `Bust` in the pictures, the celebrations, the logo, the
+splash and the app icons. The splash and the language choice share one scene: the four behind the
+name on its sign, before a Dutch street with a mill and a factory (drawn in `src/dev/WelkomArt.tsx`, written
+to `public/welkom` by `scripts/icons/make-welkom.cjs`, shown by `src/components/Crew.tsx`; its
+styles are in `index.html`; after a change: `npm run splash`).
 
 - **Bram**: the hard hat of the work gear with the stencil V, short sideburns, a squarer jaw with a
   little stubble; an orange hi-vis vest with silver braces and band over a blue work shirt.
@@ -194,7 +346,7 @@ splash and the app icons.
   shoulders; a green fleece with a zip and a name badge with a seedling; thin brows, a lash line.
 - **Henk**: short grey hair receding at the temples, glasses, a trimmed moustache, a line on the
   forehead; a navy work jacket with a silver band, a white shirt collar and a red pen.
-- **Jada**: close curls, the safety goggles pushed up, small gold hoops; a yellow T-shirt under
+- **Jada**: close curls, the safety goggles pushed up; a yellow T-shirt under
   blue dungarees with brass buttons.
 - **Faces**: small eyes under an upper lid crease, one nose line, calm closed mouths; pleased lifts
   the cheeks and shows the folds from nose to mouth (no blush). The nine feelings (`emotion`) are
@@ -205,7 +357,7 @@ splash and the app icons.
     keeps its small size, so the faces stay calm and adult.
   - **The mouth** sits about a third of the way from the nose to the chin, also in the enlarged
     (`bold`) faces of the word pictures (6 December 2026).
-- **The shapes**: one face (`facePath`: straight cheeks, a jaw corner, a narrow chin) and one pair
+- **The shapes**: one turned face (`FACE_D` in `src/components/Kop.tsx`) and one pair
   of shoulders (`BUST` in the kit) for all four. The neck base is at (60, 96) of the 120 × 140
   character box, the eyes at y 60, the chin at y 86, as before: a hat, a hand or a bubble placed at a
   head still lines up. The head is narrower (about 35 wide) and the shoulders broader (about 101 at
@@ -234,13 +386,25 @@ splash and the app icons.
   overlap by at most half a shoulder (a shoulder is 37 × the scale). Two busts on one card fit at
   scale 0.56 with their middles at x 35.8 and 84.2. A group in depth (a back row higher up, one person
   in front: "de baas", "pesten", "de ploegleider") may overlap more.
+- **The check of 23 December 2026** (the owner: "de handen, de benen, het lichaam") looked at every picture
+  with a person or a hand in it. What was wrong came down to four things, so check a new picture for them:
+  a body with an arm missing (draw both; a `Figure` always has two); a sleeve or a hand that starts in
+  the air or at the card's edge while its owner is in the picture (start it at their shoulder); a hand
+  over someone's face; a bust that sticks out under a table top (end it at the top's edge).
+  Someone in other clothes (a uniform, a tunic) is `Figure` with `clothes`, `wear` and `head`; someone
+  lying on the floor is `Lying`, someone kneeling behind them has `KneelingLegs` (`src/pictures/liggend.tsx`).
 - **Whole figures** (`Figure` in `src/pictures/bust.tsx`, 2 December 2026): when a word needs the whole
   person (walking, getting on a bus, carrying, pregnant), use `Figure`, never an own blob body: the
   cast's own head on adult proportions (the head about a sixth of the height), the clothes of their
-  bust, tapered arms and legs (`limb`), work shoes with a sole, `step` for the stride and `near`/`far`
+  bust, curved arms and legs, work shoes with a sole, `step` for the stride and `near`/`far`
   for the arms; `children` sit between the body and the near arm (a box in the hands). A stranger
-  (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
-  an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
+  (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a grown man with his own
+  face (`VreemdeKop`, src/pictures/leven/vreemde.tsx). **Nobody is without a face** (the owner, 23
+  December 2026), also small in a car or on a pass: a `Bust`; a hood is `Capuchon`, a balaclava
+  `Bivakmuts`. Only someone seen from behind and the far rows of a crowd have none. **Clothes fit the
+  role**: a suit is for the office (lawyer, mayor, bailiff, director, a business visitor); a colleague at
+  work has a hard hat and a vest (`werk`); a customer or a passer-by a jumper (`trui`).
+  Shoes are brown leather with a sole and a heel (`Schoen`). A waving hand is `open`, never a fist. Two hands shaking are `Handshake` (`handen.tsx`).
 - **Arms joined to the body** (owner's choice, 6 December 2026: "de arm staat los van het lijf"): a
   cast member's own hand on a bust picture is drawn with `Bust reach`, never as a loose `Hand` with a
   sleeve stub next to the bust. The arm runs from the shoulder: the upper arm under the clothes'
@@ -250,14 +414,94 @@ splash and the app icons.
   (under the fingers) or `over` (over them), something between forearm and hand in `front`, a table
   under the forearm in `under`, a vest that must follow the cut in `wear`. A hand of someone else (a
   carer, a hand from off the card) stays a `Hand`.
-- **The hanging bust** (sample sheet, 6 December 2026, `BUST_HANG` in `src/pictures/bust.tsx`): the
+- **Everything in the size of the head** (28 December 2026, the owner on Jada in a chat: "de verhoudingen kloppen
+  nog niet"): the head was as wide as the chest, with doll's arms and hands. The moving figures (`Characters.tsx`) are
+  now seen down to the hips: shoulders about one and a half heads wide, the elbow at the waist, a hand three quarters
+  of the face, and each prop (`PROP_SIZE`) in the size of that hand. A `Bust` is a seventh wider than before for the
+  same head (`breedte` in `src/pictures/bustBody.tsx`), and the two who stand at the end of a lesson (`Celebrate.tsx`) have a head
+  of a good fifth of their height. Look at them all with `/?shot=cast` after a change.
+- **The hanging bust** (sample sheet, 6 December 2026, `src/pictures/bustBody.tsx`): the
   bust has sloping shoulders, a narrower torso (about 80 wide with its arms at scale 1, not 101) and two
   sleeved upper arms hanging along its sides by default. A `reach` arm replaces the hanging arm on
   its side; `arms` (body language) keeps the old shoulders. Never draw a separate hand or forearm on
   a side that already has an arm: make it that side's `reach` (a hand on the heart is a `reach` with
   the elbow under the card's edge). Put a badge, strap or tool against the chest or the hanging
   arm, not where the old broad shoulder was; an arm that comes in from the card's edge (a
-  handshake) starts at the person's own shoulder, not past it.
+  handshake) starts at the person's own shoulder, not past it. Since 23 December 2026 the shoulders are
+  about 2.3 faces wide and run into the arm in one curve (no loose rounded bar beside the body), a
+  `reach` arm lies over the torso so its shoulder shows, and a hand on a bust is up to 0.84 times the
+  bust's scale (about three quarters of the face; it was under two thirds). Two people in one picture
+  are the same size unless one stands clearly in front.
+
+### More life in the figures (23 December 2026)
+
+The owner: "het lijkt nu nog te veel op houten poppetjes": a natural posture, a face that shows
+something, a little more realistic, and still simple. Every person is drawn from these shared parts;
+never draw an own head, arm or leg next to them.
+
+- **The head** (`Kop`): turned a little to the side, one ear, a cheekbone; the brows, the lids, the eyes
+  and the mouth work together. `src/components/Kop.tsx` has the calm faces and is on the first screen;
+  the word pictures use `src/pictures/leven/kop.tsx`, which adds the feelings (also `tired`), `look` ("l" or
+  "r") and `bare` (without the helmet or the glasses). A `Bust` looks to the middle of the card by itself;
+  give `look` when what it is about is on the other side (a phone at the ear). Children have the same
+  features through `Gezicht`.
+- **The body** (`src/pictures/leven/lijf.tsx`): an arm or a leg is one curve along its joints, thicker at the
+  muscle, with a shade and a fold at the bend; the weight is on one leg and the arms swing against the legs.
+- **Whose shoulder** (the owner on "opstaan" and "zwaar werk": "de schouder lijkt de verkeerde schouder te
+  zijn"): a figure faces right, so the shoulder near to us is the one at the back of the card. `Figure` and
+  `Pose` choose it by themselves. Both hands in front of the body (x over 5): the figure stands side-on,
+  the near arm starts in the middle of the torso and lies over it, the far arm comes from behind it. One
+  hand in front: that is the arm at the front shoulder, and the other one hangs at the back.
+- **How long an arm is** (the owner on "helpen": "de arm van Bram is te lang"): shoulder to wrist is about 26
+  units in a figure (the wrist of a hanging arm is at the hip). `Figure` and `Pose` place the elbow for that
+  length, but a hand you put further away still stretches the arm: keep the hand within about 29 of the
+  shoulder, and bring the person or the thing nearer, or let them bend (`lean`), instead.
+- **Where an arm meets the body** (the owner: "de schouder zit nog altijd niet zo goed"): never a round arm
+  end lying on the chest. On a `Bust`, an arm that goes out or up ends in the armhole (`ARMHOLE`). A figure
+  with a raised arm has it behind the torso. A figure that stands side-on wears its clothes side-on as well
+  (`side` on `Romp`). The parts do this by themselves; you give only the hand and the elbow. Keep the
+  elbow of a raised arm at or below the shoulder and outside the body, and never below the bust's lower edge.
+- **Two people next to each other** keep their hands apart, unless the word is about holding hands (the owner
+  on "begeleiden": they seemed to hold hands).
+
+### Sitting and lying (24 December 2026)
+
+The owner on "de baas": he seems to sit on a chair, but it does not look like it, the grey slab behind
+him is more like a television; and the bed of "slapen" looked odd as well.
+
+- **Someone who sits is a whole person from the side** (`Pose` in `src/pictures/poses.tsx`, with `clothes`
+  and `wear`), as in "gaan zitten", "de cliënt" and "de baas": the back against the chair, the thighs level,
+  the feet on the floor, in one line. The owner turned down both from the front with legs drawn under the bust:
+  short stumps of arms, balls for shoulders, legs that hang from the desk.
+- **A chair is more than its back.** A plain slab behind a bust reads as a screen or a wall: show the seat,
+  the feet or wheels, and a back no higher than the head.
+- **Lying in bed** is `SideBed` with `LyingHead` (`src/pictures/bed.tsx`): the head on the pillow, the
+  blanket from the chin over a low shoulder to the feet. Never a `Bust` turned on its side: its upright
+  shoulder stands up like a tent.
+- **Sitting up in bed** is `BedHead`, `BedBust` and `Lap`: the chest shows above the blanket.
+- **No work clothes in bed**: no helmet, glasses or jacket. `Bust` has `trui` (other clothes) and `bare`.
+- People behind a table or a desk: close its front (`Voorkant`, `src/pictures/zitten.tsx`). Between open legs you see
+  that nobody is there. A plain chair from the side is `Zijstoel`; a child on a seat is `Child` with `sit="side"`.
+- Folded arms: one hand tucked away, the other a small flat hand on the upper arm, inside the body's outline.
+- A waving arm is in sight from the shoulder: a fence or hedge stays below the shoulders, or the hand seems loose.
+- A tool is in a hand (`reach` with `hold`), never beside someone in the air. A hand, phone, wheel or sheet
+  never covers a face, also not someone else's.
+- Nobody's bust ends in the air: people behind someone else go down to the same bottom edge.
+
+### Holding and carrying (24 December 2026)
+
+The owner looked closely three times: "de mok wordt niet juist vastgehouden", "arm en hand zijn niet juist".
+
+- **A mug** has the fingers through or round it (`MokInHanden`); a mug is never next to a hand.
+- **A sheet, a card or a pass** is held at its edge between thumb and finger (`pinch`), beside the face.
+- **A bag** hangs from a fist round its handle, the bag in front of the forearm (`over` in a `reach`).
+- **A box** rests on a flat palm or between two hands; not on top of a fist.
+- **A loose hand** (without a person) has a sleeve that runs off the card: give `arm` enough length.
+- **Folded arms**: the fingers lie round the other upper arm.
+- **A baby** lies in a cloth on the forearm (`BabyInDoek`); a child on the arm is there from head to shoes.
+- **Bubbles, arrows and badges** never lie over a head or a helmet.
+- **At home, at a party or with a partner** nobody wears a helmet or a vest: `bare` with `trui`.
+- A couple is drawn with their faces to us. A heart is for love only, not for friends.
 
 ### Kinderen (5 December 2026)
 
@@ -280,7 +524,7 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
 - **A child is clearly smaller than the adults** on the same card: a `ChildBust` next to cast busts at
   about 0.85 × their scale, its head lower than theirs.
 
-### The mouth pictures and the smallest icon (style B, 2 December 2026)
+### The mouth pictures and the app icon
 
 - **The mouth pictures** of "Hoe zeg je het?" (`src/components/Mouth.tsx`, the mouth from the front,
   and `src/components/MouthSide.tsx`, the cut through from the side) are in style B: Bram's skin
@@ -288,11 +532,11 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
   chin, lips a step calmer than before but still clearly apart from the skin, no outlines. The
   shape per sound (`src/content/klankMond.ts`: how open, how round, where the tongue is) did not
   change: the shapes are what the card teaches, only the drawing around them did.
-- **The smallest icon** (`SmallBram` in `src/components/Logo.tsx`, the favicon at 16 and 32 px and
-  the app icon where it is drawn small) is Bram in style B as in the lessons, simplified to big
-  shapes only: the hard hat with the V, a longer face with a jaw and a narrower chin, small eyes
-  under a lid line, a calm closed smile, the hi-vis vest with silver braces over the blue shirt. No
-  details below about 2 px at 16 px; check both sizes after a change (`scripts/icons/make-icons.cjs`).
+- **The app icon and the favicon** (`src/dev/LogoArt.tsx`, 25 December 2026) are the Bram of the word
+  pictures with their soft light, on plain sand, in his hi-vis vest: head and shoulders for the large icons,
+  closer by for 16 and 32 px and the top bar. `scripts/icons/make-icons.cjs` writes the files and
+  `src/components/Logo.tsx` shows them, so the drawing is not in the start file. Look at 16 and 32 px after
+  a change, and raise the `?v=`.
 
 ## Actions and abstract words
 
@@ -309,12 +553,14 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
 - **No letters or numbers.** Show meaning with shapes. Paper, labels and signs get grey lines (`#9aa5ab`), not words. A clock shows time with its hands, without numbers.
 - `?` and `!` are allowed as shapes (`QuestionMark`, `ExclaimMark`). They are drawn, not typed. Never use `<text>`.
 - Only if a word cannot be shown without it (for example a sign), use at most one short **Dutch** word, drawn in the app's font weight. Avoid it if you can.
-- **Numbers are the one exception**, in exactly three cases:
+- **Numbers are the one exception**, in exactly these cases:
   - **Number words** (4 November 2026): a number word ("dertien", "zevenenveertig", l.counting) cannot be shown without its digits, so it is a yellow label with the digits drawn as strokes (`src/pictures/group35.tsx`, like the 🔢 tiles of `e.cijfers`). All number labels look the same apart from the digits, so a picture choice (13 or 30?) is decided by the number alone.
   - **A house number** (2 December 2026, the owner's choice): "het huisnummer" is the blue enamel number plate next to a front door with the number 12 in white strokes, the same strokes as the labels (`src/pictures/basis/huisnummer.tsx`). Without digits the plate read as a wall socket or a blank sign.
   - **A room number** (5 December 2026, the owner's choice): "het kamernummer" has the same blue plate with 12 in white strokes, beside an office door and on a moving box (`src/pictures/facilitair/kamernummer.tsx`).
 
-  Digits are always drawn as strokes, never as `<text>`. Never put digits in any other picture.
+  - **A word that is about the characters themselves** (26 December 2026, the critical review): "de hoofdletters" shows A, B, C above a, b, c; "het nummer" a telephone number on a phone; "de inlogcode" the same six digits in a message and in the boxes. With grey blocks nobody could tell what was meant.
+
+  Never put digits or letters in any other picture, except what is really printed on a thing (a number plate, a bus, a clock on a phone).
 
 ## Do / don't
 
@@ -335,7 +581,10 @@ The limits:
   path, the pocket cards and the lists the same picture stands still (styles.css: only a rule under
   `.intro-card` animates).
 - **Short and once**: 0.4–2 s per movement, it plays once and starts just after the word's sound (0.4 s). A tap on
-  the card's speaker says the word again and plays the movement again: no extra button (max. 3).
+  the card's speaker says the word again and plays the movement again. Since 28 December 2026 (Xavier:
+  "een repeatknop ... zodat je de animatie nog eens kunt afspelen") a round arrow beside the picture plays
+  only the movement again, without the sound. It is there only with a picture that moves, not with less
+  motion or "Rustig scherm", and it takes no height of its own.
   No loop, at most two plays in a row, no step shorter than 0.4 s, no flashing (WCAG 2.3.1).
 - **It waits for the word** (the owner, 20 December 2026: "in het begin verspreidt het en
   vervolgens wordt de hele beweging getoond"). Since the meaning comes first and the Dutch word a
@@ -348,9 +597,16 @@ The limits:
 - **It ends on a meaningful still picture**, and that still picture is the picture everywhere
   else. Draw the end; the movement only says where a part comes from.
 - **One action, at most two subjects** (two people walking out together count as one action).
+- **The card is the frame, not the picture's square** (the owner, 23 December 2026: "wanneer de hand
+  zwaait verdwijnt deze door de rand half"). On the intro card a moving picture may go outside its
+  120 × 120 square: left and right up to the card's edge, above some 20 units (on a
+  phone the card keeps room for it, and a part that comes from far beside gets a smaller drawing: `pictureRoom` in FitScreen.ts), below at most 10 (then the text begins). Choose `dx`, `dy` and `turn` so that a face, a hand or a thing stays within
+  that; only a sleeve may run off the card. The still picture must fit its square (motion lines
+  too): everywhere else it is still cut off there. An arm from the side is drawn with a proper end
+  to its sleeve, since the intro card shows it.
 - **CSS only**: a part is wrapped in `<Move kind=… />` (`src/pictures/kit.tsx`), a `<g class="mv-…">`
   animated by `@keyframes` in styles.css with only a `from` frame. No SVG `<animate>` (SMIL), no
-  `requestAnimationFrame`. So with the phone's "less motion" and with "Rustig scherm" (both:
+  `requestAnimationFrame` (except in a film, see "Films"). So with the phone's "less motion" and with "Rustig scherm" (both:
   `animation: none !important`) nothing moves and the still picture is all there is.
 - The kinds: `from` / `slow` / `fast` (slide in from `dx`, `dy`: 1.2 s, 2 s, 0.5 s), `drop` (a
   slide speeding up, 0.7 s: with `tip` it makes one fall, see "vallen"), `then` (the slide of `from`,
@@ -537,6 +793,123 @@ ziet rijden." Wat in het echt beweegt, mag dat nu ook op de woordkaart:
 
 Stil blijven: personen, gebouwen en plaatsen, documenten en borden, gevoelens en tijd, en alles wat
 zou knipperen. 63 tekeningen bewegen sinds deze ronde (MOTION_ROUND4 in tests/motionPictures.test.ts).
+
+### Ronde 6: handelingen die nog stilstonden (27 december 2026)
+
+De eigenaar: "Maak animatie van afbeeldingen waarbij beweging voor meer duidelijkheid zorgt." Alle plaatjes op
+de woordkaart die nog stilstonden zijn nagelopen: 55 bewegen sindsdien (MOTION_ROUND6 in
+tests/motionPictures.test.ts), vooral uit de onderwerpen die na ronde 5 kwamen. Boven elke tekening staat wat er
+beweegt. De stilstaande tekening is dezelfde gebleven.
+
+- **De handeling zelf**: opvegen, krabben, aaien, borstelen, plukken, steken, plakken, voeren.
+- **Een verandering van A naar B**: verzetten (de afspraak gaat naar een andere dag), palletruil, optellen, zwaarder.
+- **De weg**: rechtdoor, linksaf en rechtsaf (eerst rechtdoor, dan de bocht), omlopen, wegwijzen.
+- **Iets gaat mis**: uitglijden, omvallen, verschuiven, wiebelen.
+
+Stil gebleven, omdat beweging het niet duidelijker maakt of niet goed te tonen is: vouwen, knielen, hurken, koken,
+voetballen, draaimolen, wasmachine, overgeven, bijten en alles wat zou knipperen.
+
+### Films: het lichaam en het ding bewegen zelf (27 december 2026)
+
+De eigenaar over ronde 6: "Het is niet echt een animatie, met een verplaatsing. Ik wil echte animaties." Een
+tekening die alleen verschuift is dus niet genoeg. `Film` (src/pictures/film.tsx) tekent het plaatje voor elk
+moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje, dat overal elders staat).
+
+- De klok is een CSS-animatie (`mvF-clock`), dus een film wacht op het woord en stopt bij "Rustig scherm" en
+  minder beweging, net als `Move`. Alleen films gebruiken `requestAnimationFrame`.
+- Lopen: `loop()` in src/pictures/gang.ts. De voet op de grond staat stil terwijl het lichaam verder gaat; de laatste
+  stap is precies de stilstaande houding. Knie en elleboog: `gewricht()`. Houdingen achter elkaar: `pose()`.
+- Kant-en-klaar: `Loopt` (src/pictures/loopt.tsx) is een `Figure` die komt aanlopen, `Doet` (doet.tsx) een `Pose` die
+  langs een paar momenten naar zijn houding gaat (bukken, tillen, vallen), `Strijkt` (film.tsx) een hand die een paar
+  keer strijkt, veegt of borstelt. Armen die recht hangen: `HANGT`, anders kruisen ze voor het lichaam.
+- Wielen: `Rol` (src/pictures/echt/bouw.tsx) om spaken, gaten of bouten. Ze rollen mee zolang het voertuig met `Move`
+  binnenrijdt, vooruit of achteruit, en staan stil als het stilstaat. Geef een velg iets waaraan je het rollen ziet.
+- Gereedschap: `Strijkt` met `zaag` blijft op het werk (zagen, schuren, raspen, typen); zonder `zaag` tilt de hand op
+  over `op` en begint opnieuw (harken, krabben, vegen).
+- Armen: `Reikt` (src/pictures/reikt.tsx) is een `Bust` waarvan de eerste arm langs `momenten` naar zijn plek gaat (hand
+  opsteken, drinken, kammen); elleboog, bovenarm en wat hij vasthoudt gaan mee. `Schrijft`: de lijn komt uit de pen.
+- `Langs` (film.tsx): een hand of ding langs een paar plekken, zoals eerst naar de doos en dan met het blik omhoog.
+- Niet mechanisch (de eigenaar, 27 december: "nog best mechanisch"). `pose()` loopt door langs de momenten en stopt alleen
+  waar het lichaam keert of rust. `Reikt` draait in schouder en elleboog, de hand komt na en veert uit (`veren()`), het
+  lijf en het hoofd doen mee (`lijf`, `zak`, `tilt`). Eerst een kleine beweging terug, dan de echte. Wie tilt: eerst de
+  benen, dan de rug, en het gewicht komt na. Hakken en slaan: `Strijkt klap`, langzaam omhoog, snel neer, nooit gelijk.
+- Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
+- De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
+
+### Handen en beweging afgekeken van echte mensen (27 december 2026)
+
+De eigenaar: "bewegingen die mechanisch uitzien, handen die niet juist grijpen". Na een proef koos hij: afkijken van
+echte mensen. Die plaatjes staan in `src/pictures/mens/`.
+
+- `HandEcht` (hand.tsx) tekent een hand die om het ding sluit. Er is een vaste set grepen in `handen.json` (fles, kam,
+  mes, zaag, sleutel, bel, open, draag, rust, plat, wijs, bol): gebruik die opnieuw, een nieuwe greep kost ongeveer 2 kB. `omDing()` zegt
+  waar de pols komt als het handvat vastligt. Het ding ligt onder de vingers (`onder`) of is al getekend.
+- `Onderarm`: een hand met mouw voor een plaatje van dichtbij. De elleboog ligt buiten de kaart, waar de mens staat.
+- `Gemeten` (meet.tsx) is een `Bust` waarvan de arm een opname volgt, `Lijf` een heel mens. De opnames staan in
+  `clips.json`, 15 beelden per seconde. Kies het begin en het eind zo, dat het laatste beeld het stilstaande plaatje is.
+- De andere hand is dezelfde greep met `spiegel`. Kies de greep op de duim: `sleutel` en `mes` zien we op de rug, `zaag`
+  op de vingers. De duim ligt aan de werkkant, de arm komt uit de richting van de mens.
+- Voor een hand die wrijft of trekt is alleen het ritme gemeten (`veeg`, `snij`, `zagen`, `trekken`): een rij getallen
+  van 0 tot 1. Een ladder of leuning staat stil: `pak` van `Lijf` legt de handen erop.
+- Een opname is niet heilig: een voet staat op de grond, een hand blijft op de steel (`samen`), niets gaat door iets heen.
+- De handeling klopt ook technisch, zoals een vakman het doet (de eigenaar, 28 december 2026: "metselen moet dan ook
+  technisch kloppen"). Zoek de volgorde op voordat je tekent. Een sleutel draait de moer mee en gaat los voor een nieuwe
+  slag, een ladder staat onder 75 graden, een borstel gaat met de haren mee en is op de terugweg los.
+- De bronnen staan in THIRD_PARTY_NOTICES.md.
+
+### Ronde 8: per tekening bekeken of een film helpt (28 december 2026)
+
+De eigenaar: "beoordeel of een animatie van de tekening van meerwaarde is. Zo ja maak een animatie." Een film
+helpt als het woord een handeling, een beweging of iets wat verandert is. Een ding dat stilstaat blijft stil.
+
+- Wat valt, valt steeds opnieuw: regen, sneeuw en stromend water met `Valt`, een lek met `Drupt` (de druppel
+  zwelt, laat los, versnelt en maakt een kring), een lamp die knippert met `Knippert`, een vlam met `Brandt`
+  (`src/pictures/film.tsx`).
+- Eerst de oorzaak, dan het gevolg: de vinger drukt, dan pas gaat de lamp uit; de hand duwt, dan pas toetert het.
+- Een hand hoort bij wat beweegt: wie een sleutel draait, een bed omhoog doet of een doos tilt, heeft de hand
+  de hele film aan het ding.
+- Een film staat niet in een bestand dat op het eerste scherm laadt (group1, 2, 18, 35, 51, groupAbstract).
+
+### Vakhandelingen kloppen technisch (28 december 2026)
+
+De eigenaar: "let er op dat de handelingen ook technisch correct in beweging worden gebracht. Dus bijvoorbeeld metselen
+moet dan ook technisch kloppen." Een film van een vak laat zien hoe iemand die het geleerd heeft het doet, in die volgorde.
+Deze plaatjes staan in `src/pictures/vak/`, met gedeelde delen in `delen.tsx` (`Vat`: hand met onderarm om een handvat,
+`langs`: getallen langs momenten, `Tot`: wat er achter het gereedschap al klaar is).
+
+- Zoek eerst op hoe het hoort: volgorde, richting, hoek, welke kant van het gereedschap. Schrijf dat in de regel boven het plaatje.
+- Het gereedschap doet het werk: verf, lijm, lijn of spaan komt precies waar kwast, kam, potlood of beitel net is geweest.
+- Een zaag snijdt op de duw, en zakt per haal dieper. Een schaaf gaat los van het hout terug. Een boor draait rechtsom en
+  de groeven lopen naar de machine toe. Een nijptang rolt over zijn ronde bek. De luchtbel gaat naar de hoge kant.
+- Metselen: specie uitspreiden, steen erin, aandrukken tegen de vorige, uitgeperste specie afsnijden. De rei gaat van onder
+  naar boven. Aftekenen: vinkje, haak ertegen, lijn, kruis op het afval.
+- Zagen en meten met een stuk werk erbij: wat gezaagd wordt staat met zijn kop naar ons toe, het blad zakt erachter.
+- Een film duurt met zijn begin hooguit 5 seconden (test). Bekijk hem beeld voor beeld, ook de laatste.
+
+### Safety signs are the real ones (26 December 2026)
+
+The owner asked whether the earplug sign was right, and to check that the signs exist. A sign in a picture is the sign that hangs on a real work floor: shape, colours and symbol as in ISO 7010, with GHS diamonds for substances. Lay it next to the real one before drawing. The shared pieces are in `src/pictures/echt/borden.tsx`:
+
+- Mandatory: a blue disc with a **white** symbol only. No coloured object in the disc; the real thing may lie in front of it (de oordoppen).
+- Warning: a yellow triangle with a **black edge** and a black symbol (`Waarschuwing`). The white triangle with a red edge is a road sign (het gevaar).
+- Prohibition: a red ring and bar, black symbol. A person who may not enter: the walking man (P004), not the road sign for vehicles.
+- The stop sign (de stop) is the real one with the word on it (the owner, 26 December 2026: a sign with a hand does not exist). It is an exception to "No text in pictures".
+- Escape and first aid: green with a white symbol; the man runs through a door.
+
+### Not the cast for a bad example (26 December 2026)
+Bram, Amina, Henk and Jada set the example. Somebody who smokes, vapes, bullies or swears is a stranger (`roker` in
+`echt/tiende.tsx`, `<Figure who="stranger" trui={JAS}>`), "want ze hebben een voorbeeldfunctie" (Xavier).
+
+## Where an arm comes from
+
+The owner, 26 December 2026: a hand "comes from below, that is just not right", and a screwdriver held the wrong way round.
+
+- An arm comes into the picture from where the person stands: beside a door, behind a workbench, in front of a shelf. Not straight up from the bottom edge because there is room.
+- A tool in a fist: the thumb is on the side of the tool's working end. Something with a handle is held by the handle.
+- A phone, a card, a clipboard or a sheet whose front we see: the fingers are behind it, only the thumb in front (`vel`, on a bust `reach` with pose `vel`). Fingers over the screen are wrong (the owner, 26 December 2026). `hold` is for round things: a bottle, a spanner, a radio.
+- A key, a knock or a push is shown from the side, so that you see the hand touch the door.
+- A hard hat on a head is `HelmOp` (`src/pictures/bust.tsx`): it is turned with the head. `HardHat` is for a helmet that lies somewhere.
+- Cars stand along the road: turn the road, not the cars.
 
 ## Template
 
@@ -782,3 +1155,170 @@ recht, de cao, de wet, de vakbond, het UWV, de WW, de Belastingdienst, the allow
 subjects where a drawing makes light of it or points at someone (geweld, bedreigen, uitschelden,
 discriminatie, mensenhandel, uitbuiting, het slachtoffer, het strafblad, de drugs), and eerlijk (two
 meanings).
+
+## Who sits, sits (26 December 2026)
+
+- A whole person who sits is a `Pose` on a real chair: the hip on the seat, the knee at the edge, the feet on the floor. Never loose legs drawn under a table.
+- People drawn as a `Bust` behind a table are a close-up. The front of that table runs out of the picture at the bottom (`Voorkant` with `floor` past 120). A low table with short feet leaves no room for their legs.
+- Better still (27 December 2026, the owner: "deze moeten nog beter"): the parts of `src/pictures/echt/aantafel.tsx`. We look down on the table top (`tafelvlak`, `kleedvlak`), a chair back (`leuning`) stands behind the shoulders, and both forearms lie on the table. On a sofa the knees show (`schootNavy`).
+- Shoulders and hands at the table (27 December 2026, the owner: "schouders kloppen niet en handen met handen kloppen ook niet", "ze zitten te laag ten opzichte van de tafel"): use `Plaats` and `Armen` of `src/pictures/echt/tafelmens.tsx`. The table comes at the elbows, never at the chest. The sleeve runs on from the shoulder line and the upper arm hangs beside the body. A hand goes on in the line of its forearm, without a kink at the wrist. Jada's arms are bare below her T-shirt.
+- The table is as wide as the people behind it: no body may show beside or under its top.
+- A hand at your own face, or on what you point at with your back to us, shows its back: pose `rug` or `press`, not `fist` or `point`.
+
+## The higher bar (27 December 2026)
+
+The owner: "leg de lat nog iets hoger". A picture is good when all of this holds at 220 px:
+
+- **Nobody is half a person.** Who is at a table shows both arms and hands on it (`Plaats`, `Armen`, a child `KindPlaats`,
+  `KindArmen`); a table is `tafelvlak`, seen a little from above, never a flat front that hides the body.
+- **A hand does something**: it holds, points, rests or carries, and its forearm runs to somebody or out of the picture.
+- **Everything has depth**: a road, a wall, a cupboard or a car is seen from a corner, not straight from the front.
+- **No plain shapes for real things**: no bare circle, bar or row of dashes where the thing itself can be drawn.
+- **One moment, one idea**: at most two signs (arrow, tick, stripes) beside the thing itself.
+- **It looks like the thing the learner meets** at work, in the shop or in the street.
+- **Who writes**: `Schrijfarm` (`echt/tafelmens.tsx`); it turns the hand so that the wrist runs straight on from the forearm.
+- **A handle goes through the fist, across the fingers**, never along the forearm: a hammer in a fist whose fingers stand
+  upright lies level, and its end comes out on the other side of the hand.
+
+**Leaves, tools and arms (27 December 2026).** A bush or a tree is never a row of round balls: `Kruin` and `loof` (`echt/groen.tsx`) give a crown a ragged edge with leaves that stick out, and `struik` (`echt/eenendertigste.tsx`) shows its stems. A long tool with two handles has a hand round each, with the fingers in front of the handle. A hand that works stays close to the body with the elbow bent: move the person nearer instead of stretching the arm.
+
+**Who holds it, holds it** (posture, arms and grip, 777 pictures checked on 27 December 2026):
+
+- A tool drawn as `children` of a `Figure` covers the far hand, so the handle seems to lie on the fist. Draw that fist
+  again over the handle with `Vuist`, and a thumb over a board or tablet with `DuimVoor` (`src/pictures/vuist.tsx`).
+- A sleeve runs on to the edge of the picture. It never stops in mid-air.
+- `stang` and `rug` lie on something. Whoever holds something uses `grip`.
+- A lone arm at a door or on a ladder becomes a whole person.
+
+## Getekend (28 December 2026)
+
+The owner: pictures should feel a little as if somebody drew them by hand; "te glad, te computer" is what bothers him. The
+style he chose ("Beter!"): a loose line and very light pencil, on top of the light of "Echt licht". `src/pictures/potlood.ts`
+does it for every word picture by itself, so **a drawing needs nothing for it**:
+
+- **Soft strokes go round the form**: across the long way of a shape, light on the left and dark on the right. Wide, faint
+  and over each other: shading, never stripes. Skin gets a quarter of it, white things about half.
+- **A loose line round the whole drawing**, a little uneven, here and there with a second try of the pencil. It lies behind
+  the drawing, so there is never a line through an eye or between two parts.
+- **Not on** the safety signs, on icons (64 px and smaller), on shadows on the ground, or on see-through things (steam, glass,
+  glow: opacity 0.85 or less). No line round dashed lines and round shapes with a `clipPath` or `mask`.
+- **In a film** the line and the strokes go along with their shape; `Move` groups are copied for the line, with their class.
+- No live SVG filter: it took a film from 211 to 95 frames. The shapes are measured by `omtrek.ts` for the same reason.
+
+- **The moving cast** (`Character`, larger than 64 px) gets the strokes and the grain, not the loose line: that lies behind the
+  whole drawing and would not go along with an arm that turns. The four on the start screen get both, in their files
+  (`src/dev/WelkomArt.tsx`, `scripts/icons/make-welkom.cjs`); their heads are 0.82 of a bust's, as only the shoulders show.
+
+Do not draw pencil strokes, grain or an outline in a picture itself: it would get them twice.
+
+## Grips (29 December 2026)
+
+The owner: "de handen zijn echt nog niet goed", and a plan instead of loose repairs. Step 1 of that plan: thirteen grips he
+judged one by one on a plate. They are in `src/pictures/mens/handen.json`, traced from the 3D hand seen obliquely from above, so
+the fingers show (the older `sleutel`, `kam` and `mes` show the back of the hand and are being replaced):
+
+| grip | for | how |
+| --- | --- | --- |
+| `vuist` | hammer, knife, anything you strike or cut with | thumb and fingers right round the handle, forearm in line with it |
+| `steel` | spanner | thumb flat on the shank, on the side of the jaw: "zo kun je kracht zetten" |
+| `tang` | pliers with open legs | fingers over both legs, never in between them |
+| `tangAchter` + `tangVoor` | pliers where the thumb goes behind | two layers: `tangAchter` behind the tool, `tangVoor` (the same hand without its thumb) in front |
+| `veger` | hand brush | hand from above over the handle |
+| `pistool` | drill, grease gun | index finger on the trigger |
+| `reling` | rail | hand over the bar |
+| `knijpfles` | glue bottle | palm and fingers close round it |
+| `stekker` | plug | thumb and fingers on the sides |
+| `pincet` | tweezers | pinch of thumb and index finger |
+| `druk` | button | one finger |
+| `vlak` | sanding block | flat hand on top |
+| `zijgreep` | side grip of a drill | palm to the viewer: the thumb comes round the handle from one side, the fingers from the other |
+| `knop` | knob of a stamp | the knob in the palm, the fingers round it; made for a ball of about 5 cm |
+| `bestek` | spoon, fork | thumb on top of the handle, fingers under it, the handle in between |
+| `pook` | gear lever | the palm on top of the knob, the forearm level, thumb and fingers hang down round it (the same hand as `knop`, seen from the side) |
+| `rug` | the near hand of a figure on a tube or handle | the fist of `vuist` seen on the back of the hand: the handle slants behind it, the fingers curl out of sight |
+
+His rules, all from that plate:
+
+- **The thumb is on the working side** (head, jaw, bristles).
+- **No kink in the wrist**: hand, wrist and forearm are one line. `Onderarm` bends the sleeve at most 8 degrees; if the arm
+  has to come from elsewhere, choose a grip or turn the tool, never bend the wrist.
+- **The hand has its real size next to the tool**: with pliers the hand covers both legs, so a hand of scale 1.9 at pliers of
+  0.84. If the hand cannot close, the hand is too small or the legs are too far apart.
+- **A thumb that goes behind the thing is drawn behind it**: two layers as with `tangAchter` and `tangVoor`
+  (`open` and `rest` in the tracer), never a thumb laid in front.
+- A drill that is shown mirrored gets its lettering mirrored back (`boorArt(…, om)`).
+
+**Which grip where** (second round, about 40 pictures): `Vat` without `v` is `steel`, for a long handle or a stick (rake, mop,
+spoon) and where the thumb steers (snap-off knife: thumb on the slide). A handle you hold from the front, with the arm from
+below or above, gets `reling` (floats on a wall, the straightedge, a lever, the bike pump). Screwdrivers, hammers
+and knives get `vuist`; pliers `tang`; a compass `pincet`; the grease gun `pistool`. If the thumb points to
+the free end, turn the grip: `as` plus 180 and `spiegel`, so the arm stays on its side. `kam`, `mes`, `zaag` and `boven` stay
+where the owner found the old hand better (mallet and chisel, mixer, impact wrench, cordless drill on "bevestigen",
+brushing the dog) and where the viewer really sees the back of the hand (plane, saws). `sleutel` is left for the chisel and
+the moving people (`Lijf`).
+
+The owner on that round: almost every new hand was **too small** next to its tool ("hand is te klein": hammer, screwdriver,
+snap-off knife, kitchen knives, bike pump). A hand at a hammer is about 1.2, at a screwdriver 1.1, at a knife 1.3 to 1.4;
+make the scene smaller rather than the hand. A drill with a side grip is held with **two hands**, the second round the side
+grip (`zijgreep`). Pincers: the thumb round one leg, the fingers round the other (`knijp`). A new grip
+is not better by itself: put old and new side by side before it replaces one.
+
+**A passport before the drawing** (the owner: "echt eerst goed beschrijven voordat we verder gaan", so that the learner sees
+how tool and machine are held and used the right way). Eight lines, written down before a hand is placed: the action (power
+grip or precision grip), which hand and what the other one does, from where we look, which side of the hand shows (back,
+palm, thumb side, little-finger side), where the thumb is, forearm and wrist, where the force goes, and the size. The plan
+(the document "Plan voor betere handen") has them for about 75 tools.
+
+- **Two hands of one person seen from the side show different sides**: "als de dorsale zijde van de ene hand wordt getoond
+  moet de andere de ventrale zijde zijn". At the drill the right hand at the trigger shows its back, the left hand lies with
+  its palm round the side grip: the thumb comes from the left, the fingers from the right.
+- **Measure the hand, do not guess**: one centimetre is 2.7 units of the hand times its scale (a hand is about 8.5 cm
+  across the knuckles). A stamp is 7 cm, a start button 8 cm, a sugar bowl 12 cm. If it does not fit, the thing gets
+  smaller, not the hand. `meet.cjs` and `lat.py` in the project files lay a ruler over every picture.
+- **A knob sits in the palm** (`knop`), a fingertip is on the middle of the button, and a spoon is held like the rest of the
+  cutlery: thumb on top, fingers under, the handle in between (`bestek`). `bol` only fits a ball of about 13 cm.
+- **A tool on a long handle gets a whole person** (29 December 2026, on the brush: "bij borstel moet misschien de hele
+  persoon worden getoond"; on the gear lever: "schakelen doe je met pook in handpalm"). A brush, broom or mop is shown
+  with the person who works with it, both hands round the handle: `Veegt` (mens/meet.tsx).
+- **On a long handle the hand follows its forearm, not the handle** (29 December 2026, after the first `Veegt`: "Van de
+  bewuste greep klopt nu helemaal niks", with a picture of a man sweeping; then: "Beter maar nog niet goed. De
+  linkerarm moet achter het lichaam"). The hands are far apart. The arm on our side holds the top of the handle beside
+  the hip, its elbow up and back; the other arm comes from behind the body and hangs nearly stretched down to the
+  handle low in front. The handle runs diagonally in front of the body. A hand never sits in front of the chest while
+  its arm is behind the torso: `opzij` keeps the torso side-on so the far arm stays behind it. Each arm is solved from
+  its hand (`pak`, with `kant` for the side of the elbow), and the grip is picked from the angle between forearm and
+  handle: an arm that runs nearly along the handle takes `vuist` (mirrored where needed), never a grip that stands
+  square on it (`reling`, `steel`): then the hand sits backwards on its arm and the fingers lie on the handle instead
+  of round it. `sleutel` on a figure hides the handle's place.
+- **The vacuum cleaner and the ladder** follow the same rule. Who vacuums has one hand on the grip in front of the hip
+  and the other lower on the tube (`Veegt` with its own `steel`). On a ladder the near hand lies over its rail
+  (`reling`); the far hand has its palm behind the far rail and its fingers round it towards us (`zijgreep`, a piece of
+  the rail over the palm and the fingers over that: `omStijl` in mens/tweede.tsx). A figure that draws its own far hand
+  (`ver`) gets no fist from the kit under it (`farHand` off).
+- **The hand on our side shows its back** (29 December 2026, on vacuuming: "Bij stofzuigen moet de bovenste arm met
+  hand rug worden getoond"). The top hand on the tube is the hand nearest to us, so we see the back of it and the
+  tube goes behind it: grip `rug` (the fist of `vuist`, seen from the other side; `boven` on `Veegt`). The arm hangs
+  nearly straight to the grip. The far hand shows its fingers round the tube.
+  The same on every broom, brush and pusher (29 December 2026, on the sweeping figure: "Rechterarm moet rug van hand
+  tonen en linksom moet met handpalm om de steel"): the right hand, on top and nearest to us, shows its back; the left
+  hand, lower, has its palm round the handle and shows its fingers. `rug` is what `Veegt` gives the top hand by itself.
+- **A hand lies over what it holds, never beside it** (29 December 2026, on the ladder: "En bij trappen vallen de handen
+  in de trap"). A fist that stops at the edge of a rail seems to sink into it. So the near fist sits across its rail
+  and the rail runs on under it; the far hand's fingers lie on the face of its rail (`KLIM_OP` in mens/tweede.tsx).
+- **Every long handle in two hands is a `Veegt`** (step 4 of the hands plan, 29 December 2026): the feed pusher of
+  "voeren", the manure scraper of "uitmesten" (`schuif` in dieren/voeren.tsx) and the broom of "afwisselen". A smaller
+  figure is a `Veegt` in a scaled group. The list of all whole figures and what they hold is in the project files
+  (`tekeningen/handen-plan/stap-4-notities.txt`).
+- **A tool in one hand of a whole figure gets a traced hand** (`pakt` in mens/meet.tsx): the figure's arm ends at the
+  cuff (`hand={false}`), the point of the handle that lies in the hand and the handle's angle give the wrist and the
+  hand, drawn after the tool. A handle never runs along the forearm: the grips hold it 40 degrees across (`rug`, the
+  back of the hand to us) or square (`kam`, `reling`), so the elbow is put where the forearm fits the hand.
+- **The hands are locked** (step 5 of the hands plan, 30 December 2026; tests/handenMeetlat.test.ts): every traced
+  hand of every word picture is written down in tests/fixtures/handen.json (grip, mirrored or not, size). A changed or
+  new hand fails that test until somebody has looked at the picture with the measuring rod above and writes it down
+  again (`HANDEN=schrijf npx vitest run tests/handenMeetlat.test.ts`). The grips seen from behind (`sleutel`, `mes`,
+  `zaag`, `bol`, `fles`, `plat`) stay only where they are (tests/fixtures/handenOud.json, a list that only gets
+  shorter), and two hands of one person never show the same side twice.
+
+The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
+`g*.js`). A new grip replaces an old one: the file may not grow.

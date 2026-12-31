@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Clock, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Clock } from '../kitMeer';
 
 /** The time line of the Tijd family (groupAbstract.tsx, kept identical): past left, future right;
  *  a clock stands on "now" (x 58). */

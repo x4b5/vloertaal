@@ -1,7 +1,14 @@
+import { WritingHand } from '../handwerk';
+import { aardbeibed, strohoed } from '../echt/mensspul';
+import { Munt } from '../echt/vast';
+export { Munt as Coin } from '../echt/vast';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine, r1 } from '../kit';
+import { SKIN, Ground, PAL, Shade, r1 } from '../kit';
 import { Figure } from '../bust';
+import { DuimVoor } from '../vuist';
 import { Pose } from '../poses';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /**
  * Word pictures of "Op het land" (u.field), lesson "Het seizoen" (docs/tekenstijl.md, style B).
@@ -59,27 +66,6 @@ export function FruitBox({ x, y, w, h, berries = true }: { x: number; y: number;
   );
 }
 
-/** A gold euro coin seen from the front, centred on (cx, cy), with its thick edge below. */
-export function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  const s = r * 0.46;
-  const ox = cx + s * 0.2;
-  const a = (55 * Math.PI) / 180;
-  const sx = r1(ox + Math.cos(a) * s);
-  const sy = Math.sin(a) * s;
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.16} r={r} fill={PAL.yellowDark} />
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={cx} cy={cy} r={r * 0.8} fill="none" stroke={PAL.yellowShade} strokeWidth={Math.max(1.4, r * 0.07)} />
-      <path d={`M${sx} ${r1(cy - sy)}A${r1(s)} ${r1(s)} 0 1 0 ${sx} ${r1(cy + sy)}M${r1(ox - s * 1.35)} ${r1(cy - s * 0.24)}H${r1(ox + s * 0.15)}M${r1(ox - s * 1.35)} ${r1(cy + s * 0.24)}H${r1(ox + s * 0.05)}`}
-        fill="none" stroke={PAL.yellowDark} strokeWidth={Math.max(2.4, s * 0.34)} strokeLinecap="round" />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r1(r * 0.66)} ${r1(r * 0.66)} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.12)} opacity={0.9} />
-    </g>
-  );
-}
-
 /** A low strawberry plant on the ridge: three leaves. (x, y) is the foot, `s` the scale. */
 function FieldPlant({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return (
@@ -91,39 +77,21 @@ function FieldPlant({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   );
 }
 
-/** A ridge of field soil from x1 to x2, its top at y, `h` high. */
-function Ridge({ x1, x2, y, h = 8 }: { x1: number; x2: number; y: number; h?: number }) {
-  return (
-    <g>
-      <path d={`M${x1} ${y + h}Q${x1} ${y} ${x1 + 8} ${y}H${x2 - 8}Q${x2} ${y} ${x2} ${y + h}Z`} fill={PAL.brown} />
-      <path d={`M${x1 + 4} ${y + 3}H${x2 - 4}`} stroke="#8a5a38" strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
 export default {
   // "de seizoenswerker": the seasonal worker (works only in the busy weeks) — Jada stands in the
   // strawberry field in a wide straw sun hat, a full box of strawberries in her hands; a ridge of
   // plants at her feet.
   'w.seizoenswerker': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ridge x1={8} x2={112} y={98} />
-      <FieldPlant x={18} y={98} />
-      <FieldPlant x={100} y={98} />
+      {aardbeibed()}
       <Ground cx={52} cy={99} rx={20} ry={2.6} />
-      <Figure who="jada" x={50} y={99} s={0.94} step={0.25} expr="pleased" gaze={[1, 0]}
-        near={[[15, -57], [25, -54]]} far={[[8, -59], [18, -56]]}
+      <Figure who="jada" x={50} y={99} s={0.88} step={0.25} expr="pleased" gaze={[1, 0]}
+        near={[[7, -57], [22, -48.6]]} far={[[8, -59], [30, -49]]}
       >
-        <FruitBox x={8} y={-60} w={30} h={13} />
+        <FruitBox x={5} y={-62} w={30} h={13} />
       </Figure>
       {/* The sun hat: a wide straw brim and a round crown with a band */}
-      <g transform="translate(50 99) scale(0.94)">
-        <path d="M-22 -90.2Q0 -97 22 -90.2Q24 -88.6 20 -87.8Q0 -91 -20 -87.8Q-24 -88.6 -22 -90.2Z" fill={PAL.cardShade} />
-        <path d="M-22 -91Q0 -98 22 -91Q24 -89.6 20 -89Q0 -92.4 -20 -89Q-24 -89.6 -22 -91Z" fill={PAL.cardLight} />
-        <path d="M-11 -93Q-11 -106 0 -106.4Q11 -106 11 -93Z" fill={PAL.cardLight} />
-        <path d="M4 -105.6Q11 -104 11 -93H5Z" fill={PAL.card} />
-        <path d="M-11 -95.6Q0 -98 11 -95.6V-93Q0 -95.4 -11 -93Z" fill={PAL.red} />
-      </g>
+      <g transform="translate(50.4 18.2) scale(0.62)">{strohoed()}</g>
     </g>
   ),
 
@@ -133,7 +101,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={58} cy={104} rx={50} ry={4} />
       <FruitBox x={10} y={56} w={66} h={46} />
-      <Coin cx={88} cy={78} r={22} />
+      <Munt cx={88} cy={78} r={22} />
     </g>
   ),
 
@@ -153,7 +121,7 @@ export default {
       {[0, 1, 2, 3].map((row) => {
         const y = 32 + row * 17;
         const groups = row < 3 ? 2 : 1;
-        const last = row < 3 ? 4 : 3;
+        const last = row < 3 ? 4 : 0;
         return (
           <g key={row} stroke={PAL.ink} strokeWidth="2.4">
             {Array.from({ length: groups }, (_, g) => {
@@ -169,14 +137,23 @@ export default {
           </g>
         );
       })}
-      {/* The pen, lying across the page's corner */}
-      <g transform="rotate(-38 92 78)">
-        <rect x="70" y="74" width="40" height="8" rx="1.6" fill={PAL.red} />
-        <rect x="70" y="78" width="40" height="4" rx="1.4" fill={PAL.redShade} />
-        <path d="M110 74L119 78L110 82Z" fill={PAL.card} />
-        <path d="M116.6 76.9L119 78L116.6 79.1Z" fill={PAL.ink} />
-        <rect x="74" y="72" width="12" height="3" rx="1" fill={PAL.steel} />
-      </g>
+      {/* The hand sets one mark after the other */}
+      <Film ms={3800} draw={(t) => {
+        const keer = Math.min(2, Math.floor(t * 3.2));
+        const p = t * 3.2 - keer;
+        const q = t >= 0.9375 ? 1 : zacht(p, 0.35, 0.85);
+        const klaar = zacht(t, 0.9375, 1);
+        const x = 38.2 - 4.6 * (2 - keer) + 5.8 * klaar - (keer && p < 0.35 ? 4.6 * (1 - zacht(p, 0, 0.35)) : 0);
+        const y = keer && p < 0.35 ? 94 - 11 * zacht(p, 0, 0.35) : 83 + 11 * q;
+        return (
+          <>
+            {[0, 1, 2].map((i) => (i < keer || (i === keer && q > 0)) && <path key={i} d={`M${r1(29 + i * 4.6)} 83V${r1(i < keer ? 94 : 83 + 11 * q)}`} stroke={PAL.ink} strokeWidth="2.4" />)}
+            <g transform={`translate(${r1(x - 44)} ${r1(y - 94)})`}>
+      <WritingHand x={44} y={95} scale={0.7} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} pen={[PAL.red, PAL.redShade]} tip={PAL.card} end={PAL.redLight} />
+            </g>
+          </>
+        );
+      }} />
     </g>
   ),
 
@@ -185,29 +162,34 @@ export default {
   // over the same row of plants.
   'w.ploegbaas': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The row further back, with the two pickers bent over it */}
-      <Ridge x1={58} x2={116} y={70} h={6} />
-      <FieldPlant x={66} y={70} s={0.6} />
-      <FieldPlant x={84} y={70} s={0.6} />
-      <FieldPlant x={102} y={70} s={0.6} />
-      <Pose who="amina" x={72} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
+      {/* The field, one ground for all three (25 December 2026: the pickers stood on a loose strip in the air):
+          its rows run away from us, the two pickers a bit further back */}
+      <path d="M2 74Q30 68 118 68V108Q60 113 2 109Z" fill="#8a6240" />
+      <path d="M2 74Q30 68 118 68V71Q30 72 2 78Z" fill="#a47a52" />
+      <path d="M2 89Q50 84 118 83M2 101Q50 97 118 95" fill="none" stroke="#6f4d31" strokeWidth="2.2" strokeLinecap="butt" opacity=".7" />
+      {[84, 107].map((x) => <FieldPlant key={x} x={x} y={86} s={0.6} />)}
+      <Pose who="amina" x={67} y={59.6} s={0.54} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
-        nearArm={[[30, 6], [32, 19]]} farArm={[[26, 6], [27, 19]]} />
-      <Pose who="bram" x={98} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
+        nearArm={[[29, -1], [30, 10.6]]} farArm={[[26, 3], [26, 15]]} />
+      <Pose who="bram" x={90} y={59.6} s={0.54} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
-        nearArm={[[30, 6], [32, 19]]} farArm={[[26, 6], [27, 19]]} />
+        nearArm={[[29, -1], [30, 10.6]]} farArm={[[26, 3], [26, 15]]} />
       {/* Henk in front */}
       <Ground cx={36} cy={105} rx={22} ry={3} />
       <Figure who="henk" x={34} y={105} s={0.96} step={0.2} expr="neutral" gaze={[1, 0]}
-        near={[[22, -70], [34, -76]]} far={[[6, -58], [12, -52]]}
+        near={[[21.500, -69], [32, -74.500]]} far={[[-13.400, -58.500], [-4.500, -47]]}
       >
-        {/* The clipboard held against his chest */}
-        <g transform="rotate(-8 6 -60)">
-          <rect x="-2" y="-72" width="18" height="24" rx="1.6" fill={PAL.wood} />
-          <rect x="0.5" y="-69" width="13" height="18" rx="1" fill={PAL.white} />
-          <rect x="3" y="-74" width="8" height="4" rx="1" fill={PAL.steelDark} />
-          <path d="M3 -64H11M3 -59H10M3 -54H9" stroke={PAL.line} strokeWidth="1.4" />
+        {/* His finger to the row */}
+        <path d="M36 -78L42.400 -80" stroke={SKIN.henk[0]} strokeWidth="2.300" />
+        {/* The clipboard before his chest: the fingers of his other hand behind it, the thumb in front */}
+        <g transform="translate(-1.500 5) rotate(-8 6 -60)">
+          <rect x="-2" y="-69" width="17" height="23" rx="1.200" fill={PAL.woodShade} transform="translate(.7 .7)" />
+          <rect x="-2" y="-69" width="17" height="23" rx="1.200" fill={PAL.wood} />
+          <rect x="0" y="-66" width="13" height="18" rx=".5" fill={PAL.white} />
+          <rect x="3" y="-70.600" width="7" height="3.600" rx=".8" fill={PAL.steelDark} />
+          <path d="M2.600 -61.500H10.500M2.600 -57.500H9.600M2.600 -53.500H8.500" stroke={PAL.line} strokeWidth="1.300" />
         </g>
+        <DuimVoor x={-1.500} y={-45} skin={SKIN.henk} />
       </Figure>
     </g>
   ),

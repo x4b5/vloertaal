@@ -3,10 +3,6 @@ import type { CultureTranslation } from '../culture/types';
 /** The regions in Somali (src/content/regio): the Settings row "Waar woon je?", the Sociale kaart (its categories; the rows themselves stay Dutch), and the unit "Jouw regio: Zuid-Limburg" with its tips. "Zuid-Limburg" is a name: it is not translated. */
 const t: CultureTranslation = {
   ui: {
-    regionTitle: "Xaggee ku nooshahay?", // nieuw, nalezen // nagelezen AI 28 nov
-    regionHint: "Ma ku nooshahay ama ma ka shaqaysaa Zuid-Limburg? Markaas waxaad helaysaa casharro dheeraad ah oo ku saabsan gobolkaaga.", // nieuw, nalezen // nagelezen AI 28 nov
-    regionOther: "Meel kale / ma rabo inaan sheego", // nieuw, nalezen // nagelezen AI 28 nov
-    regionNone: "Lama dooran", // nieuw, nalezen // nagelezen AI 28 nov
     socialMap: "Halka aad caawimo ka heli karto", // nieuw, nalezen // nagelezen AI 28 nov
     socialMapHint: "Meesha aad u tagayso iyo waxa loo tago. Riix saf si aad u wacdo ama u furto bogga internetka.", // nieuw, nalezen // nagelezen AI 28 nov
     socialMapNote: "Macluumaad guud, ma aha talo. Magacyada, lambarrada iyo bogagga internetka way isbeddeli karaan.", // nieuw, nalezen // nagelezen AI 28 nov

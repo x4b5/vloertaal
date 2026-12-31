@@ -1,6 +1,21 @@
+import { Strijkt } from './film';
+import { tafelblad, tafelvlak } from './echt/aantafel';
+import { Armen, Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
+import { toetsenvlak } from './echt/eenendertigste';
+import { wachtwoordveld } from './echt/dertigste';
+import { bureaucomputer } from './echt/vijfentwintigste';
+import { nummer } from './echt/vierde';
+import { Padlock } from './gedeeld';
+import { bakjeAchter, bakjeVoor } from './echt/slotronde';
+import { glaskas } from './echt/laatste';
+import { snelheidsmeter, wijzer } from './echt/ambacht';
 import type { JSX } from 'react';
-import { Arrow, Bubble, Dots, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Tick, twinkle } from './kit';
-import { Bust } from './bust';
+import { Arrow, Dots, Tick } from './kitMeer';
+import { Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
+import { twinkle } from './kit';
+import { Figure, Bust } from './bust';
+import { Auto } from './echt/voertuigen';
 
 /**
  * Word pictures, group 23 (keyed by id): "Slimme apps en AI" (u.ai). The words of one lesson are
@@ -18,7 +33,6 @@ import { Bust } from './bust';
  * They stay apart from the drawn phones (w.app, w.bellen, w.bericht, w.telefoon, w.terugbellen),
  * the roster grid (w.rooster) and the scanner (w.scanner). See docs/tekenstijl.md and ./kit.tsx.
  */
-
 
 /** A plain sheet of paper with grey text lines, top-left (x, y). */
 function Paper({ x, y, w, h, lines = 4 }: { x: number; y: number; w: number; h: number; lines?: number }) {
@@ -58,21 +72,6 @@ function Avatar({ x, y }: { x: number; y: number }) {
       <circle cx={x} cy={y} r="13" fill={PAL.purpleLight} />
       <circle cx={x} cy={y - 4} r="5" fill={PAL.white} />
       <path d={`M${x - 9} ${y + 8}Q${x} ${y - 1} ${x + 9} ${y + 8}`} fill={PAL.white} />
-    </g>
-  );
-}
-
-/** A padlock, bottom-middle of the body at (x, y), body `w` wide. */
-function Padlock({ x, y, w = 26 }: { x: number; y: number; w?: number }) {
-  const h = w * 0.82;
-  return (
-    <g>
-      <path d={`M${x - w * 0.3} ${y - h}V${y - h - w * 0.28}A${w * 0.3} ${w * 0.3} 0 0 1 ${x + w * 0.3} ${y - h - w * 0.28}V${y - h}`} fill="none" stroke={PAL.steel} strokeWidth={w * 0.16} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[x + w * 0.6, y - h / 2, w * 0.3, h]}>
-        <rect x={x - w / 2} y={y - h} width={w} height={h} rx={w * 0.16} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={x} cy={y - h * 0.58} r={w * 0.1} fill={PAL.slateDark} />
-      <rect x={x - w * 0.045} y={y - h * 0.58} width={w * 0.09} height={h * 0.3} rx={w * 0.04} fill={PAL.slateDark} />
     </g>
   );
 }
@@ -157,27 +156,29 @@ export default {
   ),
 
   // "meekijken": to look along with someone — Amina and Henk, big, bend their heads together over one
-  // small paper held between them: both look at it.
+  // paper on the table between them: both look at it, each a hand on its edge.
   'w.meekijken': () => (
     <g>
-      <Bust who="amina" x={34} y={124} scale={0.62} tilt={14} expr="thinking" />
-      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" />
-      <g transform="rotate(-4 60 96)">
-        <Paper x={44} y={86} w={32} h={24} lines={3} />
-      </g>
+      <Plaats who="amina" x={34} k={0.6}>
+        <Bust who="amina" x={34} y={84} scale={0.6} tilt={12} gaze={[0.5, 1]} />
+      </Plaats>
+      <Plaats who="henk" x={86} k={0.6}>
+        <Bust who="henk" x={86} y={84} scale={0.6} tilt={-12} gaze={[0.6, 1]} />
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(60 101) scale(1.3)">{tafelblad()}</g>
+      <Armen who="amina" x={34} k={0.6} wat="r" />
+      <Armen who="amina" x={34} k={0.6} wat="l" />
+      <Armen who="henk" x={86} k={0.6} wat="l" />
+      <Armen who="henk" x={86} k={0.6} wat="r" />
     </g>
   ),
 
   // "het wachtwoord": a password field with hidden dots, and a padlock
   'w.wachtwoord': () => (
     <g>
-      <rect x="12" y="58" width="96" height="34" rx="10" fill={PAL.mist} />
-      <rect x="12" y="54" width="96" height="34" rx="10" fill={PAL.white} />
-      <rect x="15" y="57" width="90" height="28" rx="8" fill="#e3f5ff" />
-      {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={32 + i * 13} cy={71} r={4.6} fill={PAL.slateDark} />)}
-      <rect x="96" y="62" width="3.4" height="18" rx="1.7" fill={PAL.sky} />
+      {wachtwoordveld()}
       <Padlock x={60} y={46} w={30} />
-      <Shine d="M17 60Q18 56 23 56" opacity={0.5} width={3} />
     </g>
   ),
 
@@ -188,16 +189,18 @@ export default {
   'w.inloggen': () => (
     <g>
       <Laptop />
-      {/* The account: an avatar circle */}
-      <Avatar x={40} y={47} />
-      {/* The door, open, with the arrow going in */}
-      <rect x="70" y="28" width="22" height="38" rx="2" fill={PAL.slateDark} />
+      {/* The account, the name, the hidden password and the button */}
+      <g transform="translate(60 31) scale(.62) translate(-40 -47)"><Avatar x={40} y={47} /></g>
+      <path d="M36 43H84V50H36ZM36 53H84V60H36Z" fill={PAL.white} stroke={PAL.steel} strokeWidth="1.200" strokeLinejoin="round" />
+      <path d="M40 46.500H62" stroke={PAL.navy} strokeWidth="2.600" strokeLinecap="round" />
       <Move kind="grow" grow={0.2} once>
-        <path d="M70 28L80 32V70L70 66Z" fill={PAL.wood} />
-        <circle cx="77.5" cy="50" r="1.6" fill={PAL.yellow} />
+        <path d="M41 56.500h.1M46.500 56.500h.1M52 56.500h.1M57.500 56.500h.1M63 56.500h.1M68.500 56.500h.1" stroke={PAL.navy} strokeWidth="3.200" strokeLinecap="round" />
       </Move>
-      <Move kind="from" dx={-20}>
-        <Arrow from={[52, 47]} to={[88, 47]} color={PAL.green} width={7} head={11} />
+      <rect x="46" y="63" width="28" height="8.500" rx="2" fill={PAL.green} />
+      <path d="M54 67.200H64M61 64.800L64.600 67.200L61 69.600" fill="none" stroke={PAL.white} strokeWidth="1.700" strokeLinecap="round" strokeLinejoin="round" />
+      {/* The finger that logs in */}
+      <Move kind="from" dx={20}>
+        <Hand pose="press" mirror x={91} y={100} rotate={-40} scale={0.76} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={50} />
       </Move>
     </g>
   ),
@@ -227,25 +230,20 @@ export default {
   // "typen": two hands with fingers on a keyboard, tapping
   // On the intro card: both hands come down onto the keys, then the tap lines.
   'w.typen': () => (
-    <g>
-      {/* Keyboard, seen from the front and a little from above */}
-      <path d="M12 46H108L114 78H6Z" fill={PAL.slate} />
-      <path d="M6 78H114V84Q114 86 112 86H8Q6 86 6 84Z" fill={PAL.slateDark} />
-      {Array.from({ length: 3 }, (_, r) =>
-        Array.from({ length: 8 }, (_, c) => (
-          <rect key={`${r}-${c}`} x={15 + c * 11.6 - r * 1.6} y={50 + r * 9} width="9" height="6.4" rx="1.6" fill={PAL.paperShade} />
-        )),
-      )}
-      <rect x="34" y="73" width="52" height="4" rx="1.6" fill={PAL.paperShade} />
-      {/* Hands from below, a finger down on a key */}
-      <Move kind="from" dy={18}>
-        {/* An index finger on a key, seen from the side (hands of 5 December 2026, pose "press") */}
-        <Hand pose="press" x={25.5} y={95} scale={0.72} rotate={14} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-        <Hand pose="press" x={92.5} y={95} scale={0.72} rotate={-14} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
-      </Move>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={60} k={0.62} y={82}>
+        <Bust who="jada" x={60} y={82} scale={0.62} expr="neutral" gaze={[0, 1]} />
+      </Plaats>
+      {tafelvlak()}
+      {toetsenvlak()}
+      {/* Her fingers come down on the keys, out of her sleeves */}
+      <Strijkt zaag n={5} ms={3000} dy={-3.6}><Rusthand x={45} y={93} s={0.36} rotate={52} skin={SKIN.jada} /></Strijkt>
+      <Strijkt zaag n={6} ms={3000} dy={-3.6}><Rusthand x={75} y={93} s={0.36} rotate={-52} mirror skin={SKIN.jada} /></Strijkt>
+      <Tafelarm who="jada" x={60} y={82} scale={0.62} side="l" elbow={[37.500, 86]} to={[44.500, 92.500]} />
+      <Tafelarm who="jada" x={60} y={82} scale={0.62} side="r" elbow={[82.500, 86]} to={[75.500, 92.500]} />
       <Move kind="show">
-        <Motion x={34} y={58} dir={-90} spread={80} len={6} gap={7} color={PAL.sky} width={2.8} />
-        <Motion x={86} y={58} dir={-90} spread={80} len={6} gap={7} color={PAL.sky} width={2.8} />
+        <Motion x={25} y={102} dir={180} spread={70} len={5} gap={4} color={PAL.sky} width={2.400} />
+        <Motion x={95} y={102} dir={0} spread={70} len={5} gap={4} color={PAL.sky} width={2.400} />
       </Move>
     </g>
   ),
@@ -255,20 +253,14 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it is saved once).
   'w.opslaan': () => (
     <g>
-      <Ground cy={106} rx={40} />
-      {/* The tray: back wall, the paper going in, then the front */}
-      <path d="M18 70H102L96 104H24Z" fill={PAL.blueShade} />
+      {bakjeAchter()}
       <g transform="rotate(-4 60 40)">
         <Move kind="from" dy={-26} once>
           <Paper x={38} y={20} w={40} h={52} lines={5} />
         </Move>
       </g>
-      <Shade color={PAL.blueShade} opacity={1} at={[104, 92, 14, 30]}>
-        <path d="M14 78H106L98 104H22Z" fill={PAL.blue} />
-      </Shade>
-      <rect x="44" y="86" width="32" height="7" rx="3.5" fill={PAL.blueShade} />
+      {bakjeVoor()}
       <Arrow from={[98, 12]} to={[98, 52]} color={PAL.green} width={7} head={12} />
-      <Shine d="M20 82H44" opacity={0.45} width={3} />
     </g>
   ),
 
@@ -321,26 +313,7 @@ export default {
   ),
 
   // "het nummer": a phone keypad and a contact card with a number (blocks, no digits)
-  'w.nummer': () => (
-    <g>
-      {/* Keypad, behind */}
-      <rect x="10" y="14" width="56" height="78" rx="10" fill={PAL.slateDark} />
-      <rect x="10" y="10" width="56" height="78" rx="10" fill={PAL.slate} />
-      {Array.from({ length: 4 }, (_, r) =>
-        Array.from({ length: 3 }, (_, c) => <circle key={`${r}-${c}`} cx={22 + c * 16} cy={24 + r * 17} r={6.4} fill={PAL.mist} />),
-      )}
-      {/* Contact card, in front */}
-      <rect x="44" y="58" width="68" height="46" rx="8" fill={PAL.paperShade} />
-      <rect x="44" y="54" width="68" height="46" rx="8" fill={PAL.white} />
-      <circle cx="60" cy="72" r="9" fill={PAL.purpleLight} />
-      <circle cx="60" cy="69" r="3.6" fill={PAL.white} />
-      <path d="M53.6 78Q60 72 66.4 78" fill={PAL.white} />
-      {/* The number: a row of dark blocks */}
-      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={74 + i * 6.6} y={68} width="5" height="8" rx="1.4" fill={PAL.slateDark} />)}
-      <rect x="52" y="86" width="52" height="8" rx="4" fill={PAL.ok} />
-      <Handset x={78} y={90} k={0.28} />
-    </g>
-  ),
+  'w.nummer': nummer,
 
   // "de planning": a cork board with coloured notes in day columns
   'w.planning': () => (
@@ -366,103 +339,40 @@ export default {
   // "de mens": one person, warm and friendly (next to the robot of de AI)
   'w.mens': () => (
     <g>
-      <Bust who="bram" x={60} y={114} scale={0.78} expr="pleased" />
-      <path d="M96 28C96 22 103 20 106 25C109 20 116 22 116 28C116 35 106 40 106 40C106 40 96 35 96 28Z" fill={PAL.red} transform="translate(-4 2)" />
+      <Ground cx={60} cy={108} rx={26} ry={3.6} />
+      <Figure who="amina" x={60} y={109} s={1.07} step={0.12} expr="joy" near={[[17, -60.500], [9.600, -52.500]]} far={[[-17.400, -60.500], [-10, -52.500]]} />
     </g>
   ),
 
   // "de computer": a desktop monitor on its stand, and a keyboard
-  'w.computer': () => (
-    <g>
-      <Ground cy={106} rx={46} ry={4} />
-      <path d="M52 76H68L72 92H48Z" fill={PAL.steel} />
-      <rect x="40" y="90" width="40" height="6" rx="3" fill={PAL.slate} />
-      <Shade color={PAL.slateDark} opacity={1} at={[112, 46, 10, 40]}>
-        <rect x="10" y="12" width="100" height="66" rx="7" fill={PAL.slate} />
-      </Shade>
-      <rect x="16" y="18" width="88" height="52" rx="3" fill={PAL.sky} />
-      {/* Two windows on the screen */}
-      <rect x="22" y="24" width="40" height="28" rx="2" fill={PAL.white} />
-      <rect x="22" y="24" width="40" height="6" rx="2" fill={PAL.ice} />
-      <rect x="58" y="36" width="40" height="28" rx="2" fill={PAL.paper} />
-      <rect x="58" y="36" width="40" height="6" rx="2" fill={PAL.yellowLight} />
-      <path d="M64 50H90M64 56H82" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M14 98H106L110 108H10Z" fill={PAL.mist} />
-      <path d="M22 102H98" stroke={PAL.steel} strokeWidth="2" strokeDasharray="4 3" />
-      <Shine d="M14 18Q14 14 18 14" opacity={0.4} />
-    </g>
-  ),
+  'w.computer': bureaucomputer,
 
   // "het tempo": a speed dial (green to red, the needle high) over a hand scanner
   // On the intro card: the needle swings up from the green to the red (fast).
   'w.tempo': () => (
     <g>
-      {/* The dial: a half circle in three colours */}
-      <path d="M14 64A46 46 0 0 1 37 24L48 43A24 24 0 0 0 36 64Z" fill={PAL.leaf} />
-      <path d="M37 24A46 46 0 0 1 83 24L72 43A24 24 0 0 0 48 43Z" fill={PAL.yellow} />
-      <path d="M83 24A46 46 0 0 1 106 64H84A24 24 0 0 0 72 43Z" fill={PAL.red} />
-      <Move kind="turn" turn={-110} at={[60, 64]}>
-        <path d="M60 64L92 34" stroke={PAL.slateDark} strokeWidth="6" strokeLinecap="round" />
-      </Move>
-      <circle cx="60" cy="64" r="10" fill={PAL.paperShade} />
-      <circle cx="60" cy="64" r="6.5" fill={PAL.slateDark} />
-      {/* The scanner below */}
-      <rect x="38" y="78" width="44" height="26" rx="8" fill={PAL.yellowShade} />
-      <rect x="38" y="76" width="44" height="26" rx="8" fill={PAL.yellow} />
-      <rect x="45" y="81" width="30" height="13" rx="3" fill={PAL.slateDark} />
-      <rect x="49" y="85" width="22" height="5" rx="1.5" fill={PAL.ice} />
-      <path d="M44 104H76" stroke={PAL.red} strokeWidth="3" strokeLinecap="round" />
+      {snelheidsmeter()}
+      <Move kind="turn" turn={-110} at={[60, 63]}>{wijzer()}</Move>
     </g>
   ),
 
-  // "de kas": the greenhouse (In de kas, u.kas; also the Tuinbouw sector card) — a glass house
-  // with two roof ridges, tomato plants growing inside behind the panes
-  'w.kas': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={5} />
-      {/* Plants behind the glass: green stems and leaves, red tomatoes */}
-      {[30, 60, 90].map((x) => (
-        <g key={x}>
-          <path d={`M${x} 104V56`} stroke={PAL.greenShade} strokeWidth="3" strokeLinecap="round" />
-          <ellipse cx={x - 7} cy={66} rx={8} ry={4.5} fill={PAL.green} transform={`rotate(-25 ${x - 7} 66)`} />
-          <ellipse cx={x + 7} cy={78} rx={8} ry={4.5} fill={PAL.green} transform={`rotate(25 ${x + 7} 78)`} />
-          <ellipse cx={x - 7} cy={90} rx={8} ry={4.5} fill={PAL.leafShade} transform={`rotate(-25 ${x - 7} 90)`} />
-          <circle cx={x + 5} cy={62} r={4.5} fill={PAL.red} />
-          <circle cx={x - 5} cy={80} r={4.5} fill={PAL.red} />
-          <circle cx={x + 6} cy={94} r={4.5} fill={PAL.redShade} />
-        </g>
-      ))}
-      {/* The glass: walls and a double roof, see-through */}
-      <path d="M12 104V50L36 28L60 50L84 28L108 50V104Z" fill={PAL.ice} opacity=".38" />
-      <path d="M84 28L108 50V104H84Z" fill={PAL.sky} opacity=".14" />
-      {/* The frame */}
-      <path d="M12 104V50L36 28L60 50L84 28L108 50V104" fill="none" stroke={PAL.steel} strokeWidth="3.5" strokeLinejoin="round" />
-      <path d="M12 50H108M36 28V104M60 50V104M84 28V104M12 76H108" stroke={PAL.steel} strokeWidth="2.2" />
-      <path d="M8 104H112" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <Shine d="M18 70L30 58M42 70L54 58" width={3} opacity={0.8} />
-    </g>
-  ),
-
-  // The Garage sector card (no word of a lesson, so never a picture choice): a red car in front
-  // of a garage with its roller door open, as the greenhouse is the Tuinbouw card
+  'w.kas': () => glaskas(),
   'w.garage': () => (
     <g>
       <Ground cx={60} cy={106} rx={52} ry={5} />
-      {/* The garage: a roof and the roller door behind the car */}
-      <path d="M10 48L60 20L110 48V104H10Z" fill={PAL.paperShade} />
-      <path d="M10 48L60 20L110 48" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" />
-      <rect x="24" y="50" width="72" height="54" fill={PAL.mist} />
-      {[58, 66, 74].map((y) => <path key={y} d={`M24 ${y}H96`} stroke={PAL.line} strokeWidth="2.2" />)}
-      {/* The car, side on */}
-      <path d="M12 96V84c0-4 3-7 7-8l13-2 11-13h32l12 13 12 2c4 1 6 4 6 8v12Z" fill={PAL.red} />
-      <path d="M12 96V90H110V96Z" fill={PAL.redShade} />
-      <path d="M46 65h13v10H37Z" fill={PAL.ice} />
-      <path d="M63 65h10l9 10H63Z" fill={PAL.ice} />
-      <circle cx="34" cy="96" r="10" fill={PAL.slateDark} />
-      <circle cx="34" cy="96" r="4.2" fill={PAL.steel} />
-      <circle cx="88" cy="96" r="10" fill={PAL.slateDark} />
-      <circle cx="88" cy="96" r="4.2" fill={PAL.steel} />
-      <Shine d="M50 68L54 64" width={3} opacity={0.8} />
+      {/* The garage from its front corner: the gable with the open door, the side and the tiled roof; inside the
+          roller door half up under the ceiling, a shelf and a lamp */}
+      <path d="M92 46L112 42V96L92 104Z" fill="#a39c90" />
+      <path d="M50 14L74 10L117 41L93 47Z" fill="#465159" />
+      <path d="M57 13L100 45.2M64 12L107 43.4" stroke="#2b343a" strokeWidth="1.2" />
+      <path d="M8 47L50 16L92 47V104H8Z" fill="#e9e3d8" />
+      <path d="M4 49.6L50 15L96 49.6" fill="none" stroke="#2b343a" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" />
+      <path d="M15 54H85V104H15Z" fill="#2b343a" />
+      <path d="M20 66H80V100H20Z" fill="#4d565d" />
+      <path d="M22 72H40M22 78H38M66 72H78" stroke="#8d979e" strokeWidth="2.4" />
+      <path d="M15 54H85V66H15Z" fill="#c3ccd2" />
+      <path d="M15 58H85M15 62H85" stroke="#8d979e" strokeWidth="1.3" />
+      <Auto kleur="#b92a21" x={57} y={109} s={0.78} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

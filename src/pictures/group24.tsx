@@ -1,9 +1,31 @@
-import { useId, type JSX, type ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
-import type { Emotion, Expr } from '../components/Faces';
-import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, type Pt } from './kit';
-import { Bust, Figure } from './bust';
-import { Child, ChildBust, ChildHead } from './child';
+import { Film } from './film';
+import { Reikt, type Moment } from './reikt';
+import { Loopt } from './loopt';
+import { koortsthermometer } from './echt/zesentwintigste';
+import { Zwangere } from './leven/zwanger';
+import { spuitmiddel } from './echt/zestiende';
+import { Bus } from './echt/voertuigen';
+import { beerEnBlokken } from './echt/veertiende';
+import { spellen } from './echt/vijfde';
+import { ontbijt } from './echt/vijfde';
+import { Waarschuwing } from './echt/borden';
+import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
+import { bespoten, gewas, oogstplant } from './echt/gewas';
+import { Munt, MuntStapel } from './echt/vast';
+import { oogDichtbij } from './echt/bijplekken';
+import { rugtasRood } from './echt/bijmensen';
+import { sleutel } from './echt/sleutel';
+import { plukkar } from './echt/schuur';
+import { Huis, PANNEN, WIT } from './echt/huis';
+import { type JSX, type ReactNode } from 'react';
+import { Arrow, CurveArrow } from './kitMeer';
+import { Ground, Hand, limb, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
+import { Bubble } from './kitMeer';
+import { LyingHead, SideBed } from './bed';
+import { Bust, Figure, type FigureArm } from './bust';
+import { Child, ChildBust, ChildHeadArt } from './child';
+import { personenbusje } from './echt/voertuigen';
+import { zacht, recht } from './gang';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -32,18 +54,6 @@ import { Child, ChildBust, ChildHead } from './child';
  */
 
 const TINT = '#e3f5ff';
-const TROUSERS = PAL.blueShade;
-
-/** A cast member's own head (no bust), its neck base at (x, y), `s` times the bust's size. */
-function Head({ who, x, y, s = 0.5, rot = 0, expr = 'neutral', emotion }: {
-  who: CharacterId; x: number; y: number; s?: number; rot?: number; expr?: Expr; emotion?: Emotion;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s}) translate(-60 -96)`}>
-      <CastHead who={who} expr={expr} emotion={emotion} gaze={[0, 0]} />
-    </g>
-  );
-}
 
 /** A tomato centred on (x, y): red (or still green), a green star of a calyx and a highlight. */
 function Tomato({ x, y, r = 8, ripe = true }: { x: number; y: number; r?: number; ripe?: boolean }) {
@@ -83,31 +93,8 @@ function Crate({ x, y, w, h, color = PAL.blue, shade = PAL.blueShade, children }
 }
 
 /** A simple house: wall, roof and door; (x, y) is the bottom-left corner, `w` wide. */
-function House({ x, y, w, wall = PAL.paper, roof = PAL.clay, roofShade = PAL.clayShade }: {
-  x: number; y: number; w: number; wall?: string; roof?: string; roofShade?: string;
-}) {
-  const h = w * 0.78;
-  return (
-    <g>
-      <rect x={x + 2} y={y - h} width={w - 4} height={h} fill={wall} />
-      <rect x={x + w * 0.62} y={y - h} width={w * 0.38 - 2} height={h} fill={PAL.paperShade} />
-      <path d={`M${x - 3} ${y - h + 2}L${x + w / 2} ${y - h - w * 0.5}L${x + w + 3} ${y - h + 2}Z`} fill={roof} stroke={roof} strokeWidth="3" strokeLinejoin="round" />
-      <path d={`M${x + w / 2} ${y - h - w * 0.5}L${x + w + 3} ${y - h + 2}H${x + w / 2}Z`} fill={roofShade} />
-      <rect x={x + w * 0.38} y={y - h * 0.55} width={w * 0.26} height={h * 0.55} rx="1.5" fill={PAL.wood} />
-    </g>
-  );
-}
-
-/**
- * A joint drawn bent by `a` degrees around `at` (a knee, a hip). On the intro card it bends from
- * straight into this pose (docs/tekenstijl.md "Beweging"): the Move turns it back by `a` first.
- */
-function Bend({ a, at, children }: { a: number; at: Pt; children: ReactNode }) {
-  return (
-    <g transform={`rotate(${a} ${at[0]} ${at[1]})`}>
-      <Move kind="turn" turn={-a} at={at}>{children}</Move>
-    </g>
-  );
+function House({ x, y, w, grijs = false }: { x: number; y: number; w: number; grijs?: boolean }) {
+  return <Huis x={x + w / 2} y={y} s={w / 52} muur={WIT} dak={grijs ? ['#7d8a93', '#56626b'] : PANNEN} deur={PAL.wood} />;
 }
 
 /** A leafy young plant growing from (x, y) at the soil, `h` tall. */
@@ -138,63 +125,6 @@ function NameCard({ x, y, w, h, band = PAL.red, rot = 0 }: { x: number; y: numbe
   );
 }
 
-/** A thermometer, bulb at (x, y), leaning `rot` degrees, the red column high (fever). */
-function Thermometer({ x, y, rot = 18, len = 40 }: { x: number; y: number; rot?: number; len?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot})`}>
-      <rect x="-5.5" y={-len} width="11" height={len} rx="5.5" fill={PAL.paperShade} />
-      <rect x="-5.5" y={-len} width="9" height={len} rx="4.5" fill={PAL.white} />
-      <rect x="-2" y={-len * 0.82} width="4" height={len * 0.82} rx="2" fill={PAL.red} />
-      <circle cx="0" cy="2" r="8" fill={PAL.red} />
-      <circle cx="2.4" cy="4" r="4.6" fill={PAL.redShade} opacity=".6" />
-      <path d={`M3 ${-len * 0.7}H6M3 ${-len * 0.5}H6M3 ${-len * 0.3}H6`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A coin centred on (x, y): a gold disc with a darker rim. */
-function Coin({ x, y, r = 8 }: { x: number; y: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={x} cy={y + r * 0.18} r={r} fill={PAL.yellowShade} />
-      <circle cx={x} cy={y} r={r} fill={PAL.yellow} />
-      <circle cx={x} cy={y} r={r * 0.62} fill="none" stroke={PAL.yellowShade} strokeWidth={Math.max(1.4, r * 0.16)} />
-    </g>
-  );
-}
-
-/** A coin lying flat in a stack, seen a little from above, centred on (x, y). */
-function FlatCoin({ x, y, rx = 11 }: { x: number; y: number; rx?: number }) {
-  return (
-    <g>
-      <ellipse cx={x} cy={y + 2.4} rx={rx} ry={rx * 0.36} fill={PAL.yellowShade} />
-      <ellipse cx={x} cy={y} rx={rx} ry={rx * 0.36} fill={PAL.yellow} />
-    </g>
-  );
-}
-
-/** One eye, clipped so the iris stays inside the white. */
-function Eye() {
-  const id = `eye-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  const shape = 'M14 64Q60 22 106 64Q60 100 14 64Z';
-  return (
-    <g>
-      <defs>
-        <clipPath id={id}><path d={shape} /></clipPath>
-      </defs>
-      <path d={shape} fill={PAL.white} />
-      <g clipPath={`url(#${id})`}>
-        <path d="M14 64Q60 100 106 64V100H14Z" fill={PAL.paperShade} opacity=".9" />
-        <circle cx="60" cy="62" r="21" fill={PAL.green} />
-        <circle cx="64" cy="66" r="17" fill={PAL.greenShade} opacity=".5" />
-        <circle cx="60" cy="62" r="10" fill={PAL.ink} />
-        <circle cx="53" cy="55" r="5" fill={PAL.white} />
-        <path d="M14 64Q60 22 106 64V40H14Z" fill="#000" opacity=".1" />
-      </g>
-    </g>
-  );
-}
-
 /** A plain flat sheet with a depth edge; children draw on it. */
 function Sheet({ x, y, w, h, rot = 0, fill = PAL.white, children }: { x: number; y: number; w: number; h: number; rot?: number; fill?: string; children?: ReactNode }) {
   return (
@@ -206,12 +136,21 @@ function Sheet({ x, y, w, h, rot = 0, fill = PAL.white, children }: { x: number;
   );
 }
 
+/** Her hand at the ripe tomato on the plant ("oogsten"). */
+const PLUK: Moment[1] = { x: 90, y: 72, rotate: 18, elbow: [80, 108] };
+
+/** Sorting: how far out the hand is (0 at the heap, 1 above the crate), two rounds; at the end both are out. */
+const heen = (t: number, m: number) => { if (t >= 1) return 1; const f = (t * 2 + m) % 1; const u = zacht(f, 0.12, 0.5) - zacht(f, 0.68, 1); return Math.max(u, zacht(t, 0.86, 0.98)); };
+
 export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
   'w.voornaam': () => (
     <g>
-      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold />
-      <NameCard x={60} y={78} w={46} h={30} band={PAL.red} rot={-8} />
+      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 85, y: 100, rotate: 0, scale: 0.54, elbow: [94, 121], keep: true, hold: (
+        <>
+      <NameCard x={70} y={56} w={46} h={30} band={PAL.red} rot={-8} />
+        </>
+      ) }]} />
     </g>
   ),
 
@@ -228,31 +167,15 @@ export default {
       <path d="M56 31.5H92" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
       {/* A bracket from the last name over all three of them */}
       <path d="M18 58V51H102V58M74 51V41" fill="none" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      <Bust who="amina" x={30} y={124} scale={0.5} expr="pleased" bold />
-      <Bust who="bram" x={90} y={124} scale={0.5} expr="pleased" bold />
-      <ChildBust x={60} y={124} scale={0.42} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
+      <Bust who="amina" x={22} y={126} scale={0.62} expr="pleased" bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={98} y={126} scale={0.62} expr="pleased" bold />
+      <ChildBust x={60} y={126} scale={0.53} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),
 
   // "spellen": to spell — Bram says a word one letter at a time: in his bubble three separate letter
   // blocks with a dot between each (no letters drawn: no text in pictures), and his finger up: one by one.
-  'w.spellen': () => (
-    <g>
-      <Bubble x={40} y={10} w={72} h={40} tail="left">
-        {[54, 76, 98].map((cx) => (
-          <g key={cx}>
-            <rect x={cx - 8} y={23} width="16" height="17" rx="1.5" fill={PAL.yellowShade} />
-            <rect x={cx - 8} y={20} width="16" height="17" rx="1.5" fill={PAL.yellow} />
-            <rect x={cx - 4.5} y={23.5} width="9" height="10" rx="1" fill={PAL.yellowShine} />
-          </g>
-        ))}
-        <circle cx="65" cy="30" r="2" fill={PAL.line} />
-        <circle cx="87" cy="30" r="2" fill={PAL.line} />
-      </Bubble>
-      {/* His finger up, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={36} y={124} scale={0.6} talk bold reach={[{ side: 'r', pose: 'point', x: 80, y: 92, rotate: -4, scale: 0.56, elbow: [78, 118] }]} />
-    </g>
-  ),
+  'w.spellen': spellen,
 
   // "het telefoonnummer": the phone number — a phone with its keypad, the number typed above it
   // and the green call button
@@ -309,8 +232,8 @@ export default {
         <path d="M30 36H66M30 46H62M30 56H66" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </Sheet>
       <Sheet x={48} y={16} w={50} h={64} rot={6} fill={TINT}>
-        <rect x="55" y="24" width="15" height="19" rx="2" fill={PAL.purple} />
-        <circle cx="62.5" cy="31" r="4" fill={SKIN.amina[0]} />
+        <rect x="54" y="23" width="18" height="21" rx="2" fill={PAL.ice} />
+        <Bust who="amina" x={63} y={44} scale={0.175} expr="neutral" />
         <path d="M76 28H90M76 36H88M56 52H90M56 60H84" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </Sheet>
       {/* Front flap */}
@@ -346,7 +269,7 @@ export default {
       <path d="M64 25Q63 20 66 18" fill="none" stroke={PAL.brown} strokeWidth="2.2" strokeLinecap="round" />
       <path d="M80 28H102M80 40H96" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
       <Bust who="amina" x={40} y={126} scale={0.66} expr="pleased" talk />
-      <Bubble x={68} y={66} w={40} h={30} tail="left">
+      <Bubble x={68} y={66} w={40} h={30} naar={[52.3, 85.9, 78]}>
         <Shade color={PAL.redShade} opacity={1} at={[94, 84, 5, 10]}>
           <circle cx="88" cy="81" r="8" fill={PAL.red} />
         </Shade>
@@ -355,67 +278,17 @@ export default {
     </g>
   ),
 
-  // "zwanger": pregnant — Amina side on (her whole figure), her big round belly under the long
-  // fleece, a hand on top and one under it, and a small heart
+  // "zwanger": pregnant — Amina side on (her whole figure), her belly under the long
+  // fleece, a hand on top and one under it
   'w.zwanger': () => (
     <g>
       <Ground cx={58} cy={106} rx={30} ry={4} />
-      <Figure who="amina" x={54} y={105} s={0.96} step={0.12} expr="pleased" near={[[14.5, -61], [17.5, -55.5]]} far={[[-7, -58], [12, -46]]}>
-        {/* The big round belly under the long fleece, well to the front */}
-        <path d="M8 -70Q26 -66 27 -52Q27.6 -40 12 -37L-6 -37L-8 -47Z" fill={PAL.green} />
-        <path d="M18 -66Q27 -61 27 -52Q27.6 -40 12 -37H6Q20 -42 20 -52Q20 -60 14 -67Z" fill={PAL.greenShade} />
-        <path d="M-8 -45.6Q2 -36 12 -37" fill="none" stroke={PAL.greenShade} strokeWidth="1.3" />
-        <path d="M11 -64Q19 -61 21 -55" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".4" />
-      </Figure>
-      {/* A small heart */}
-      <path d="M104 40C104 34 96 32 96 38C96 32 88 34 88 40C88 46 96 50 96 52C96 50 104 46 104 40Z" fill={PAL.red} />
+      <Zwangere x={54} y={106} s={1.08} />
     </g>
   ),
 
   // "de kinderopvang": the childcare, the daycare — a teddy bear sitting by a stack of toy blocks
-  'w.kinderopvang': () => {
-    const block = (x: number, y: number, s: number, c: string, sh: string, light: string, mark: ReactNode) => (
-      <g>
-        <path d={`M${x} ${y}L${x + 6} ${y - 5}H${x + s + 6}L${x + s} ${y}Z`} fill={light} />
-        <path d={`M${x + s} ${y}L${x + s + 6} ${y - 5}V${y + s - 5}L${x + s} ${y + s}Z`} fill={sh} />
-        <rect x={x} y={y} width={s} height={s} rx="2" fill={c} />
-        {mark}
-      </g>
-    );
-    return (
-      <g>
-        <Ground cx={60} cy={106} rx={48} ry={4} />
-        {/* Toy blocks */}
-        {block(66, 86, 18, PAL.red, PAL.redShade, PAL.redLight, <circle cx="75" cy="95" r="4.4" fill={PAL.white} opacity=".8" />)}
-        {block(86, 86, 18, PAL.yellow, PAL.yellowShade, PAL.yellowShine, <path d="M90 99L95 90L100 99Z" fill={PAL.white} opacity=".8" />)}
-        {block(76, 68, 18, PAL.sky, PAL.skyShade, PAL.ice, <rect x="81" y="73" width="8" height="8" rx="1" fill={PAL.white} opacity=".8" />)}
-        {/* Teddy bear */}
-        <g>
-          <ellipse cx="26" cy="100" rx="10" ry="7" fill={PAL.cardShade} />
-          <ellipse cx="52" cy="100" rx="10" ry="7" fill={PAL.cardShade} />
-          <Shade color={PAL.cardShade} opacity={1} at={[60, 84, 10, 24]}>
-            <ellipse cx="39" cy="82" rx="19" ry="21" fill={PAL.card} />
-          </Shade>
-          <ellipse cx="39" cy="86" rx="10" ry="11" fill="#f0c48a" />
-          <ellipse cx="20" cy="78" rx="6" ry="10" fill={PAL.card} transform="rotate(20 20 78)" />
-          <ellipse cx="58" cy="78" rx="6" ry="10" fill={PAL.cardShade} transform="rotate(-20 58 78)" />
-          <circle cx="24" cy="32" r="7.5" fill={PAL.card} />
-          <circle cx="54" cy="32" r="7.5" fill={PAL.cardShade} />
-          <circle cx="24" cy="32" r="3.6" fill="#f0c48a" />
-          <circle cx="54" cy="32" r="3.6" fill="#f0c48a" />
-          <Shade color={PAL.cardShade} opacity={1} at={[58, 50, 8, 22]}>
-            <circle cx="39" cy="46" r="18" fill={PAL.card} />
-          </Shade>
-          <ellipse cx="39" cy="53" rx="8.4" ry="6.4" fill="#f0c48a" />
-          <ellipse cx="39" cy="50" rx="3.4" ry="2.4" fill={PAL.ink} />
-          <path d="M39 52V55.4M36 56Q39 58 42 56" fill="none" stroke={PAL.ink} strokeWidth="1.4" strokeLinecap="round" />
-          <circle cx="32.4" cy="43" r="2.4" fill={PAL.ink} />
-          <circle cx="45.6" cy="43" r="2.4" fill={PAL.ink} />
-          <Shine d="M26 40Q27 33 33 30" opacity={0.5} width={3} />
-        </g>
-      </g>
-    );
-  },
+  'w.kinderopvang': beerEnBlokken,
 
   // "ophalen": to pick up (go and get someone) — a parent and a child walk home hand in hand. On
   // the intro card (docs/tekenstijl.md "Beweging", second round, 5 November 2026) Jada walks in
@@ -423,45 +296,36 @@ export default {
   // Once and slowly (someone arrives: it happens once).
   'w.ophalen': () => (
     <g>
-      <Ground cx={56} cy={106} rx={48} ry={4} />
-      <House x={88} y={104} w={22} />
-      <Move kind="from" dx={-40} once>
-        {/* The parent (Jada), walking, her near hand down to the child's */}
-        <Figure who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
-      </Move>
+      <Ground cx={88} cy={94} rx={30} ry={4} /><Ground cx={46} cy={109} rx={30} ry={3} />
+      <House x={66} y={93} w={47} />
+      <g transform="translate(40 109) scale(0.74) translate(-40 -109)">{/* The parent (Jada), walking, her near hand down to the child's */}
+        <Loopt n={3} who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
       {/* The child (child.tsx), facing her, a red school bag on its back, its near hand up in hers */}
       <Child
         x={74} y={104.4} s={0.95} left skin={SKIN.amina} hair="short" tone="dark" expr="pleased"
         top={[PAL.sky, PAL.skyShade]} legs={[PAL.slate, PAL.slateDark]} shoes={PAL.slateDark}
         near={[[9.6, -33.6], [14.6, -37]]}
       >
-        <path d="M-11.2 -41.4H-4.6V-28.6H-11.2Q-12.8 -28.6 -12.8 -30.2V-39.8Q-12.8 -41.4 -11.2 -41.4Z" fill={PAL.red} />
-        <path d="M-12.8 -33.4H-4.6V-28.6H-11.2Q-12.8 -28.6 -12.8 -30.2Z" fill={PAL.redShade} />
+        <g transform="translate(-4.4 -42) scale(.56)">{rugtasRood()}</g>
         <path d="M-4.4 -40.6Q1.2 -41 2.2 -36.6" fill="none" stroke={PAL.redShade} strokeWidth="1.6" strokeLinecap="round" />
-      </Child>
+      </Child></g>
       <Move kind="show">
-        <Motion x={18} y={66} dir={180} spread={50} len={7} gap={2} />
+        <Motion x={16} y={76} dir={180} spread={50} len={7} gap={2} />
       </Move>
     </g>
   ),
 
-  // "een ziek kind": a sick child — a child in bed with red cheeks, a cool cloth, a thermometer
+  // "een ziek kind": a sick child — a child lying in bed, a cool cloth on its forehead, a thermometer
   'w.ziekkind': () => (
     <g>
-      <Ground cy={108} rx={48} ry={3.5} />
-      {/* Bed: headboard, frame and legs */}
-      <rect x="12" y="52" width="10" height="56" rx="4" fill={PAL.cardDark} />
-      <rect x="100" y="80" width="8" height="28" rx="3" fill={PAL.cardDark} />
-      <rect x="16" y="86" width="90" height="12" rx="3" fill={PAL.wood} />
-      {/* Pillow, the child, the blanket */}
-      <rect x="22" y="64" width="36" height="20" rx="10" fill={PAL.paperShade} />
-      <rect x="22" y="62" width="36" height="19" rx="9.5" fill={PAL.white} />
-      <ChildHead x={42} y={77} s={0.56} skin={SKIN.bram} hair="short" tone="brown" emotion="sick" />
-      <rect x="31" y="47" width="22" height="7" rx="3.5" fill={PAL.ice} transform="rotate(-4 42 50)" />
-      <path d="M30 80Q30 74 36 74H98Q104 74 104 80V90Q104 94 100 94H34Q30 94 30 90Z" fill={PAL.purpleLight} />
-      <path d="M30 80Q30 74 36 74H62V94H34Q30 94 30 90Z" fill={PAL.white} opacity=".35" />
-      <path d="M84 74H98Q104 74 104 80V90Q104 94 100 94H84Z" fill={PAL.purple} opacity=".35" />
-      <Thermometer x={86} y={52} rot={24} len={36} />
+      <SideBed child blanket={[PAL.white, PAL.purpleLight, PAL.purple]} head={(
+        <g transform="scale(0.62) translate(-60 -60)">
+          <ChildHeadArt skin={SKIN.bram} hair="short" tone="brown" emotion="sick" />
+          <path d="M40 45Q60 41 81 46L80 57Q60 51.6 41 56Z" fill={PAL.ice} />
+          <path d="M40.8 52.6Q60 48.2 80.4 53.6L80 57Q60 51.6 41 56Z" fill={PAL.blueLight} />
+        </g>
+      )} />
+      {koortsthermometer()}
     </g>
   ),
 
@@ -515,78 +379,35 @@ export default {
   ),
 
   // "het oog": the eye — one big eye with its brow
-  'w.oog': () => (
-    <g>
-      <Shade color={SKIN.jada[1]} opacity={1} at={[112, 66, 26, 52]}>
-        <ellipse cx="60" cy="62" rx="52" ry="42" fill={SKIN.jada[0]} />
-      </Shade>
-      <path d="M22 30Q58 8 98 28" fill="none" stroke="#1e1512" strokeWidth="7" strokeLinecap="round" />
-      <Eye />
-      <path d="M14 64Q60 22 106 64" fill="none" stroke={PAL.ink} strokeWidth="4" strokeLinecap="round" />
-      <path d="M30 51L24 44M44 43L40 35M60 41V32M76 43L80 35M90 51L96 44" stroke={PAL.ink} strokeWidth="3" strokeLinecap="round" />
-    </g>
-  ),
+  'w.oog': () => oogDichtbij(),
 
-  // "slapen": to sleep — Henk lies asleep, head on the pillow, the blanket up; the moon and a star
+  // "slapen": to sleep — Henk lies asleep in his bed, his head on the pillow, the blanket up to his chin;
+  // the moon and a star
   'w.slapen': () => (
     <g>
-      <Ground cy={106} rx={50} ry={3.5} />
-      <rect x="10" y="92" width="100" height="12" rx="4" fill={PAL.wood} />
-      <rect x="14" y="74" width="44" height="22" rx="11" fill={PAL.paperShade} />
-      <rect x="14" y="72" width="44" height="20" rx="10" fill={PAL.white} />
-      <g transform="translate(20 66) rotate(-90)">
-        <Bust who="henk" x={0} y={44} scale={0.56} emotion="rest" />
-      </g>
-      {/* The blanket up over his shoulders (the sloping bust's upper arm, 6 December 2026) */}
-      <path d="M48 54Q48 45 56 45H104Q110 45 110 51V94H48Z" fill={PAL.blueLight} />
-      <path d="M48 54Q48 45 56 45H62V94H48Z" fill={PAL.ice} />
-      <path d="M88 45H104Q110 45 110 51V94H88Z" fill={PAL.blue} opacity=".35" />
-      <path d="M92 14A14 14 0 1 0 104 36A11 11 0 1 1 92 14Z" fill={PAL.yellow} />
-      <Sparkle x={74} y={22} r={6} color={PAL.yellowLight} />
+      {/* He breathes quietly in and out */}
+      <Film ms={4600} draw={(t) => <SideBed adem={(1 - Math.cos(t * Math.PI * 4)) / 2} head={<LyingHead who="henk" emotion="rest" />} />} />
+      <path d="M92 10A14 14 0 1 0 104 32A11 11 0 1 1 92 10Z" fill={PAL.yellow} />
+      <Sparkle x={66} y={24} r={6} color={PAL.yellowLight} />
     </g>
   ),
 
   // "het ontbijt": the breakfast — bread with cheese on a plate, a glass of milk, the morning sun
-  'w.ontbijt': () => (
-    <g>
-      <Ground cy={100} rx={46} ry={4} />
-      {/* Sun */}
-      <circle cx="26" cy="26" r="11" fill={PAL.yellow} />
-      <path d="M26 8V11M26 41V44M8 26H11M41 26H44M13.3 13.3L15.4 15.4M36.6 36.6L38.7 38.7M13.3 38.7L15.4 36.6M36.6 15.4L38.7 13.3" stroke={PAL.yellow} strokeWidth="3" strokeLinecap="round" />
-      {/* Plate */}
-      <ellipse cx="50" cy="92" rx="38" ry="11" fill={PAL.paperShade} />
-      <ellipse cx="50" cy="90" rx="38" ry="10" fill={PAL.white} />
-      <ellipse cx="50" cy="90" rx="26" ry="6.4" fill={PAL.paper} />
-      {/* A slice of bread standing up, a slice of cheese on it */}
-      <path d="M28 90V60Q22 54 26 48Q30 40 42 42Q50 36 58 42Q70 40 74 48Q78 54 72 60V90Z" fill={PAL.cardShade} />
-      <path d="M32 88V60Q27 55 30 50Q33 45 42 47Q50 42 58 47Q67 45 70 50Q73 55 68 60V88Z" fill="#f0c48a" />
-      <path d="M34 64H70L66 84H38Z" fill={PAL.yellow} />
-      <circle cx="46" cy="72" r="3" fill={PAL.yellowShade} />
-      <circle cx="58" cy="77" r="2.4" fill={PAL.yellowShade} />
-      {/* Glass of milk */}
-      <path d="M82 48H106L103 96Q103 98 100 98H88Q85 98 85 96Z" fill={PAL.ice} opacity=".5" />
-      <path d="M83.4 58H104.6L103 96Q103 98 100 98H88Q85 98 85 96Z" fill={PAL.white} />
-      <path d="M96 58H104.6L103 96Q103 98 100 98H96Z" fill={PAL.paperShade} />
-      <Shine d="M88 64V86" opacity={0.9} color={PAL.ice} width={3} />
-    </g>
-  ),
+  'w.ontbijt': ontbijt,
 
   // "bewegen": to move, to be active — Jada walks with big steps, swinging her arms. On the intro
   // card she walks in from the left.
   'w.bewegen': () => (
     <g>
       <Ground cy={106} rx={32} ry={4} />
-      <Move kind="from" dx={-26}>
-        <Figure who="jada" x={58} y={105} s={0.94} step={1} expr="joy" near={[[16.4, -62], [24.4, -56]]} far={[[-14.6, -61], [-21, -50.6]]} />
-      </Move>
-      <Motion x={24} y={62} dir={180} spread={50} len={9} gap={2} />
+      <Loopt n={3} mee={<Motion x={24} y={62} dir={180} spread={50} len={9} gap={2} />} who="jada" x={58} y={105} s={0.94} step={1} expr="joy" near={[[16.4, -62], [24.4, -56]]} far={[[-14.6, -61], [-21, -50.6]]} />
     </g>
   ),
 
   // "moe": tired — Bram, eyes half shut and his head a little down, and an empty battery
   'w.moe': () => (
     <g>
-      <Bust who="bram" x={50} y={124} scale={0.74} emotion="sad" tilt={-10} bold />
+      <Bust who="bram" x={50} y={124} scale={0.74} emotion="tired" tilt={-9} bold />
       {/* Battery, nearly empty */}
       <rect x="92" y="14" width="10" height="6" rx="2" fill={PAL.slate} />
       <rect x="85" y="18" width="24" height="44" rx="5" fill={PAL.slate} />
@@ -603,45 +424,29 @@ export default {
       {/* The glass jar: an opaque light tint (a see-through jar turned dark grey on the dark card) */}
       <path d="M30 44Q26 48 26 56V96Q26 104 34 104H82Q90 104 90 96V56Q90 48 86 44Z" fill={TINT} />
       {/* The coins inside, seen through the glass */}
-      {[98, 92, 86, 80, 74].map((y, i) => <FlatCoin key={y} x={56 + (i % 2 ? 2 : -2)} y={y} rx={22} />)}
-      <FlatCoin x={48} y={68} rx={12} />
+      <MuntStapel cx={49} base={97} n={4} rx={10} />
+      <MuntStapel cx={69} base={98} n={3} rx={10} />
+      <MuntStapel cx={42} base={102} n={2} rx={10} />
+      <MuntStapel cx={61} base={103} n={2} rx={10} />
+      <MuntStapel cx={77} base={102} n={1} rx={10} />
       <path d="M80 44Q90 48 90 56V96Q90 104 82 104H78V44Z" fill={PAL.sky} opacity=".2" />
       <Shine d="M32 60V92" opacity={0.85} width={4} />
       {/* The lid with a slot */}
       <rect x="28" y="34" width="60" height="12" rx="4" fill={PAL.slate} />
       <rect x="46" y="37" width="24" height="4.6" rx="2.3" fill={PAL.slateDark} />
-      <Move kind="drop" dy={-22}>
-        <Coin x={58} y={18} r={10} />
-      </Move>
+      <clipPath id="spaargleuf"><rect x="40" y="-30" width="40" height="69.5" /></clipPath>
+      <Film ms={3900} draw={(t) => {
+        // Coin after coin goes into the slot; the last one is on its way
+        const f = (t * 3) % 1;
+        const y = t >= 1 ? 0 : t > 2 / 3 ? -34 * (1 - zacht(f)) : f < 0.45 ? -34 * (1 - zacht(f, 0, 0.45)) : 36 * recht(f, 0.55, 0.85) ** 2;
+        return <g clipPath={t < 1 ? 'url(#spaargleuf)' : undefined}><g transform={`translate(0 ${r1(y)})`}><Munt x={58} y={18} r={10} /></g></g>;
+      }} />
       <Arrow from={[84, 14]} to={[84, 30]} color={PAL.ok} width={5} head={8} />
     </g>
   ),
 
   // "de sleutel": the key — a big house key on a ring, with a little house tag
-  'w.sleutel': () => (
-    <g>
-      <g transform="rotate(-38 60 60)">
-        {/* Shaft and bit */}
-        <rect x="50" y="54" width="56" height="12" rx="4" fill={PAL.yellowShade} />
-        <rect x="50" y="54" width="56" height="8" rx="4" fill={PAL.yellow} />
-        <path d="M82 64H106V76H100V72H95V78H89V72H82Z" fill={PAL.yellowShade} />
-        {/* Bow */}
-        <circle cx="36" cy="60" r="21" fill={PAL.yellowShade} />
-        <circle cx="35" cy="58" r="20" fill={PAL.yellow} />
-        <circle cx="31" cy="58" r="7" fill="none" stroke={PAL.yellowShade} strokeWidth="0" />
-        <circle cx="29" cy="58" r="6.4" fill={PAL.white} />
-        <circle cx="29" cy="58" r="6.4" fill={PAL.paperShade} opacity=".5" />
-        <Shine d="M24 46Q30 41 38 42" color={PAL.yellowShine} opacity={0.9} />
-      </g>
-      {/* Ring and tag */}
-      <circle cx="30" cy="80" r="11" fill="none" stroke={PAL.steel} strokeWidth="3.4" />
-      <g transform="rotate(10 26 98)">
-        <rect x="12" y="88" width="28" height="22" rx="5" fill={PAL.skyShade} />
-        <rect x="12" y="86" width="28" height="22" rx="5" fill={PAL.sky} />
-        <path d="M19 100L26 93L33 100V104H19Z" fill={PAL.white} />
-      </g>
-    </g>
-  ),
+  'w.sleutel': sleutel,
 
   // "verhuizen": to move (to another home) — a moving box travels from the old house to the new
   // one. On the intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the box comes out from the old house on its way.
@@ -649,59 +454,21 @@ export default {
   'w.verhuizen': () => (
     <g>
       <Ground cx={60} cy={106} rx={52} ry={4} />
-      <House x={10} y={104} w={30} wall={PAL.mist} roof={PAL.steel} roofShade={PAL.slate} />
-      <House x={80} y={104} w={30} />
+      <House x={4} y={94} w={26} grijs />
+      <House x={86} y={94} w={26} />
       <CurveArrow from={[28, 44]} to={[94, 44]} bend={18} color={PAL.sky} width={7} head={12} />
       <Move kind="from" dx={-30} once>
-        <Box x={44} y={76} w={26} h={24} depth={8} />
+        <Bus kleur="#e3e8ea" x={60} y={106} s={0.56} />
       </Move>
     </g>
   ),
 
   // "het busje": the van — a small van seen from the side
   // Moves: the van drives in from the left and stops where it is drawn (once).
-  'w.busje': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <Move kind="from" dx={-40} once>
-      <Shade color={PAL.skyShade} opacity={1} at={[60, 106, 70, 20]}>
-        <path d="M10 92V38Q10 30 18 30H76Q82 30 86 36L100 58Q110 60 110 70V92Z" fill={PAL.sky} />
-      </Shade>
-      {/* Windows */}
-      <path d="M80 38H84L96 58H80Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="54" y="38" width="20" height="18" rx="3" fill={TINT} />
-      <rect x="18" y="38" width="30" height="18" rx="3" fill={TINT} />
-      {/* Sliding door, handle and stripe */}
-      <path d="M51 38V88" stroke={PAL.skyShade} strokeWidth="2" />
-      <path d="M77 38V88" stroke={PAL.skyShade} strokeWidth="2" />
-      <rect x="56" y="62" width="8" height="3" rx="1.5" fill={PAL.skyShade} />
-      <rect x="10" y="68" width="100" height="6" fill={PAL.white} opacity=".85" />
-      <rect x="100" y="76" width="10" height="6" rx="2" fill={PAL.yellow} />
-      <Shine d="M15 36Q16 33 20 33" opacity={0.6} width={3} />
-      {/* Wheels */}
-      <circle cx="32" cy="92" r="11" fill={PAL.slateDark} />
-      <circle cx="32" cy="92" r="4.6" fill={PAL.steel} />
-      <circle cx="88" cy="92" r="11" fill={PAL.slateDark} />
-      <circle cx="88" cy="92" r="4.6" fill={PAL.steel} />
-      </Move>
-    </g>
-  ),
+  'w.busje': personenbusje,
 
   // "het gewas": the crop (the plants that grow) — three young plants growing in the soil
-  'w.gewas': () => (
-    <g>
-      <Plant x={32} y={90} h={50} lean={-8} />
-      <Plant x={88} y={90} h={50} lean={8} />
-      <Plant x={60} y={90} h={74} />
-      <path d="M10 104Q10 90 24 88Q60 82 96 88Q110 90 110 104Z" fill={PAL.brown} />
-      <path d="M78 87Q110 90 110 104H88Z" fill="#000" opacity=".15" />
-      <path d="M22 96H32M48 99H58M70 95H82" stroke={PAL.cardDark} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "de rij": the row (of plants) — four equal tomato plants standing in one straight line on
-  // their gutter, side on (the receding row read as two triangles at card size; "het gewas" is
-  // plants of different sizes in a mound of soil)
+  'w.gewas': () => gewas(),
   'w.rij': () => (
     <g>
       <Ground cy={106} rx={52} ry={4} />
@@ -725,28 +492,30 @@ export default {
   // takes the tomato from its stalk on the plant down to her.
   'w.oogsten': () => (
     <g>
-      {/* The plant: a tall stem with leaves and tomatoes */}
-      <path d="M92 8V110" stroke={PAL.greenShade} strokeWidth="4" strokeLinecap="round" />
-      <ellipse cx="102" cy="24" rx="10" ry="5" fill={PAL.green} transform="rotate(30 102 24)" />
-      <ellipse cx="82" cy="40" rx="10" ry="5" fill={PAL.green} transform="rotate(-30 82 40)" />
-      <ellipse cx="102" cy="74" rx="10" ry="5" fill={PAL.greenShade} transform="rotate(30 102 74)" />
-      <Tomato x={100} y={44} r={7} />
-      <Tomato x={98} y={92} r={7} ripe={false} />
-      <path d="M92 54L84 62" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
+      {oogstplant()}
+      {/* On the intro card the tomato hangs on the plant until she takes it */}
+      <Film ms={3000} draw={(t) => <>{t < 0.45 && <Tomato x={95} y={58} r={9} />}</>} />
       {/* Her hand, holding the tomato she just picked, brought down from the plant; her arm from the
           shoulder (6 December 2026) */}
-      <Bust who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 74, y: 98, rotate: 14, scale: 0.6, elbow: [70, 122], move: { kind: 'turn', turn: 25 }, over: <Tomato x={78} y={83} r={9} /> }]} />
+      <Reikt ms={3000} momenten={[[0, {}], [0.4, PLUK], [0.5, PLUK]]} bij={(t) => (t < 0.45 ? { over: undefined } : {})} who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 74, y: 98, rotate: 14, scale: 0.6, elbow: [70, 122], over: <Tomato x={78} y={83} r={9} /> }]} />
     </g>
   ),
 
-  // "sorteren": to sort — two hands (Amina's green sleeves) come down from above, the left one puts a red
-  // tomato into the crate of red ones, the right one a green tomato into the crate of green ones; two
-  // small arrows into the crates.
-  // On the intro card (docs/tekenstijl.md "Beweging", second round) the two hands with their tomatoes
-  // go out from the middle, the red one to the left and the green one to the right, and the arrows come
-  // when they are there.
+  // "sorteren": to sort — Amina stands behind a table with two crates and puts a red tomato with the red
+  // ones and a green tomato with the green ones; two small arrows into the crates.
+  // On the intro card the tomatoes come from the middle to her hands over the right crate.
   'w.sorteren': () => (
     <g>
+      <Film ms={4200} draw={(t) => {
+        // From the heap before her: green to one crate, red to the other, in turn; what she holds she lets go above it
+        const arm = (m: number, k: 1 | -1): FigureArm => { const u = heen(t, m); return [[r1(k * (12 + 4 * u)), r1(-55 - 3.5 * u)], [r1(k * (6 + 18.5 * u)), r1(-43 - 8 * u - 5 * Math.sin(u * Math.PI))]]; };
+        const appel = (m: number, k: 1 | -1) => { const [[x, y]] = [arm(m, k)[1]]; const f = ((t * 2 + m) % 1); const val = t < 1 && f > 0.55 ? ((f - 0.55) * 14) ** 2 : 0; return val < 12 ? <Tomato x={r1(57 + x * 1.03 + 1.3 * k)} y={r1(113 + y * 1.03 + 5 + val)} r={5.5} ripe={k < 0} /> : <></>; };
+        return <>
+          <Figure who="amina" x={57} y={113} s={1.03} step={0} expr="neutral" gaze={[t < 1 ? r1(0.8 * (heen(t, 0) - heen(t, 0.5))) : 0.4, 1]} near={arm(0, 1)} far={arm(0.5, -1)} />
+          {appel(0, 1)}{appel(0.5, -1)}
+        </>;
+      }} />
+      <path d="M2 102H118V108H2Z" fill={PAL.wood} /><path d="M2 108H118V115H2Z" fill={PAL.woodShade} />
       <Crate x={6} y={80} w={44} h={26} color={PAL.blue} shade={PAL.blueShade}>
         <Tomato x={16} y={76} r={6.5} />
         <Tomato x={29} y={76} r={6.5} />
@@ -758,16 +527,8 @@ export default {
         <Tomato x={100} y={76} r={6.5} ripe={false} />
       </Crate>
       <Move kind="show">
-        <path d="M14 52V62M100 52V62" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
-        <path d="M10 59L14 64L18 59M96 59L100 64L104 59" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      </Move>
-      <Move kind="from" dx={20} dy={4}>
-        <Tomato x={30} y={52} r={8} />
-        <Hand pose="hold" x={32} y={26} rotate={172} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
-      </Move>
-      <Move kind="from" dx={-20} dy={4}>
-        <Tomato x={86} y={52} r={8} ripe={false} />
-        <Hand pose="hold" x={84} y={26} rotate={-172} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} mirror />
+        <path d="M12 50V60M102 50V60" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
+        <path d="M8 57L12 62L16 57M98 57L102 62L106 57" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       </Move>
     </g>
   ),
@@ -775,125 +536,18 @@ export default {
   // "de krat": the crate — one plastic harvest crate, a few tomatoes in it
   'w.krat': () => (
     <g>
-      <Ground cy={106} rx={46} ry={4} />
-      <Crate x={14} y={52} w={80} h={52} color={PAL.green} shade={PAL.greenShade}>
-        <Tomato x={36} y={46} r={8} />
-        <Tomato x={54} y={44} r={8} />
-        <Tomato x={72} y={46} r={8} />
-        <Tomato x={88} y={42} r={7} />
-      </Crate>
-      <Shine d="M18 60V94" opacity={0.5} />
+      {kratGroenAchter()}
+      {[[40, 52], [58, 54], [76, 57], [92, 60], [30, 59], [48, 62], [66, 65], [84, 68]].map(([x, y]) => <Tomato key={x} x={x} y={y} r={9.4} />)}
+      {kratGroenVoor()}
     </g>
   ),
 
-  // "de spuitmiddelen": the crop sprays — a can of chemicals with a warning diamond, a drop leaking
-  'w.spuitmiddelen': () => (
-    <g>
-      <Ground cy={106} rx={34} ry={4} />
-      {/* Handle and cap */}
-      <path d="M34 40V26Q34 20 40 20H58" fill="none" stroke={PAL.paperShade} strokeWidth="8" strokeLinecap="round" />
-      <rect x="64" y="14" width="18" height="16" rx="3" fill={PAL.orange} />
-      <rect x="74" y="14" width="8" height="16" rx="3" fill={PAL.orangeShade} />
-      <Shade color={PAL.paperShade} opacity={1} at={[92, 70, 14, 50]}>
-        <path d="M28 40Q28 30 38 30H82Q90 30 90 40V98Q90 104 84 104H34Q28 104 28 98Z" fill={PAL.paper} />
-      </Shade>
-      <path d="M28 96H90V98Q90 104 84 104H34Q28 104 28 98Z" fill={PAL.mist} />
-      {/* Warning diamond */}
-      <rect x="40" y="52" width="38" height="38" rx="4" fill={PAL.red} transform="rotate(45 59 71)" />
-      <rect x="45" y="57" width="28" height="28" rx="2" fill={PAL.white} transform="rotate(45 59 71)" />
-      <ExclaimMark x={59} y={71} size={22} color={PAL.ink} />
-      {/* A drop */}
-      <path d="M102 62Q108 72 108 76A6 6 0 0 1 96 76Q96 72 102 62Z" fill={PAL.leaf} />
-    </g>
-  ),
+  // "de spuitmiddelen": the crop sprays — a can and a bottle with the warning diamond, a plant on the label,
+  // and the jug to measure with
+  'w.spuitmiddelen': spuitmiddel,
 
   // "bespoten": sprayed (with crop sprays) — a plant wet with spray, a warning sign in front of it
-  'w.bespoten': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      {/* Spray mist round the plant */}
-      <ellipse cx="72" cy="52" rx="36" ry="34" fill={PAL.ice} opacity=".28" />
-      <Plant x={72} y={104} h={86} />
-      {[[52, 30], [90, 26], [96, 54], [50, 60], [64, 40], [84, 74], [58, 82], [100, 84]].map(([x, y]) => (
-        <path key={`${x}-${y}`} d={`M${x} ${y - 5}Q${x + 3.4} ${y} ${x + 3.4} ${y + 1.6}A3.4 3.4 0 0 1 ${x - 3.4} ${y + 1.6}Q${x - 3.4} ${y} ${x} ${y - 5}Z`} fill={PAL.sky} />
-      ))}
-      {/* Warning sign on a post */}
-      <rect x="29" y="70" width="5" height="36" rx="2" fill={PAL.steel} />
-      <path d="M31.5 46L52 82H11Z" fill={PAL.red} stroke={PAL.red} strokeWidth="5" strokeLinejoin="round" />
-      <path d="M31.5 56L44 78H19Z" fill={PAL.white} stroke={PAL.white} strokeWidth="2" strokeLinejoin="round" />
-      <ExclaimMark x={31.5} y={70} size={14} color={PAL.ink} />
-    </g>
-  ),
+  'w.bespoten': () => <g>{bespoten()}<Waarschuwing x={32} y={65} s={0.46} /></g>,
+  'w.plukkar': plukkar,
 
-  // "de plukkar": the picking trolley — a trolley with crates, rolling on the heating pipes
-  // Moves: the trolley rolls in along the pipes from the left and stops where it is drawn (once).
-  'w.plukkar': () => (
-    <g>
-      {/* The pipe rails */}
-      <path d="M6 100H114" stroke={PAL.mist} strokeWidth="6" strokeLinecap="round" />
-      <path d="M6 102H114" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
-      <Move kind="from" dx={-36} once>
-      {/* Handle */}
-      <path d="M22 84V30H12" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Crates on the platform */}
-      <Crate x={28} y={58} w={36} h={24} color={PAL.green} shade={PAL.greenShade}>
-        <Tomato x={40} y={54} r={6} />
-        <Tomato x={54} y={54} r={6} />
-      </Crate>
-      <Crate x={68} y={58} w={36} h={24} color={PAL.green} shade={PAL.greenShade} />
-      <Crate x={68} y={34} w={36} h={24} color={PAL.green} shade={PAL.greenShade}>
-        <Tomato x={82} y={30} r={6} />
-        <Tomato x={96} y={30} r={6} />
-      </Crate>
-      {/* Platform and wheels */}
-      <rect x="16" y="82" width="94" height="8" rx="3" fill={PAL.slate} />
-      <rect x="16" y="86" width="94" height="4" rx="2" fill={PAL.slateDark} />
-      {[30, 54, 78, 98].map((x) => <circle key={x} cx={x} cy={94} r="5.4" fill={PAL.slateDark} />)}
-      {[30, 54, 78, 98].map((x) => <circle key={x} cx={x} cy={94} r="2" fill={PAL.steel} />)}
-      </Move>
-    </g>
-  ),
-
-  // "bukken": to bend down — the safe way (the owner's "go on", 5 November 2026; until then Amina
-  // bent over at the waist with straight legs, the way that hurts your back): Amina, seen from the
-  // side, squats with her knees bent and her back straight, and her hand reaches the low plant. On
-  // the intro card (docs/tekenstijl.md "Beweging") she goes down from standing: the figure of
-  // "tillen" (group4) the other way round, each joint bending from straight (Bend).
-  // Once and slowly (going down: it happens once).
-  'w.bukken': () => (
-    <g>
-      <Ground cx={64} cy={105} rx={40} ry={3.5} />
-      <Plant x={90} y={104} h={22} />
-      <Move kind="show" once>
-        <Arrow from={[18, 30]} to={[18, 62]} color={PAL.sky} width={5} head={9} />
-      </Move>
-      {/* Ankle → shin → knee → thigh → hip → back → neck and head; and the arm */}
-      <Bend a={60} at={[52, 100]}>
-        <path d="M52 100L52 80" stroke={TROUSERS} strokeWidth="11" strokeLinecap="round" />
-        <Bend a={-145} at={[52, 80]}>
-          <Bend a={125} at={[52, 60]}>
-            <Bend a={-25} at={[52, 34]}>
-              <path d="M52 26V36" stroke={SKIN.amina[1]} strokeWidth="8" strokeLinecap="round" />
-              <Head who="amina" x={52} y={34.4} s={0.34} expr="neutral" />
-            </Bend>
-            <Shade color={PAL.greenShade} opacity={1} at={[64, 48, 6, 22]}>
-              <rect x="42" y="31" width="20" height="33" rx="9" fill={PAL.green} />
-            </Shade>
-            <Bend a={-70} at={[54, 40]}>
-              <path d="M54 40L54 62" stroke="#357646" strokeWidth="8" strokeLinecap="round" />
-              <circle cx="54" cy="65" r="4.6" fill={SKIN.amina[0]} />
-            </Bend>
-          </Bend>
-        </Bend>
-      </Bend>
-      {/* The thigh once more, on top (the same joints): squatting, it lies in front of the body */}
-      <Bend a={60} at={[52, 100]}>
-        <Bend a={-145} at={[52, 80]}>
-          <path d="M52 80L52 63" stroke={TROUSERS} strokeWidth="12" strokeLinecap="round" />
-        </Bend>
-      </Bend>
-      {/* The shoe stays on the floor */}
-      <rect x="47" y="98" width="20" height="8" rx="4" fill={PAL.slateDark} />
-    </g>
-  ),
 } as Record<string, () => JSX.Element>;

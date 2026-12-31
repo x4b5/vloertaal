@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 const ROWS = [30, 48, 66, 84];
 

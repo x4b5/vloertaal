@@ -1,0 +1,157 @@
+import { prijslabel } from '../echt/dertigste';
+import { zelfscankassa } from '../echt/zesde';
+import { mandjeAchter, mandjeVoor } from '../echt/gangen';
+import { supermarkt } from '../echt/panden';
+import { rijstkom } from '../echt/voedsel';
+import { groente } from '../echt/markt';
+import { fruit } from '../echt/markt';
+import type { JSX } from 'react';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
+import { Coin } from './parts';
+import { brood, kaas, melk } from '../echt/eten';
+import { schoenen } from '../echt/kleding';
+import { kleren, shirt, spijkerbroek, trui } from '../echt/textiel';
+import { sokken } from '../echt/spullen';
+
+/** An apple with its stem and leaf. */
+function Apple({ x, y, r = 10, color = PAL.red, shade = PAL.redShade }: { x: number; y: number; r?: number; color?: string; shade?: string }) {
+  const k = r / 10;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${k})`} strokeLinecap="round">
+      <path d="M0 -7C-4 -11 -11 -9 -11 -1C-11 7 -6 11 0 9.4C6 11 11 7 11 -1C11 -9 4 -11 0 -7Z" fill={color} />
+      <path d="M6 -8.4C10 -7 11 -4 11 -1C11 7 6 11 0 9.4C6 8 8.6 1 6 -8.4Z" fill={shade} />
+      <path d="M0 -7Q0 -11 2 -13" fill="none" stroke={PAL.brown} strokeWidth="2" />
+      <path d="M2 -11Q6 -15 10 -12Q6 -9 2 -11Z" fill={PAL.leaf} />
+    </g>
+  );
+}
+
+/** A milk carton with a blue band and a drop on it. */
+function Carton({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
+      <path d="M0 -46L6 -58H30L36 -46V0H0Z" fill={PAL.paper} stroke={PAL.mist} strokeWidth="1.4" />
+      <path d="M26 -46L30 -58L36 -46V0H26Z" fill={PAL.paperShade} />
+      <rect x="6" y="-64" width="24" height="7" fill={PAL.blue} />
+      <rect x="0" y="-34" width="36" height="24" fill={PAL.blue} />
+      <rect x="26" y="-34" width="10" height="24" fill={PAL.blueShade} />
+      <path d="M15 -31Q21 -22 21 -19A6 6 0 0 1 9 -19Q9 -22 15 -31Z" fill={PAL.white} />
+    </g>
+  );
+}
+
+/** A long loaf standing up out of a bag. */
+const Baguette = ({ x, y, rot = 0 }: { x: number; y: number; rot?: number }) => (
+  <g transform={`rotate(${rot} ${x} ${y})`} strokeLinecap="round">
+    <rect x={x - 6} y={y - 46} width="12" height="50" rx="6" fill={PAL.card} />
+    <path d={`M${x - 3} ${y - 34}L${x + 3} ${y - 38}M${x - 3} ${y - 24}L${x + 3} ${y - 28}M${x - 3} ${y - 14}L${x + 3} ${y - 18}`} stroke={PAL.cardDark} strokeWidth="2.2" />
+  </g>
+);
+
+const mandje = () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {mandjeAchter()}
+      <Apple x={44} y={54} r={10} color={PAL.leaf} shade={PAL.leafShade} />
+      <rect x="58" y="40" width="18" height="24" rx="2" fill={PAL.blue} /><rect x="58" y="47" width="18" height="8" fill={PAL.white} />
+      {mandjeVoor()}
+    </g>
+);
+
+export default {
+  // "het brood": the bread — a brown loaf with two slices cut off, on a board.
+  'w.brood': brood,
+
+  // "de melk": the milk — a carton with a drop on it and a full glass of milk.
+  'w.melk': melk,
+
+  // "de kaas": the cheese — a yellow Dutch cheese wheel with a wedge cut out in front, holes in it.
+  'w.kaas': kaas,
+
+  // "de groente": the vegetables — broccoli, carrots and a pepper side by side.
+  'w.groente': groente,
+
+  // "het fruit": the fruit — a bowl with an apple, bananas, an orange and grapes.
+  'w.fruit': fruit,
+
+  // "de rijst": the rice — a red bowl heaped with white rice, grains on it, two chopsticks across.
+  'w.rijst': () => rijstkom(),
+  'w.supermarkt': () => supermarkt(),
+
+  // "de boodschappen": the groceries — a full paper bag: bread, milk, a carrot and an apple stick out.
+  'w.boodschappen': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={107} rx={40} ry={4} />
+      <Baguette x={38} y={56} rot={-12} />
+      <Carton x={46} y={78} s={0.94} />
+      <path d="M92 26Q88 14 82 12M93 26Q98 14 104 14" stroke={PAL.leafShade} strokeWidth="4" fill="none" />
+      <path d="M86 32Q87 25 93 25Q100 26 99 33L88 66H80Z" fill={PAL.orange} />
+      <Apple x={74} y={53} r={11} />
+      <path d="M22 56L30 60L38 55L46 60L54 55L62 60L70 55L78 60L86 55L98 60L94 107H26Z" fill={PAL.card} />
+      <path d="M84 56L98 60L94 107H80Z" fill={PAL.cardShade} />
+      <path d="M46 70V78Q46 86 58 86T70 78V70" fill="none" stroke={PAL.cardDark} strokeWidth="3.6" />
+    </g>
+  ),
+
+  // "het boodschappenlijstje": the shopping list — a note with little pictures of what to buy, the
+  // first two ticked off, and a pencil.
+  'w.boodschappenlijstje': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <g transform="rotate(-4 56 60)">
+        <rect x="20" y="13" width="66" height="98" rx="3" fill={PAL.yellowShade} />
+        <rect x="20" y="10" width="66" height="98" rx="3" fill={PAL.yellowShine} />
+        <path d="M28 10V17M38 10V17M48 10V17M58 10V17M68 10V17M78 10V17" stroke={PAL.steelDark} strokeWidth="2.6" />
+        {[30, 50, 70, 90].map((y, i) => (
+          <g key={y}>
+            <rect x="27" y={y - 6} width="12" height="12" rx="2" fill={PAL.white} stroke={PAL.steel} strokeWidth="1.8" />
+            {i < 2 && <path d={`M29.6 ${y}L32.6 ${y + 3.4}L39 ${y - 6}`} fill="none" stroke={PAL.ok} strokeWidth="3.4" />}
+            <path d={`M64 ${y}H78`} stroke={PAL.line} strokeWidth="2.6" />
+          </g>
+        ))}
+        <path d="M46 34V27Q44 22 52 22T58 27V34Z" fill={PAL.cardDark} />
+        <Carton x={47} y={59} s={0.27} />
+        <Apple x={52} y={71} r={6.4} />
+        <path d="M46 95L60 88V95Z" fill={PAL.yellow} /><path d="M46 95H60" stroke={PAL.yellowShade} strokeWidth="2" />
+      </g>
+      <g transform="rotate(34 98 74)">
+        <rect x="94" y="42" width="9" height="46" fill={PAL.red} /><rect x="100" y="42" width="3" height="46" fill={PAL.redShade} />
+        <path d="M94 88L98.5 100L103 88Z" fill={PAL.tape} /><path d="M97 95.6L98.5 100L100 95.6Z" fill={PAL.ink} />
+        <rect x="94" y="36" width="9" height="7" rx="2" fill={PAL.silverShade} />
+      </g>
+    </g>
+  ),
+
+  // "het mandje": the shopping basket — a red plastic basket with its two handles up, a few things in it.
+  'w.mandje': mandje,
+
+  // "de zelfscankassa": the self-checkout — a till with a screen and a card reader, a hand moves the
+  // milk over the red light of the scanner.
+  'w.zelfscankassa': () => zelfscankassa(mandje()),
+
+  // "goedkoop": cheap (memory picture) — a price tag with one small coin on it and a green arrow down.
+  'w.goedkoop': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(24 53)">{prijslabel()}</g>
+      <Coin x={57} y={53} r={16} />
+      <Arrow from={[98, 24]} to={[98, 104]} color={PAL.ok} width={11} head={18} />
+    </g>
+  ),
+
+  // "de kleren": the clothes — a rail with a dress, a shirt and trousers on hangers.
+  'w.kleren': kleren,
+
+  // "de broek": the trousers — a pair of jeans, front, with a belt loop, pockets and a button.
+  'w.broek': spijkerbroek,
+
+  // "de trui": the sweater — a warm knitted jumper with a round collar, ribbed cuffs and a pattern.
+  'w.trui': trui,
+
+  // "de schoenen": the shoes — a pair of brown lace-up shoes.
+  'w.schoenen': schoenen,
+
+  // "de sokken": the socks — a pair of striped socks.
+  'w.sokken': sokken,
+
+  // "het shirt": the T-shirt — a plain short-sleeved shirt with a round neck.
+  'w.shirt': shirt,
+} as Record<string, () => JSX.Element>;

@@ -77,6 +77,15 @@ export const be: BeUnit = {
             answer: true,
             why: 'Je hebt recht op uitleg over de gevaren. En over hoe je veilig werkt. Ook als je nieuw bent of interimkracht. Snap je het niet? Vraag het nog een keer.',
           },
+          // Juwelen bij een machine (wens van de eigenaar, 25 december 2026): veiligheidsgewoonte, zonder "Bron".
+          // ⚖️ check: geen ring, ketting of uurwerk bij draaiende machineonderdelen (veiligheidsgewoonte, onderdeel van de risicoanalyse; geen officiële pagina gevonden, nakijken)
+          {
+            kind: 'truefalse',
+            id: 'r.be.l.veilig.1.tf2',
+            statement: 'Bij een draaiende machine mag je een ring of ketting dragen.',
+            answer: false,
+            why: 'Een ring, ketting of oorbel kan blijven haken. Dan trekt de machine je mee. Doe je juwelen af voor je begint, ook je uurwerk. Draag lang haar vast. Op veel werkplekken is dit een vaste regel.',
+          },
           {
             kind: 'whatdo',
             id: 'r.be.l.veilig.1.wd2',

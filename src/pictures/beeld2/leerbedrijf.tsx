@@ -1,5 +1,4 @@
 import type { JSX } from 'react';
-import { Ground } from '../kit';
 import { Hall } from './praktijkopleider';
 
 export default {
@@ -9,7 +8,6 @@ export default {
   // the sign means; "de school" of the same lesson is the red brick school with the clock.
   'w.leerbedrijf': () => (
     <g>
-      <Ground cx={60} cy={105} rx={52} ry={4.5} />
       <Hall sign />
     </g>
   ),

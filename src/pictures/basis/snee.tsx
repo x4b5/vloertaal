@@ -8,7 +8,7 @@ export default {
   'w.snee': () => (
     <g>
       {/* The box-cutter, lying on a slant */}
-      <g transform="rotate(-28 86 92)">
+      <g transform="translate(27 14) scale(.8) rotate(-28 86 92)">
         <path d="M98 84H108L118 96H98Z" fill={PAL.mist} />
         <path d="M98 84H108L111 88H98Z" fill={PAL.white} />
         <path d="M104 84L108 96M110 87L112 96" stroke={PAL.steel} strokeWidth="1.3" />

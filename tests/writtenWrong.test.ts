@@ -65,7 +65,8 @@ describe('in the week plan (simulation with the app\'s own functions)', () => {
     const toBox1 = (runs: typeof now) => mean(runs.map((r) => r.strongToBox1));
     const strongWrong = (runs: typeof now) => mean(runs.map((r) => r.strongWrong));
     expect(toBox1(before)).toBe(strongWrong(before));
-    expect(toBox1(before)).toBeGreaterThan(10);
+    // (9 since 25 December 2026: today's review asks 8 words instead of 10, so there are fewer mistakes.)
+    expect(toBox1(before)).toBeGreaterThan(7);
     expect(toBox1(now)).toBeLessThan(0.25 * strongWrong(now));
     expect(mean(now.map((r) => strongWords(r.cards)))).toBeGreaterThan(mean(before.map((r) => strongWords(r.cards))));
   });

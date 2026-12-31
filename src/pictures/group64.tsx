@@ -1,5 +1,7 @@
+
+import { balk, kubus } from './echt/vakdingen';
 import type { JSX } from 'react';
-import { Ground, PAL, Shine } from './kit';
+import { PAL, Shine } from './kit';
 
 /**
  * Word pictures, group 64 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -23,25 +25,6 @@ import { Ground, PAL, Shine } from './kit';
 
 /** How far a flat piece's depth edge sits below it. */
 const EDGE = 4;
-
-/**
- * A box in the slanted view: the front face (x, y, w, h) and a depth of (dx, -dy) going back to
- * the top right. Top light, front base, right side shade. The faces carry no detail.
- */
-function Solid({ x, y, w, h, dx, dy, top, front, side }: {
-  x: number; y: number; w: number; h: number; dx: number; dy: number; top: string; front: string; side: string;
-}) {
-  const r = x + w;
-  const b = y + h;
-  const join = (fill: string) => ({ fill, stroke: fill, strokeWidth: 2, strokeLinejoin: 'round' as const });
-  return (
-    <g>
-      <polygon points={`${x},${y} ${r},${y} ${r + dx},${y - dy} ${x + dx},${y - dy}`} {...join(top)} />
-      <polygon points={`${r},${y} ${r + dx},${y - dy} ${r + dx},${b - dy} ${r},${b}`} {...join(side)} />
-      <rect x={x} y={y} width={w} height={h} rx="1.5" fill={front} />
-    </g>
-  );
-}
 
 /** A flat triangle piece on its base (points as a polygon string), rounded corners. */
 const tri = (points: string, fill: string) => (
@@ -86,19 +69,8 @@ export default {
   ),
 
   // "de kubus": the cube — a blue block with equal edges in the shallow slanted view.
-  'w.kubus': () => (
-    <g>
-      <Ground cx={64} cy={99} rx={42} ry={4.5} />
-      <Solid x={24} y={44} w={54} h={54} dx={22} dy={17} top={PAL.blueLight} front={PAL.blue} side={PAL.blueShade} />
-      <Shine d="M33 40L42 33" width={3.5} opacity={0.7} />
-    </g>
-  ),
+  'w.kubus': () => kubus(),
 
   // "de balk": the cuboid — a plain yellow box lying on the ground, about twice as long as it is high.
-  'w.balk': () => (
-    <g>
-      <Ground cx={62} cy={81} rx={42} ry={4.5} />
-      <Solid x={17} y={48} w={66} h={32} dx={18} dy={14} top={PAL.yellowLight} front={PAL.yellow} side={PAL.yellowShade} />
-    </g>
-  ),
+  'w.balk': () => balk(),
 } as Record<string, () => JSX.Element>;

@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'کد درست نیست. دوباره کوشش کنید.',
     unlock: 'باز کنید',
     sector: 'کار شما',
-    chooseSector: 'در کجا کار می‌کنید؟',
+    chooseSector: 'در کدام بخش کاری کار می‌کنید؟', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'در کدام کشور کار می‌کنید؟',
     countryHint: 'کلمات و نکته‌های همان کشور را می‌بینید.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'مرور امروز',
     reviewTodayN: 'کلمه‌ها برای تمرین دوباره: {n} · چند دقیقه',
     notSureYet: 'هنوز نمی‌دانم',
+    lifeChoice: 'برای زندگی روزمره یاد می‌گیرم', // nieuw, nalezen
+    homeTitle: 'در کجا زندگی می‌کنید؟',
+    homeHint: 'درس‌های خانه، صحت و پول برای همان جا را می‌بینید.', // nieuw, nalezen
+    borderNote: 'شما در یک کشور زندگی و در کشور دیگری کار می‌کنید. این موضوع شاید برای شما فرق داشته باشد. از GrensInfoPunt مشورهٔ رایگان بگیرید.', // nieuw, nalezen
     sectorLogistics: 'لوجستیک',
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'بلی، به Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'بر اساس بخش‌ها',
     inOrder: 'به ترتیب',
-    searchTopics: 'جستجوی موضوع', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'جستجوی کلمه یا موضوع', // nieuw, nalezen
     searchNone: 'موضوعی با این کلمه نیست.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'درس',
     lessonsUnitOne: 'درس',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'برای یک کلمهٔ نو: چقدر وقت داری که ببینی، گوش کنی و خودت آن را بگویی؟', // nieuw, nalezen
     wordTimeLots: 'وقت زیاد', // nieuw, nalezen
     wordTimeMore: 'وقت بیشتر', // nieuw, nalezen
+    watchAgain: 'دوباره ببینید', // nieuw, nalezen
+    fromEarlier: 'از یک درس قبلی', // nieuw, nalezen
     wordTimeLess: 'وقت کمتر', // nieuw, nalezen
     wordTimeLittle: 'وقت کم', // nieuw, nalezen
     wordTimeSee: 'کلمه ظاهر می‌شود', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'شاباش! نقش‌ها را تبدیل کنید و یک بار دیگر انجام دهید؟', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'نقش‌ها را تبدیل کنید', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'خلاص', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'یک گفتگو', // nieuw, nalezen
+    gesprekIntro: 'گپ طرف مقابل را می‌شنوید. بعد جملهٔ خود را بلند بگویید.', // nieuw, nalezen
+    gesprekAgain: 'یک بار دیگر، از یاد', // nieuw, nalezen
+    gesprekEnd: 'شما یک گفتگوی مکمل به هالندی داشتید!', // nieuw, nalezen
     checkStart: 'این را می‌دانم: آزمون کوتاه', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'این را می‌دانید. این موضوع را تمام‌شده نشانی کنید؟', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'در آن صورت هنوز تصدیق‌نامه ندارید. تصدیق‌نامه را بعد از درس‌ها می‌گیرید.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -508,6 +518,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'درس‌های کوتاه در تیلفون خود، با توضیح به زبان خود. بدون حساب.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'در تیلفون خود باز کنید:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'امروز در کار امتحانش کنید', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    workKeep: 'این جمله را برای وقتی که لازم شد به یاد داشته باشید', // nieuw, nalezen
     briefjeCoach: 'سوال دارید؟ از رهنمای خود بپرسید:', // nieuw, nalezen
     workTryWhen: 'وقتی:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'آنگاه بگویید:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -558,7 +569,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'یک درس یا مرور امروز', // nieuw, nalezen
     infoMore: 'توضیح بیشتر', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'در بارهٔ این نکته‌ها', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'صدا نیست یا صدا اشتباه است؟ تنظیمات تلفون را باز کنید، «تبدیل متن به گفتار» را جستجو کنید و زبان خود را دانلود کنید.', // nieuw, nalezen
     tipsNotChecked: 'هنوز یک متخصص این توضیح را بررسی نکرده است.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'منبع', // nieuw, nalezen
+    sourceUpdated: 'تاریخ تازه‌شدن صفحه: {date}', // nieuw, nalezen
+    sourceChecked: 'بررسی ما: {date}', // nieuw, nalezen
     lawStale: 'تاریخ این توضیح: {month}. برای قوانین تازه، به Juridisch Loket یا Work in NL مراجعه کنید.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'تاریخ این توضیح: {month}. برای قوانین تازه، به justitiehuis یا werk.belgie.be مراجعه کنید.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'بیشتر در بارهٔ Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

@@ -126,6 +126,9 @@ export const be: BeUnit = {
           },
           // ⚖️ check: tussen 2 dagelijkse arbeidsprestaties minstens 11 opeenvolgende uren rust (Arbeidswet 16 maart 1971, art. 38ter §1; werk.belgie.be "rusttijden"; zoekresultaat)
           // ⚖️ check: nachtarbeid = arbeid tussen 20 uur en 6 uur, dus van 8 uur 's avonds tot 6 uur 's ochtends (Arbeidswet art. 35; securex.be "wat zijn de uurgrenzen van nachtarbeid"; zoekresultaat)
+          // ⚖️ check: distributie en e-commerce: voor wie begon vanaf 1 juni 2026 geldt de nachtpremie alleen
+          //   voor werk tussen 23 uur en 6 uur; nachtarbeid zelf blijft 20 tot 6 uur (werk.belgie.be
+          //   "Nachtarbeid", gelezen op 25-12-2026). De app noemt geen jaartal, daarom "pas begonnen".
           // ⚖️ check: een ploegenpremie of nachtpremie staat niet in de wet, maar in een cao van het paritair comité of van het bedrijf (sectorbrochures ACV/ABVV; nakijken; geen bedrag in de les)
           {
             kind: 'rule',
@@ -170,7 +173,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Hij vraagt het aan een vriend uit een andere fabriek.', best: false, feedback: 'Kan. Maar die valt misschien onder een ander paritair comité.' },
               { id: 'c', text: 'Hij denkt: de wet zegt vast hoeveel het is.', best: false, feedback: 'Nee. De premie staat niet in de wet.' },
             ],
-            why: 'Een ploegenpremie is extra loon voor werk in ploegen. Een nachtpremie is extra loon voor werk in de nacht. Hoeveel je krijgt, staat in de afspraken van je paritair comité. Of in de afspraken van je bedrijf. Het nummer van je paritair comité staat op je loonbrief.',
+            why: 'Een ploegenpremie is extra loon voor werk in ploegen. Een nachtpremie is extra loon voor werk in de nacht. Hoeveel je krijgt, staat in de afspraken van je paritair comité. Of in de afspraken van je bedrijf. Ben je pas begonnen in de distributie of e-commerce? Dan krijg je de nachtpremie meestal alleen tussen 23 en 6 uur. Het nummer van je paritair comité staat op je loonbrief.',
           },
           {
             kind: 'whoask',

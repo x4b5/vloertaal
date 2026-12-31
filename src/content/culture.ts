@@ -1,9 +1,12 @@
+import type { HelpPart } from '../lib/helpParts';
+import type { DutchHints } from './tipDutch';
 import type { CultureTip } from './tipTypes';
 import { dataUnit, doUnit, toolsUnit } from './work';
 import { baseTips } from './cultureTipsBase';
 import { workTips } from './workTips';
 import { allRegionTips } from './regio';
-import { beTaalTips, beTipFor, taalBeActive } from './taalBe';
+import { sourcesOf, type Source } from './sources';
+import { beTaalTips, beTipFor, countryOfLesson, taalBeActive, taalBeLesson, tipNlOnly } from './taalBe';
 
 /**
  * "Zo werkt het hier": Dutch workplace customs, norms and values, one per lesson.
@@ -33,10 +36,12 @@ const beforeTime = baseTips.findIndex((t) => t.lessonId === 'l.shift');
  * the English sentences, including the closing advice line (src/content/workTips.ts).
  */
 export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
+  'c.je': [0], // the first lesson: one sentence, the rest behind "Meer uitleg" (BRIEF_TIPS)
   'c.accident': [0, 1, 2, 3], // tell your supervisor; through an agency: tell the agency too; 112 first
   'c.translate': [0, 4, 5, 6, 8], // ask first; ask a person to explain important papers
   'c.understood': [0, 2, 4], // say back: "Dus ik moet eerst …?"
   'c.keeplearning': [0, 4, 5], // colleagues switch to English; ask them to speak Dutch
+  'c.findwork': [0, 1, 2, 3, 4, 5], // read before you sign; the camera of Google Translate (cover your BSN, ask a person too); no money for a job
   'c.cv': [1, 4, 5], // be honest; ask someone to check your Dutch
   'c.interview': [0, 2, 3], // asking questions yourself is normal
   'c.bsn': [0, 5, 6, 9], // ask why they need it; never give your DigiD
@@ -54,6 +59,8 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   'c.rights': [1, 3, 6, 7, 8], // do not sign; get help first
   'c.leave': [0, 1, 2, 4], // ask for leave in time, in writing
   'c.illness': [0, 3, 4, 5], // the company doctor; call when you are better
+  'c.deductions': [1, 4, 7, 8], // on your payslip; transport may not come off the minimum wage (the situation); insured through the agency? ask (the phrase)
+  'c.breaking': [0, 2, 3, 4, 5, 6, 7], // who pays, at work and in your free time; "report it straight away" is the sentence and the situation
   'c.gethelp': [2, 3, 4, 5, 6], // Arbeidsinspectie, 0800-7000, Juridisch Loket, 112
   'c.texting': [0, 1, 2, 5], // the example message (one sentence: quotes are never split); a swap needs the supervisor's yes first
   'c.diploma': [3, 4, 5], // required training is paid working time; ask about courses
@@ -106,7 +113,7 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   'c.meeting': [0, 1, 2, 3, 4], // the werkoverleg; your opinion is welcome; a question is a contribution; wait for your turn, then speak
   // The first three sentences, with one of them split in two or three (short sentences, 8 November 2026).
   'c.warning': [0, 1, 2, 3, 4],
-  'c.gear': [0, 1, 2, 3],
+  'c.gear': [0, 1, 2, 3, 4], // jewellery off at a machine (25 December 2026)
   'c.task': [0, 1, 2, 3],
   'c.details': [0, 1, 2, 3],
 };
@@ -169,6 +176,13 @@ export const TIP_TERMS: Readonly<Record<string, readonly string[]>> = {
   'c.road': ['zelfstandig', 'in loondienst'],
 };
 
+/**
+ * Tips that show only their lead, with the other sentences one tap away under "Meer uitleg": the
+ * very first tip, read after six words of Dutch (the test with a beginner, 23 December 2026: a
+ * slow reader skipped its three sentences).
+ */
+export const BRIEF_TIPS: ReadonlySet<string> = new Set(['c.je']);
+
 /** All tips in course order: the ones above (with the Smart tools tips after "Asking for help" and the Numbers and details tips before "Time and schedule"), then those of the work-and-rights units (src/content/work.ts). */
 export const cultureTips: CultureTip[] = [
   ...baseTips.slice(0, afterHelp),
@@ -180,6 +194,7 @@ export const cultureTips: CultureTip[] = [
 ].map((t) => ({
   ...t,
   ...(TIP_LEADS[t.id] ? { lead: TIP_LEADS[t.id] } : {}),
+  ...(BRIEF_TIPS.has(t.id) ? { brief: true as const } : {}),
   ...(TIP_TERMS[t.id] ? { terms: TIP_TERMS[t.id] } : {}),
 }));
 
@@ -187,7 +202,7 @@ export function tipForLesson(lessonId: string): CultureTip | undefined {
   // In Belgium (the Belgian course on): the Belgian tip of the lesson first (src/content/taalBe);
   // a Belgian lesson ("be.l.council") has only a Belgian tip, in either country.
   const be = beTipFor(lessonId);
-  if (be && (taalBeActive() || lessonId.startsWith('be.'))) return be;
+  if (be && (taalBeLesson(lessonId) || lessonId.startsWith('be.'))) return be;
   // A region's lessons have their own tips (src/content/regio), kept apart from the course's.
   return cultureTips.find((t) => t.lessonId === lessonId) ?? allRegionTips().find((t) => t.lessonId === lessonId);
 }
@@ -201,7 +216,7 @@ export function taalTips(): CultureTip[] {
   if (!taalBeActive()) return cultureTips;
   return cultureTips.flatMap((t) => {
     const twin = beTaalTips.find((b) => b.id === `be.${t.id}`);
-    return twin ? [twin] : [t];
+    return twin && taalBeLesson(t.lessonId) ? [twin] : [t];
   });
 }
 
@@ -214,6 +229,28 @@ export const cultureIds: string[] = baseTips.flatMap((t) => [
   ...t.options.map((o) => o.id),
   t.why.id,
 ]);
+
+/**
+ * The official pages behind a tip or a rule card ("Bron", src/content/sources), for the learner's
+ * country. A tip that says "Dit gaat over Nederland" in Belgium keeps its Dutch pages: that is what
+ * it is about.
+ */
+export function sourcesHere(id: string): Source[] {
+  const tip = cultureTips.find((t) => t.id === id);
+  if (!tip) return sourcesOf(id); // a rule card or a Belgian tip: written for one country
+  return sourcesOf(id, countryOfLesson(tip.lessonId) === 'be' && !tipNlOnly(tip) ? 'be' : 'nl');
+}
+
+let dutch: typeof import('./tipDutch') | undefined;
+/** The list of the Dutch in the tips, in a file of its own; tried again when asked for and not there. */
+const loadDutch = (): Promise<void> => import('./tipDutch').then((m) => { dutch = m; }, () => {});
+void loadDutch();
+
+/** A tip's text cut at its Dutch, for its listen button; undefined (one voice) while the list is not there. */
+export function cutDutch(text: string, hints?: DutchHints): HelpPart[] | undefined {
+  if (!dutch) void loadDutch();
+  return dutch?.cutDutch(text, hints);
+}
 
 /** This file's address: the app loads it apart from the start (src/lib/tips.ts) and keeps it for offline use. */
 export const url: string = import.meta.url;

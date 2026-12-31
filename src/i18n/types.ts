@@ -125,7 +125,7 @@ export const uiEn = {
   byTheme: "By theme",
   inOrder: "In order",
   /* The search bar on "Alle onderwerpen" (src/lib/topicSearch.ts). */
-  searchTopics: "Search a topic",
+  searchTopics: "Search a word or topic",
   searchNone: "No topic with this word.",
   tagSaying: "Saying",
   literally: "Literally:",
@@ -137,7 +137,7 @@ export const uiEn = {
   cultureTipsHint: "How things usually go at a Dutch workplace. Tap a tip to read it again.",
   about: 'About Vloertaal',
   sector: 'Your work',
-  chooseSector: 'Where do you work?',
+  chooseSector: 'What sector do you work in?',
   countryTitle: 'Which country do you work in?',
   countryHint: 'You get the words and tips of that country.',
   onePhoneTitle: 'What you learn is only on this phone.',
@@ -156,6 +156,11 @@ export const uiEn = {
   reviewToday: 'Review today',
   reviewTodayN: 'Words to practise again: {n} · a few minutes',
   notSureYet: 'Not sure yet',
+  /** "In welke sector werk je?": who learns for daily life, not for a job (src/content/sectors.ts LIFE); its country question. */
+  lifeChoice: 'I am learning for daily life',
+  homeTitle: 'Where do you live?',
+  homeHint: 'You get the lessons about housing, health and money for that place.',
+  borderNote: 'You live and work in different countries. For you this can be different. Ask the GrensInfoPunt for free advice.',
   sectorLogistics: 'Logistics',
   sectorConstruction: 'Construction',
   sectorProduction: 'Production',
@@ -410,10 +415,6 @@ export const uiEn = {
   sectorGroupService: 'Service & security',
   sectorGroupBuild: 'Building & technical',
   /* The regions (src/content/regio): Settings › "Waar woon je?" and the Sociale kaart on the Hulp tab. */
-  regionTitle: 'Where do you live?',
-  regionHint: 'Do you live or work in South Limburg? Then you get extra lessons about your region.',
-  regionOther: 'Somewhere else / I’d rather not say',
-  regionNone: 'Not chosen',
   socialMap: 'Where to get help',
   socialMapHint: 'Where to go for what. Tap a row to call or to open the website.',
   socialMapNote: 'General information, not advice. Names, numbers and websites can change.',
@@ -607,6 +608,10 @@ export const uiEn = {
   wordTimeHint: 'For a new word: how much time to look, listen and say it yourself?',
   wordTimeLots: 'Lots of time',
   wordTimeMore: 'More time',
+  /** The button beside a moving picture on a word card: the movement once more, without the sound. */
+  watchAgain: 'Watch again',
+  /** Above a sentence to build that comes from a lesson before this one. */
+  fromEarlier: 'From an earlier lesson',
   wordTimeLess: 'Less time',
   wordTimeLittle: 'Little time',
   wordTimeSee: 'The word appears',
@@ -639,6 +644,11 @@ export const uiEn = {
   samenEnd: 'Well done! Swap roles and do it again?',
   samenSwap: 'Swap roles',
   samenStop: 'Done',
+  /* "Een gesprek" (src/components/Gesprek.tsx): a topic's conversation, the learner says their own lines. */
+  gesprekTitle: 'A conversation',
+  gesprekIntro: 'You hear the other person. Then say your line aloud.',
+  gesprekAgain: 'Once more, from memory',
+  gesprekEnd: 'You had a whole conversation in Dutch!',
   /* "Ik ken dit al: korte check" (src/lib/instapCheck.ts): tick off a first topic after the start test. */
   checkStart: 'I know this: short check',
   checkPassed: 'You know this already. Tick off this topic?',
@@ -671,6 +681,8 @@ export const uiEn = {
   briefjeCoach: 'Questions? Ask your coach:',
   /* "Probeer het vandaag op je werk": one sentence of the lesson on its result (src/components/WorkTry.tsx). */
   workTry: 'Try it at work today',
+  /* The same card with a sentence for a moment that is not every day (TODAY in src/lib/workTry.ts). */
+  workKeep: 'Remember this for when you need it',
   /* "Probeer het vandaag": the if-then plan (src/components/WorkTry.tsx): the moment, then the sentence. */
   workTryWhen: 'When:',
   workTryThen: 'Then say:',
@@ -724,10 +736,16 @@ export const uiEn = {
   /* An ⓘ that opens a side matter in place (src/components/InfoMore.tsx): its label says what is behind it. */
   infoMore: 'More explanation',
   tipsAbout: 'About these tips',
+  voiceTip: 'No sound, or the wrong voice? Open your phone’s settings, search for “text-to-speech” and download your language.',
   /* A tip about rights (src/lib/tipText.ts rightsTipNotes; fase 4, 4 November 2026): not checked by
      an expert yet, and, once the law check is more than 90 days old (src/content/lawAge.ts), its
      month ({month}: "October 2026") and where to find the latest rules (in Belgium: lawStaleBe). */
   tipsNotChecked: 'An expert has not checked this explanation yet.',
+  /* The official page behind a tip or a rule (src/components/SourceNote.tsx): only this word; a tap
+     shows the page, its own date and the day we compared our text with it ({date}: "23 December 2026"). */
+  source: 'Source',
+  sourceUpdated: 'Page updated: {date}',
+  sourceChecked: 'Checked by us: {date}',
   lawStale: 'This explanation is from {month}. For the latest rules, check the Juridisch Loket or Work in NL.',
   lawStaleBe: 'This explanation is from {month}. For the latest rules, check the justitiehuis or werk.belgie.be.',
   aboutMore: 'Read more about Vloertaal',

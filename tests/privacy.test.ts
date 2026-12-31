@@ -4,6 +4,10 @@ import { linkRows } from '../src/lib/linkRows';
 import { PRIVACY_PATH } from '../src/lib/paths';
 import { PRIVACY, PRIVACY_DATE, privacyPage } from '../src/lib/privacyPage';
 import { PAGES, sitemap } from '../src/lib/sitemap';
+import { PRIVACY_SHORT } from '../src/content/privacyShort';
+import { languageMeta } from '../src/i18n/meta';
+import { packText } from '../src/lib/pageTexts';
+import { PRIVACY_SHORT_PAGES, privacyShortPage } from '../src/lib/privacyShortPage';
 import { aboutSection } from '../src/content/about';
 import { uiNl } from '../src/i18n/nl';
 import { proSections } from '../src/content/pro';
@@ -17,12 +21,12 @@ describe('the privacy statement (/privacy/)', () => {
     expect(linkRows()).toContain(`href="${PRIVACY_PATH}"`);
     const html = privacyPage();
     expect(html).toMatch(/<html lang="nl"/);
-    expect(html).toContain('Bijgewerkt op 14 december 2026');
+    expect(html).toContain('Bijgewerkt op 24 december 2026');
   });
 
   it('names what the code sends, and who sees it', () => {
     // src/lib/count.ts and src/lib/errors.ts: GoatCounter, lessons, the test, errors; the switch and DNT.
-    for (const fact of ['GoatCounter', 'geen cookies', 'welke les', 'kwart', 'minuten', 'Niet de uitslag', 'fout', 'Anoniem meetellen', 'Do Not Track', 'Global Privacy Control', 'IP-adres']) {
+    for (const fact of ['GoatCounter', 'geen cookies', 'welke les', 'kwart', 'minuten', 'Niet de uitslag', 'fout', 'Anoniem meetellen', 'Do Not Track', 'Global Privacy Control', 'IP-adres', 'in welk land je bent', 'alleen totalen']) {
       expect(text, fact).toContain(fact);
     }
     // The host, speech on the device, mail and the calendar.
@@ -68,5 +72,25 @@ describe('the privacy statement (/privacy/)', () => {
     expect(aboutSection('a.free').nl.body).toContain('fout');
     expect(uiNl.countHint).toContain('fout');
     expect(readFileSync('src/lib/errors.ts', 'utf8')).toContain("from './count'");
+  });
+});
+
+describe('the short privacy text in every help language (/pl/privacy/ …)', () => {
+  it.each(PRIVACY_SHORT_PAGES.map((p) => [p.code, p] as const))('%s: names the counter, Do Not Track and both authorities, and links to the whole Dutch text', (code, page) => {
+    const html = privacyShortPage(code);
+    expect(html).toContain(`<html lang="${page.tag}" dir="${page.dir}">`);
+    const s = PRIVACY_SHORT[code];
+    for (const fact of ['GoatCounter', 'IP']) expect(s.counter, fact).toContain(fact);
+    expect(s.first).toContain('Do Not Track');
+    for (const fact of ['Autoriteit Persoonsgegevens', 'Gegevensbeschermingsautoriteit']) expect(s.rights, fact).toContain(fact);
+    expect(html).toContain(`href="${PRIVACY_PATH}"`);
+    expect(html).toContain('mailto:hoi@vloertaal.nl');
+    expect(PAGES).toContain(page.path);
+    // The whole statement lists every short version.
+    expect(privacyPage()).toContain(`href="${page.path}"`);
+  });
+
+  it('has the same name on the first screen as on the page (meta.ts, a.free)', () => {
+    for (const l of languageMeta) expect(l.privacy, l.code).toBe(packText(l.code).gloss('a.free'));
   });
 });

@@ -1,3 +1,4 @@
+import { smeltovenLijf } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Glove } from '../gear';
@@ -9,16 +10,11 @@ export default {
   'w.hittekleding': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={66} cy={104} rx={44} ry={4} />
-      {/* The glow of the furnace opening, left */}
-      <path d="M4 104V60Q4 50 14 50H30Q36 50 36 60V104Z" fill={PAL.slate} />
-      <path d="M8 104V74Q8 62 20 62Q32 62 32 74V104Z" fill={PAL.orange} />
-      <path d="M13 104V82Q13 72 20 72Q27 72 27 82V104Z" fill={PAL.yellow} />
-      <path d="M18 104V92Q18 88 20 88Q22 88 22 92V104Z" fill={PAL.yellowShine} />
-      <path d="M14 44q-3 -3 0 -6t0 -6M24 42q-3 -3 0 -6t0 -6" fill="none" stroke={PAL.orange} strokeWidth="3" />
+      {/* The furnace, behind him */}
+      <g transform="translate(-8 47) scale(.55)">{smeltovenLijf()}</g>
       {/* Legs and boots */}
-      <path d="M62 80L60 100M76 80L78 100" stroke={PAL.mist} strokeWidth="11" />
-      <path d="M62 80L60 100" stroke={PAL.paper} strokeWidth="4" opacity=".7" />
-      <path d="M76 80L78 100" stroke={PAL.steel} strokeWidth="11" />
+      <path d="M52 80H71L68 98H51Z" fill={PAL.mist} />
+      <path d="M69 80H88V98H72Z" fill={PAL.steel} />
       {/* Silver boots with a thick dark sole, seen from the front */}
       <path d="M53 92H66V101H51V96Q51 92 53 92Z" fill={PAL.silver} />
       <path d="M62 92H66V101H62Z" fill={PAL.silverShade} />

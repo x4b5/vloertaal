@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "طلب البدء في مكان جديد: نعم، وسؤال عن الوقت.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "خبر توقّف العمل: حسناً، وطلب عمل آخر.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "خبر عن خصم: السؤال هل هو مسموح، والتحقّق.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "السؤال عمّا حدث: الجواب بصدق عمّا وقع، وأنه مكسور.", // nieuw, nalezen
     'c.agencyhome.a.why': "طلب المغادرة قريباً: هذا قصير، وطلب النصيحة أولاً.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "خبر تغيّر الجدول: حسناً، وأي يوم.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -464,6 +465,47 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "السؤال كيف تسير المدرسة: ما يسير جيداً، وما هو صعب.", // nieuw, nalezen
     'c.towork.a.why': "السؤال عن القطاع: العمل التقني، والمهنة السابقة.", // nieuw, nalezen
     'c.passon.a.why': "السؤال هل تغيّر شيء: نعم، يوجد عمل الآن، وكم ساعة.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "سؤال عن البلد الأصلي: البلد، ومكان السكن الآن.", // nieuw, nalezen
+    'c.myfamily.a.why': "سؤال عن الإخوة والأخوات: نعم، وكم العدد.", // nieuw, nalezen
+    'c.together.a.why': "سؤال عن عطلة نهاية الأسبوع: الزيارة، والخبر الجديد.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "سؤال عن الطعام: الجواب، ثم السؤال نفسه.", // nieuw, nalezen
+    'c.supermarket.a.why': "سؤال عن الفاتورة: نعم، وطلب كيس.", // nieuw, nalezen
+    'c.clothes.a.why': "سؤال عن الحاجة إلى مساعدة: نعم، وما المطلوب.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "سؤال عن وقت البداية: الساعة، وطريقة المجيء.", // nieuw, nalezen
+    'c.months1.a.why': "سؤال عن عيد الميلاد: الشهر، ثم السؤال نفسه.", // nieuw, nalezen
+    'c.months2.a.why': "سؤال عن وقت الإجازة: الشهر، والمدة.", // nieuw, nalezen
+    'c.bignumbers.a.why': "سؤال عن العدد: الرقم، وأن العدد مؤكد.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "سؤال عمن هي: ما صلتها بك، واسمها.", // nieuw, nalezen
+    'c.feelings.a.why': "سؤال عن سبب الضحك: ذكر السبب.", // nieuw, nalezen
+    'c.headtotoe.a.why': "سؤال إن كانت مكسورة: لا، لكنها تؤلم.", // nieuw, nalezen
+    'c.howitlooks.a.why': "سؤال إن كانت سميكة بما يكفي: لا، والسبب.", // nieuw, nalezen
+    'c.whatcolour.a.why': "سؤال عن اللون: ذكر اللون.", // nieuw, nalezen
+    'c.daynight.a.why': "سؤال عن الليل: لا، ومتى يكون العمل.", // nieuw, nalezen
+    'c.seasons.a.why': "سؤال عن الشتاء: نعم، ومعلومة أخرى.", // nieuw, nalezen
+    'c.intown.a.why': "سؤال عن المكان: ذكر المكان.", // nieuw, nalezen
+    'c.lunchtime.a.why': "سؤال عن السكر: لا، بطريقة مهذبة.", // nieuw, nalezen
+    'c.freetime.a.why': "سؤال عن الرياضة المفضلة: ذكرها، مع إضافة شيء آخر.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "سؤال عن بداية الأعراض: كم يومًا، وأن الحالة تسوء.", // nieuw, nalezen
+    'c.gpvisit.a.why': "سؤال عن الأدوية: نعم، وكم ومتى.", // nieuw, nalezen
+    'c.pregnancy.a.why': "سؤال عن موعد الولادة: الشهر، وأنه الطفل الأول.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "سؤال عن قائمة الانتظار: نعم، ومنذ متى.", // nieuw, nalezen
+    'c.rentproblem.a.why': "سؤال عن المشكلة: ما هي وأين، مع صور.", // nieuw, nalezen
+    'c.energybill.a.why': "سؤال عن سبب ارتفاع الفاتورة: ذكر السبب.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "طلب استخدام DigiD الخاص بك: لا، لأنه لك وحدك.", // nieuw, nalezen
+    'c.childmoney.a.why': "سؤال عن الدخل: المبلغ غير معروف بالضبط، لذلك يُقدَّر.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "سؤال عن الوضع في البيت: ليس بخير، والرغبة في الحديث.", // nieuw, nalezen
+    'c.safehelp.a.why': "سؤال عن مرافقة شخص: نعم، من الأفضل عدم الذهاب دون مرافق.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "سؤال عن الصوت: إنه تحذير، وما المطلوب الآن.", // nieuw, nalezen
+    'c.emergencykit.a.why': "سؤال عن حقيبة الطوارئ: نعم، وماذا فيها.", // nieuw, nalezen
   },
 };
 

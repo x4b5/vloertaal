@@ -1,5 +1,7 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
-import { Move, PAL, Shine, r1 } from '../kit';
+import { PAL, Shine, r1 } from '../kit';
+import { Drupt } from '../film';
 
 /** The depth axis of the slanted view (as group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -49,7 +51,7 @@ export default {
     return (
       <g strokeLinejoin="round">
         {/* Shadow on the floor, under the footprint */}
-        <path d={quad(iso(-3, -2, 0), iso(w + 3, -2, 0), iso(w + 3, d + 2, 0), iso(-3, d + 2, 0))} fill="#000" opacity="0.14" />
+        <Slag d={quad(iso(-3, -2, 0), iso(w + 3, -2, 0), iso(w + 3, d + 2, 0), iso(-3, d + 2, 0))} />
 
         {/* The pipe across the top, with a bolted flange where it leaks */}
         <rect x="16" y="16" width="88" height="13" rx="3" fill={PAL.steel} />
@@ -72,16 +74,14 @@ export default {
 
         {/* The dark oil on the floor, with a ripple where the drop lands and a gleam */}
         <path d={poolPath()} fill={PAL.slateDark} />
-        <Move kind="show">
-          <ellipse cx={px} cy={py} rx="8" ry="3" fill="none" stroke={PAL.slate} strokeWidth="1.8" />
-        </Move>
+        <ellipse cx={px} cy={py} rx="8" ry="3" fill="none" stroke={PAL.slate} strokeWidth="1.8" />
         <path d={`M${px - 15} ${py + 4}Q${px - 9} ${py + 6.5} ${px - 2} ${py + 6}`} fill="none" stroke={PAL.steel} strokeWidth="1.8" strokeLinecap="round" />
 
         {/* The falling drop, over the tray's inside wall */}
-        <Move kind="drop" dy={-20}>
+        <Drupt at={[DROP_X, 51]} van={14} op={14} kring={(q) => <ellipse cx={px} cy={py} rx={r1(4 + 14 * q)} ry={r1(1.5 + 5 * q)} fill="none" stroke={PAL.steel} strokeWidth="1.6" opacity={r1(1 - q)} />}>
           <path d={`M${DROP_X} 51Q${DROP_X + 6.5} 61 ${DROP_X + 6.5} 65A6.5 6.5 0 0 1 ${DROP_X - 6.5} 65Q${DROP_X - 6.5} 61 ${DROP_X} 51Z`} fill={PAL.slateDark} />
           <path d={`M${DROP_X - 2.8} 65Q${DROP_X - 2.8} 62.5 ${DROP_X - 1} 60.5`} fill="none" stroke={PAL.steel} strokeWidth="1.6" strokeLinecap="round" />
-        </Move>
+        </Drupt>
 
         {/* The right side (shade) and the front of the tray */}
         <path d={quad(iso(w, 0, 0), iso(w, d, 0), iso(w, d, h), iso(w, 0, h))} fill={PAL.yellowShade} />

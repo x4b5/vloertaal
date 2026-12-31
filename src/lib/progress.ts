@@ -1,3 +1,4 @@
+import { STORY_PARTS, type StoryPlace } from './verhaal';
 import { KEYS } from './storageKeys';
 import type { Gender, UiCode } from '../i18n/types';
 import { LANG_CODES } from '../i18n/meta';
@@ -91,14 +92,20 @@ export interface Progress {
   /** "Welke kleur wil je?" was answered in the first run. That page is gone (5 November 2026; the
    *  colour is only in Settings): kept so older saves still read, no longer used. */
   colourAsked?: boolean;
-  /** The learner's sector ('none' = not sure yet); undefined = not asked yet (first run). */
+  /** The learner's sector ('none' = not sure yet, 'life' = daily life, no job); undefined = not asked yet (first run). */
   sector?: SectorChoice;
   /**
-   * "Waar woon je?" in Settings (src/content/regio): a region switches its own lessons on in the
-   * path; 'none' = "Andere plek / zeg ik liever niet". Undefined = not chosen (the same as 'none').
+   * "Waar woon je?" (src/content/regio): a region switches its own lessons on in the
+   * path; 'none' = no region. Undefined = not chosen (the same as 'none').
    * Only on this phone: never sent anywhere, never counted.
    */
   region?: RegionChoice;
+  /**
+   * The country the learner lives in ("Waar woon je?": Nederland, Zuid-Limburg or België): the lessons
+   * about living are that country's (src/content/country.ts homeOf). Undefined = not asked yet.
+   * Only on this phone, as the region.
+   */
+  home?: Country;
   /**
    * "In welk land werk je?" in Settings: 'be' (Vlaanderen) shows that the work rules are about
    * the Netherlands and gives the Belgian help in the Hulp tab (docs/belgie-vlaanderen-plan.md).
@@ -146,8 +153,6 @@ export interface Progress {
   /** The days practised (YYYY-MM-DD, most recent last, the last DAYS_KEEP), for the week row and
    *  the coach card's "days practised in the last 4 weeks". */
   days?: string[];
-  /** The one-time emergency-phrases row on the first lesson's result was shown. */
-  phrasesShown?: boolean;
   /**
    * The other track's own place (src/lib/track.ts), put away while this one is on: its block,
    * its day of "Herhaal vandaag", its one-time pointer. Swapped back when the help language
@@ -184,6 +189,8 @@ export interface Progress {
    * with "Voortgang wissen". Only on this phone. Missing = none yet.
    */
   gelukt?: GeluktEntry[];
+  /** "Het verhaal" (src/lib/verhaal.ts): the parts read, and the day it last came by. Missing = none yet. */
+  story?: StoryPlace;
   /** "Waarom leer jij Nederlands?" (src/lib/reason.ts): the learner's own reasons, as many as fit. On this phone only: not in the backup. */
   reasons?: ReasonId[];
   /** A reason of one's own, typed on the same card (12 December 2026). On this phone only: not in the backup. */
@@ -206,15 +213,14 @@ export interface TrackPlace {
   currentUnit?: string;
   pickedUnit?: string;
   reviewDay?: string;
-  phrasesShown?: boolean;
 }
 
 /** A new help language: when it changes track, this track's place is put away and the other's comes back. */
 export function switchTrack(p: Progress, helpLang: UiCode | null): Progress {
   if (trackOfLang(helpLang) === trackOf(p)) return { ...p, helpLang };
   const back = p.parked ?? {};
-  const away: TrackPlace = { currentUnit: p.currentUnit, pickedUnit: p.pickedUnit, reviewDay: p.reviewDay, phrasesShown: p.phrasesShown };
-  return { ...p, helpLang, currentUnit: back.currentUnit, pickedUnit: back.pickedUnit, reviewDay: back.reviewDay, phrasesShown: back.phrasesShown, parked: away };
+  const away: TrackPlace = { currentUnit: p.currentUnit, pickedUnit: p.pickedUnit, reviewDay: p.reviewDay };
+  return { ...p, helpLang, currentUnit: back.currentUnit, pickedUnit: back.pickedUnit, reviewDay: back.reviewDay, parked: away };
 }
 
 export const emptyProgress: Progress = {
@@ -298,7 +304,7 @@ export function joinGelukt(...lists: (readonly GeluktEntry[] | undefined)[]): Ge
 }
 
 /** The other track's place (switchTrack). */
-const readPlace: Check<TrackPlace> = (v) => (isObject(v) ? { currentUnit: str(v.currentUnit), pickedUnit: str(v.pickedUnit), reviewDay: day(v.reviewDay), phrasesShown: v.phrasesShown === true || undefined } : undefined);
+const readPlace: Check<TrackPlace> = (v) => (isObject(v) ? { currentUnit: str(v.currentUnit), pickedUnit: str(v.pickedUnit), reviewDay: day(v.reviewDay) } : undefined);
 
 /**
  * Every field of Progress with its check (the type asks for one for each field, so a new field
@@ -332,9 +338,10 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   genderAsked: bool,
   colourAsked: bool,
   // Older saves have no sector (asked once after the password).
-  sector: (v) => (v === 'none' || isSectorId(v) ? v : undefined),
+  sector: (v) => (v === 'none' || v === 'life' || isSectorId(v) ? v : undefined),
   region: (v) => (isRegionChoice(v) ? v : undefined),
   country: (v) => (isCountry(v) ? v : undefined),
+  home: (v) => (isCountry(v) ? v : undefined),
   rulesNotice: bool,
   phoneNotice: bool,
   xp: count,
@@ -353,7 +360,6 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   pickedUnit: str,
   // Saved before the practised days were kept: none (the week row then counts the streak back).
   days: (v) => dayList(v, DAYS_KEEP, true),
-  phrasesShown: bool,
   parked: readPlace,
   // The test's results and the pace (added later): kept when they can be read.
   toets: readToets,
@@ -365,6 +371,7 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   speakMet: (v) => (v === true ? true : undefined),
   speakSkips: (v) => (isCount(v) && v >= 1 ? Math.min(SKIPS_KEEP, Math.floor(v)) : undefined),
   gelukt: readGelukt,
+  story: (v) => (isObject(v) && isCount(v.n) && isDay(v.day) ? { n: Math.min(STORY_PARTS, Math.floor(v.n)), day: v.day } : undefined),
   reasons: readReasons,
   reasonOwn: readReasonOwn,
   reasonAsked: (v) => (v === true ? true : undefined),

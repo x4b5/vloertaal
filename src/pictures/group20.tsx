@@ -1,6 +1,14 @@
+import { stopwatch } from './echt/vijftiende';
+import { Munt } from './echt/vast';
+import { Biljet } from './echt/biljet';
+import { papierenTasAchter, papierenTasVoor, uitDeTas } from './echt/bijmensen';
+import { kanLiter } from './echt/werkplaats';
+import { rolmaat } from './echt/dagelijks';
+import { cent } from './echt/klein';
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust } from './bust';
+import { Arrow } from './kitMeer';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Figure } from './bust';
 
 /**
  * Word pictures, group 20 (keyed by word id): the words of "In the shop" (l.checkout) and "Time,
@@ -11,12 +19,6 @@ import { Bust } from './bust';
  */
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
-
-/** A point on a circle, `turns` clockwise from 12 o'clock. */
-const at = (cx: number, cy: number, r: number, turns: number): [number, number] => {
-  const a = turns * 2 * Math.PI - Math.PI / 2;
-  return [r1(cx + Math.cos(a) * r), r1(cy + Math.sin(a) * r)];
-};
 
 /** A red apple centred on (cx, cy), radius r, with a stalk and a leaf. */
 function Apple({ cx, cy, r }: { cx: number; cy: number; r: number }) {
@@ -42,50 +44,22 @@ function Apple({ cx, cy, r }: { cx: number; cy: number; r: number }) {
 }
 
 /** A banknote, centre (cx, cy), w x h, turned `rot` degrees, in a palette colour with a euro sign. */
-function Note({ cx, cy, w, h, rot, color, shade, light }: { cx: number; cy: number; w: number; h: number; rot: number; color: string; shade: string; light: string }) {
-  const x = cx - w / 2;
-  const y = cy - h / 2;
-  const s = h * 0.22;
-  return (
-    <g transform={`rotate(${rot} ${cx} ${cy})`}>
-      <rect x={x + 2} y={y + 3} width={w} height={h} rx="4" fill={shade} />
-      <rect x={x} y={y} width={w} height={h} rx="4" fill={color} />
-      <rect x={x + 5} y={y + 5} width={w - 10} height={h - 10} rx="3" fill="none" stroke={light} strokeWidth="2" opacity=".7" />
-      <circle cx={cx} cy={cy} r={h * 0.3} fill={light} opacity=".55" />
-      {/* the euro sign, as strokes */}
-      <path d={`M${r1(cx + s * 0.75)} ${r1(cy - s * 0.85)}A${r1(s * 1.1)} ${r1(s * 1.1)} 0 1 0 ${r1(cx + s * 0.75)} ${r1(cy + s * 0.85)}`} fill="none" stroke={shade} strokeWidth="3" strokeLinecap="round" />
-      <path d={`M${r1(cx - s * 1.35)} ${r1(cy - s * 0.25)}H${r1(cx + s * 0.1)}M${r1(cx - s * 1.35)} ${r1(cy + s * 0.3)}H${r1(cx)}`} stroke={shade} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A coin lying a little tilted: centre (cx, cy), radius r, `edge` = its visible thickness. */
-function Coin({ cx, cy, r, color, shade, light, edge = 4 }: { cx: number; cy: number; r: number; color: string; shade: string; light: string; edge?: number }) {
-  return (
-    <g>
-      <ellipse cx={cx} cy={cy + edge} rx={r} ry={r * 0.92} fill={shade} />
-      <ellipse cx={cx} cy={cy} rx={r} ry={r * 0.92} fill={color} />
-      <ellipse cx={cx} cy={cy} rx={r * 0.68} ry={r * 0.62} fill="none" stroke={light} strokeWidth={r1(Math.max(1.6, r * 0.12))} opacity=".8" />
-    </g>
-  );
+function Note({ cx, cy, w, rot, color }: { cx: number; cy: number; w: number; h?: number; rot: number; color: string; shade?: string; light?: string }) {
+  return <Biljet cx={cx} cy={cy} w={w} rot={rot} kleur={color === PAL.green ? 'oranje' : 'blauw'} />;
 }
 
 export default {
   // "de klant": the customer — Amina with a full orange shopping bag in her hand.
   'w.klant': () => (
-    <g>
-      <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold />
-      {/* The shopping bag in front of her, full: a baguette and a leek stick out */}
-      <rect x="70" y="40" width="10" height="34" rx="5" fill={PAL.card} transform="rotate(-12 75 57)" />
-      <path d="M78 52L80 46" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-      <path d="M96 34L92 70" stroke={PAL.leaf} strokeWidth="7" strokeLinecap="round" />
-      <path d="M96.5 34L95 46" stroke={PAL.green} strokeWidth="7" strokeLinecap="round" />
-      <path d="M72 66Q74 50 80 50Q86 50 86 66M88 66Q90 50 96 50Q102 50 102 66" fill="none" stroke={PAL.orangeShade} strokeWidth="3.4" strokeLinecap="round" />
-      <Shade color={PAL.orangeShade} opacity={1} at={[112, 88, 9, 30]}>
-        <path d="M66 64H106L110 104Q110 108 106 108H66Q62 108 62 104Z" fill={PAL.orange} />
-      </Shade>
-      <rect x="66" y="64" width="40" height="6" fill={PAL.orangeShade} opacity=".45" />
-      <Shine d="M68 76L67 96" width={3} opacity={0.45} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={62} cy={111} rx={40} ry={3.600} />
+      {/* The full bag hangs by its handles from her hand: a baguette and a leek stick out */}
+      <g transform="translate(70.6 60.3) scale(.56) translate(-85 -48)">
+        {papierenTasAchter()}
+        {uitDeTas()}
+        {papierenTasVoor()}
+      </g>
+      <Figure who="amina" x={50} y={110} s={1.08} step={0.12} near={[[12.8, -57.4], [18.5, -45.5]]} />
     </g>
   ),
 
@@ -133,14 +107,15 @@ export default {
       </Move>
       {/* The card in the hand */}
       <Move kind="from" dx={-22} dy={10}>
-      <g transform="rotate(-18 32 44)">
+      <Hand pose="pinch" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      <g transform="translate(3 8) rotate(-18 32 44)">
         <rect x="12" y="32" width="40" height="26" rx="4" fill={PAL.blueShade} transform="translate(2 2.5)" />
         <rect x="12" y="32" width="40" height="26" rx="4" fill={PAL.blue} />
         <rect x="18" y="40" width="10" height="8" rx="2" fill={PAL.yellow} />
         <path d="M18 53H42" stroke={PAL.blueLight} strokeWidth="2.4" strokeLinecap="round" />
       </g>
       {/* The card between finger and thumb (the kit's pinching hand, 5 December 2026) */}
-      <Hand pose="pinch" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="knijp" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} />
       </Move>
     </g>
   ),
@@ -151,44 +126,14 @@ export default {
       <Ground cx={60} cy={104} rx={40} ry={4} />
       <Note cx={54} cy={48} w={74} h={40} rot={-12} color={PAL.green} shade={PAL.greenShade} light={PAL.lime} />
       <Note cx={64} cy={64} w={74} h={40} rot={6} color={PAL.sky} shade={PAL.skyShade} light={PAL.ice} />
-      <Coin cx={34} cy={92} r={12} color={PAL.yellow} shade={PAL.yellowShade} light={PAL.yellowShine} />
-      <Coin cx={58} cy={95} r={10} color={PAL.mist} shade={PAL.steel} light={PAL.white} />
+      <Munt cx={36} cy={91} r={12} />
+      <Munt cx={57} cy={95} r={9.4} />
     </g>
   ),
 
   // "de minuut": the minute — a stopwatch (button on top) whose hand has gone one small step:
   // a thin slice of the face, nothing like the filled quarter, half or whole of the clocks.
-  'w.minuut': () => {
-    const cx = 60;
-    const cy = 66;
-    const r = 38;
-    const face = r * 0.8;
-    const part = 1 / 12;
-    const [ex, ey] = at(cx, cy, face, part);
-    const [hx, hy] = at(cx, cy, face * 0.9, part);
-    const ticks = Array.from({ length: 12 }, (_, k) => {
-      const [x0, y0] = at(cx, cy, face * (k % 3 === 0 ? 0.72 : 0.82), k / 12);
-      const [x1, y1] = at(cx, cy, face * 0.94, k / 12);
-      return `M${x0} ${y0}L${x1} ${y1}`;
-    });
-    return (
-      <g>
-        {/* crown and the side button */}
-        <rect x="53" y="14" width="14" height="8" rx="3" fill={PAL.red} />
-        <rect x="57" y="20" width="6" height="10" fill={PAL.slateDark} />
-        <rect x="83" y="27" width="10" height="7" rx="2.5" fill={PAL.slateDark} transform="rotate(42 88 30)" />
-        <Shade color={PAL.slateDark} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.slate} />
-        </Shade>
-        <circle cx={cx} cy={cy} r={face} fill={PAL.white} />
-        <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 0 1 ${ex} ${ey}Z`} fill={PAL.yellow} />
-        <path d={ticks.join('')} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        <path d={`M${cx} ${cy}L${hx} ${hy}`} stroke={PAL.red} strokeWidth="3.6" strokeLinecap="round" />
-        <circle cx={cx} cy={cy} r="4" fill={PAL.red} />
-        <Shine d={`M${r1(cx - r * 0.74)} ${r1(cy - r * 0.3)}A${r * 0.8} ${r * 0.8} 0 0 1 ${r1(cx - r * 0.3)} ${r1(cy - r * 0.74)}`} width={3} opacity={0.45} />
-      </g>
-    );
-  },
+  'w.minuut': stopwatch,
 
   // "duren": to last, to take (time) — an hourglass, the sand running from the top to the bottom.
   // On the intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the sand runs: the top sinks, the heap grows (2 s).
@@ -221,6 +166,7 @@ export default {
   ),
 
   // "optellen": to add up — two apples plus one apple, an arrow down, and the three together.
+  // On the intro card the two and the one come down together: three.
   'w.optellen': () => (
     <g>
       <Apple cx={20} cy={30} r={9.5} />
@@ -229,77 +175,25 @@ export default {
       <Apple cx={91} cy={30} r={9.5} />
       <Arrow from={[60, 50]} to={[60, 70]} color={PAL.orange} width={7} head={11} />
       <Ground cx={60} cy={104} rx={40} ry={4} />
-      <Apple cx={36} cy={90} r={12} />
-      <Apple cx={60} cy={90} r={12} />
-      <Apple cx={84} cy={90} r={12} />
+      <Move kind="from" dx={-16} dy={-60} once><Apple cx={36} cy={90} r={12} /></Move>
+      <Move kind="from" dx={-19} dy={-60} once><Apple cx={60} cy={90} r={12} /></Move>
+      <Move kind="from" dx={7} dy={-60} once><Apple cx={84} cy={90} r={12} /></Move>
     </g>
   ),
 
-  // "de cent": the cent — one small copper cent standing in front, its thick rim and its shine, and behind
-  // it a big euro coin (silver ring, gold centre) for the size: the cent is the small one.
-  'w.cent': () => (
-    <g>
-      <Ground cx={62} cy={104} rx={46} ry={4} />
-      {/* The euro behind: its edge, then its face */}
-      <circle cx="46" cy="58" r="36" fill={PAL.steel} />
-      <circle cx="42" cy="56" r="36" fill={PAL.mist} />
-      <circle cx="42" cy="56" r="24" fill={PAL.yellowShade} />
-      <circle cx="42" cy="56" r="21" fill={PAL.yellow} />
-      <Shine d="M16 46Q20 30 34 24" width={3.5} opacity={0.7} />
-      {/* The cent in front: its edge, its face with the raised rim */}
-      <circle cx="84" cy="82" r="20" fill={PAL.clayShade} />
-      <circle cx="81" cy="80" r="20" fill={PAL.clay} />
-      <circle cx="81" cy="80" r="14.5" fill="none" stroke={PAL.clayLight} strokeWidth="3" />
-      <Shine d="M68 76Q70 68 77 65" width={3} opacity={0.6} />
-    </g>
-  ),
+  // "de cent": the cent — two coins with their value on them: 1 cent, copper, in front, and 10 cent
+  // behind it.
+  'w.cent': cent,
 
   // "de liter": the litre — a see-through measuring jug, filled with water up to its top line.
   'w.liter': () => (
     <g>
-      <Ground cx={56} cy={106} rx={32} ry={4} />
-      {/* handle */}
-      <path d="M82 36H92Q100 36 100 46V70Q100 80 90 80H84" fill="none" stroke={PAL.mist} strokeWidth="7" strokeLinecap="round" />
-      {/* jug */}
-      <Shade color={PAL.paperShade} opacity={1} at={[90, 70, 10, 40]}>
-        <path d="M26 22H84L80 102Q80 106 76 106H34Q30 106 30 102L28 34Q22 30 20 24Z" fill="#e3f5ff" />
-      </Shade>
-      {/* water, up to the top line */}
-      <path d="M29.5 44H83L80 102Q80 106 76 106H34Q30 106 30 102Z" fill={PAL.blueLight} />
-      <path d="M72 44H83L80 102Q80 106 76 106H72Z" fill={PAL.blue} opacity=".55" />
-      <path d="M30 44H83" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-      {/* the scale on the side */}
-      <path d="M36 44H48M36 59H43M36 74H48M36 89H43" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-      <path d="M36 30H48" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M33 50V86" width={3} opacity={0.5} />
+      {kanLiter()}
     </g>
   ),
 
   // "de meter": the metre — a yellow tape measure: the round case on the left, the tape pulled
   // out straight to the right (chunky black ticks, a steel hook at its end).
   // On the intro card: the tape is pulled out of its case (once: it is pulled out).
-  'w.meter': () => {
-    const ticks = Array.from({ length: 10 }, (_, i) => `M${54 + i * 5} 70V${i % 2 === 0 ? 80 : 76}`).join('');
-    return (
-      <g>
-        <Ground cx={60} cy={104} rx={48} ry={4} />
-        <Move kind="grow" grow={0.3} once>
-          {/* the tape */}
-          <rect x="44" y="72" width="64" height="17" rx="1.5" fill={PAL.yellowShade} />
-          <rect x="44" y="68" width="64" height="17" rx="1.5" fill={PAL.yellow} />
-          <path d={ticks} stroke={PAL.ink} strokeWidth="2.2" strokeLinecap="round" />
-          {/* the hook at its end */}
-          <rect x="104" y="64" width="6" height="24" rx="1.5" fill={PAL.steel} />
-        </Move>
-        {/* the case */}
-        <Shade color={PAL.yellowShade} opacity={1} at={[62, 66, 10, 40]}>
-          <path d="M12 50Q12 34 28 34H40Q56 34 56 50V88Q56 100 44 100H24Q12 100 12 88Z" fill={PAL.yellow} />
-        </Shade>
-        <circle cx="34" cy="64" r="13" fill={PAL.slate} />
-        <circle cx="34" cy="64" r="5" fill={PAL.steel} />
-        <rect x="18" y="88" width="34" height="8" rx="3" fill={PAL.slateDark} />
-        <Shine d="M17 56Q17 44 25 39" width={3.5} opacity={0.7} color={PAL.yellowShine} />
-      </g>
-    );
-  },
+  'w.meter': rolmaat,
 } as Record<string, () => JSX.Element>;

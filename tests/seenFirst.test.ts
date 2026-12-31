@@ -84,18 +84,18 @@ describe('wrong options come from what the learner has seen', () => {
       const d = l.dialogues![0];
       return chatOptions(d, createRng(seed), 3, l).filter((o) => o.id !== d.reply.id).map((o) => o.nl).sort();
     };
-    const NEAREST = ['Bijna alles. Waar was de kantine ook alweer?', 'Nee, nog een keer graag.'];
+    const NEAREST = ['Ja. Wij helpen ze.', 'Nee, sorry. Ik heb nu geen tijd.', 'Nee, nog een keer graag.'];
     for (let seed = 1; seed <= 20; seed++) {
       // "Hoe heet je?": "Tot morgen!" (seen), then l.understand ("Ik ben nieuw." starts like the answer).
-      // Since 26 November 2026 the nearest one still to come is the reply of l.firstweeks (same unit)
-      // or, as before, of l.understand: one of the two (NEAREST).
+      // Since 24 December 2026 the nearest one still to come is the reply of l.pronouns or
+      // l.haveandbe (same unit) or, as before, of l.understand (NEAREST).
       expect(wrong('l.people', seed)).toContain('Tot morgen!');
       expect(NEAREST).toContain(wrong('l.people', seed).find((x) => x !== 'Tot morgen!'));
-      // "Goedemorgen, waar komt u voor?": "Tot morgen!" (seen; "Ik heet Sara." starts like the answer), then the next lesson's.
+      // "Goedemorgen, waar komt u voor?": "Tot morgen!" (seen; "Ik heet Sara." starts like the answer), then the lesson before or after it.
       expect(wrong('l.arrive', seed)).toContain('Tot morgen!');
       expect(NEAREST).toContain(wrong('l.arrive', seed).find((x) => x !== 'Tot morgen!'));
       // The very first chat: nothing seen yet, so the nearest lessons.
-      expect(wrong('l.hello', seed)).toEqual(['Ik heet Sara.', 'Nee, nog een keer graag.']);
+      expect(wrong('l.hello', seed)).toEqual(['Ik heet Sara.', 'Ja. Wij helpen ze.']);
     }
   });
 });

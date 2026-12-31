@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Codul nu este corect. Încearcă din nou.',
     unlock: 'Deblochează',
     sector: 'Munca ta',
-    chooseSector: 'Unde lucrezi?',
+    chooseSector: 'În ce sector lucrezi?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'În ce țară lucrezi?',
     countryHint: 'Primești cuvintele și sfaturile din acea țară.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Recapitularea de azi',
     reviewTodayN: { one: '{n} cuvânt de repetat · câteva minute', few: '{n} cuvinte de repetat · câteva minute', other: '{n} de cuvinte de repetat · câteva minute' },
     notSureYet: 'Nu știu încă',
+    lifeChoice: 'Învăț pentru viața de zi cu zi', // nieuw, nalezen
+    homeTitle: 'Unde locuiești?',
+    homeHint: 'Primești lecțiile despre locuință, sănătate și bani pentru acel loc.', // nieuw, nalezen
+    borderNote: 'Locuiești și lucrezi în țări diferite. Pentru tine poate fi altfel. Cere un sfat gratuit la GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Logistică',
     sectorConstruction: 'Construcții',
     sectorProduction: 'Producție',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Da, treci la Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Pe teme',
     inOrder: 'În ordine',
-    searchTopics: 'Caută un subiect', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Caută un cuvânt sau un subiect', // nieuw, nalezen
     searchNone: 'Niciun subiect cu acest cuvânt.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'lecție', few: 'lecții', other: 'de lecții' },
     lessonsUnitOne: 'lecție',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'La un cuvânt nou: cât timp să privești, să asculți și să-l spui tu?', // nieuw, nalezen
     wordTimeLots: 'Mult timp', // nieuw, nalezen
     wordTimeMore: 'Mai mult timp', // nieuw, nalezen
+    watchAgain: 'Privește din nou', // nieuw, nalezen
+    fromEarlier: 'Dintr-o lecție anterioară', // nieuw, nalezen
     wordTimeLess: 'Mai puțin timp', // nieuw, nalezen
     wordTimeLittle: 'Puțin timp', // nieuw, nalezen
     wordTimeSee: 'Apare cuvântul', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Bravo! Schimbați rolurile și mai faceți o dată?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Schimbați rolurile', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Gata', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'O conversație', // nieuw, nalezen
+    gesprekIntro: 'Auzi cealaltă persoană. Apoi spune propoziția ta cu voce tare.', // nieuw, nalezen
+    gesprekAgain: 'Încă o dată, din memorie', // nieuw, nalezen
+    gesprekEnd: 'Ai purtat o conversație întreagă în neerlandeză!', // nieuw, nalezen
     checkStart: 'Știu asta: verificare scurtă', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Știi deja asta. Bifezi acest subiect?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'Atunci nu ai încă certificat. Îl primești după lecții.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Lecții scurte pe telefonul tău, cu ajutor în limba ta. Fără cont.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Deschide pe telefon:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Încearcă azi la muncă', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Ține minte propoziția asta pentru când ai nevoie de ea', // nieuw, nalezen
     briefjeCoach: 'Ai întrebări? Întreabă-ți îndrumătorul:', // nieuw, nalezen
     workTryWhen: 'Când:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Atunci spune:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'O lecție sau recapitularea de azi', // nieuw, nalezen
     infoMore: 'Mai multe explicații', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Despre aceste sfaturi', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Nu se aude nimic sau vocea este greșită? Deschide setările telefonului, caută „text în vorbire” și descarcă limba ta.', // nieuw, nalezen
     tipsNotChecked: 'Un expert nu a verificat încă această explicație.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Sursa', // nieuw, nalezen
+    sourceUpdated: 'Pagină actualizată: {date}', // nieuw, nalezen
+    sourceChecked: 'Verificată de noi: {date}', // nieuw, nalezen
     lawStale: 'Data acestei explicații: {month}. Pentru cele mai noi reguli, verifică la Juridisch Loket sau la Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Data acestei explicații: {month}. Pentru cele mai noi reguli, verifică la justitiehuis sau pe werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Citește mai mult despre Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

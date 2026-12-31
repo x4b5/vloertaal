@@ -15,15 +15,15 @@ beforeAll(() => registerRulesCourse(toCourseUnits(rulesUnits)));
 beforeEach(() => setRulesTrack(true));
 afterEach(() => setRulesTrack(null));
 
-const taal: Progress = { ...emptyProgress, onboarded: true, helpLang: 'pl', currentUnit: 'u.pay', reviewDay: '2026-10-29', phrasesShown: true };
+const taal: Progress = { ...emptyProgress, onboarded: true, helpLang: 'pl', currentUnit: 'u.pay', reviewDay: '2026-10-29' };
 
 describe('each track keeps its own place', () => {
   it('to Nederlands and back: the chosen block, the review day and the pointer come back', () => {
     const rules = switchTrack(taal, 'nl');
-    expect(rules).toMatchObject({ helpLang: 'nl', currentUnit: undefined, reviewDay: undefined, phrasesShown: undefined });
+    expect(rules).toMatchObject({ helpLang: 'nl', currentUnit: undefined, reviewDay: undefined });
     const busy = { ...rules, currentUnit: 'r.ziek', reviewDay: '2026-10-28' };
     const back = switchTrack(busy, 'pl');
-    expect(back).toMatchObject({ helpLang: 'pl', currentUnit: 'u.pay', reviewDay: '2026-10-29', phrasesShown: true });
+    expect(back).toMatchObject({ helpLang: 'pl', currentUnit: 'u.pay', reviewDay: '2026-10-29' });
     expect(switchTrack(back, 'nl')).toMatchObject({ currentUnit: 'r.ziek', reviewDay: '2026-10-28' });
   });
 
@@ -46,7 +46,7 @@ describe('each track keeps its own place', () => {
     const store = new Map<string, string>();
     globalThis.localStorage = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k) } as Storage;
     store.set('vloertaal:v1', JSON.stringify(switchTrack(taal, 'nl')));
-    expect(loadProgress().parked).toEqual({ currentUnit: 'u.pay', reviewDay: '2026-10-29', phrasesShown: true });
+    expect(loadProgress().parked).toEqual({ currentUnit: 'u.pay', reviewDay: '2026-10-29' });
     store.set('vloertaal:v1', JSON.stringify({ ...taal, parked: { currentUnit: 3, reviewDay: 'gisteren' } }));
     expect(loadProgress().parked).toEqual({});
   });

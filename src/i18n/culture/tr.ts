@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Hollandacan için özür diler ve işe başlarsın.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Burada amirler soru bekler. Hata yapmaktansa iki kez sormak daha iyidir.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Güvenlik kuralları herkes için',
-    'c.gear.b': 'Baret, ayakkabı ve eldiven kuralları bir öneri değildir: herkes uyar, patron da. İşverenin ihtiyacın olan koruyucu ekipmanı sana ücretsiz vermek zorundadır. Üstüne olmayan ekipman seni iyi korumaz. O yüzden kendi bedenini iste: “Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Baret, ayakkabı ve eldiven kuralları bir öneri değildir: herkes uyar, patron da. Bir makinede çalışmadan önce yüzük, kolye ve küpeleri çıkar: makineye takılabilirler. İşverenin ihtiyacın olan koruyucu ekipmanı sana ücretsiz vermek zorundadır. Üstüne olmayan ekipman seni iyi korumaz. O yüzden kendi bedenini iste: “Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Eldivenlerim yırtıldı. Yenilerini nereden alabilirim?',
     'c.gear.s': 'Eldivenlerin yırtık. Ne yaparsın?',
     'c.gear.o1': 'Amirinden yeni eldiven istersin.',
@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Önce dolabından montunu ve telefonunu alırsın.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'Duman hızla yayılır, o yüzden hemen çıkarsın. Eşyaların bekleyebilir. Toplanma alanında herkesi sayarlar: böylece kimse seni içeride aramak zorunda kalmaz.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Her kazayı bildir',
-    'c.accident.b': 'Her kazayı, küçük olsa bile, amirine veya BHV’er’e (iş yerindeki ilk yardım görevlisine) söyle. Bir ajans üzerinden mi çalışıyorsun? Ajansa da haber ver. Acil durumda önce 112’yi ara. Kazanın olduğu şirket, ciddi bir kazayı Nederlandse Arbeidsinspectie’ye bildirmek zorundadır (ajans üzerinden çalışıyorsan da): biri öldüğünde, kalıcı olarak yaralandığında veya hastanede yatması gerektiğinde. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
+    'c.accident.b': 'Her kazayı, küçük olsa bile, amirine veya BHV’er’e (iş yerindeki ilk yardım görevlisine) söyle. Bir ajans üzerinden mi çalışıyorsun? Ajansa da haber ver. Acil durumda önce 112’yi ara. Kazanın olduğu şirket, ciddi bir kazayı Nederlandse Arbeidsinspectie’ye bildirmek zorundadır (ajans üzerinden çalışıyorsan da): biri öldüğünde, kalıcı olarak yaralandığında veya birkaç saatliğine bile olsa hastanede yatması gerektiğinde. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.', // nieuw, nalezen
     'c.accident.p': 'İş arkadaşım yaralandı. İlk yardım görevlisi nerede?',
     'c.accident.s': 'Bir şey kaldırırken sırtını incitiyorsun. İşini kaybetmekten korkuyorsun. Ne yaparsın?',
     'c.accident.o1': 'Aynı gün amirine bildirirsin.', // nagelezen (2e lezing) // nagelezen AI 22 nov

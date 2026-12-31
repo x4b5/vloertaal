@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Puedo decir que la presión está demasiado alta.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Puedo contar en el relevo lo que ha pasado.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Puedo pedir que alguien me lo enseñe otra vez.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Puedo decir que me tratan de forma diferente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Puedo pedir un plan de pagos.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Puedo decir que no conduzco una carretilla retráctil sin formación.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -244,6 +243,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Puedo cambiar una cita en el ayuntamiento.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Puedo decir en qué sector busco trabajo.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Puedo decir de dónde vengo y dónde vivo.", // nieuw, nalezen
+    'kjn.u.family.2': "Puedo contar algo sobre mi familia.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Puedo preguntar en una tienda dónde está algo.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Puedo pedir otra talla.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Puedo decir qué hora es.", // nieuw, nalezen
+    'kjn.u.clock.2': "Puedo entender una fecha con el día y el mes.", // nieuw, nalezen
+    'kjn.u.clock.3': "Puedo entender números hasta mil.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Sé decir quién es alguien.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Sé decir dónde me duele.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Sé decir cuándo trabajo: de día, por la tarde o de noche.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Sé contar qué me gusta hacer en mi tiempo libre.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Puedo decirle al médico qué me pasa.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Puedo pedir una cita con el médico.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Puedo decir qué está roto en mi casa.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Puedo preguntar si puedo pagar a plazos.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Puedo decir que mis ingresos han cambiado.", // nieuw, nalezen
+    'kjn.u.digid.2': "Puedo decir que no comparto mi código.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Puedo decir que necesito ayuda.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Puedo preguntar si una conversación es secreta.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Puedo preguntar qué dice un aviso.", // nieuw, nalezen
+    'kjn.u.alert.2': "Puedo decir qué hay en un kit de emergencia.", // nieuw, nalezen
   },
 };
 

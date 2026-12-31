@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
 import { Child, ChildHead } from '../child';
+import { VerreArm } from './verrearm';
 
 /** The toddler's place and size, and how much shorter its body is drawn than the kit's toddler. */
 const X = 58;
@@ -26,19 +27,20 @@ export default {
             x={X} y={Y} s={S} age="toddler" skin={SKIN.bram} hair="none"
             top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[PAL.blue, PAL.blueShade]} dungarees shoes={PAL.red}
             expr="joy"
-            far={[[-10, -21.6], [-6.6, -15]]}
-            near={[[10.6, -22], [7, -14.6]]}
+            far={[[-10.4, -21.4], [-5.4, -15.6]]}
+            near={[[12.4, -21.4], [8.4, -15.4]]}
           >
             {/* The ball in its arms */}
             <Shade color={PAL.redShade} opacity={1} at={[9.6, -14, 3.6, 10]}>
-              <circle cx="1.6" cy="-17.4" r="8.4" fill={PAL.red} />
+              <circle cx="1.6" cy="-17.4" r="7" fill={PAL.red} />
             </Shade>
-            <path d="M-6.4 -19.6Q1.6 -14.2 9.6 -19.6" fill="none" stroke={PAL.white} strokeWidth="1.5" />
+            <path d="M-4.9 -19.2Q1.6 -14.8 8.1 -19.2" fill="none" stroke={PAL.white} strokeWidth="1.5" />
             <Shine d="M-3.4 -22.6Q-2 -24.6 0.6 -25" width={1.6} opacity={0.8} />
+            <VerreArm arm={[[-10.4, -21.4], [-5.4, -15.6]]} kleur={SKIN.bram[0]} skin={SKIN.bram} />
           </Child>
         </g>
         {/* The bigger toddler head, low on the shoulders */}
-        <ChildHead x={X} y={neck + 4.6} s={0.38 * S * 1.28} age="toddler" skin={SKIN.bram} hair="short" tone="light" expr="joy" bold neck={false} />
+        <ChildHead x={X} y={neck + 2} s={0.38 * S * 1.04} age="toddler" skin={SKIN.bram} hair="short" tone="light" expr="joy" bold neck={false} />
       </g>
     );
   },

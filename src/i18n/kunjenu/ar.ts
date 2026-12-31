@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "أستطيع أن أقول إن الضغط مرتفع جداً.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "أستطيع أن أحكي عند التسليم ما الذي حدث.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "أستطيع أن أطلب من شخص أن يريني الشيء مرة أخرى.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "أستطيع أن أقول إنني أُعامَل بشكل مختلف.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "أستطيع أن أطلب خطة تقسيط.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "أستطيع أن أقول إنني لا أقود رافعة reachtruck بدون تدريب.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -246,6 +245,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "أستطيع أن أغيّر وقت موعد في البلدية.", // nieuw, nalezen
     'kjn.u.caseworker.2': "أستطيع أن أقول في أي قطاع أبحث عن عمل.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "أستطيع أن أقول من أي بلد أنا وأين أسكن.", // nieuw, nalezen
+    'kjn.u.family.2': "أستطيع أن أحكي شيئًا عن عائلتي.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "أستطيع أن أسأل في المتجر عن مكان شيء.", // nieuw, nalezen
+    'kjn.u.groceries.2': "أستطيع أن أطلب مقاسًا آخر.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "أستطيع أن أقول كم الساعة.", // nieuw, nalezen
+    'kjn.u.clock.2': "أستطيع أن أفهم تاريخًا فيه اليوم والشهر.", // nieuw, nalezen
+    'kjn.u.clock.3': "أستطيع أن أفهم الأرقام حتى الألف.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "أستطيع أن أقول من هو شخص ما.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "أستطيع أن أقول أين الألم.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "أستطيع أن أقول متى أعمل: نهارًا أو بعد الظهر أو ليلًا.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "أستطيع أن أتحدث عما أحب فعله في وقت الفراغ.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "أستطيع أن أقول للطبيب ما المشكلة.", // nieuw, nalezen
+    'kjn.u.doctor.2': "أستطيع أن أطلب موعدًا مع طبيب العائلة.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "أستطيع أن أقول ما المعطل في بيتي.", // nieuw, nalezen
+    'kjn.u.findhome.2': "أستطيع أن أسأل عن الدفع بالتقسيط.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "أستطيع أن أقول إن دخلي تغيّر.", // nieuw, nalezen
+    'kjn.u.digid.2': "أستطيع أن أقول إنني لا أشارك الرمز الخاص بي.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "أستطيع أن أقول إنني أحتاج إلى مساعدة.", // nieuw, nalezen
+    'kjn.u.safehome.2': "أستطيع أن أسأل هل الحديث سري.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "أستطيع أن أسأل ماذا يقول التحذير.", // nieuw, nalezen
+    'kjn.u.alert.2': "أستطيع أن أقول ماذا يوجد في حقيبة الطوارئ.", // nieuw, nalezen
   },
 };
 

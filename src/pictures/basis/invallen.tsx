@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Bust } from '../bust';
-import { CurveArrow, Cross, Move, PAL } from '../kit';
+import { CurveArrow, Cross } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "invallen": to fill in (work for someone who is away) — top left, Bram's head in a grey circle with
@@ -14,7 +15,7 @@ export default {
       <circle cx="30" cy="32" r="21" fill={PAL.paperShade} />
       <circle cx="30" cy="30" r="21" fill={PAL.mist} />
       <g transform="translate(30 31) scale(0.44) translate(-60 -56)" opacity=".8">
-        <CastHead who="bram" expr="neutral" />
+        <Kop who="bram" expr="neutral" />
       </g>
       <Cross x={46} y={47} r={9} />
       {/* The arrow from his place to her */}

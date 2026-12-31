@@ -1,4 +1,5 @@
-import { PAL, Shade, Shine, r1 } from '../kit';
+import { PAL, Shade, r1 } from '../kit';
+import { Auto } from '../echt/voertuigen';
 
 /**
  * Shared parts of the pictures of "Elektrisch, APK en de fiets" (u.evbike, 6 December 2026), so the
@@ -19,32 +20,15 @@ export function CarWheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: numbe
 }
 
 /**
- * The car side on, facing right (the silhouette of "de elektrische auto"), with its head- and
- * taillight and a door line. (0, 0) is the ground line between the wheels' centres: the body runs
- * from x -44 to 46 and up to y -41; the wheels (r 10) are at x -25 and 26. Place it with a transform.
- * `hv` lays the orange high-voltage cable of an electric car along its underside, between the wheels.
+ * The car from its front corner, facing right. (0, 0) is the middle between the wheels, 10 above the
+ * ground; it is about 92 wide and 54 high. Place it with a transform. `hv` lays the orange high-voltage
+ * cable of an electric car along its underside, between the wheels.
  */
-export function Car({ body = PAL.sky, shade = PAL.skyShade, hv = false }: { body?: string; shade?: string; hv?: boolean }) {
+export function Car({ body = PAL.sky, hv = false }: { body?: string; hv?: boolean }) {
   return (
     <g strokeLinejoin="round">
-      <Shade color={shade} opacity={1} at={[52, -20, 22, 40]}>
-        <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={body} />
-      </Shade>
-      <path d="M-20 -24L-11 -35Q-10 -36 -7 -36H1V-24Z" fill={PAL.ice} />
-      <path d="M5 -36H13Q16 -36 18 -34L25 -24H5Z" fill={PAL.ice} />
-      {/* The door line and the handle */}
-      <path d="M3 -23V-5" stroke={shade} strokeWidth="1.4" />
-      <path d="M-6 -19H-1" stroke={shade} strokeWidth="2" strokeLinecap="round" />
-      {/* The taillight and the headlight */}
-      <path d="M-44 -19Q-44 -21 -41 -21.4V-14H-44Z" fill={PAL.red} />
-      <path d="M46 -15Q46 -19 41 -20.6V-15Z" fill={PAL.yellowShine} />
-      {hv && (
-        // The high-voltage cable: orange, along the underside from the battery to the motor
-        <path d="M-17 -1.4H18" stroke={PAL.orange} strokeWidth="3.2" strokeLinecap="round" />
-      )}
-      <CarWheel cx={-25} cy={0} />
-      <CarWheel cx={26} cy={0} />
-      <Shine d="M-36 -18Q-30 -20 -24 -20" width={2.4} opacity={0.6} />
+      <Auto kleur={body} x={1} y={11} s={0.83} />
+      {hv && <path d="M-17 -1L12 5" stroke={PAL.orange} strokeWidth="3.2" strokeLinecap="round" />}
     </g>
   );
 }

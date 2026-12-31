@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Ground, Motion, PAL } from '../kit';
+import { Box, Motion, Ground, PAL } from '../kit';
 
 export default {
   // "uit de hand lopen" (literally: to walk out of the hand): to get out of control (round 8,

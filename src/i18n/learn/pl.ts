@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Pytanie o start w nowym miejscu: tak, i pytanie o godzinę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Wiadomość, że praca się kończy: dobrze, i prośba o inną pracę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Wiadomość o potrąceniu: pytanie, czy to dozwolone, i sprawdzenie.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Pytanie, co się stało: uczciwa odpowiedź, co spadło i że jest zepsute.", // nieuw, nalezen
     'c.agencyhome.a.why': "Polecenie szybkiej wyprowadzki: to krótko, i najpierw rada.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Wiadomość o zmianie w grafiku: zgoda i pytanie o dzień.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -464,6 +465,47 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Pytanie, jak idzie w szkole: co idzie dobrze, a co jest trudne.", // nieuw, nalezen
     'c.towork.a.why': "Pytanie, w jakiej branży: technicznej, i jaki był twój zawód.", // nieuw, nalezen
     'c.passon.a.why': "Pytanie, czy coś się zmieniło: tak, teraz pracujesz, i ile godzin.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Pytają, skąd jesteś: twój kraj i gdzie teraz mieszkasz.", // nieuw, nalezen
+    'c.myfamily.a.why': "Pytają o rodzeństwo: tak, i ile osób.", // nieuw, nalezen
+    'c.together.a.why': "Pytają o twój weekend: kogo odwiedzasz i jaka jest nowina.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Pytają, co jesz: mówisz to i pytasz o to samo.", // nieuw, nalezen
+    'c.supermarket.a.why': "Pytają, czy chcesz paragon: tak, i prosisz o reklamówkę.", // nieuw, nalezen
+    'c.clothes.a.why': "Pytają, czy potrzebujesz pomocy: tak, i czego szukasz.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Pytają, o której zaczynasz: godzina i jak przyjedziesz.", // nieuw, nalezen
+    'c.months1.a.why': "Pytają o twoje urodziny: miesiąc, i pytasz o to samo.", // nieuw, nalezen
+    'c.months2.a.why': "Pytają, kiedy masz urlop: miesiąc i jak długo.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Pytają, ile ich jest: liczba, i że to sprawdzone.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Pytają, kim ona jest: kim jest dla ciebie i jak ma na imię.", // nieuw, nalezen
+    'c.feelings.a.why': "Pytają, dlaczego się śmiejecie: podajesz powód.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Pytają, czy jest złamana: nie, ale mówisz, że boli.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Pytają, czy jest dość gruby: nie, i dlaczego.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Pytają o kolor: mówisz, jaki to kolor.", // nieuw, nalezen
+    'c.daynight.a.why': "Pytają o noc: nie, i kiedy pracujesz.", // nieuw, nalezen
+    'c.seasons.a.why': "Pytają o zimę: tak, i coś jeszcze.", // nieuw, nalezen
+    'c.intown.a.why': "Pytają gdzie: mówisz, w jakim miejscu.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Pytają, czy chcesz cukier: nie, powiedziane grzecznie.", // nieuw, nalezen
+    'c.freetime.a.why': "Pytają o twój sport: mówisz jaki i dodajesz coś jeszcze.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Pytają, od kiedy: ile dni, i że jest coraz gorzej.", // nieuw, nalezen
+    'c.gpvisit.a.why': "Pytają, czy bierzesz leki: tak, ile i kiedy.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Pytają, kiedy urodzi się dziecko: miesiąc, i że to pierwsze.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Pytają, czy jesteś na liście: tak, i od kiedy.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Pytają, jaki jest problem: co widzisz i gdzie, ze zdjęciami.", // nieuw, nalezen
+    'c.energybill.a.why': "Pytają, dlaczego rachunek jest wysoki: podajesz powód.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "Proszą o twoje DigiD: nie, bo jest tylko twoje.", // nieuw, nalezen
+    'c.childmoney.a.why': "Pytają o twój dochód: nie wiesz dokładnie, więc szacujesz.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Pytają, jak jest w domu: niedobrze, i chcesz porozmawiać.", // nieuw, nalezen
+    'c.safehelp.a.why': "Pytają, czy ktoś ma iść z tobą: tak, wolisz iść z kimś.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Pytają, co to za hałas: ostrzeżenie, i co teraz robić.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Pytają o zestaw awaryjny: tak, i co w nim jest.", // nieuw, nalezen
   },
 };
 

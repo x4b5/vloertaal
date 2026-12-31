@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Sparkle } from '../kit';
-import { Bust } from '../bust';
+import { Ground, Move, PAL } from '../kit';
+import { Figure } from '../bust';
 
 /** A cupcake: paper case, pink icing, a cherry. (x, y) is the bottom middle. */
 function Cupcake({ x, y }: { x: number; y: number }) {
@@ -15,23 +15,24 @@ function Cupcake({ x, y }: { x: number; y: number }) {
 }
 
 export default {
-  // "trakteren": to treat (bring something nice for everyone) — Bram, smiling, holds out a tray with four
-  // cupcakes to his colleagues, with sparkles. On the intro card he brings the tray forward (once).
+  // "trakteren": to treat (bring something nice for everyone) — Bram brings a tray with cupcakes to his
+  // colleagues; Amina has one in her hand already. On the intro card he walks up to them with the tray (once).
   'w.trakteren': () => (
     <g>
-      <Bust who="bram" x={60} y={92} scale={0.6} expr="joy" squint />
-      <Move kind="from" dy={20} once>
-        {/* Tray with its rim */}
-        <rect x="12" y="96" width="96" height="10" rx="4" fill={PAL.steel} />
-        <rect x="12" y="94" width="96" height="7" rx="3.5" fill={PAL.mist} />
-        {[26, 48, 70, 92].map((x) => <Cupcake key={x} x={x} y={96} />)}
-        {/* His hands round the tray's ends: a fist round the rim, the thumb in front (hands of 5
-            December 2026, pose "grip"), in his shirt's blue sleeves */}
-        <Hand pose="grip" x={17} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
-        <Hand pose="grip" x={103} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} mirror />
+      <Ground cx={60} cy={108} rx={52} ry={4} />
+      <Move kind="from" dx={-14} once>
+        <Figure who="bram" x={20} y={108} s={0.98} step={0.35} expr="pleased" near={[[1, -58.5], [13, -54]]} far={[[13, -60], [21, -56]]}>
+          <g transform="translate(27 -56)">
+            <path d="M-15 2L-11 -2.500H15L19 2Z" fill={PAL.mist} /><path d="M-15 2H19L18 4.600H-14Z" fill={PAL.steel} />
+            {[-6, 3.500, 13].map((x) => <g key={x} transform={`translate(${x} .6) scale(.44)`}><Cupcake x={0} y={0} /></g>)}
+          </g>
+        </Figure>
       </Move>
-      <Sparkle x={16} y={34} r={7} />
-      <Sparkle x={104} y={30} r={6} />
+      {/* His colleagues: Amina has one already, Henk is next */}
+      <Figure who="henk" x={101} y={105} s={0.95} step={0.2} left expr="pleased" />
+      <Figure who="amina" x={81} y={109} s={0.96} step={0.2} left expr="pleased" near={[[1, -58.500], [11, -64]]}>
+        <g transform="translate(12 -65) scale(.44)"><Cupcake x={0} y={0} /></g>
+      </Figure>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

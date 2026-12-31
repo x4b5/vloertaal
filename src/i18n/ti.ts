@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: { m: 'እቲ ኮድ ቅኑዕ ኣይኮነን። ደጊምካ ፈትን።', f: 'እቲ ኮድ ቅኑዕ ኣይኮነን። ደጊምኪ ፈትኒ።', x: 'እቲ ኮድ ቅኑዕ ኣይኮነን። ደጊምኩም ፈትኑ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     unlock: { m: 'ክፈት', f: 'ክፈቲ', x: 'ክፈቱ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     sector: { m: 'ስራሕካ', f: 'ስራሕኪ', x: 'ስራሕኩም' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    chooseSector: { m: 'ኣበይ ኢኻ ትሰርሕ?', f: 'ኣበይ ኢኺ ትሰርሒ?', x: 'ኣበይ ኢኹም ትሰርሑ?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: { m: 'ኣብ ኣየናይ ዓይነት ስራሕ ኢኻ ትሰርሕ?', f: 'ኣብ ኣየናይ ዓይነት ስራሕ ኢኺ ትሰርሒ?', x: 'ኣብ ኣየናይ ዓይነት ስራሕ ኢኹም ትሰርሑ?' }, // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: { m: 'ኣብ ኣየናይ ሃገር ኢኻ ትሰርሕ?', f: 'ኣብ ኣየናይ ሃገር ኢኺ ትሰርሒ?', x: 'ኣብ ኣየናይ ሃገር ኢኹም ትሰርሑ?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     // nagelezen (2e lezing)
@@ -111,6 +111,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'ናይ ሎሚ ድግግም',
     reviewTodayN: 'ንምድጋም ዘለዋ ቃላት: {n} · ቁሩብ ደቓይቕ',
     notSureYet: 'ገና ኣይፈለጥኩን',
+    lifeChoice: 'ንመዓልታዊ ህይወት እመሃር ኣለኹ', // nieuw, nalezen
+    homeTitle: { m: 'ኣበይ ኢኻ ትነብር?', f: 'ኣበይ ኢኺ ትነብሪ?', x: 'ኣበይ ኢኹም ትነብሩ?' },
+    homeHint: { m: 'ትምህርቲ ብዛዕባ ገዛን ጥዕናን ገንዘብን ናይቲ ቦታ ክትረክብ ኢኻ።', f: 'ትምህርቲ ብዛዕባ ገዛን ጥዕናን ገንዘብን ናይቲ ቦታ ክትረኽቢ ኢኺ።', x: 'ትምህርቲ ብዛዕባ ገዛን ጥዕናን ገንዘብን ናይቲ ቦታ ክትረኽቡ ኢኹም።' }, // nieuw, nalezen
+    borderNote: { m: 'ትነብረሉን ትሰርሓሉን ሃገር ዝተፈላለየ እዩ። እዚ ንዓኻ ዝተፈልየ ክኸውን ይኽእል። ካብ GrensInfoPunt ብነጻ ምኽሪ ሕተት።', f: 'ትነብርሉን ትሰርሕሉን ሃገር ዝተፈላለየ እዩ። እዚ ንዓኺ ዝተፈልየ ክኸውን ይኽእል። ካብ GrensInfoPunt ብነጻ ምኽሪ ሕተቲ።', x: 'ትነብሩሉን ትሰርሑሉን ሃገር ዝተፈላለየ እዩ። እዚ ንዓኹም ዝተፈልየ ክኸውን ይኽእል። ካብ GrensInfoPunt ብነጻ ምኽሪ ሕተቱ።' }, // nieuw, nalezen
     sectorLogistics: 'መኽዘንን መጓዓዝያን',
     sectorConstruction: 'ስራሕ ህንጻ',
     sectorProduction: 'ምፍራይ',
@@ -254,7 +258,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'እወ፡ ናብ Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'ብክፍልታት',
     inOrder: 'ብቕደም ሰዓብ',
-    searchTopics: 'ምድላይ ኣርእስቲ', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'ቃል ወይ ኣርእስቲ ምድላይ', // nieuw, nalezen
     searchNone: 'በዚ ቃል ዝኾነ ኣርእስቲ የለን።', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'ትምህርትታት',
     lessonsUnitOne: 'ትምህርቲ',
@@ -476,6 +480,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'ንሓድሽ ቃል: ክንደይ ግዜ ንምርኣይ፣ ንምስማዕን ንምድጋሙን?', // nieuw, nalezen
     wordTimeLots: 'ብዙሕ ግዜ', // nieuw, nalezen
     wordTimeMore: 'ዝያዳ ግዜ', // nieuw, nalezen
+    watchAgain: { m: 'ደጊምካ ርአ', f: 'ደጊምኪ ርአዪ', x: 'ደጊምኩም ርአዩ' }, // nieuw, nalezen
+    fromEarlier: 'ካብ ዝሓለፈ ትምህርቲ', // nieuw, nalezen
     wordTimeLess: 'ዝወሓደ ግዜ', // nieuw, nalezen
     wordTimeLittle: 'ቁሩብ ግዜ', // nieuw, nalezen
     wordTimeSee: 'እቲ ቃል ይቕልቀል', // nieuw, nalezen
@@ -497,6 +503,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'ጽቡቕ ገይርኩም! ተራ ቀያይሩ እሞ ደጊምኩም ግበሩዎ?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'ተራ ቀያይሩ', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'ወዲእና', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'ዕላል', // nieuw, nalezen
+    gesprekIntro: { m: 'ናይቲ ካልእ ሰብ ትሰምዕ። ድሕሪኡ ምሉእ ሓሳብካ ዓው ኢልካ በል።', f: 'ናይቲ ካልእ ሰብ ትሰምዒ። ድሕሪኡ ምሉእ ሓሳብኪ ዓው ኢልኪ በሊ።', x: 'ናይቲ ካልእ ሰብ ትሰምዑ። ድሕሪኡ ምሉእ ሓሳብኩም ዓው ኢልኩም በሉ።' }, // nieuw, nalezen
+    gesprekAgain: { m: 'ሓደ ግዜ እንደገና፡ ብቃልካ', f: 'ሓደ ግዜ እንደገና፡ ብቃልኪ', x: 'ሓደ ግዜ እንደገና፡ ብቃልኩም' }, // nieuw, nalezen
+    gesprekEnd: { m: 'ምሉእ ዕላል ብሆላንድኛ ጌርካ!', f: 'ምሉእ ዕላል ብሆላንድኛ ጌርኪ!', x: 'ምሉእ ዕላል ብሆላንድኛ ጌርኩም!' }, // nieuw, nalezen
     checkStart: 'እዚ እፈልጦ እየ፡ ሓጺር ፈተና', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: { m: 'እዚ ትፈልጦ ኢኻ። ነዚ ኣርእስቲ ክትምልክቶ ትደሊ ዶ?', f: 'እዚ ትፈልጥዮ ኢኺ። ነዚ ኣርእስቲ ክትምልክትዮ ትደልዪ ዶ?', x: 'እዚ ትፈልጥዎ ኢኹም። ነዚ ኣርእስቲ ክትምልክትዎ ትደልዩ ዶ?' }, // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'ሽዑ ገና ምስክር ወረቐት የለን። ድሕሪ እቶም ትምህርትታት ይመጽእ።', // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'ሓጸርቲ ትምህርትታት ኣብ ተሌፎን፡ ብትግርኛ ሓገዝ። ኣካውንት የለን።', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: { m: 'ኣብ ተሌፎንካ ክፈት:', f: 'ኣብ ተሌፎንኪ ክፈቲ:', x: 'ኣብ ተሌፎንኩም ክፈቱ:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'ሎሚ ኣብ ስራሕካ ፈትኖ', f: 'ሎሚ ኣብ ስራሕኪ ፈትንዮ', x: 'ሎሚ ኣብ ስራሕ ፈትንዎ' }, // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: { m: 'ነዛ ምሉእ ሓሳብ ንዘድልየካ ግዜ ዘክራ', f: 'ነዛ ምሉእ ሓሳብ ንዘድልየኪ ግዜ ዘክርያ', x: 'ነዛ ምሉእ ሓሳብ ንዘድልየኩም ግዜ ዘክርዋ' }, // nieuw, nalezen
     briefjeCoach: 'ሕቶ ኣለካ፧ ንመራሒኻ ሕተት፦', // nieuw, nalezen
     workTryWhen: 'ኩነታት:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: { m: 'ሽዑ በል:', f: 'ሽዑ በሊ:', x: 'ሽዑ በሉ:' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'ሓደ ትምህርቲ ወይ ናይ ሎሚ ድግግም', // nieuw, nalezen
     infoMore: 'ተወሳኺ መብርሂ', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'ብዛዕባ እዞም ምኽርታት', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'ድምጺ የለን ድዩ፡ ወይስ ድምጺ ጌጋ እዩ? ኣብ ቅጥዕታት ተሌፎን “text-to-speech” ምድላይን ቋንቋኹም ምውራድን ይከኣል።', // nieuw, nalezen
     tipsNotChecked: 'እዚ መብርሂ ገና ብክኢላ ኣይተፈተሸን።', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'ምንጪ', // nieuw, nalezen
+    sourceUpdated: 'ገጽ ዝተሓደሰሉ፦ {date}', // nieuw, nalezen
+    sourceChecked: 'ንሕና ዝፈተሽናሉ፦ {date}', // nieuw, nalezen
     lawStale: 'ዕለት እዚ መብርሂ፡ {month}። ዝሓደሱ ሕግታት ኣብ Juridisch Loket ወይ Work in NL ይርከቡ።', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'ዕለት እዚ መብርሂ፡ {month}። ዝሓደሱ ሕግታት ኣብ justitiehuis ወይ werk.belgie.be ይርከቡ።', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'ብዛዕባ Vloertaal ተወሳኺ', // nieuw, nalezen // nagelezen AI 28 nov

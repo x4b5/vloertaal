@@ -1,7 +1,15 @@
+import { Film, Strijkt } from './film';
+import { Armen, Plaats } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
+import { hefbrug } from './echt/vierde';
+import { staafOpBlok, vonken, slijptol } from './echt/klusspul';
+import { rugHoofd, rugLijf } from './echt/achter';
+import { kabel } from './echt/huisraad';
+import { lek } from './echt/schuur';
 import type { JSX } from 'react';
-import { CastHead } from '../components/Characters';
-import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
-import { Bust, StrangerBust } from './bust';
+import { Arrow, Cross } from './kitMeer';
+import { Ground, Hand, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
+import { Bust, StrangerBust, Figure } from './bust';
 
 /**
  * Word pictures, group 26 (keyed by id): words that were "abstract" (picture: false) but are
@@ -23,98 +31,31 @@ import { Bust, StrangerBust } from './bust';
 
 const GOWN = '#4f5e6b';
 
-/**
- * "de rug": Bram seen from behind (no face: the back of his hard hat, the back of his head and
- * his ears), in his hi-vis vest, both hands pressed on the small of his back, elbows out, the
- * sore spot in red between them.
- */
-function BackView() {
-  const skinShade = SKIN.bram[1];
-  /** An arm bent back: upper arm from the shoulder out to the elbow, forearm in to the hand,
-   *  which lies flat on the back beside the sore spot, fingers pointing in. */
-  const arm = (side: 1 | -1) => (
-    <g transform={side === 1 ? undefined : 'translate(120 0) scale(-1 1)'}>
-      <path d="M84 56L101 80L82 92" fill="none" stroke={side === 1 ? PAL.blueShade : PAL.blue} strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
-      {/* 5 December 2026: the kit's flat hand (pose "side"), the back of it on his back, fingers in */}
-      <Hand pose="side" x={83} y={91.4} rotate={-122} scale={0.6} skin={SKIN.bram} sleeve={side === 1 ? [PAL.blueShade, PAL.navy] : [PAL.blue, PAL.blueShade]} arm={12} />
-    </g>
-  );
-  return (
-    <g>
-      {/* Trousers, cut off at the bottom */}
-      <rect x="36" y="94" width="48" height="30" rx="4" fill={PAL.navy} />
-      <path d="M60 100V124" stroke={PAL.navyShade} strokeWidth="2" />
-      {/* Back: the orange vest with its reflective stripes, shade on the right */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[96, 76, 12, 40]}>
-        <path d="M32 64Q32 50 46 48H74Q88 50 88 64L86 100H34Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M46 50V70M74 50V70" stroke={PAL.silver} strokeWidth="4.4" />
-      <rect x="33" y="68" width="54" height="5" fill={PAL.silver} />
-      <rect x="33" y="71.6" width="54" height="1.4" fill={PAL.silverShade} />
-      <rect x="34" y="94" width="52" height="6" rx="2" fill={PAL.slateDark} />
-      {/* The sore spot */}
-      <ellipse cx="60" cy="88" rx="12" ry="8" fill={PAL.redShade} opacity=".8" />
-      {arm(1)}
-      {arm(-1)}
-      {/* Neck with the blue collar, ears, the back of the head and of the hard hat */}
-      <rect x="52" y="36" width="16" height="15" rx="4" fill={skinShade} />
-      <path d="M46 49Q60 44 74 49L72 52Q60 48 48 52Z" fill={PAL.blue} />
-      <circle cx="41" cy="31" r="4.6" fill={skinShade} />
-      <circle cx="79" cy="31" r="4.6" fill={skinShade} />
-      <path d="M42 22H78V30Q78 44 60 44Q42 44 42 30Z" fill={PAL.brown} />
-      <path d="M48 32Q50 38 54 41M60 33V42M72 32Q70 38 66 41" fill="none" stroke={PAL.ink} strokeWidth="1.6" strokeLinecap="round" opacity=".45" />
-      <path d="M38 24C38 11 47 4 60 4C73 4 82 11 82 24Z" fill={PAL.yellow} />
-      <path d="M71 6.6C78 10 82 16 82 24H74C74 16 73.2 10.6 71 6.6Z" fill={PAL.yellowShade} />
-      <rect x="34" y="21" width="52" height="5.4" rx="2" fill={PAL.yellowShade} />
-      <Shine d="M44 17Q46 11 52 8" color={PAL.yellowShine} width={3} opacity={0.9} />
-    </g>
-  );
-}
+/** Bram from behind, both hands rub his sore lower back (src/pictures/echt/achter.tsx). */
+const BackView = () => (
+  <g>
+    {rugLijf()}
+    {[1, -1].map((k) => (
+      <g key={k} transform={k === 1 ? undefined : 'translate(120 0) scale(-1 1)'}>
+        <Film ms={3600} draw={(t) => <g transform={`translate(${r1(1.500 * Math.sin(t * Math.PI * 6))} ${r1(1.600 - 1.600 * Math.cos(t * Math.PI * 6))})`}><Hand pose="side" x={84} y={90} rotate={-118} scale={0.6} skin={SKIN.bram} sleeve={k === 1 ? ['#2a6fb0', '#1b4a78'] : ['#3a86c8', '#26609a']} arm={5} /></g>} />
+      </g>
+    ))}
+    {rugHoofd()}
+  </g>
+);
 
 /**
  * "de buik": Jada from the front, half length, both hands spread on her belly (on the bib of her
  * blue overalls), her face tight with pain, red lines at both sides of the belly.
  */
 function BellyView() {
-  const [skin, skinShade] = SKIN.jada;
   return (
     <g>
-      {/* Yellow shirt, the blue bib of the overalls over the belly, straps */}
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[96, 84, 12, 44]}>
-        <path d="M32 68Q32 52 46 50H74Q88 52 88 68L90 124H30Z" fill="#f0bb22" />
-      </Shade>
-      <path d="M38 72H82L84 124H36Z" fill={PAL.sky} />
-      <path d="M76 72H82L84 124H78Z" fill={PAL.skyShade} />
-      <path d="M43 52L41 74M77 52L79 74" stroke={PAL.sky} strokeWidth="5.5" />
-      <rect x="39" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
-      <rect x="76" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
-      {/* Arms: short sleeves, bare arms down the sides */}
-      {/* 5 December 2026: tapered forearms (no pill shapes) down to the wrists */}
-      <path d={limb([31, 60], [33, 97], 12, 8.6)} fill={skin} />
-      <path d={limb([89, 60], [87, 97], 12, 8.6)} fill={skinShade} />
-      <rect x="24" y="54" width="15" height="18" rx="3.4" fill="#f0bb22" />
-      <rect x="81" y="54" width="15" height="18" rx="3.4" fill={PAL.yellowShade} />
-      {/* Both hands flat on the belly, fingers together pointing in, thumbs up (the kit's "side") */}
-      <Hand pose="side" x={32} y={97} rotate={78} scale={0.56} skin={SKIN.jada} mirror />
-      <Hand pose="side" x={88} y={97} rotate={-78} scale={0.56} skin={SKIN.jada} />
-      {/* Head */}
-      <g transform="translate(60 54) scale(.56) translate(-60 -96)">
-        <CastHead who="jada" emotion="pain" bold />
-      </g>
-      {/* Where it hurts */}
-      <Motion x={20} y={90} dir={180} spread={80} n={3} len={7} gap={6} color={PAL.red} width={3.6} />
-      <Motion x={100} y={90} dir={0} spread={80} n={3} len={7} gap={6} color={PAL.red} width={3.6} />
-    </g>
-  );
-}
-
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.18} fill={PAL.steel} />
+      <Ground cx={58} cy={107} rx={34} ry={3.6} />
+      <Figure who="stranger" trui={[PAL.sky, PAL.skyShade]} x={60} y={106} s={1.02} step={0.1} />
+      {/* Where the belly is */}
+      <circle cx="60" cy="53" r="13" fill="none" stroke={PAL.yellow} strokeWidth="3.6" />
+      <Arrow from={[104, 53]} to={[79, 53]} color={PAL.sky} width={6} head={10} />
     </g>
   );
 }
@@ -130,7 +71,8 @@ export default {
     </g>
   ),
 
-  // "de buik": the belly — Jada from the front, half length, both hands on her belly
+  // "de buik": the belly — a person from the front, a yellow ring round the belly and a blue arrow to
+  // it. No pain.
   'w.buik': () => (
     <g>
       <BellyView />
@@ -147,57 +89,17 @@ export default {
   // "slijpen": to grind — a hand holds an angle grinder; its disc on a metal bar throws sparks
   // On the intro card the grinder runs along the bar to the left, then the sparks.
   'w.slijpen': () => (
-    <g>
-      {/* Metal bar on two blocks */}
-      <Ground cx={46} cy={106} rx={38} ry={3.5} />
-      <rect x="14" y="94" width="10" height="12" rx="2" fill={PAL.cardShade} />
-      <rect x="64" y="94" width="10" height="12" rx="2" fill={PAL.cardShade} />
-      <rect x="8" y="84" width="74" height="12" rx="2" fill={PAL.steel} />
-      <rect x="8" y="91" width="74" height="5" rx="2" fill={PAL.slate} opacity=".45" />
-      <path d="M12 86.5H78" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
-      {/* Sparks flying off to the left */}
-      <Move kind="show">
-        <Motion x={36} y={84} dir={-165} spread={50} n={4} len={11} gap={4} color={PAL.orange} width={3.4} />
-        <Sparkle x={14} y={66} r={6} />
-        <Sparkle x={22} y={52} r={4.5} color={PAL.orangeLight} />
-      </Move>
-      {/* Disc and its guard */}
-      <Move kind="from" dx={24}>
-      <circle cx="44" cy="70" r="15" fill={PAL.slate} />
-      <circle cx="44" cy="70" r="4" fill={PAL.mist} />
-      <path d="M27 66A17 17 0 0 1 61 66H55A11 11 0 0 0 33 66Z" fill={PAL.mist} />
-      {/* Grinder body going right, held by a hand */}
-      <rect x="40" y="62" width="14" height="12" rx="3" fill={PAL.slateDark} />
-      <Shade color={PAL.orangeShade} opacity={1} at={[90, 74, 60, 6]}>
-        <rect x="50" y="56" width="58" height="20" rx="9" fill={PAL.orange} />
-      </Shade>
-      <path d="M96 60V72M101 60V72" stroke={PAL.orangeShade} strokeWidth="1.8" strokeLinecap="round" />
-      <Shine d="M56 60H72" opacity={0.6} />
-      {/* The kit's gripping hand (5 December 2026): the fingers round the body, the thumb over it */}
-      <Hand pose="grip" x={82} y={79} scale={0.86} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
-      </Move>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {staafOpBlok()}
+      <Move kind="show">{vonken()}</Move>
+      <Strijkt zaag n={3} ms={3200} dx={16}>
+        {slijptol()}
+        <Hand pose="grip" x={58} y={53} rotate={172} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={90} />
+        <Hand pose="grip" mirror x={94} y={55} rotate={190} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={90} />
+      </Strijkt>
     </g>
   ),
-
-  // "de kabel": the cable — an orange cable rolled up in a coil, two ends with bare copper wires
-  'w.kabel': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={40} ry={4.5} />
-      {/* One end out of the back of the coil, up and over */}
-      <path d="M86 40Q100 26 98 14" fill="none" stroke={PAL.orangeShade} strokeWidth="8" strokeLinecap="round" />
-      <path d="M96 13L94 6M100 13L102 6" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-      {/* The coil: loops one behind the other */}
-      <ellipse cx="54" cy="64" rx="38" ry="32" fill="none" stroke={PAL.orangeShade} strokeWidth="8" />
-      <ellipse cx="57" cy="66" rx="34" ry="28" fill="none" stroke={PAL.orange} strokeWidth="8" />
-      <ellipse cx="60" cy="68" rx="30" ry="25" fill="none" stroke={PAL.orangeShade} strokeWidth="8" />
-      <ellipse cx="63" cy="70" rx="26" ry="22" fill="none" stroke={PAL.orange} strokeWidth="8" />
-      <Shine d="M30 48Q38 38 52 35" opacity={0.55} />
-      {/* The other end out of the front, to the floor */}
-      <path d="M86 84Q100 98 112 96" fill="none" stroke={PAL.orange} strokeWidth="8" strokeLinecap="round" />
-      <rect x="110" y="93" width="4" height="6" rx="1" fill={PAL.slate} />
-      <path d="M112 93L117 90M113 97L118 99" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
+  'w.kabel': kabel,
 
   // "de stroom": the power, electricity — a big yellow lightning bolt
   'w.stroom': () => (
@@ -213,66 +115,14 @@ export default {
 
   // "de hefbrug": the car lift — a car up on two blue posts, an arrow under it
   // On the intro card: the car goes up on the lift, then the arrow, once and slowly (the car goes up: it happens once).
-  'w.hefbrug': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* Posts with feet */}
-      <rect x="10" y="20" width="10" height="86" rx="2" fill={PAL.blue} />
-      <rect x="16" y="20" width="4" height="86" fill={PAL.blueShade} />
-      <rect x="6" y="100" width="18" height="6" rx="2" fill={PAL.blueShade} />
-      <rect x="100" y="20" width="10" height="86" rx="2" fill={PAL.blue} />
-      <rect x="106" y="20" width="4" height="86" fill={PAL.blueShade} />
-      <rect x="96" y="100" width="18" height="6" rx="2" fill={PAL.blueShade} />
-      {/* On the intro card the arms and the car go up the posts from the floor */}
-      <Move kind="slow" dy={34} once>
-      {/* Lift arms under the car */}
-      <rect x="14" y="58" width="92" height="6" rx="2" fill={PAL.slate} />
-      {/* The car */}
-      <path d="M22 54V46Q22 40 30 39L42 38L52 26Q55 23 60 23H78Q83 23 86 27L94 38L100 40Q104 41 104 46V54Z" fill={PAL.red} stroke={PAL.red} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M84 26L94 38L100 40Q104 41 104 46V54H86Z" fill={PAL.redShade} />
-      <path d="M48 38L56 29Q57 28 60 28H67V38Z" fill={PAL.ice} />
-      <path d="M71 28H78Q80 28 81 30L88 38H71Z" fill={PAL.ice} />
-      <Wheel cx={38} cy={56} r={9} />
-      <Wheel cx={86} cy={56} r={9} />
-      <Shine d="M30 43Q40 41 46 41" opacity={0.6} />
-      </Move>
-      {/* Going up (on the intro card it comes at the end, so it is not over the car going up) */}
-      <Move kind="show">
-        <Arrow from={[60, 100]} to={[60, 72]} color={PAL.sky} width={7} head={12} />
-      </Move>
-    </g>
-  ),
+  'w.hefbrug': hefbrug,
 
   // "lek": flat — a tyre seen from the side, squashed flat at the bottom, a nail in the tread
   // and air hissing out sideways. On the intro card (docs/tekenstijl.md "Beweging", second round,
   // 5 November 2026) the air goes out: the tyre sinks slowly from round onto its flat bottom and
   // the rim comes down with it; the hiss lines come at the end.
   // Once and slowly (a tyre goes flat: it happens once).
-  'w.lek': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={46} ry={4.5} />
-      <Move kind="sag" grow={1.25} once>
-        {/* Tyre: round on top, squashed and bulging wide at the bottom */}
-        <path d="M14 60A40 40 0 0 1 94 60C96 76 104 92 102 98Q100 105 92 105H16Q8 105 6 98C4 92 12 76 14 60Z" fill={PAL.slate} />
-        <path d="M84 30A40 40 0 0 1 94 60C96 76 104 92 102 98Q100 105 92 105H84Z" fill="#000" opacity=".2" />
-        {/* Nail in the side of the tread */}
-        <rect x="92" y="54" width="10" height="4" rx="1.5" fill={PAL.mist} transform="rotate(-10 97 56)" />
-        <rect x="101" y="49" width="4.5" height="13" rx="2" fill={PAL.steel} transform="rotate(-10 103 56)" />
-      </Move>
-      {/* Side wall and rim, sitting low */}
-      <Move kind="slow" dy={-12}>
-        <ellipse cx="54" cy="66" rx="29" ry="28" fill={PAL.slateDark} />
-        <circle cx="54" cy="66" r="21" fill={PAL.mist} />
-        <path d="M54 66V48M54 66L71 60M54 66L64 81M54 66L44 81M54 66L37 60" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-        <circle cx="54" cy="66" r="6" fill={PAL.steel} />
-        <Shine d="M22 44Q30 28 46 22" color={PAL.steel} opacity={0.9} />
-      </Move>
-      {/* Air hissing out to the right */}
-      <Move kind="show">
-        <Motion x={98} y={70} dir={20} spread={60} n={3} len={9} gap={8} color={PAL.sky} width={3.6} />
-      </Move>
-    </g>
-  ),
+  'w.lek': lek,
 
   // "kapot": broken (round 7, 5 December 2026) — a phone everyone knows, its screen cracked from one
   // point near the top in long jagged lines, a chip of glass gone, and a red cross badge on its
@@ -298,13 +148,14 @@ export default {
   ),
 
 
-  // "de rechter": the judge — a man we do not know (the faceless stranger, not one of the cast) in the
+  // "de rechter": the judge — a man we do not know (the stranger, not one of the cast) in the
   // black gown with the white bands (the Dutch judge's toga and bef), behind a table with a case file on
   // it. No gavel: Dutch judges don't use one.
   'w.rechter': () => (
-    <g>
-      <StrangerBust x={60} y={104} scale={0.78} />
-      <g transform="translate(60 104) scale(0.78) translate(-60 -134)">
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="bram" x={52} y={82} k={0.62} kleur={PAL.slateDark}>
+        <StrangerBust x={52} y={82} scale={0.62} />
+        <g transform="translate(52 82) scale(0.62) translate(-60 -134)">
         {/* The gown over his suit, a step lighter than slate, so it keeps its shape on the dark card */}
         <path d="M14 152C14 108 34 97 52 96L60 104L68 96C86 97 106 108 106 152Z" fill={GOWN} stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke" />
         <path d="M22 140C22 120 30 108 42 102" fill="none" stroke={PAL.white} strokeWidth="4" strokeLinecap="round" opacity=".3" />
@@ -313,15 +164,16 @@ export default {
         <path d="M46 99L52 152M74 99L68 152" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" />
         <path d="M53 101H67L66 122Q60 125 54 122Z" fill={PAL.white} />
         <path d="M60 102V123" stroke={PAL.paperShade} strokeWidth="2.2" />
-      </g>
-      {/* The table in front, with the case file on it */}
-      <rect x="8" y="104" width="104" height="18" rx="2" fill={PAL.cardShade} />
-      <rect x="92" y="104" width="20" height="18" rx="2" fill={PAL.cardDark} />
-      <rect x="8" y="102" width="104" height="5" rx="2" fill={PAL.card} />
+        </g>
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(22 28) scale(.75)">
       <rect x="72" y="91" width="38" height="11" rx="2" fill={PAL.paperShade} />
       <path d="M75 94.5H107M75 98.5H107" stroke={PAL.white} strokeWidth="1.8" />
       <rect x="70" y="88" width="40" height="5" rx="1.8" fill={PAL.sky} />
       <rect x="70" y="99" width="40" height="4" rx="1.6" fill={PAL.skyShade} />
+      </g>
+      <Armen who="bram" x={52} k={0.62} y={82} sleeve={[GOWN, PAL.slateDark]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

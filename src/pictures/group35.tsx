@@ -1,5 +1,10 @@
+import { verzamelbord, vluchtman } from './echt/borden';
+import { vluchtweg } from './echt/gangen';
+import { alarmbel } from './echt/eerste';
+import { trap } from './echt/eerste';
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { Figure as CastFigure } from './bust';
 
 /**
@@ -30,9 +35,10 @@ const DIGIT: Readonly<Record<string, string>> = {
   '9': 'M9 -4Q9 4 0 4Q-9 4 -9 -4.5Q-9 -13 0 -13Q9 -13 9 -4V3Q9 13 0 13Q-5 13 -8 10',
 };
 
-/** A yellow label with a number in big dark digits (two digits). */
-function NumberLabel({ digits }: { digits: string }) {
-  const gap = 34;
+/** A yellow label with a number in big dark digits (two digits; three or four a little smaller). */
+export function NumberLabel({ digits }: { digits: string }) {
+  const gap = [34, 34, 34, 29, 22][digits.length] ?? 34;
+  const size = [1.55, 1.55, 1.55, 1.3, 0.98][digits.length] ?? 1.55;
   const x0 = 60 - ((digits.length - 1) * gap) / 2;
   return (
     <g>
@@ -44,7 +50,7 @@ function NumberLabel({ digits }: { digits: string }) {
         <path
           key={i}
           d={DIGIT[d]}
-          transform={`translate(${x0 + i * gap} 61) scale(1.55)`}
+          transform={`translate(${x0 + i * gap} 61) scale(${size})`}
           fill="none"
           stroke={PAL.ink}
           strokeWidth="5.2"
@@ -53,16 +59,6 @@ function NumberLabel({ digits }: { digits: string }) {
         />
       ))}
       <Shine d="M20 46Q20 38 28 38" color={PAL.yellowShine} width={4} opacity={0.9} />
-    </g>
-  );
-}
-
-/** One person on a sign, seen from the front: a head and round shoulders, in white. */
-function Figure({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`} fill={PAL.white}>
-      <circle cx="0" cy="-15" r="5.5" />
-      <path d="M-8 12V-1Q-8 -7 0 -7Q8 -7 8 -1V12Z" />
     </g>
   );
 }
@@ -111,78 +107,25 @@ export default {
 
   // "het alarm": the fire alarm — a red alarm bell on its bracket, ringing (curved lines on both
   // sides). Red and on a wall, so it is not the blue bike bell of "de bel".
-  'w.alarm': () => (
-    <g>
-      <rect x="54" y="14" width="12" height="24" rx="3" fill={PAL.slate} />
-      <rect x="44" y="12" width="32" height="8" rx="4" fill={PAL.steel} />
-      <circle cx="60" cy="92" r="7" fill={PAL.slate} />
-      <Shade color={PAL.redShade} opacity={1} at={[90, 62, 14, 34]}>
-        <path d="M30 82Q30 34 60 34Q90 34 90 82Z" fill={PAL.red} />
-      </Shade>
-      <rect x="24" y="78" width="72" height="10" rx="5" fill={PAL.redShade} />
-      <Shine d="M38 70Q38 50 52 42" width={4.5} opacity={0.65} />
-      <path d="M22 48Q14 60 22 72M14 40Q4 60 14 80M98 48Q106 60 98 72M106 40Q116 60 106 80" fill="none" stroke={PAL.red} strokeWidth="4.2" strokeLinecap="round" />
-    </g>
-  ),
+  'w.alarm': alarmbel,
 
   // "de vluchtroute": the escape route (style B, 2 December 2026) — a green route marked on the floor,
   // with white arrows, that turns and runs to an open door with the green exit sign over it. A
   // straight band with a square turn, no rounded tube. (The emergency exit itself is the green sign of
   // group3; "ontruimen" is the people going out.)
-  'w.vluchtroute': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The wall with the open door and its frame */}
-      <Shade color={PAL.steel} opacity={0.45} at={[112, 56, 8, 44]}>
-        <rect x="80" y="14" width="30" height="80" rx="1.5" fill={PAL.mist} />
-      </Shade>
-      <rect x="86" y="36" width="20" height="58" rx="1" fill={PAL.slate} />
-      <path d="M86 36L78 40V92L86 94Z" fill={PAL.paperShade} />
-      {/* The green exit sign over the door: an arrow into a doorway */}
-      <rect x="84" y="18" width="24" height="13" rx="1.5" fill={PAL.ok} />
-      <path d="M88 24.5H96" stroke={PAL.white} strokeWidth="2.6" />
-      <path d="M95 21L99 24.5L95 28Z" fill={PAL.white} stroke={PAL.white} strokeWidth="1.2" />
-      <path d="M101 28V21H105V28" fill="none" stroke={PAL.white} strokeWidth="1.8" />
-      {/* The route on the floor: up from the bottom, then right to the door */}
-      <path d="M18 108V66Q18 62 22 62H86V80H38V108Z" fill={PAL.okShade} transform="translate(0 3)" />
-      <path d="M18 108V66Q18 62 22 62H86V80H38V108Z" fill={PAL.ok} />
-      <g fill="none" stroke={PAL.white} strokeWidth="4.4">
-        <path d="M22 99L28 93L34 99" />
-        <path d="M22 84L28 78L34 84" />
-        <path d="M48 65L54 71L48 77" />
-        <path d="M64 65L70 71L64 77" />
-      </g>
-    </g>
-  ),
+  'w.vluchtroute': () => vluchtweg(),
 
   // "de trap": the stairs — grey steps going up to the right, yellow edges, a handrail.
-  'w.trap': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      <path d="M22 67V92M92 15V36" stroke={PAL.steel} strokeWidth="3.6" strokeLinecap="round" />
-      <path d="M18 70L96 12" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={0.5} at={[114, 72, 20, 60]}>
-        <path d="M12 106V92H31V78H50V64H69V50H88V36H108V106Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M12 92H31M31 78H50M50 64H69M69 50H88M88 36H108" stroke={PAL.yellow} strokeWidth="4.5" strokeLinecap="round" />
-    </g>
-  ),
+  'w.trap': trap,
 
   // "de verzamelplaats": the assembly point — the green sign of ISO 7010 (E007) on its post: people
   // standing together in the middle, white arrows from the corners pointing at them. The safety green
   // of the other green signs (style B: PAL.ok, small corners).
   'w.verzamelplaats': () => (
     <g>
-      <Ground cx={60} cy={106} rx={20} ry={3.5} />
-      <rect x="56" y="76" width="8" height="30" rx="2" fill={PAL.steel} />
-      <rect x="16" y="18" width="88" height="62" rx="3" fill={PAL.okShade} />
-      <rect x="16" y="14" width="88" height="62" rx="3" fill={PAL.ok} />
-      <Figure x={46} y={54} s={0.9} />
-      <Figure x={60} y={52} />
-      <Figure x={74} y={54} s={0.9} />
-      <Arrow from={[24, 21]} to={[33, 30]} color={PAL.white} width={3.6} head={6} />
-      <Arrow from={[96, 21]} to={[87, 30]} color={PAL.white} width={3.6} head={6} />
-      <Arrow from={[24, 69]} to={[33, 60]} color={PAL.white} width={3.6} head={6} />
-      <Arrow from={[96, 69]} to={[87, 60]} color={PAL.white} width={3.6} head={6} />
+      <Ground cx={60} cy={108} rx={24} ry={3.5} />
+      <rect x="57" y="78" width="6" height="30" rx="2" fill={PAL.steel} />
+      {verzamelbord(24, 6)}
     </g>
   ),
 
@@ -202,15 +145,14 @@ export default {
       <rect x="10" y="8" width="100" height="26" rx="2" fill={PAL.okShade} transform="translate(0 2.5)" />
       <rect x="10" y="8" width="100" height="26" rx="2" fill={PAL.ok} />
       <Arrow from={[22, 21]} to={[74, 21]} color={PAL.white} width={6} head={11} />
-      <rect x="82" y="12" width="20" height="18" rx="1" fill="none" stroke={PAL.white} strokeWidth="3" />
-      <rect x="85" y="15" width="7" height="12" fill={PAL.white} />
+      {vluchtman(81, 8.4, 0.16)}
       <Move kind="show" once>
         <Motion x={14} y={70} dir={180} spread={24} n={2} len={8} gap={4} color={PAL.line} width={3} />
       </Move>
       <Move kind="from" dx={-46}>
-        <CastFigure who="jada" x={30} y={104} s={0.62} step={0.9} />
-        <CastFigure who="amina" x={52} y={104} s={0.62} step={0.9} />
-        <CastFigure who="bram" x={74} y={104} s={0.62} step={0.9} />
+        <CastFigure who="jada" x={27} y={104} s={0.62} step={0.9} near={[[13, -59], [13.6, -64]]} far={[[-12, -60], [-13, -48.6]]} />
+        <CastFigure who="amina" x={51} y={104} s={0.62} step={0.9} near={[[13, -59], [13.6, -64]]} far={[[-12, -60], [-13, -48.6]]} />
+        <CastFigure who="bram" x={75} y={104} s={0.62} step={0.9} near={[[13, -59], [13.6, -64]]} far={[[-12, -60], [-13, -48.6]]} />
       </Move>
     </g>
   ),

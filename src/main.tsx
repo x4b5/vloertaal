@@ -14,6 +14,7 @@ import { watchForUpdates } from './lib/appUpdate';
 import { applyTheme } from './lib/theme';
 import { applyTextSize } from './lib/textSize';
 import { applyCalm } from './lib/calm';
+import { welcomeAtStart } from './lib/welcome';
 import { watchScreenCut } from './lib/screenCut';
 import { applyEnglish } from './lib/english';
 import { refreshOfflineShell, warmLanguageCache, warmPhrases } from './lib/offline';
@@ -24,11 +25,12 @@ import { ensureRegionFor } from './lib/region';
 import type { UiCode } from './i18n/types';
 import { setRulesTrack } from './lib/track';
 import { setDeviceRate } from './lib/audio';
-import { loadPictures } from './pictures';
+import { loadFirstPictures, loadPictures } from './pictures';
+import { firstPicturesEnough } from './pictures/firstTopics';
 import { loadTips } from './lib/tips';
 import { loadLessonTexts } from './content/lessonTexts';
-import { loadBeTaal } from './content/taalBe';
-import { beTaalOn } from './content/taalBe/live';
+import { beTaalWanted, loadBeTaal } from './content/taalBe';
+import { homeOf } from './content/country';
 import { ensureUpdates } from './content/updatesLive';
 import '@fontsource-variable/lexend';
 import '@fontsource/big-shoulders-stencil-display/800';
@@ -51,6 +53,8 @@ applyTheme(import.meta.env.DEV && params.get('shot') ? 'auto' : loadProgress().t
 applyTextSize(import.meta.env.DEV && params.get('shot') ? (params.get('text') as 'large' | 'xl' | null) ?? 'normal' : loadProgress().textSize);
 // "Rustig scherm" too (screenshots: &calm=on|off).
 applyCalm(import.meta.env.DEV && params.get('shot') ? (params.get('calm') as 'on' | 'off' | null) ?? 'off' : loadProgress().calm);
+// The warm welcome, as the four colleagues come up on the splash (where the browser allows sound already).
+if (!(import.meta.env.DEV && params.get('shot'))) void welcomeAtStart(Boolean(loadProgress().quiet));
 // An iPhone home-screen app whose window reaches past the screen's bottom (iOS 26): lift the bottom bars.
 watchScreenCut();
 
@@ -65,20 +69,26 @@ const workBoot = loadProgress().onboarded ? ensureWorkSectors(loadProgress().hel
 // The learner's region's file and texts (only while the regions are on and a region is chosen:
 // src/lib/region.ts), so a returning learner of a region has its unit and map on the first screen.
 const regionBoot = ensureRegionFor(loadProgress().region, loadProgress().helpLang).catch(() => {});
-// The word pictures load alongside (their own file); a returning learner's first screen has them.
-const picsBoot = loadPictures().catch(() => {});
+// The word pictures of the first topics load alongside (their own small file); a returning learner's
+// first screen has them.
+const picsFirst = loadFirstPictures().catch(() => {});
 // The "Zo werkt het hier" tips load alongside too (their own file, src/lib/tips.ts): no first screen
 // shows one, a returning learner's lessons need them.
-void loadTips().catch(() => {});
+const tipsBoot = loadTips().catch(() => {});
 // The lesson texts of the work and sector units load alongside as well (their own file,
 // src/content/lessonTexts.ts): the app waits for them like for the help language's file.
-void loadLessonTexts().catch(() => {});
+const textsBoot = loadLessonTexts().catch(() => {});
+// All the other word pictures, a much bigger file. A learner past the first topics needs them on the
+// first screen; for a new one they come behind the files that every first screen waits for.
+const newHere = firstPicturesEnough(loadProgress().completed);
+const picsAll = (newHere ? Promise.all([picsFirst, tipsBoot, textsBoot, langBoot]) : Promise.resolve()).then(() => loadPictures()).catch(() => {});
+const picsBoot = newHere ? picsFirst : picsAll;
 // The logbook (src/content/updatesLive.ts, not in the start file): a returning learner's home may
 // show a notice from it ("Er is iets veranderd"), so it loads alongside. A new visitor never sees one.
 const newsBoot = loadProgress().onboarded ? ensureUpdates().catch(() => {}) : null;
 // The Belgian lessons (their own file, src/content/taalBe loadBeTaal): only for a learner in
 // Belgium, whose first screen waits for them (App.tsx beReady).
-const beBoot = loadProgress().country === 'be' && beTaalOn() ? loadBeTaal().catch(() => {}) : null;
+const beBoot = beTaalWanted(loadProgress().country, homeOf(loadProgress())) ? loadBeTaal().catch(() => {}) : null;
 // The stylesheet loads without blocking the splash (vite.config.ts): React waits for it. Its link
 // notes a failure itself (data-failed), as it may come before this script runs.
 const appCss = document.querySelector<HTMLLinkElement>('link[data-app-css]');
@@ -149,9 +159,12 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
     // Units saved for offline use get the app files of this version (src/lib/offline.ts).
     // (After the help language's file is here: it is part of the app saved with them.)
-    void Promise.all([langBoot, workBoot, regionBoot, picsBoot, beBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
+    void Promise.all([langBoot, workBoot, regionBoot, picsAll, beBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
     // The help language's file may have loaded before the service worker ran: let it keep a copy.
     navigator.serviceWorker.ready.then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
+    // The big file of word pictures may come after that on a slow line: a copy of it too
+    // (as late as the one above, so it never competes with the first screen).
+    void picsAll.then(() => navigator.serviceWorker.ready).then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
     // The emergency phrases of the language course, for offline (not in the work-rules track).
     const saved = loadProgress();
     if (saved.onboarded && saved.helpLang !== 'nl') navigator.serviceWorker.ready.then(() => window.setTimeout(() => { void warmPhrases(saved.voice ?? null); }, 6000)).catch(() => {});

@@ -46,6 +46,9 @@ dezelfde principes in beeld zien.
 - **Blauw** betekent "luister".
 - **Groen** betekent "goed", altijd met een vinkje. **Rood** betekent "nog niet", altijd met een kruis.
 - **De rest** is warm zand en papier.
+- **Decor mag kleur hebben.** Elk thema heeft een eigen plek achter het plaatje van het onderwerp
+  (`src/components/ThemeScene.tsx`): één gedempte kleur, nooit een van de vier hierboven, zonder
+  beweging en zonder iets om op te tikken. Zo voelt een nieuw onderwerp als een nieuwe plek.
 - **Randen:** de rand is zacht (`--edge`). De inktrand (`--edge-strong`) is alleen voor wat gekozen is,
   wat aan staat of wat focus heeft.
 - **Contrast:** gecontroleerd in `tests/a11yScan.test.ts`.
@@ -59,9 +62,14 @@ Gebaseerd op wat onderzoek zegt over onthouden.
 - **Gespreid herhalen.** "Herhaal vandaag" gebruikt een kaartenbak: een woord komt terug na 1,
   2, 4, 7, 14 en 30 dagen. Fout betekent morgen weer (`src/lib/spaced.ts`; spacing, Cepeda e.a.
   2006).
+- **Klein beginnen.** "Herhaal vandaag" vraagt eerst de woorden (hooguit 8) en twee zinnen om te
+  bouwen, ongeveer 3 minuten. Dan is er een rustpunt: doorgaan, of klaar voor vandaag. Allebei is goed: de dag telt mee, en wat niet
+  gevraagd is, blijft gewoon wachten (`src/lib/breather.ts`).
 - **Eerst herhalen, dan iets nieuws.** Wachten er na de herhaling nog meer dan 15 woorden, dan is
   "Extra ronde" de eerste keuze en de nieuwe les de tweede. De les gaat niet op slot
-  (`src/lib/pace.ts`, `REVIEW_FIRST_ABOVE`).
+  (`src/lib/pace.ts`, `REVIEW_FIRST_ABOVE`). Wie dan toch een nieuwe les kiest, begint die met
+  opwarmen: vier oude woorden en één oude zin, ongeveer anderhalve minuut. Die antwoorden tellen
+  niet mee in de uitslag van de les (`src/lib/warmup.ts`).
 - **Van herkennen naar zelf maken.** Eerst kies je, dan bouw je, typ je en zeg je het zelf.
   Later zet je een woord vooraan, zeg je dat iets klaar is ("Ik heb mijn plek opgeruimd.") en
   bouw je de hele zin.
@@ -84,6 +92,8 @@ Gebaseerd op wat onderzoek zegt over onthouden.
 - **Meteen feedback, en fouten komen terug** in dezelfde les, tot je het weet.
 - **Naar het werk.** Een zin om vandaag op je werk te proberen, als als-dan-plan ("Als: …
   Zeg dan: …"), en de dag erna de vraag of het gelukt is (bij "Nog niet" nog één keer).
+  Alleen zinnen van een gewone werkdag; bij de andere (ziek, brand, ontslag) staat "Onthoud deze
+  zin voor als het nodig is", zonder vraag erna (`TODAY` in `src/lib/workTry.ts`).
   Als-dan-plannen helpen om een voornemen echt uit te voeren (Gollwitzer & Sheeran 2006).
 - **Eerlijk meten.** De toets "Wat ken je al?" haalt gokken uit de score en laat groei zien.
 
@@ -131,6 +141,11 @@ aangetoond. Daarom steunen ze de gewoonte, en nooit ten koste van rust of eerlij
 - Alleen eigen SVG-tekeningen, in één stijl: plat, zonder lijnen eromheen, licht van linksboven.
   Zie `docs/tekenstijl.md`.
 - Mensen zijn altijd de vaste personages: Bram, Amina, Henk en Jada.
+- **Open handen betekenen "nu jij"** (pose `yourTurn`): alleen waar de leerling zelf iets hardop zegt, en
+  zo lang als zijn beurt duurt (het tempo van "Meer tijd" telt mee). Nooit een wijzende vinger.
+  Wie aan de beurt is staat vooraan: de collega stapt naar voren als hij praat en terug, wat donkerder, als de leerling mag.
+  De woordkaart is de tekstballon van Bram: het puntje naar hem is er niet zolang de leerling aan de beurt is.
+  Een pratende mond gaat één keer open per lettergreep, zolang de stem klinkt (`src/lib/mouthBeats.ts`).
 - Een tekening moet te herkennen zijn op 48 px.
 
 ## 11. Bescheiden en eerlijk

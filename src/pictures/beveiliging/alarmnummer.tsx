@@ -1,5 +1,6 @@
+import { Telefoon } from '../echt/vast';
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Shine } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "het alarmnummer": the emergency number (112) — a finger presses call on a phone; on its screen the keypad, with
@@ -20,13 +21,10 @@ export default {
         <path d="M96 17Q104 18 104 26V34H96Z" fill={PAL.skyShade} />
         <path d="M88 27Q88 22 92 21" fill="none" stroke={PAL.ice} strokeWidth="2.6" strokeLinecap="round" />
         <rect x="80" y="33" width="28" height="7" rx="2.5" fill={PAL.slate} />
-        <rect x="32" y="26" width="46" height="80" rx="8" fill={PAL.slateDark} />
-        <rect x="35" y="32" width="40" height="66" rx="4" fill={PAL.paper} />
+        <Telefoon x={32} y={24} w={46} h={84} screen={PAL.paper} />
         {keys}
         <rect x="43" y="80" width="24" height="12" rx="6" fill={PAL.ok} />
         <path d="M50 88Q50 82 55 82Q60 82 60 88" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" />
-        <rect x="50" y="28" width="10" height="2" rx="1" fill={PAL.slate} />
-        <Shine d="M38 36V50" width={2.6} opacity={0.7} />
         {/* The index finger on the call button (hands of 5 December 2026, pose "press"; before, a hand
             held the phone from behind with two finger bars in front) */}
         <Hand pose="press" x={83.7} y={110.7} rotate={-50} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />

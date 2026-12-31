@@ -54,14 +54,14 @@ const MOTION_FUNCTION = [
   'w.gieter', 'w.druppelaar', 'w.luchtraam', 'w.kasscherm', 'w.sorteermachine', 'w.etiketpistool', 'w.tomatenschaar', 'w.buisrailkar',
   // Garage (src/pictures/autoservice).
   'w.bandenspanningsmeter', 'w.bandenwisselaar', 'w.trechter', 'w.oliepeilstok',
-  // Bouw (group53, group56, group57, group61).
+  // Bouw (group53, group56, group57, src/pictures/vak).
   'w.tegelsnijder', 'w.duimstok', 'w.roerstok', 'w.verfkrabber', 'w.passer',
   // The second round (the owner: "look further", 22 November 2026).
   'w.lijmkam', 'w.mixer', 'w.zwaaihaak', 'w.rolmaat', 'w.waterpas', 'w.afzuiging', 'w.schuifmaat', 'w.spanningzoeker',
   'w.hefbrug', 'w.krik', 'w.ruitenwisser', 'w.tillift', 'w.aftapplug', 'w.koplamp', 'w.opvangbak', 'w.stoelhoes',
   'w.popnageltang', 'w.hijshaak', 'w.goedkeursticker', 'w.testbank', 'w.ventilator', 'w.thermometer', 'w.vangplaat', 'w.ontsmettingsmat',
   'w.weegschaal', 'w.sensor', 'w.krimpfolie', 'w.afbreekmes', 'w.steeksleutel', 'w.poetsdoek', 'w.lekbak', 'w.monster', 'w.loep',
-  'w.heftruck', 'w.scanner', 'w.kraan', 'w.lopendeband', 'w.dweil', 'w.steekwagen', 'w.folie', 'w.pompwagen',
+  'w.heftruck', 'w.scanner', 'w.kraan', 'w.lopendeband', 'w.dweil', 'w.folie', 'w.pompwagen',
   // The owner's "look at zagen" (22 November 2026): the saw pulls back and pushes once, the sawdust comes.
   'w.zagen',
 ];
@@ -71,23 +71,23 @@ const MOTION_FUNCTION = [
  */
 const MOTION_ROUND4 = [
   'w.zoeken', 'w.bewaren', 'w.hamer', 'w.afkeuren', 'w.wassen', 'w.prullenbak', 'w.verzamelen', 'w.lossen', 'w.tanken', 'w.opladen', 'w.parkeren', 'w.retour', 'w.typen', 'w.opslaan', 'w.ophangen', 'w.tempo', 'w.vakkenvullen', 'w.pakken', 'w.kruishout', 'w.aftekenen', 'w.mal', 'w.tiewrap',
-  'w.betalen', 'w.pinnen', 'w.kijken', 'w.licht', 'w.snijden', 'w.bezorgen', 'w.inladen', 'w.aanbellen', 'w.rijden', 'w.handje', 'w.aandebel', 'w.motorkap', 'w.lamp', 'w.morsen', 'w.samen', 'w.penseel', 'w.achterlamp', 'w.waarschuwingslampje', 'w.signaallamp', 'w.rolcontainer',
+  'w.betalen', 'w.pinnen', 'w.kijken', 'w.licht', 'w.snijden', 'w.bezorgen', 'w.inladen', 'w.aanbellen', 'w.rijden', 'w.handje', 'w.aandebel', 'w.motorkap', 'w.lamp', 'w.morsen', 'w.samen', 'w.penseel', 'w.achterlamp', 'w.waarschuwingslampje', 'w.signaallamp',
   'w.drinken', 'w.repareren', 'w.stemmen', 'w.klikken', 'w.proefrit', 'w.korting', 'w.bestellen', 'w.stelen', 'w.schreeuwen', 'w.geldterug', 'w.storen', 'w.aanwijzen', 'w.slijpen', 'w.nijptang', 'w.slagmoersleutel', 'w.afscherming', 'w.accuboor', 'w.boormachine', 'w.vonk', 'w.bel', 'w.aankleden',
   'w.bewegen', 'w.sparen', 'w.oogsten', 'w.zetten', 'w.leggen', 'w.brengen', 'w.geven', 'w.loslaten', 'w.aanzetten', 'w.opendoen',
   'w.dichtdoen', 'w.drukken', 'w.draaien', 'w.stoppen', 'w.duwen', 'w.trekken', 'w.vullen', 'w.leegmaken', 'w.schoonmaken', 'w.bijvullen',
   'w.hallo', 'w.goedemorgen', 'w.totmorgen', 'w.werk', 'w.afdrogen', 'w.passen', 'w.lassen', 'w.stucspaan', 'w.rei', 'w.sponsspaan',
   'w.handzaag', 'w.kapzaag', 'w.houtbeitel', 'w.handschaaf', 'w.timmermanshamer', 'w.houtenhamer', 'w.helpen', 'w.plamuurmes', 'w.stoffertje', 'w.schuren',
-  'w.afplakken', 'w.ijzerzaag', 'w.vertalen', 'w.opschrijven', 'w.latenzien', 'w.ondertiteling', 'w.appen', 'w.handenwassen', 'w.stoffen', 'w.luchten',
+  'w.afplakken', 'w.ijzerzaag', 'w.vertalen', 'w.opschrijven', 'w.latenzien', 'w.latenvallen', 'w.ondertiteling', 'w.appen', 'w.handenwassen', 'w.stoffen', 'w.luchten',
   'w.spoelen', 'w.stilstaan', 'w.lampje', 'w.komen', 'w.aankijken', 'w.ademhalen', 'w.opnemen', 'w.knippen', 'w.regen', 'w.meten',
   'w.struikelen', 'w.vinden', 'w.opstaan', 'w.gaanzitten', 'w.bevestigen', 'w.vastzetten', 'w.lijmen', 'w.opbouwen', 'w.lichtwerk', 'w.welkomterug',
-  'w.diagnosecomputer', 'w.onderdelenkar', 'w.koppeling', 'w.spreken', 'w.luisteren', 'w.begroeten', 'w.vraagstellen', 'w.tekenen', 'w.uitleggen', 'w.leren',
+  'w.diagnosecomputer', 'w.koppeling', 'w.spreken', 'w.luisteren', 'w.begroeten', 'w.vraagstellen', 'w.tekenen', 'w.uitleggen', 'w.leren',
   'w.neezeggen', 'w.posten', 'w.delen', 'w.vertellen', 'w.solliciteren', 'w.inschrijven', 'w.boor', 'w.beton', 'w.weigeren', 'w.machine',
   'w.noodstop', 'w.productie', 'w.beginnen', 'w.bellen', 'w.totenmet', 'w.dichtplakken', 'w.idee', 'w.handopsteken', 'w.voegijzer', 'w.handveger',
   'w.startknop', 'w.waterpomptang',
   // Groen and Facilitair (23 November 2026): the new sectors' tools and events.
   'w.afsluiten', 'w.afvoer', 'w.airco', 'w.alarmcode', 'w.beamer', 'w.begeleiden', 'w.deurklink', 'w.doorverbinden', 'w.intercom', 'w.koffieautomaat',
   'w.lekkage', 'w.lift', 'w.nachtslot', 'w.postvak', 'w.ronde', 'w.rookmelder', 'w.scharnier', 'w.vervangen', 'w.verwarming', 'w.whiteboard',
-  'w.bladblazer', 'w.bosmaaier', 'w.gelaatsscherm', 'w.grasmaaier', 'w.grijper', 'w.hark', 'w.heggenschaar', 'w.kettingzaag', 'w.maaien', 'w.onkruidbrander',
+  'w.bladblazer', 'w.bosmaaier', 'w.gelaatsscherm', 'w.grijper', 'w.hark', 'w.heggenschaar', 'w.kettingzaag', 'w.maaien', 'w.onkruidbrander',
   'w.planten', 'w.schep', 'w.schoffel', 'w.snoeien', 'w.snoeischaar', 'w.snoeizaag', 'w.verkeer', 'w.wieden', 'w.zeil',
   // Beveiliging, Voedingsindustrie, Afval en recycling and Kinderopvang (23 November 2026).
   'w.aanhouden', 'w.ademen', 'w.bewegingsmelder', 'w.branddeur', 'w.brandmelder', 'w.draaihek', 'w.heterdaad', 'w.inbraak', 'w.inzoomen', 'w.kalmeren',
@@ -99,17 +99,15 @@ const MOTION_ROUND4 = [
   'w.spelen', 'w.temperaturen', 'w.traphekje', 'w.verschonen', 'w.verslikken', 'w.wennen',
   // Round 5 (the owner, 23 November 2026: "de bus die je dan toch ziet rijden"): vehicles drive in once,
   // animals move, smoke, steam and rain keep going.
-  'w.busje', 'w.plukkar', 'w.brandweer', 'w.fietser', 'w.rook', 'w.pauze', 'w.vrachtwagen', 'w.alseentrein', 'w.elektrischeauto', 'w.postkar',
+  'w.busje', 'w.brandweer', 'w.fietser', 'w.rook', 'w.pauze', 'w.vrachtwagen', 'w.alseentrein', 'w.elektrischeauto',
   'w.luis', 'w.pijpenstelen', 'w.rust', 'w.dankjewel', 'w.examen', 'w.bericht', 'w.meter', 'w.hitte', 'w.lawaai', 'w.band',
-  'w.olie', 'w.brand', 'w.heet', 'w.kopje', 'w.sirene', 'w.vuilniswagen', 'w.pijlwagen', 'w.zitmaaier', 'w.bladeren', 'w.roken',
-  'w.koffie', 'w.weer', 'w.politie', 'w.ambulance', 'w.post', 'w.rookplek', 'w.esigaret', 'w.damp', 'w.storing', 'w.bestelbus',
-  'w.kar', 'w.rollator', 'w.shovel', 'w.rups', 'w.fiets', 'w.bus', 'w.trein', 'w.eten', 'w.schoonmaakmiddel', 'w.zeep',
-  'w.thermoskan', 'w.schuim', 'w.gemeente', 'w.oproepkracht', 'w.vervuild', 'w.regenpak', 'w.asbest', 'w.spuitbus', 'w.controlepunt', 'w.aanhanger',
-  'w.kruiwagen', 'w.sluipwesp', 'w.kerntemperatuur',
+  'w.olie', 'w.brand', 'w.heet', 'w.kopje', 'w.sirene', 'w.vuilniswagen', 'w.zitmaaier', 'w.bladeren', 'w.roken',
+  'w.koffie', 'w.weer', 'w.politie', 'w.ambulance', 'w.post', 'w.rookplek', 'w.esigaret', 'w.damp', 'w.storing', 'w.bestelbus', 'w.rups', 'w.bus', 'w.trein', 'w.eten', 'w.schoonmaakmiddel', 'w.zeep',
+  'w.thermoskan', 'w.schuim', 'w.gemeente', 'w.oproepkracht', 'w.vervuild', 'w.regenpak', 'w.asbest', 'w.spuitbus', 'w.controlepunt', 'w.sluipwesp', 'w.kerntemperatuur',
   // Second units of Schoonmaak, Horeca, Zorg and Winkel, and the uitzendbureau (23 November 2026).
   'w.aflopen', 'w.doorwerken', 'w.inhouding', 'w.vervoer', 'w.navragen', 'w.schillen', 'w.hakken', 'w.raspen', 'w.gaar', 'w.spoelkeuken',
-  'w.voorspoelen', 'w.afdekken', 'w.bon', 'w.warmhoudlamp', 'w.apartbetalen', 'w.ontstopper', 'w.sprayflacon', 'w.schrobzuigmachine', 'w.opmaken', 'w.doseren',
-  'w.terugbrengen', 'w.statiegeld', 'w.kassalade', 'w.afschrijven', 'w.winkelwagen', 'w.sluitingstijd', 'w.rolluik', 'w.facen', 'w.afprijzen', 'w.uitpakken',
+  'w.voorspoelen', 'w.afdekken', 'w.bon', 'w.warmhoudlamp', 'w.apartbetalen', 'w.ontstopper', 'w.sprayflacon', 'w.opmaken', 'w.doseren',
+  'w.terugbrengen', 'w.statiegeld', 'w.kassalade', 'w.afschrijven', 'w.sluitingstijd', 'w.rolluik', 'w.facen', 'w.afprijzen', 'w.uitpakken',
   'w.tassencontrole', 'w.douchestoel', 'w.tandenpoetsen', 'w.kammen', 'w.scheren', 'w.rapporteren', 'w.plassen', 'w.glijlaken', 'w.thuiszorg', 'w.alarmknop',
   'w.stalift', 'w.werkhoogte', 'w.bedhek',
   // The basis units at four lessons (23 November 2026).
@@ -131,7 +129,102 @@ const MOTION_ROUND4 = [
   // Drawing review (20 December 2026): "dragen" is now putting the hard hat on, and the hat comes down onto her head.
   'w.dragen',
 ];
-const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4];
+/**
+ * Round 6 (the owner, 27 December 2026: "make animations of pictures where movement makes it clearer"):
+ * the actions of the units made after round 5, which still stood still.
+ */
+const MOTION_ROUND6 = [
+  'w.omvallen', 'w.afzetten', 'w.opvegen', 'w.omlopen', 'w.uitglijden', 'w.knikken', 'w.fotomaken', 'w.fietsen', 'w.wandelen', 'w.weglopen',
+  'w.binnenkomen', 'w.stofzuigen', 'w.voeren', 'w.uitmesten', 'w.uitlaten', 'w.krabben', 'w.aaien', 'w.borstelen', 'w.aankloppen', 'w.plakken',
+  'w.fietspomp', 'w.rijzen', 'w.ventilatie', 'w.strooien', 'w.bui', 'w.storm', 'w.sneeuw', 'w.aanvullen', 'w.verzetten', 'w.inplannen',
+  'w.plukken', 'w.steken', 'w.verschuiven', 'w.laadklep', 'w.palletruil', 'w.hoesten', 'w.rechtdoor', 'w.linksaf', 'w.rechtsaf', 'w.wegwijzen',
+  'w.terugkomen', 'w.wiebelen', 'w.inleveren', 'w.handtekening', 'w.optellen', 'w.opsturen', 'w.doorsturen', 'w.nogeenkeer', 'w.wind', 'w.douchen',
+  'w.dekken', 'w.kopen', 'w.geur', 'w.snappen', 'w.zwaarder',
+];
+/**
+ * Drawn anew for every moment (src/pictures/film.tsx Film; the owner, 27 December 2026: "Ik wil echte
+ * animaties"): legs walk, wheels turn, an arm knocks, a hand strokes. Those of FILM_NIEUW stood still before.
+ */
+const FILM = [
+  'w.tillen', 'w.vallen', 'w.glad', 'w.vakkenvullen', 'w.handje', 'w.ophalen', 'w.bewegen', 'w.bukken', 'w.bezorgen', 'w.komen',
+  'w.struikelen', 'w.brengen', 'w.duwen', 'w.trekken', 'w.schoonmaken', 'w.begeleiden', 'w.surveilleren', 'w.bewegingsmelder', 'w.aanhouden', 'w.opscheppen',
+  'w.thuiszorg', 'w.terugbrengen', 'w.flauwvallen', 'w.opwachten', 'w.eerderweg', 'w.naarhuis', 'w.instappen', 'w.overstappen', 'w.vegen', 'w.meelopen',
+  'w.uitglijden', 'w.opvegen', 'w.omlopen', 'w.terugkomen', 'w.binnenkomen', 'w.stofzuigen', 'w.weglopen', 'w.voeren', 'w.uitmesten', 'w.ventilatie',
+  'w.uitlaten', 'w.aaien', 'w.borstelen', 'w.dekken', 'w.aankloppen', 'w.knielen', 'w.hurken', 'w.uitrekken', 'w.voetballen', 'w.fietsen',
+  'w.wandelen',
+  // Tools at work: they saw, rub, rake and type
+  'w.handenwassen', 'w.snijden', 'w.wassen', 'w.schoonmaakmiddel', 'w.typen', 'w.zagen', 'w.afdrogen', 'w.ijzerzaag', 'w.snoeizaag', 'w.hark',
+  'w.schoffel', 'w.fileren', 'w.borstel', 'w.ontstopper', 'w.schillen', 'w.raspen', 'w.scheren', 'w.fietspomp', 'w.stucspaan', 'w.sponsspaan',
+  'w.plamuurmes', 'w.verfkrabber', 'w.stoffertje', 'w.schuren', 'w.voegijzer', 'w.handveger', 'w.kapzaag', 'w.handschaaf',
+  // Arms that reach, hands that write, pick, chop and hammer
+  'w.pakken', 'w.dweil', 'w.stoffen', 'w.opschrijven', 'w.rust', 'w.luisteren', 'w.begroeten', 'w.vraagstellen', 'w.tekenen', 'w.neezeggen',
+  'w.hamer', 'w.oogsten', 'w.drinken', 'w.handtekening', 'w.repareren', 'w.slijpen', 'w.handopsteken', 'w.knippen', 'w.poetsdoek', 'w.momentsleutel',
+  'w.snoeien', 'w.wieden', 'w.schep', 'w.whiteboard', 'w.reanimeren', 'w.kalmeren', 'w.verslikken', 'w.hakken', 'w.tandenpoetsen', 'w.kammen',
+  'w.uitpakken', 'w.uitstappen', 'w.invullen', 'w.plukken', 'w.steken', 'w.roerstok', 'w.vastzetten',
+  // Made after real people (src/pictures/mens)
+  'w.zwaaien', 'w.bellen', 'w.opstaan',
+  // The second group made after real people (28 December 2026)
+  'w.aanbellen', 'w.klimmen',
+  // Trades, done as somebody does it who learned it (src/pictures/vak; the owner, 28 December 2026)
+  'w.metseltroffel', 'w.metseltouw', 'w.lijmkam', 'w.rei', 'w.tegelsnijder', 'w.kwast', 'w.penseel', 'w.mixer', 'w.afplakken', 'w.lijmen',
+  'w.handzaag', 'w.houtenhamer', 'w.houtbeitel', 'w.timmermanshamer', 'w.spijker', 'w.boormachine', 'w.accuboor', 'w.boor', 'w.winkelhaak', 'w.verstekhaak',
+  'w.aftekenen', 'w.zwaaihaak', 'w.kruishout', 'w.passer', 'w.duimstok', 'w.waterpas', 'w.nijptang', 'w.bevestigen',
+  'w.steeksleutel', 'w.waterpomptang', 'w.striptang', 'w.lasklem', 'w.lassen', 'w.draadtap', 'w.kolomboormachine', 'w.bankschroef', 'w.pijpsnijder', 'w.popnageltang',
+  'w.schroefmachine', 'w.slagmoersleutel', 'w.tiewrap', 'w.afsluiter',
+  'w.krik', 'w.bandenwisselaar', 'w.aftapplug', 'w.oliepeilstok', 'w.smeerpistool', 'w.oliekannetje', 'w.pers', 'w.sealmachine', 'w.balenpers', 'w.tapepistool',
+  'w.hendel', 'w.lopendeband', 'w.stilstaan', 'w.productie', 'w.pompwagen', 'w.kraan', 'w.takel',
+  'w.kettingzaag', 'w.heggenschaar', 'w.bosmaaier', 'w.maaien', 'w.onkruidbrander', 'w.koppeling', 'w.hangslot',
+  // Round 8 (28 December 2026): every picture judged one by one; where a film shows the word better, it got one
+  'w.schuilen', 'w.meterstand', 'w.deurbel', 'w.kennismaken', 'w.zand', 'w.vastekracht', 'w.weigeren', 'w.wegwijzen', 'w.bedanken', 'w.uitleggen', 'w.lichtwerk', 'w.signaalgever', 'w.latenzien', 'w.boertje', 'w.ademhalen', 'w.klok', 'w.tandje', 'w.help', 'w.brand', 'w.ongeluk', 'w.beginnen', 'w.beton', 'w.luchten', 'w.spoelen', 'w.fooi', 'w.appen', 'w.betalen',
+  'w.verjaardag', 'w.stoplicht', 'w.datum', 'w.prullenbak', 'w.bel', 'w.pincode', 'w.uur', 'w.kwartier', 'w.halfuur', 'w.mouwen',
+  'w.aandebel', 'w.bloeden', 'w.minuut', 'w.slapen', 'w.sparen', 'w.sorteren', 'w.lezen', 'w.vonk', 'w.stekker', 'w.olie',
+  'w.rug', 'w.zwaarwerk', 'w.voordoen', 'w.tellen', 'w.dichtplakken', 'w.meten', 'w.duizelig', 'w.vaatwasser', 'w.toiletpapier', 'w.bijvullen',
+  'w.regen', 'w.regenpak', 'w.onweer', 'w.afzuiging', 'w.afkoelen', 'w.morsen', 'w.lap', 'w.verzamelen', 'w.chauffeur', 'w.tanken',
+  'w.opladen', 'w.geven', 'w.aanzetten', 'w.opendoen', 'w.dichtdoen', 'w.drukken', 'w.draaien', 'w.vullen', 'w.leegmaken', 'w.startknop',
+  'w.signaallamp', 'w.teller', 'w.afbreekmes', 'w.lekbak', 'w.schakelaar', 'w.spanningzoeker', 'w.rolbaan', 'w.tilhulp', 'w.stempel', 'w.trechter',
+  'w.zaad', 'w.sorteermachine', 'w.druppelaar', 'w.ventilator', 'w.sluipwesp', 'w.gelaatsscherm', 'w.snoeischaar', 'w.bladblazer', 'w.bladeren', 'w.stoep',
+  'w.fietser', 'w.lekkage', 'w.verstopt', 'w.scharnier', 'w.afsluiten', 'w.ronde', 'w.sirene', 'w.agressie', 'w.hygienesluis', 'w.laarzenwasser',
+  'w.desinfecteren', 'w.splinter', 'w.vacuum', 'w.naspoelen', 'w.aanwijzer', 'w.spuitbus', 'w.lekken', 'w.persen', 'w.zwaailamp', 'w.toeteren',
+  'w.puzzel', 'w.wastafel', 'w.toiletborstel', 'w.laken', 'w.sprayflacon', 'w.lichtschakelaar', 'w.voorspoelen', 'w.washandje', 'w.douchestoel', 'w.steunkous',
+  'w.rapporteren', 'w.plassen', 'w.werkhoogte', 'w.afschrijven', 'w.koelen', 'w.perron', 'w.checklist', 'w.afvinken', 'w.terugzetten', 'w.uitdoen',
+  'w.openvuur', 'w.snelheid', 'w.resetten', 'w.afwegen', 'w.mengvat', 'w.reachtruck', 'w.scannen', 'w.voetganger', 'w.aankruisen', 'w.geholpen',
+  'w.staking', 'w.wekker', 'w.knipperen', 'w.schakelen', 'w.puinruimen', 'w.buigen', 'w.tegelijk', 'w.plas', 'w.omvallen', 'w.hoogwerker',
+  'w.stof', 'w.douchen', 'w.krabben', 'w.trappen', 'w.vacht', 'w.vouwen', 'w.vlek', 'w.wasmachine', 'w.droger', 'w.beugel',
+  'w.kruipruimte', 'w.waterdruk', 'w.thermostaat', 'w.wind', 'w.knipperlicht', 'w.wasstraat', 'w.ruit', 'w.deeg', 'w.kneedmachine', 'w.gehaktmolen',
+  'w.vleeszaag', 'w.fifo', 'w.aanvullen', 'w.bijhouden', 'w.rit', 'w.tijdslot', 'w.portier', 'w.dockdeur', 'w.alarmlichten', 'w.juf',
+  'w.luizen', 'w.rekenen', 'w.kopie', 'w.werkervaringsplek', 'w.zelfscankassa', 'w.hoesten', 'w.jeuk', 'w.onderhoud', 'w.gas', 'w.zuinig',
+  'w.activeren', 'w.huilen', 'w.scheiding', 'w.evacueren', 'w.ramp', 'w.overstroming', 'w.voelen', 'w.koken', 'w.suiker', 'w.zout',
+  'w.hertellen', 'w.stuk', 'w.zweten', 'w.kou', 'w.sneeuw', 'w.gladheid', 'w.strooien', 'w.waaien', 'w.storm', 'w.bui',
+  'w.bliksem', 'w.tegelplaat', 'w.uitbetalen', 'w.ontslag', 'w.ineens', 'w.proberen', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.handgeven',
+  'w.haast', 'w.meeloopdag', 'w.wissen', 'w.opzeggen', 'w.nakijken', 'w.perongeluk', 'w.beschermen', 'w.zuurstof', 'w.opzegtermijn', 'w.minder',
+  'w.batch', 'w.controleren', 'w.samenwerking', 'w.kruisschroevendraaier', 'w.platteschroevendraaier', 'w.wielbout', 'w.rem', 'w.rechtlijn', 'w.ruitenwisser', 'w.ontluchten',
+  'w.aanzetstaal', 'w.uitbenen', 'w.bloedprikken', 'w.verband', 'w.vervangen', 'w.demonteren', 'w.gieter', 'w.onderhoudsmonteur', 'w.reparatie', 'w.blussen',
+  'w.folie', 'w.spanband', 'w.profielmeter', 'w.vijl', 'w.ketting', 'w.plug', 'w.afbouwen', 'w.apk', 'w.bandenlichter', 'w.dakgoot',  'w.afwisselen',
+];
+const FILM_NIEUW = [
+  'w.klimmen',
+  'w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken',
+  'w.metseltroffel', 'w.metseltouw', 'w.kwast', 'w.spijker', 'w.winkelhaak', 'w.verstekhaak',
+  // Round 8: these stood still before
+  'w.schuilen', 'w.meterstand', 'w.deurbel', 'w.kennismaken', 'w.zand', 'w.vastekracht', 'w.klok', 'w.tandje', 'w.help', 'w.ongeluk', 'w.fooi', 'w.verjaardag', 'w.stoplicht', 'w.datum', 'w.pincode', 'w.uur', 'w.kwartier', 'w.halfuur',
+  'w.mouwen', 'w.bloeden', 'w.minuut', 'w.slapen', 'w.lezen', 'w.stekker', 'w.rug', 'w.zwaarwerk', 'w.duizelig', 'w.vaatwasser',
+  'w.toiletpapier', 'w.onweer', 'w.afkoelen', 'w.lap', 'w.chauffeur', 'w.teller', 'w.schakelaar', 'w.zaad', 'w.stoep', 'w.verstopt',
+  'w.agressie', 'w.hygienesluis', 'w.splinter', 'w.vacuum', 'w.wastafel', 'w.toiletborstel', 'w.laken', 'w.lichtschakelaar', 'w.washandje', 'w.steunkous',
+  'w.perron', 'w.checklist', 'w.voetganger', 'w.geholpen', 'w.staking', 'w.wekker', 'w.knipperen', 'w.schakelen', 'w.puinruimen', 'w.buigen',
+  'w.tegelijk', 'w.plas', 'w.hoogwerker', 'w.stof', 'w.trappen', 'w.vacht', 'w.vouwen', 'w.vlek', 'w.wasmachine', 'w.droger',
+  'w.beugel', 'w.kruipruimte', 'w.waterdruk', 'w.thermostaat', 'w.knipperlicht', 'w.wasstraat', 'w.ruit', 'w.deeg', 'w.kneedmachine', 'w.gehaktmolen',
+  'w.vleeszaag', 'w.fifo', 'w.bijhouden', 'w.rit', 'w.tijdslot', 'w.portier', 'w.dockdeur', 'w.alarmlichten', 'w.juf', 'w.luizen',
+  'w.rekenen', 'w.kopie', 'w.werkervaringsplek', 'w.zelfscankassa', 'w.jeuk', 'w.onderhoud', 'w.gas', 'w.zuinig', 'w.activeren', 'w.huilen',
+  'w.scheiding', 'w.evacueren', 'w.ramp', 'w.overstroming', 'w.voelen', 'w.koken', 'w.suiker', 'w.zout', 'w.hertellen', 'w.stuk',
+  'w.zweten', 'w.kou', 'w.gladheid', 'w.bliksem', 'w.tegelplaat', 'w.uitbetalen', 'w.ontslag', 'w.ineens', 'w.proberen', 'w.nadoen',
+  'w.onveilig', 'w.veilig', 'w.handgeven', 'w.haast', 'w.meeloopdag', 'w.wissen', 'w.opzeggen', 'w.nakijken', 'w.perongeluk', 'w.beschermen',
+  'w.zuurstof', 'w.opzegtermijn', 'w.minder', 'w.batch', 'w.controleren', 'w.samenwerking', 'w.kruisschroevendraaier', 'w.platteschroevendraaier', 'w.wielbout', 'w.rem',
+  'w.rechtlijn', 'w.ontluchten', 'w.aanzetstaal', 'w.bloedprikken', 'w.verband', 'w.onderhoudsmonteur', 'w.reparatie', 'w.spanband', 'w.profielmeter', 'w.vijl',
+  'w.ketting', 'w.plug', 'w.afbouwen', 'w.apk', 'w.bandenlichter', 'w.dakgoot',
+  // Step 4 of the hands plan: she sweeps as a person does (Veegt)
+  'w.afwisselen',
+];
+const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [
   ['w.ontruimen', 'l.alarm'], ['w.bijna', 'l.task'],
@@ -185,12 +278,31 @@ describe('moving word pictures: the trial', () => {
   it('each moving word has a picture with a moving part', () => {
     for (const id of MOVING) {
       expect(words[id], id).toBeDefined();
-      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse)( mv-once)?( mv-late)?"/);
+      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse|film)( mv-once)?( mv-late)?"/);
     }
   });
 
+  it('a film plays long enough to see and stops within 5 s', () => {
+    for (const id of FILM) {
+      const html = renderToStaticMarkup(createElement(words[id]));
+      const ms = Number(/class="mv-film" style="--mv-ms:(\d+)ms"/.exec(html)?.[1]);
+      expect(ms, id).toBeGreaterThanOrEqual(1000);
+      expect(ms + 400, id).toBeLessThanOrEqual(5000);
+    }
+  });
+
+  // A wheel has its own turning part (echt/bouw.tsx Rol). It takes its turn from the slide round it.
+  it('the wheels of a vehicle that comes in roll with it, those of a parked one stand still', () => {
+    for (const id of ['w.vrachtwagen', 'w.bus', 'w.vuilniswagen']) {
+      const html = renderToStaticMarkup(createElement(words[id]));
+      expect(html, id).toMatch(/class="mv-(from|slow)[^>]*--mv-dx[\s\S]*class="mv-turn mv-rol" style="--mv-turn:calc\(atan2\(var\(--mv-dx, 0px\)/);
+    }
+    expect(keyframes('mvA-turn')).toMatch(/70%, 100% \{ transform: none/);
+    expect(keyframes('mvA-slide')).toMatch(/70%, 100% \{ transform: none/);
+  });
+
   it('no other picture moves (only the words chosen, one by one)', () => {
-    const moving = Object.entries(words).filter(([, draw]) => /class="mv-/.test(renderToStaticMarkup(createElement(draw)))).map(([id]) => id);
+    const moving = Object.entries(words).filter(([, draw]) => /class="mv-(?!turn mv-rol)/.test(renderToStaticMarkup(createElement(draw)))).map(([id]) => id);
     // A Belgian twin of a moving word shares its picture (and moves on its own intro card too).
     const twins = MOVING.map((id) => `be.${id}`).filter((id) => words[id] && words[id] === words[id.slice(3)]);
     expect(moving.sort()).toEqual([...MOVING, ...twins].sort());
@@ -262,7 +374,9 @@ describe('moving word pictures: the motion (styles.css)', () => {
    * Every other rule is a one-way move (mvA-, mvB-): from where a part comes from to the still picture.
    */
   const isCyclic = (r: { body: string }) => /animation\s*:\s*mvW-/.test(r.body);
-  const oneWay = animating.filter((r) => !isCyclic(r));
+  /** The clock of a film (mvF-) moves nothing itself: film.tsx reads how far it is. */
+  const isClock = (r: { body: string }) => /animation\s*:\s*mvF-/.test(r.body);
+  const oneWay = animating.filter((r) => !isCyclic(r) && !isClock(r));
   const cyclic = animating.filter(isCyclic);
 
   it('only a rule under .intro-card moves a picture', () => {
@@ -278,7 +392,7 @@ describe('moving word pictures: the motion (styles.css)', () => {
   });
 
   it('every kind of moving part has its rule', () => {
-    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse']) {
+    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse', 'film']) {
       expect(animating.some((r) => r.sel.includes(`.mv-${kind}`)), kind).toBe(true);
     }
   });
@@ -305,6 +419,13 @@ describe('moving word pictures: the motion (styles.css)', () => {
       // Ends on the still picture (no fill "forwards" that would hold a frame other than the last).
       expect(decl, r.sel).toMatch(/\bbackwards\b/);
     }
+  });
+
+  it('the clock of a film runs once, evenly, and changes nothing by itself', () => {
+    const clocks = animating.filter(isClock);
+    expect(clocks.map((r) => r.sel)).toEqual(['.intro-card .word-pic .mv-film']);
+    expect(clocks[0].body).toMatch(/animation:\s*mvF-clock var\(--mv-ms, 3s\) linear 0?\.4s 1 backwards/);
+    expect(keyframes('mvF-clock')!.trim()).toMatch(/^0% \{ opacity: 1;? \} 100% \{ opacity: 1;? \}$/);
   });
 
   it('each round starts where a part comes from and ends on the still picture: its base style', () => {

@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Код неправильний. Спробуй ще раз.',
     unlock: 'Відкрити',
     sector: 'Твоя робота',
-    chooseSector: 'Де ти працюєш?',
+    chooseSector: 'У якій галузі ти працюєш?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'У якій країні ти працюєш?',
     countryHint: 'Ти отримаєш слова й поради цієї країни.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Повторення на сьогодні',
     reviewTodayN: { one: '{n} слово для повторення · кілька хвилин', few: '{n} слова для повторення · кілька хвилин', many: '{n} слів для повторення · кілька хвилин', other: '{n} слів для повторення · кілька хвилин' },
     notSureYet: 'Ще не знаю',
+    lifeChoice: 'Я вчуся для щоденного життя', // nieuw, nalezen
+    homeTitle: 'Де ти живеш?',
+    homeHint: 'Ти отримаєш уроки про житло, здоров’я і гроші для цього місця.', // nieuw, nalezen
+    borderNote: 'Ти живеш і працюєш у різних країнах. Для тебе це може бути інакше. Попроси безкоштовну пораду в GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Логістика',
     sectorConstruction: 'Будівництво',
     sectorProduction: 'Виробництво',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Так, до Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'За розділами',
     inOrder: 'По порядку',
-    searchTopics: 'Пошук теми', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Пошук слова або теми', // nieuw, nalezen
     searchNone: 'Немає теми з цим словом.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'урок', few: 'уроки', many: 'уроків', other: 'уроків' },
     lessonsUnitOne: 'урок',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'Для нового слова: скільки часу, щоб подивитися, послухати й сказати його самостійно?', // nieuw, nalezen
     wordTimeLots: 'Багато часу', // nieuw, nalezen
     wordTimeMore: 'Більше часу', // nieuw, nalezen
+    watchAgain: 'Подивитися ще раз', // nieuw, nalezen
+    fromEarlier: 'З попереднього уроку', // nieuw, nalezen
     wordTimeLess: 'Менше часу', // nieuw, nalezen
     wordTimeLittle: 'Мало часу', // nieuw, nalezen
     wordTimeSee: 'Слово з’являється', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Молодці! Поміняйтеся ролями і зробіть ще раз?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Поміняйтеся ролями', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Готово', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Розмова', // nieuw, nalezen
+    gesprekIntro: 'Ти чуєш співрозмовника. Потім скажи своє речення вголос.', // nieuw, nalezen
+    gesprekAgain: 'Ще раз, напамʼять', // nieuw, nalezen
+    gesprekEnd: 'Ціла розмова нідерландською. Молодець!', // nieuw, nalezen
     checkStart: 'Я це знаю: коротка перевірка', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Ти вже це знаєш. Позначити цю тему як пройдену?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'Тоді сертифіката ще немає. Ти отримаєш його після уроків.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Короткі уроки на твоєму телефоні, з підказками твоєю мовою. Без акаунта.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Відкрий на телефоні:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Спробуй сьогодні на роботі', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Запам’ятай це речення на випадок, коли воно знадобиться', // nieuw, nalezen
     briefjeCoach: 'Є питання? Запитай свого наставника:', // nieuw, nalezen
     workTryWhen: 'Коли:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Тоді скажи:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Один урок або повторення на сьогодні', // nieuw, nalezen
     infoMore: 'Більше пояснень', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Немає звуку або голос не той? Відкрий налаштування телефона, знайди «синтез мовлення» і завантаж свою мову.', // nieuw, nalezen
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Джерело', // nieuw, nalezen
+    sourceUpdated: 'Сторінку оновлено: {date}', // nieuw, nalezen
+    sourceChecked: 'Ми перевірили: {date}', // nieuw, nalezen
     lawStale: 'Дата цього пояснення: {month}. Найновіші правила перевір у Juridisch Loket або на Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Дата цього пояснення: {month}. Найновіші правила перевір у justitiehuis або на werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Більше про Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

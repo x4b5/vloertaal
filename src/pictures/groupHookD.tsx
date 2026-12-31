@@ -1,5 +1,8 @@
+import { Zon } from './echt/vast';
 import type { JSX, ReactNode } from 'react';
-import { Bubble, Calendar, CurveArrow, HardHat, PAL, QuestionMark, Shade, Shine } from './kit';
+import { Calendar, CurveArrow } from './kitMeer';
+import { QuestionMark, PAL, Shade, Shine } from './kit';
+import { Bubble, HardHat } from './kitMeer';
 import { Bust } from './bust';
 import { Vest } from './gear';
 
@@ -71,8 +74,8 @@ export default {
   // where one day is marked: that day he can come and work.
   'w.beschikbaar': () => (
     <g>
-      <Calendar x={56} y={18} w={58} h={58} mark={6} header={PAL.orange} headerShade={PAL.orangeShade} />
-      <Bust who="bram" x={38} y={124} scale={0.62} expr="joy" bold reach={[{ side: 'r', x: 58, y: 54, rotate: 4, scale: 0.6, fore: 24 }]} />
+      <Calendar x={60} y={12} w={56} h={56} mark={6} header={PAL.orange} />
+      <Bust who="bram" x={36} y={124} scale={0.62} expr="joy" bold reach={[{ side: 'r', x: 68, y: 76, rotate: 6, scale: 0.6, elbow: [72, 99] }]} />
     </g>
   ),
 
@@ -80,19 +83,23 @@ export default {
   // asks (the question mark): may I have these days?
   'w.aanvragen': () => (
     <g>
-      <Bust who="henk" x={92} y={124} scale={0.56} flip bold />
-      <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'pinch', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
-        <Sheet x={46} y={48} w={30} h={40} rot={6}>
-          <rect x="51" y="53" width="20" height="16" rx="1.4" fill={PAL.white} />
-          <rect x="51" y="53" width="20" height="5" rx="1.4" fill={PAL.green} />
-          <circle cx="65" cy="64" r="2.6" fill={PAL.green} />
-          <path d="M54 63.5H59M54 65.5H58" stroke={PAL.mist} strokeWidth="1.6" />
-          <path d="M51 75H70M51 81H64" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        </Sheet>
-      ) }]} />
-      <Bubble x={6} y={8} w={34} h={28} tail="left">
-        <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
-      </Bubble>
+      <g transform="translate(-15 -28) scale(1.25)">
+        <Bust who="henk" x={92} y={124} scale={0.56} flip bold />
+        <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'vel', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
+          <Sheet x={46} y={48} w={30} h={40} rot={6}>
+            <rect x="51" y="53" width="20" height="16" rx="1.4" fill={PAL.white} />
+            <rect x="51" y="53" width="20" height="5" rx="1.4" fill={PAL.green} />
+            <circle cx="65" cy="64" r="2.6" fill={PAL.green} />
+            <path d="M54 63.5H59M54 65.5H58" stroke={PAL.mist} strokeWidth="1.6" />
+            <path d="M51 75H70M51 81H64" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+          </Sheet>
+        ) }]} />
+      </g>
+      <g transform="translate(14 0) scale(0.85)">
+        <Bubble x={6} y={8} w={34} h={28} naar={[22.1, 99.4, 30.2]}>
+          <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -126,9 +133,8 @@ export default {
       <path d="M22 26V34M46 26V34" stroke={PAL.steelDark} strokeWidth="3.4" strokeLinecap="round" />
       <Vest x={22} y={32} s={0.42} />
       <HardHat x={46} y={50} s={0.34} />
-      <circle cx="96" cy="24" r="12" fill={PAL.yellow} />
-      <path d="M96 4V8M96 40V44M76 24H80M112 24H116M82 10L85 13M107 35L110 38M110 10L107 13M85 35L82 38" stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="round" />
-      <Bust who="amina" x={80} y={124} scale={0.56} expr="joy" />
+      <Zon x={96} y={24} r={13} />
+      <Bust who="amina" bare trui={[PAL.red, PAL.redShade]} x={78} y={128} scale={0.73} expr="joy" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

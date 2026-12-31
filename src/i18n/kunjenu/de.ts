@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Ich kann sagen, dass der Druck zu hoch ist.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Ich kann bei der Übergabe erzählen, was passiert ist.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Ich kann jemanden bitten, es mir noch einmal zu zeigen.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Ich kann sagen, dass ich anders behandelt werde.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Ich kann um eine Ratenzahlung bitten.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Ich kann sagen, dass ich ohne Schulung keinen Schubmaststapler fahre.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -244,6 +243,36 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Ich kann einen Termin bei der Gemeinde verschieben.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Ich kann sagen, in welcher Branche ich Arbeit suche.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Ich kann sagen, woher ich komme und wo ich wohne.", // nieuw, nalezen
+    'kjn.u.family.2': "Ich kann etwas über meine Familie erzählen.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Ich kann im Geschäft fragen, wo etwas ist.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Ich kann nach einer anderen Größe fragen.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Ich kann sagen, wie spät es ist.", // nieuw, nalezen
+    'kjn.u.clock.2': "Ich kann ein Datum mit Tag und Monat verstehen.", // nieuw, nalezen
+    'kjn.u.clock.3': "Ich kann Zahlen bis tausend verstehen.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Ich kann sagen, wer jemand ist.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Ich kann sagen, wo es wehtut.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Ich kann sagen, wann ich arbeite: am Tag, am Nachmittag oder in der Nacht.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Ich kann erzählen, was ich in meiner Freizeit gern mache.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Ich kann beim Arzt sagen, was mir fehlt.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Ich kann einen Termin beim Hausarzt machen.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Ich kann sagen, was in meiner Wohnung kaputt ist.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Ich kann fragen, ob ich in Raten zahlen darf.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Ich kann sagen, dass sich mein Einkommen geändert hat.", // nieuw, nalezen
+    'kjn.u.digid.2': "Ich kann sagen, dass ich meinen Code nicht teile.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Ich kann sagen, dass ich Hilfe brauche.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Ich kann fragen, ob ein Gespräch geheim ist.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Ich kann fragen, was in einer Warnung steht.", // nieuw, nalezen
+    'kjn.u.alert.2': "Ich kann sagen, was in einem Notfallpaket ist.", // nieuw, nalezen
   },
 };
 

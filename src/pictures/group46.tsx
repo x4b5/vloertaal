@@ -1,6 +1,20 @@
+import { draagtas } from './echt/achtentwintigste';
+import { koffiepak } from './echt/twintigste';
+import { jaspand } from './echt/vijftiende';
+import { VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
+import { kassa } from './echt/alledag';
+import { smalrek } from './echt/mensspul';
+import { leegschap } from './echt/slotronde3';
+import { loodsgang } from './echt/gangen';
+import { Biljet } from './echt/biljet';
+import { Munt } from './echt/vast';
+import { tasAchter, tasVoor } from './echt/lijfdingen';
+import { JAS, TRUI } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
-import { Arrow, Box, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, r1 } from './kit';
+import { Arrow, Cross } from './kitMeer';
+import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 46 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -19,7 +33,7 @@ import { Arrow, Box, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine,
  *  - "Difficult moments" (l.shoptrouble): two people, two acts, a sound and money.
  *    The store manager (Amina with a name badge, holding up the key of the shop: "de baas" is
  *    Henk above his team), the security guard (Henk in a grey jacket with yellow shoulder bands,
- *    a yellow badge and an earpiece; no cap, so not "de agent"), the thief (the faceless stranger
+ *    a yellow badge and an earpiece; no cap, so not "de agent"), the thief (the stranger
  *    pulls a wallet out of a handbag on a bench), to steal (a hand takes a tin off a shop shelf, a red cross on it:
  *    a shelf, not a coat), to shout (Jada, mouth wide open, three big red jagged lines) and money
  *    back (a green banknote on an open hand, under a blue arrow that turns round and comes back:
@@ -35,20 +49,6 @@ function Tin({ x, y, w = 16, h = 22, color = PAL.red, shade = PAL.redShade }: { 
       <rect x={x} y={y + h * 0.32} width={w} height={h * 0.36} fill={PAL.paper} />
       <rect x={x + w * 0.66} y={y + h * 0.32} width={w * 0.34} height={h * 0.36} fill={PAL.paperShade} />
       <rect x={x} y={y} width={w} height="3" rx="1.5" fill={PAL.mist} />
-    </g>
-  );
-}
-
-/** A shelf board of a shop gondola seen from the front, with white price strips on its edge. */
-function ShelfBoard({ x, y, w, strips = 3 }: { x: number; y: number; w: number; strips?: number }) {
-  const gap = w / strips;
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height="9" rx="2" fill={PAL.steel} />
-      <rect x={x} y={y} width={w} height="3" rx="1.5" fill={PAL.line} />
-      {Array.from({ length: strips }, (_, i) => (
-        <rect key={i} x={r1(x + gap * i + gap / 2 - 7)} y={y + 3.4} width="14" height="4.6" rx="1.2" fill={PAL.white} />
-      ))}
     </g>
   );
 }
@@ -79,20 +79,19 @@ export default {
   // "de aanbieding": the special offer — a pack of coffee on a shelf edge, a big red star-burst on it.
   'w.aanbieding': () => (
     <g>
-      {/* The pack of coffee */}
-      <path d="M20 40L24 28H60L64 40Z" fill={PAL.cardDark} />
-      <Shade color="#4d2c17" opacity={1} at={[70, 64, 14, 40]}>
-        <rect x="20" y="38" width="44" height="50" rx="3" fill={PAL.brown} />
-      </Shade>
-      <rect x="20" y="52" width="44" height="22" fill={PAL.card} />
-      <ellipse cx="38" cy="63" rx="6" ry="8" fill={PAL.brown} transform="rotate(24 38 63)" />
-      <path d="M36 57Q41 63 39 70" fill="none" stroke={PAL.card} strokeWidth="1.8" strokeLinecap="round" />
-      <ShelfBoard x={10} y={88} w={100} />
+      {koffiepak()}
       {/* The offer sign */}
       <Burst cx={80} cy={43} r={29} fill={PAL.redShade} />
       <Burst cx={80} cy={40} r={29} fill={PAL.red} />
-      <Sparkle x={80} y={40} r={15} color={PAL.white} />
       <Shine d="M61 30Q65 21 73 17" width={3} opacity={0.45} />
+      {/* It was three coins, now it is one */}
+      <g opacity=".75">
+        <Munt x={67} y={32} r={6.5} />
+        <Munt x={80} y={32} r={6.5} />
+        <Munt x={93} y={32} r={6.5} />
+      </g>
+      <path d="M58 36L102 28" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" />
+      <Munt x={80} y={51} r={10} />
     </g>
   ),
 
@@ -122,56 +121,18 @@ export default {
   // "uitverkocht": sold out — a shop shelf with nothing on it but the price strips, and a red cross.
   'w.uitverkocht': () => (
     <g>
-      <Ground cx={60} cy={107} rx={48} ry={4} />
-      <rect x="16" y="14" width="88" height="92" rx="3" fill={PAL.mist} />
-      <rect x="92" y="14" width="12" height="92" rx="3" fill={PAL.line} opacity=".55" />
-      <rect x="12" y="12" width="6" height="95" rx="2" fill={PAL.slate} />
-      <rect x="102" y="12" width="6" height="95" rx="2" fill={PAL.slateDark} />
-      <ShelfBoard x={14} y={38} w={92} />
-      <ShelfBoard x={14} y={68} w={92} />
-      <ShelfBoard x={14} y={97} w={92} />
-      <Cross x={60} y={56} r={21} />
+      {leegschap()}
+      <Cross x={60} y={58} r={17} />
     </g>
   ),
 
   // "het magazijn": the stockroom — a doorway with its roller door rolled up; behind it racks with boxes.
-  'w.magazijn': () => (
-    <g>
-      <Ground cx={60} cy={107} rx={52} ry={4} />
-      {/* The wall and the dark room behind the doorway */}
-      <Shade color={PAL.line} opacity={1} at={[112, 60, 12, 60]}>
-        <rect x="10" y="12" width="100" height="95" rx="4" fill={PAL.mist} />
-      </Shade>
-      <rect x="22" y="22" width="76" height="85" fill={PAL.slate} />
-      {/* Racks with boxes */}
-      <rect x="35" y="56" width="20" height="16" rx="1.5" fill={PAL.card} />
-      <rect x="58" y="60" width="24" height="12" rx="1.5" fill={PAL.cardShade} />
-      <rect x="35" y="83" width="24" height="17" rx="1.5" fill={PAL.cardShade} />
-      <rect x="62" y="80" width="20" height="20" rx="1.5" fill={PAL.card} />
-      <rect x="28" y="48" width="5" height="59" fill={PAL.blue} />
-      <rect x="86" y="48" width="5" height="59" fill={PAL.blueShade} />
-      <rect x="28" y="72" width="63" height="5.5" rx="1.5" fill={PAL.orange} />
-      <rect x="28" y="100" width="63" height="5.5" rx="1.5" fill={PAL.orange} />
-      {/* The roller door, rolled up */}
-      <rect x="22" y="22" width="76" height="20" fill={PAL.paper} />
-      <path d="M22 28.5H98M22 35H98" stroke={PAL.line} strokeWidth="1.8" />
-      <rect x="22" y="40" width="76" height="6" rx="1.5" fill={PAL.yellow} />
-    </g>
-  ),
+  'w.magazijn': () => loodsgang(),
 
   // "de tas": the bag — one purple shopping bag with two rope handles.
   'w.tas': () => (
     <g>
-      <Ground cx={60} cy={106} rx={40} ry={4.5} />
-      <path d="M52 40Q50 12 68 12Q86 12 86 40" fill="none" stroke={PAL.yellowShade} strokeWidth="5" strokeLinecap="round" />
-      <path d="M26 46L38 38H98L86 46Z" fill={PAL.slateDark} />
-      <path d="M86 46L98 38L100 98L88 105Z" fill={PAL.purpleShade} />
-      <path d="M26 46H86L88 105H24Z" fill={PAL.purple} stroke={PAL.purple} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M38 48Q36 16 56 16Q76 16 74 48" fill="none" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
-      <circle cx="38" cy="50" r="3.4" fill={PAL.purpleShade} />
-      <circle cx="74" cy="50" r="3.4" fill={PAL.purpleShade} />
-      <Sparkle x={56} y={78} r={14} color={PAL.purpleLight} />
-      <Shine d="M31 54L30 84" width={3.4} opacity={0.35} />
+      {draagtas()}
     </g>
   ),
 
@@ -211,19 +172,12 @@ export default {
   'w.bedrijfsleider': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The shop behind her: a shelf unit with goods, the till on the right */}
-      <rect x="4" y="10" width="54" height="70" rx="2" fill={PAL.mist} />
-      <ShelfBoard x={2} y={34} w={58} strips={2} />
-      <ShelfBoard x={2} y={62} w={58} strips={2} />
-      <Tin x={8} y={16} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-      <Tin x={21} y={16} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-      <Tin x={8} y={44} w={11} h={17} />
-      <Tin x={21} y={44} w={11} h={17} />
-      <rect x="88" y="52" width="28" height="24" rx="2" fill={PAL.slate} />
-      <rect x="92" y="38" width="18" height="12" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" />
-      <rect x="95" y="41" width="12" height="6" rx="1" fill={PAL.lime} />
+      <g transform="translate(0 -12)">{smalrek()}</g>
+      {[5, 17].map((x) => <g key={x}><Tin x={x} y={13} w={10} h={17} color={PAL.blue} shade={PAL.blueShade} /><Tin x={x} y={43} w={10} h={17} /></g>)}
+      <g transform="translate(66 28) scale(.5)">{kassa()}</g>
       {/* The clipboard she holds up, a list of tick boxes on it, her flat hand under it; her arm from
           the shoulder (6 December 2026) */}
-      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 70, y: 104, rotate: -80, scale: 0.62, elbow: [100, 112], hold: (
+      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 95, y: 117, rotate: -14, scale: 0.6, elbow: [97, 128], keep: true, hold: (
         <g transform="rotate(8 86 88)">
           <rect x="70" y="66" width="32" height="42" rx="2" fill={PAL.wood} />
           <rect x="73" y="70" width="26" height="35" rx="1" fill={PAL.white} />
@@ -258,18 +212,18 @@ export default {
         <path d="M66 110L74 106.5L82 110V119Q82 125 74 129Q66 125 66 119Z" fill={PAL.yellow} />
         <path d="M74 106.5L82 110V119Q82 125 74 129Z" fill={PAL.yellowShade} />
         {/* Earpiece: a bud in the ear and a curly wire down to the collar */}
-        <circle cx="83" cy="66" r="3.4" fill={PAL.slateDark} />
-        <path d="M84 69Q89 72 85 76Q81 80 86 83Q90 86 85 90Q82 92 83 96" fill="none" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
+        <circle cx="40.6" cy="66" r="3" fill={PAL.slateDark} />
+        <path d="M40 68.6Q36.6 72 40 76Q44 80 40.6 84Q38 88 43 95" fill="none" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </OnBust>
     </g>
   ),
 
-  // "de dief": the thief (round 7, 5 December 2026) — the faceless stranger in his dark coat (a man
+  // "de dief": the thief (round 7, 5 December 2026) — the stranger in his dark jacket (a man
   // we do not know) reaches into a red handbag left on a bench and pulls out a brown wallet, motion
   // lines at his hand. His silhouette has a rim in PAL.steel (the figure drawn once more under itself
   // with a stroke), for the dark card. Before, a grey coat with a hand: no person, no deed.
   'w.dief': () => {
-    const thief = <Figure who="stranger" x={84} y={105} s={0.98} step={0.35} left near={[[20, -57], [33, -48]]} far={[[-8, -58], [-6, -46]]} />;
+    const thief = <Figure who="stranger" x={79} y={105} s={0.98} step={0.35} left trui={JAS} emotion="serious" near={[[17, -55], [28, -57]]} far={[[-8, -58], [-6, -46]]} />;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -279,69 +233,55 @@ export default {
         <rect x="14" y="80" width="5" height="25" fill={PAL.woodShade} />
         <rect x="53" y="80" width="5" height="25" fill={PAL.woodShade} />
         {/* The handbag on it, open at the top, its handles */}
-        <path d="M24 50Q24 40 32 40Q40 40 40 50" fill="none" stroke={PAL.redShade} strokeWidth="3" />
-        <path d="M18 52H52L56 74H14Z" fill={PAL.red} />
-        <path d="M44 52H52L56 74H46Z" fill={PAL.redShade} />
-        <path d="M18 52H52L50 56H20Z" fill={PAL.redShade} />
-        <Shine d="M20 60L18 70" color={PAL.redLight} width={2.4} opacity={0.8} />
-        {/* The thief, his near hand in the bag */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
-        {thief}
+        {tasAchter()}
         {/* The wallet, coming out of the bag in his hand */}
-        <g transform="rotate(-14 46 44)">
-          <rect x="36" y="36" width="22" height="15" rx="2" fill={PAL.cardDark} />
-          <rect x="36" y="36" width="22" height="5" rx="1.5" fill={PAL.brown} />
-          <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
+        <g transform="translate(-1 8) rotate(-38 46 44)">
+          <rect x="35" y="34" width="21" height="15" rx="2" fill={PAL.cardDark} />
+          <rect x="35" y="34" width="21" height="5" rx="1.5" fill={PAL.brown} />
         </g>
+        {tasVoor()}
+        {thief}
         <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
       </g>
     );
   },
 
 
-  // "stelen": to steal (round 8, 5 December 2026) — in the shop the faceless stranger in his dark
-  // coat stands at the shelf and slides a red tin into his coat pocket, his eyes to the side (is
+  // "stelen": to steal (round 8, 5 December 2026) — in the shop the stranger in his dark
+  // coat stands at the shelf and slides a red tin into the pocket on his trousers, his eyes to the side (is
   // anyone looking?); up in the corner a camera watches him. Before, a hand took a tin under a red cross:
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
-  'w.stelen': () => {
-    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left expr="neutral" gaze={[-1, 0]} far={[[-12, -60], [-11, -56]]} />;
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={60} cy={105} rx={52} ry={4} />
-        {/* The shelf unit with tins */}
-        <rect x="4" y="16" width="44" height="89" rx="2" fill={PAL.mist} />
+  'w.stelen': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The shelf unit with tins, one is gone */}
+      <g transform="translate(0 -9)">
+        {smalrek()}
         <Tin x={8} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
         <Tin x={21} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-        <ShelfBoard x={2} y={43} w={48} strips={2} />
         <Tin x={8} y={56} w={11} h={17} />
-        <ShelfBoard x={2} y={73} w={48} strips={2} />
-        {/* The camera up in the corner, looking down at him */}
-        <path d="M114 8V18H106" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
-        <g transform="rotate(32 100 20)">
-          <rect x="86" y="14" width="22" height="11" rx="2" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
-          <rect x="82" y="16" width="5" height="7" rx="1" fill={PAL.slateDark} />
-        </g>
-        <circle cx="103" cy="23" r="2" fill={PAL.red} />
-        {/* The thief, rimmed for the dark card */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
-        {thief}
-        {/* The tin going into his pocket, the pocket's flap over it */}
-        <Move kind="from" dy={-16} once>
-          <Tin x={72} y={55} w={13} h={18} />
-          <Hand pose="grip" x={78.5} y={45} rotate={180} scale={0.44} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={18} />
-        </Move>
-        <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
       </g>
-    );
-  },
+      {/* The camera up in the corner, looking down at him */}
+      <path d="M116 6V15H108" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
+      <g transform="rotate(32 104 17)">
+        <rect x="92" y="11" width="20" height="10" rx="2" fill={PAL.slate} />
+        <rect x="88" y="13" width="5" height="6" rx="1" fill={PAL.slateDark} />
+      </g>
+      {/* A stranger puts a tin away inside his jacket and looks round at the camera's side */}
+      <BustBody who="henk" trui={JAS} x={78} y={122} scale={0.8} look="l" kop={(look) => <VreemdeKop look={look} emotion="serious" />}
+        reach={[{ side: 'l', mirror: true, pose: 'hold', x: 83, y: 109, rotate: 40, scale: 0.54, elbow: [50, 128], keep: true, hold: (
+          <Move kind="from" dy={-14} once><Tin x={76} y={92} w={14} h={21} /></Move>
+        ) }]} />
+      <g transform="translate(10 17)">{jaspand()}</g>
+    </g>
+  ),
 
   // "schreeuwen": to shout — Jada with her mouth wide open; three big red jagged lines come out.
   // On the intro card the jagged lines shoot out from her mouth.
   'w.schreeuwen': () => (
     <g>
-      <Bust who="jada" x={44.4} y={124} scale={0.74} emotion="angry" bold />
-      <ellipse cx="40" cy="82.4" rx="5.4" ry="6.4" fill={PAL.mouth} />
+      {/* A stranger: the cast sets the example */}
+      <BustBody who="henk" x={42} y={122} scale={0.78} trui={TRUI} kop={(look) => <VreemdeKop emotion="angry" talk look={look} />} />
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.red} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M66 64L78 50L82 60L98 40" />
@@ -358,19 +298,14 @@ export default {
   'w.geldterug': () => (
     <g>
       {/* The flat hand seen from the side, palm up (5 December 2026, pose "side") */}
-      <Hand pose="side" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      <Hand pose="palm" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       {/* The banknote, on the palm */}
       <Move kind="from" dx={36} dy={-44} once>
-      <g transform="rotate(-8 44 79)">
-        <rect x="18" y="69" width="52" height="26" rx="3" fill={PAL.greenShade} />
-        <rect x="18" y="66" width="52" height="26" rx="3" fill={PAL.green} />
-        <rect x="22" y="70" width="44" height="18" rx="2" fill="none" stroke={PAL.lime} strokeWidth="2" />
-        <circle cx="44" cy="79" r="6" fill={PAL.lime} />
-      </g>
+      <Biljet cx={44} cy={78} w={54} rot={-8} kleur="blauw" />
       </Move>
       {/* The arrow that turns back */}
-      <path d="M28 20H80Q102 20 102 44Q102 70 88 79" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />
-      <polygon points="72 93 88 93.7 73.5 77.1" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
+      <path d="M28 20H80Q102 20 102 42Q102 56 94 66" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />
+      <polygon points="82 82 86 62 101 74" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

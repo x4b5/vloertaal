@@ -17,9 +17,25 @@ Belgische versies van beide sporen aan; tests gebruiken `setBeTaal(true)`.
 
 ### Het land
 
-`progress.country` ('nl' of 'be') staat in één module: `src/content/country.ts`. `App.tsx` zet
-het bij elke render (`setRulesCountry`, dat nu `setLearnerCountry` aanroept). Werkregels en Taal
-lezen hetzelfde land. `taalBeActive()` = in België én de schakelaar aan.
+Er zijn twee landen, in één module (`src/content/country.ts`): het land waar je **werkt**
+(`progress.country`, gevraagd bij de start) en het land waar je **woont** (`progress.home`). `App.tsx`
+zet ze bij elke render (`setRulesCountry`). Werkregels en Taal lezen dezelfde landen.
+
+| | Werkland | Woonland |
+|---|---|---|
+| Vraag | "In welk land werk je?", bij de start | "Waar woon je?", één keer, vlak voor de eerste les over wonen (`src/lib/home.ts`) |
+| Bepaalt | alle units over werk, Hulp, de stemmen | de units in `LIVING_UNITS`: het thema "Leven in Nederland" |
+| Nog niet gevraagd | Nederland | hetzelfde land als het werkland |
+
+- **Zuid-Limburg hoort bij Nederland.** Wie "Nederland, in Zuid-Limburg" kiest, woont in Nederland,
+  ook als er iets anders is opgeslagen (`homeOf`). Wie België kiest, heeft geen regio.
+- Wie voor het dagelijks leven leert, krijgt bij de start alleen "Waar woon je?". Dat land geldt dan voor allebei.
+- **Wonen en werken in twee landen**: bij lessen over zorgverzekering, belasting, toeslagen en uitkering
+  (`BORDER_LESSONS`) staat bovenaan dat het anders kan zijn, met gratis advies van het GrensInfoPunt. De app
+  noemt zelf geen regel.
+
+`taalBeActive()` = je werkt of woont in België én de schakelaar staat aan. `taalBeUnit(id)` en
+`taalBeLesson(id)` zeggen of deze unit of les voor jou de Belgische is.
 
 ### De id's
 

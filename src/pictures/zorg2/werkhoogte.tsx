@@ -1,6 +1,12 @@
+import { bedBlad, bedOnderstel, bedSchaar } from '../echt/bijdingen';
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
-import { Arrow, Ground, Move, PAL } from '../kit';
+import { Figure } from '../bust';
+import { Arrow } from '../kitMeer';
+import { PAL, r1 } from '../kit';
+import { Film } from '../film';
+import { pose, zacht } from '../gang';
+
+const MS = 3600;
 
 export default {
   // "de werkhoogte": the working height — the carer (Henk, in a sky-blue tunic) stands straight next to a care
@@ -9,32 +15,22 @@ export default {
   // On the intro card the bed goes up from low to his hip height. Once and slowly (it is set once).
   'w.werkhoogte': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={64} cy={105} rx={52} ry={4} />
       {/* The carer, standing straight */}
-      <path d="M22 68L20 102M30 68L32 102" stroke={PAL.navy} strokeWidth="8" />
-      <ellipse cx="19" cy="103" rx="5.6" ry="3" fill={PAL.slateDark} />
-      <ellipse cx="34" cy="103" rx="5.6" ry="3" fill={PAL.slateDark} />
-      <rect x="14" y="34" width="24" height="38" rx="8" fill={PAL.sky} />
-      <rect x="30" y="34" width="8" height="38" rx="4" fill={PAL.skyShade} />
-      <g transform="translate(26 36) scale(0.4) translate(-60 -96)">
-        <CastHead who="henk" expr="pleased" />
-      </g>
+      <Film ms={MS} draw={(t) => {
+        const [ex, ey, hx, hy] = pose(t, [0, { p: [12.6, -59, 13, -46] }], [0.62, { p: [12.6, -59, 13, -46] }], [0.94, { p: [14, -58, 25, -48] }], [1, { p: [14, -58, 25, -48] }]).p;
+        return (
+      <Figure who="henk" x={24} y={104} s={0.98} step={0.2} open near={[[r1(ex), r1(ey)], [r1(hx), r1(hy)]]} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]} />
+        );
+      }} />
+      {bedOnderstel()}
       {/* The bed's base and lift */}
-      <rect x="48" y="94" width="62" height="6" rx="3" fill={PAL.steel} />
-      <circle cx="54" cy="101" r="4.4" fill={PAL.slateDark} />
-      <circle cx="104" cy="101" r="4.4" fill={PAL.slateDark} />
-      <rect x="74" y="74" width="10" height="22" fill={PAL.slate} />
       <Arrow from={[96, 80]} to={[96, 92]} color={PAL.orange} width={4} head={6} />
       <Arrow from={[96, 86]} to={[96, 74]} color={PAL.orange} width={4} head={6} />
       {/* The bed top: frame and mattress, at hip height */}
-      <Move kind="from" dy={24} once>
-        <rect x="46" y="70" width="66" height="8" rx="3" fill={PAL.slate} />
-        <rect x="46" y="60" width="66" height="12" rx="4" fill={PAL.mist} />
-        <rect x="46" y="60" width="66" height="5" rx="2.5" fill={PAL.paper} />
-        <rect x="108" y="48" width="6" height="30" rx="2.5" fill={PAL.wood} />
-      </Move>
-      {/* Hip height: a dashed line from his hips to the mattress */}
-      <path d="M40 64H106" stroke={PAL.orange} strokeWidth="2.6" strokeDasharray="4 5" />
+      <Film ms={MS} draw={(t) => {
+        const laag = Math.round(32 * (1 - zacht(t, 0.08, 0.62))) / 2;
+        return <>{bedSchaar(laag)}<g transform={`translate(0 ${laag})`}>{bedBlad()}</g></>;
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

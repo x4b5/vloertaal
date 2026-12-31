@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { Bust } from '../bust';
-import { PAL } from '../kit';
+import { Figure } from '../bust';
+import { Ground, Hand, SKIN, PAL } from '../kit';
 
 /** A round badge with a five-pointed star, centred on (x, y), radius r: "the one who guides you". */
 function StarBadge({ x, y, r }: { x: number; y: number; r: number }) {
@@ -26,13 +26,13 @@ export default {
   // behind the other.
   'w.begeleider': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The light ring behind Henk: he is the one */}
-      <circle cx="74" cy="72" r="40" fill={PAL.yellowLight} opacity={0.4} />
-      {/* Bram, the new one, smaller */}
-      <Bust who="bram" x={30} y={124} scale={0.5} expr="pleased" bold />
-      {/* Henk, his flat hand on Bram's shoulder, his arm from his own shoulder */}
-      <Bust who="henk" x={76} y={124} scale={0.68} expr="pleased" bold flip reach={[{ side: 'l', pose: 'side', x: 57, y: 106, rotate: -76, scale: 0.46, mirror: true, elbow: [62, 124] }]} />
-      <StarBadge x={88} y={106} r={7} />
+      <Ground cx={60} cy={110} rx={48} ry={3.600} />
+      {/* Bram, the new one, beside him; Henk points out the way */}
+      <Figure who="bram" x={34} y={108} s={0.94} step={0.45} expr="pleased" gaze={[1, 0]} />
+      <Figure who="henk" x={70} y={110} s={1.02} step={0.45} expr="pleased" gaze={[1, 0]} near={[[14, -64], [27, -69]]} hand={false}>
+        <StarBadge x={-5} y={-62} r={4} />
+      </Figure>
+      <Hand pose="point" x={97.500} y={39.500} rotate={70} scale={0.27} skin={SKIN.henk} arm={0} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

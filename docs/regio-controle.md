@@ -238,3 +238,51 @@ praktijk in Epen, Vijlen of Lemiers, en één praktijk in Gulpen zonder eigen si
   folder van juni 2022.
 - **Wtta:** de SNA-site zegt dat de toelatingsplicht vanaf 1 januari 2028 wordt gehandhaafd (het
   loket is open sinds 1 november 2026); in de code stond 2027.
+
+## Vierde ronde: 23 december 2026, de regio gaat aan
+
+- **Adelante** en **De Domijnen** opnieuw geprobeerd: dedomijnen.nl geeft nog steeds fout 500,
+  adelante-zorggroep.nl verbreekt de verbinding. Een regel die niet na te kijken is, hoort niet op de
+  kaart, en een link die niet werkt helpt niemand. Beide regels zijn van de kaart gehaald. De les over
+  hulp in de buurt noemt De Domijnen nog wel bij naam.
+- Alle andere regels staan op `official`, dus de regio kan aan.
+- De verhuistermijn (4 weken ervoor tot 5 dagen erna) is op rijksoverheid.nl zelf gelezen: klopt.
+- De andere regels zijn deze ronde niet opnieuw geopend: daar geldt de datum in `checked`.
+
+Terugzetten zodra de sites werken (eerst lezen, dan `source: 'official'` met de datum van die dag):
+
+| | Adelante | De Domijnen |
+|---|---|---|
+| id | `rg.zl.k.adelante` | `rg.zl.k.domijnen` |
+| categorie, gebied | zorg, `all` | taal, `wm` |
+| naam | Adelante (Hoensbroek en andere plekken) | De Domijnen: bibliotheek Sittard en Geleen |
+| wanneer | Revalidatie na een ongeluk of een ziekte, of met een beperking. Ook hulp om weer te gaan werken. Alleen met een verwijzing van je arts. | Bibliotheek in Sittard, Geleen, Born, Beek en Stein. Hulp bij Nederlands: het Taalhuis in de bibliotheek in Sittard. |
+| site | https://www.adelante-zorggroep.nl | https://www.dedomijnen.nl |
+
+## Vijfde ronde: 25 december 2026
+
+Gelezen op de site zelf (rijksoverheid.nl, uwv.nl, normeringarbeid.nl): de verhuistermijn (4 weken ervoor
+tot 5 dagen erna), carnaval staat niet op de lijst van feestdagen, schuldhulp van de gemeente is gratis,
+WW aanvragen via Mijn UWV, het register van het SNA-keurmerk. Dat klopt allemaal.
+
+De andere organisaties zijn alleen via zoekresultaten bekeken: het netwerk van deze omgeving laat hun
+sites niet toe. De datums in `checked` zijn daarom niet veranderd. Wat opviel:
+
+- **Grensarbeid:** ook een spreekuur in Sittard (agenda van grenzinfo.eu, september 2026). Les ZL.3 aangepast.
+- **WW voor grensarbeiders:** Verordening (EU) 2026/2359 legt de uitkering bij het werkland, na 22 weken
+  werk daar. Ingang volgens taxlive.nl 2 november 2028; niet in de wettekst zelf gelezen. De les klopt tot die tijd.
+- **OV-chipkaart:** de einddatum staat niet vast. De Kamerbrief van maart 2026 (Kamerstuk 23645, nr. 881) en
+  Arriva noemen eind 2027; hetbericht.nl schrijft (november 2026) dat de staatssecretaris nu 2028 verwacht. Dat
+  antwoord zelf is niet gevonden. arriva.nl geeft een toegangsfout. Les ZL.2 zegt zonder jaartal dat de kaart
+  straks verdwijnt, en dat je dan in- en uitcheckt met je bankpas, je telefoon of een OV-pas (wens van Xavier).
+- **Thuis in Limburg:** op de site zelf gelezen: gratis, vanaf 18 jaar, met de Nederlandse nationaliteit of
+  een geldige verblijfsvergunning, hulp aan de balie van de corporaties, 18 corporaties. "Elk jaar
+  verlengen" staat alleen in zoekresultaten van corporaties.
+- **Kredietbank Limburg:** vidar.nl noemt open inloop in Parkstad, de Kredietbank zelf zegt daar "op
+  afspraak". De regel volgt de Kredietbank.
+- **Adelante** heeft een nieuwe site: adelantegroep.nl. De regel kan terug zodra die gelezen is.
+- **De Domijnen:** de bibliotheek heeft een eigen site, bibliotheekdedomijnen.nl. dedomijnen.nl geeft nog fout 500.
+- **Maastricht-Heuvelland:** het nieuwe sociaal ontwikkelbedrijf (Annex, MTB, Podium24) zou op 1 januari
+  2027 (deels) starten. Daarna de rij "werk" opnieuw bekijken.
+- **Alcander:** in 2025 schreef de gemeente Heerlen dat de subsidie stopt en het werk wordt aanbesteed. Geen
+  uitkomst gevonden.

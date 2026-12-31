@@ -1,5 +1,6 @@
+import { tafelvlak } from '../echt/aantafel';
+import { Armen, Plaats } from '../echt/tafelmens';
 import type { JSX } from 'react';
-import { PAL } from '../kit';
 import { Bust } from '../bust';
 import { BeTownHall } from './be-burgemeester';
 
@@ -11,13 +12,15 @@ export default {
   'be.w.gemeenteraad': () => (
     <g>
       <BeTownHall />
-      <Bust who="amina" x={28} y={114} scale={0.48} expr="neutral" bold />
-      <Bust who="jada" x={92} y={114} scale={0.48} expr="neutral" bold />
-      <Bust who="henk" x={60} y={114} scale={0.5} expr="neutral" bold />
-      {/* The long table in front of them */}
-      <rect x="8" y="98" width="104" height="24" rx="2" fill={PAL.cardShade} />
-      <rect x="92" y="98" width="20" height="24" rx="2" fill={PAL.cardDark} />
-      <rect x="8" y="96" width="104" height="5" rx="2" fill={PAL.card} />
+      <g transform="translate(0 13)">
+        <Plaats who="amina" x={21} k={0.46} y={85}><Bust who="amina" x={21} y={85} scale={0.46} expr="neutral" bold /></Plaats>
+        <Plaats who="jada" x={99} k={0.46} y={85}><Bust who="jada" x={99} y={85} scale={0.46} expr="neutral" bold /></Plaats>
+        <Plaats who="henk" x={60} k={0.46} y={85}><Bust who="henk" x={60} y={85} scale={0.46} expr="neutral" bold /></Plaats>
+        {tafelvlak()}
+        <Armen who="amina" x={21} k={0.46} y={85} />
+        <Armen who="jada" x={99} k={0.46} y={85} />
+        <Armen who="henk" x={60} k={0.46} y={85} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -66,6 +66,10 @@
   display: flex; align-items: center; justify-content: center; gap: 12px;
   width: 100%; padding-top: 12px; border-top: 2px solid var(--line);
 }
+/* The hand of the first card ("tap here first") comes from the right, so it covers nothing; the
+   margin keeps the word above the lesson's footer when it is scrolled into view. */
+.klank-word-say { position: relative; display: inline-flex; flex: none; scroll-margin-block: 90px 130px; }
+.klank-word-say .tap-here { top: calc(50% + 4px); left: calc(100% - 12px); rotate: -65deg; }
 .klank-word-nl { font-size: var(--fs-word); font-weight: 600; }
 .klank-mark { color: var(--right-ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
 /* The letters of the sound the mouth makes now, while it says the whole word (m – uu – r). */

@@ -1,6 +1,15 @@
-import type { JSX, ReactNode } from 'react';
-import { Box, Bubble, Clock, ExclaimMark, Ground, PAL, QuestionMark, Shade, Shine, Tick, r1 } from './kit';
-import { Bust } from './bust';
+import { laadhal } from './echt/gebouwen';
+import { Pose } from './poses';
+import { veilig } from './echt/zesde';
+import { Telefoon } from './echt/vast';
+import { Huis, PANNEN, WIT } from './echt/huis';
+import { Kop } from './leven/kop';
+import type { JSX } from 'react';
+import { ExclaimMark } from './kitMeer';
+import { Box, Ground, PAL, QuestionMark, r1, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
+import { Bust, Figure } from './bust';
+import { Film } from './film';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch C of 12 December 2026: words that were abstract
@@ -42,21 +51,6 @@ function Ladder({ x, y }: { x: number; y: number }) {
   );
 }
 
-const SCREEN = '#e3f5ff';
-
-/** A smartphone seen from the front, as in group11; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w, h, children }: { x: number; y: number; w: number; h: number; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={SCREEN} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
-
 /** A round call button with a white handset (green: answer; red, turned down: hang up). */
 function CallButton({ cx, cy, r, color, down = false }: { cx: number; cy: number; r: number; color: string; down?: boolean }) {
   const s = r / 11;
@@ -73,74 +67,43 @@ function CallButton({ cx, cy, r, color, down = false }: { cx: number; cy: number
 }
 
 /** A small house (as in group34), its base centred on (x, y): `s` = 1 is 42 wide. */
-function House({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.paperShade} opacity={1} at={[30, -18, 14, 30]}>
-        <rect x="-21" y="-32" width="42" height="32" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M-27 -29L0 -54L27 -29Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M0 -54L27 -29H0Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="-6" y="-19" width="12" height="19" rx="2" fill={PAL.wood} />
-      <rect x="-17" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-      <rect x="9" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-    </g>
-  );
-}
-
-/** A warehouse with a flat roof and a roller door, its base centred on (x, y). */
-function Warehouse({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.steelDark} opacity={0.5} at={[30, -20, 12, 40]}>
-        <rect x="-26" y="-40" width="52" height="40" rx="1.5" fill={PAL.steel} />
-      </Shade>
-      <rect x="-29" y="-44" width="58" height="6" rx="1.5" fill={PAL.slate} />
-      <rect x="-14" y="-24" width="28" height="24" fill={PAL.slateDark} />
-      <path d="M-14 -20H14M-14 -15H14M-14 -10H14M-14 -5H14" stroke={PAL.steelDark} strokeWidth="1.4" />
-    </g>
-  );
-}
+const House = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={PAL.wood} />;
 
 const pictures: Record<string, () => JSX.Element> = {
-  // "onveilig": unsafe — the ladder of "veilig", but its feet stand on a cardboard box: it leans
-  // over to one side, one foot in the air, and wobble lines and a red "!" badge say it.
+  // "onveilig": unsafe — a ladder against the wall whose feet stand on a cardboard box; Bram on it leans out
+  // too far, one hand on the rail, and loses his balance. Wobble lines and a red "!" badge say it.
   'w.onveilig': () => (
     <g>
       <Ground cx={52} cy={106} rx={44} ry={4} />
       <Wall />
-      <Box x={16} y={82} w={46} h={22} depth={9} tape={false} />
-      {/* Tipped round its right foot: the left foot is off the box */}
-      <g transform="rotate(-9 54 82)">
-        <Ladder x={32} y={82} />
-      </g>
-      <path d="M46 10Q40 18 42 28M38 12Q32 20 34 30M84 8Q90 16 88 26" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <circle cx="20" cy="42" r="13" fill={PAL.redShade} />
-      <circle cx="20" cy="40" r="13" fill={PAL.red} />
-      <ExclaimMark x={20} y={40} size={18} color={PAL.white} />
+      <Box x={24} y={82} w={46} h={22} depth={9} tape={false} />
+      <Film ms={3600} draw={(t) => <g transform={`rotate(${r1(-3 * Math.sin(t * Math.PI * 6))} 47 82)`}>
+      <Ladder x={39} y={82} />
+      {/* He leans out too far on it */}
+      <Pose who="bram" x={49} y={42} s={0.66} lean={-22} tilt={-6} emotion="afraid" near={[[11, 20], [11, 41]]} far={[[3, 21.500], [0.500, 41]]} nearArm={[[7.5, -17], [15.500, -21.500]]} farArm={[[-29, -21], [-35, -32]]} />
+      </g>} />
+      <path d="M17 17Q12 23 13 31M88 14Q93 20 91 28" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      <circle cx="16" cy="58" r="12" fill={PAL.redShade} />
+      <circle cx="16" cy="56" r="12" fill={PAL.red} />
+      <ExclaimMark x={16} y={56} size={17} color={PAL.white} />
     </g>
   ),
 
   // "veilig": safe — the same orange ladder against the same wall, standing as it should: both
   // rubber feet on the floor, the top against the wall, and a green tick badge.
-  'w.veilig': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={44} ry={4} />
-      <Wall />
-      <Ladder x={42} y={102} />
-      <Tick x={20} y={40} r={13} color={PAL.ok} shade={PAL.okShade} />
-    </g>
-  ),
+  'w.veilig': veilig,
 
   // "er is iets mis": something is wrong — Bram, worried, tells Henk; his bubble holds a red "!"
   // (the conversation of "vragen" and the Gesprek family).
   'w.ietsmis': () => (
     <g>
-      <Bust who="henk" x={85.6} y={124} scale={0.54} flip bold />
-      <Bust who="bram" x={34.4} y={124} scale={0.54} bold emotion="worried" talk />
-      <Bubble x={10} y={6} w={40} h={34} tail="left">
-        <ExclaimMark x={30} y={23} size={24} color={PAL.red} />
-      </Bubble>
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={134} scale={0.7} bold emotion="worried" talk />
+      <g transform="translate(13 0) scale(0.85)">
+        <Bubble x={10} y={6} w={40} h={34} naar={[31.6, 107.6, 39.3]} zak={12.5}>
+          <ExclaimMark x={30} y={23} size={24} color={PAL.red} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -148,13 +111,13 @@ const pictures: Record<string, () => JSX.Element> = {
   // you do not know (no name, no photo).
   'w.onbekend': () => (
     <g>
-      <Phone x={32} y={10} w={56} h={96}>
+      <Telefoon x={32} y={10} w={56} h={96}>
         <circle cx="60" cy="42" r="15" fill={PAL.mist} />
         <QuestionMark x={60} y={42} size={20} color={PAL.steelDark} />
         <path d="M46 64H74" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
         <CallButton cx={47} cy={84} r={8} color={PAL.red} down />
         <CallButton cx={73} cy={84} r={8} color={PAL.ok} />
-      </Phone>
+      </Telefoon>
       <path d="M22 34Q16 46 22 58M14 30Q6 46 14 62M98 34Q104 46 98 58M106 30Q114 46 106 62" fill="none" stroke={PAL.sky} strokeWidth="3.2" strokeLinecap="round" />
     </g>
   ),
@@ -163,12 +126,11 @@ const pictures: Record<string, () => JSX.Element> = {
   // at home: he stands in the door of his own house.
   'w.wegblijven': () => (
     <g>
-      <Ground cx={26} cy={56} rx={20} ry={2.5} />
-      <Warehouse x={26} y={56} s={0.66} />
-      <Clock cx={26} cy={22} r={8} hour={8} minute={0} />
+      <g transform="translate(-1 12) scale(.5)">{laadhal()}</g>
+      <Clock cx={26} cy={23} r={8} hour={8} minute={0} />
       <Ground cx={80} cy={106} rx={32} ry={4} />
       <House x={80} y={104} s={1.3} />
-      <Bust who="bram" x={80} y={127} scale={0.36} />
+      <Figure who="bram" x={80} y={108} s={0.5} step={0.1} head={<Kop who="bram" expr="neutral" bare />} clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} />
     </g>
   ),
 
@@ -177,8 +139,8 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.keuze': () => (
     <g>
       <Bust who="jada" x={60} y={126} scale={0.78} expr="thinking" reach={[
-        { side: 'l', pose: 'hold', x: 19, y: 86, rotate: -6, scale: 0.66, elbow: [16, 120], hold: (
-          <g>
+        { side: 'l', mirror: true, pose: 'hold', x: 19, y: 86, rotate: -6, scale: 0.66, elbow: [16, 120], hold: (
+          <g transform="translate(19 79) scale(.74) translate(-19 -79)">
             <circle cx="19" cy="67" r="13" fill={PAL.redShade} />
             <Shade color={PAL.redShade} opacity={1} at={[33, 67, 6, 15]}>
               <circle cx="19" cy="66" r="13" fill={PAL.red} />
@@ -187,8 +149,8 @@ const pictures: Record<string, () => JSX.Element> = {
             <Shine d="M11 62Q12 58 16 57" width={2.6} opacity={0.6} />
           </g>
         ) },
-        { side: 'r', pose: 'hold', x: 101, y: 86, rotate: 6, scale: 0.66, mirror: true, elbow: [104, 120], hold: (
-          <g>
+        { side: 'r', pose: 'hold', x: 101, y: 86, rotate: 6, scale: 0.66, elbow: [104, 120], hold: (
+          <g transform="translate(101 78) scale(.74) translate(-101 -78)">
             <Shade color={PAL.leafShade} opacity={1} at={[116, 68, 6, 20]}>
               <path d="M101 46Q107 46 107 54Q107 58 110 62Q114 69 109 74Q101 79 93 74Q88 69 92 62Q95 58 95 54Q95 46 101 46Z" fill={PAL.leaf} />
             </Shade>

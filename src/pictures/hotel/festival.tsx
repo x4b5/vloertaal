@@ -1,3 +1,4 @@
+import { publiek } from '../echt/achter';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 
@@ -31,16 +32,7 @@ export default {
       <path d="M22 47.4L29 49.6L24.6 57.6ZM42 53.8L50 55L46 63.4ZM66 55L74 53.6L70.8 62.2ZM88 50.2L95.4 47.6L93.6 56.2Z" fill={PAL.orange} />
       <path d="M32 51L39.4 52.6L35 60.8ZM54 55.6L62 55.8L58 64.2ZM77 52.8L85 50.8L82.6 59.4ZM98 46.8L104.6 44.8L104 52.4Z" fill={PAL.yellow} />
       {/* The crowd in front, seen from behind: heads and shoulders, a few hands up */}
-      <g fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke">
-        {[[14, 0], [32, 1], [50, 0], [68, 1], [86, 0], [104, 1]].map(([x, up]) => (
-          <g key={x}>
-            {up ? <path d={`M${x + 6} 96L${x + 10} 72`} stroke={PAL.slateDark} strokeWidth="4.4" /> : null}
-            {up ? <circle cx={x + 10.4} cy={70} r="3.4" /> : null}
-            <path d={`M${x - 11} 112V100Q${x - 11} 94 ${x - 4} 94H${x + 4}Q${x + 11} 94 ${x + 11} 100V112Z`} />
-            <circle cx={x} cy={86} r="7" />
-          </g>
-        ))}
-      </g>
+      {publiek()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

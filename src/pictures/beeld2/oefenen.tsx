@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { HardHat, PAL, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL } from '../kit';
+import { HardHat } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** The phone with a lesson of the app on it: a progress bar, two picture cards to choose from (a
@@ -32,7 +34,7 @@ export default {
   // choice, the right card ticked green, the progress bar half full. A memory picture ('hook').
   'w.oefenen': () => (
     <g>
-      <Bust who="bram" x={40} y={128} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 86, y: 98, rotate: 4, scale: 0.62, elbow: [100, 126], keep: true, hold: <PracticePhone x={67} y={20} /> }]} />
+      <Bust who="bram" x={40} y={128} scale={0.74} expr="pleased" gaze={[1.6, 0.5]} bold reach={[{ side: 'r', pose: 'vel', x: 86, y: 100, rotate: 4, scale: 0.6, elbow: [99, 128], keep: true, hold: <g transform="translate(86 66) skewY(12) scale(.56 .72) translate(-86 -58)"><PracticePhone x={68} y={20} /></g> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

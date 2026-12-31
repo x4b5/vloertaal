@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL, Tick } from '../kit';
+import { CurveArrow, Tick } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Kettle } from '../stock/parts';
 
 export default {

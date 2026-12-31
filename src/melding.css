@@ -1,5 +1,5 @@
 /* ---- "Er is iets veranderd" (src/components/NoticeCard.tsx) ----
-   A calm card at the top of the home, in the block's place: no pop-up, nothing moves (so reduced
+   A calm card on its own page (HomeOffer.tsx), from a line on the home: no pop-up, nothing moves (so reduced
    motion needs nothing extra). Targets are 52 px high (at least 44). Built on the tokens of
    styles.css, so it is the same in light and dark. */
 .notice-card {
@@ -27,7 +27,6 @@
 /* Large text or a small phone: the two buttons one under the other. */
 @media (max-width: 340px) { .notice-actions { grid-template-columns: 1fr; } }
 :root[data-text='xl'] .notice-actions { grid-template-columns: 1fr; }
-.home-offer .notice-card ~ .rb-other { margin-top: 18px; }
 
 /* ---- "Gelukt op het werk" (src/components/GeluktCard.tsx, 5 November 2026) ----
    Right after "Ja, gelukt": Bram (thumb up) beside his line, the sentence with a check, where the

@@ -71,7 +71,7 @@ Deze beweringen veranderen het snelst, of zijn het makkelijkst verkeerd te begri
 | Tip | Wat er staat (Engels, letterlijk) | Onderwerp |
 |---|---|---|
 | c.accident | In an emergency, call 112 first. | 112 |
-| c.accident | Your employer must report a serious accident to the Nederlandse Arbeidsinspectie: when someone dies, is hurt for life or must stay in hospital. | meldplicht ernstig arbeidsongeval |
+| c.accident | Your employer must report a serious accident to the Nederlandse Arbeidsinspectie: when someone dies, is hurt for life or must stay in hospital, also for a few hours. | meldplicht ernstig arbeidsongeval |
 | c.contract | It is not allowed in a contract of 6 months or shorter. | proeftijd |
 | c.contract | In a longer contract of less than 2 years, it is at most 1 month. | proeftijd |
 | c.contract | In a contract of 2 years or longer, or a permanent one, it is at most 2 months. | proeftijd |
@@ -112,7 +112,7 @@ Bijna elke tip eindigt met een van deze drie vaste slotregels:
 | Slotregel (Engels, letterlijk) | Bij welke tips | Waarom deze |
 |---|---|---|
 | *General information. For your situation: ask your employer, the union or the Juridisch Loket.* | c.accident, c.agency, c.hirer, c.phases, c.aiplan, c.bsn, c.carjob, c.contract, c.diploma, c.extra, c.findwork, c.greensafe, c.health, c.illness, c.insurance, c.jobends, c.kids, c.leave, c.letters, c.payslip, c.permit, c.power, c.sick, c.site, c.transit, c.workshop, c.ww | rechten en regels uit de wet |
-| *General information. For your situation: ask the union, the Juridisch Loket or FairWork.* | c.agencyhome, c.deductions, c.gethelp, c.harvest, c.housing, c.newjob, c.rights, c.road, c.warning | de werkgever of het bureau kan zelf het probleem zijn, dus we sturen niet terug naar de werkgever |
+| *General information. For your situation: ask the union, the Juridisch Loket or FairWork.* | c.agencyhome, c.breaking, c.deductions, c.gethelp, c.harvest, c.housing, c.newjob, c.rights, c.road, c.warning | de werkgever of het bureau kan zelf het probleem zijn, dus we sturen niet terug naar de werkgever |
 | *Rules differ per company: ask your supervisor what the rules are where you work.* | c.callin, c.clock, c.hygiene, c.line, c.privacy, c.smoking | huisregels |
 | (geen slotregel) | c.bike, c.boundaries, c.certs, c.doctor, c.gear, c.gossip, c.interview, c.notyet, c.respect, c.unsafe | gedragstips; sommige noemen zelf een loket |
 
@@ -144,7 +144,7 @@ De tips staan in de volgorde van de lessen in de app.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Rules about helmets, shoes and gloves are not a suggestion: everyone follows them, also the boss. Your employer must give you the protective gear you need, for free. Gear that does not fit does not protect you well. So ask for your size: "Heb je dit ook in mijn maat?"
+> Rules about helmets, shoes and gloves are not a suggestion: everyone follows them, also the boss. Take off rings, necklaces and earrings before you work at a machine: they can get caught. Your employer must give you the protective gear you need, for free. Gear that does not fit does not protect you well. So ask for your size: "Heb je dit ook in mijn maat?"
 >
 > *(geen slotregel)*
 
@@ -217,7 +217,7 @@ ______________________________________________________________
 
 **Tekst (Engels, wordt vertaald):**
 
-> Tell your supervisor or the BHV’er (the company first-aider) about every accident, also a small one. Working through an agency? Tell the agency too. In an emergency, call 112 first. The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital.
+> Tell your supervisor or the BHV’er (the company first-aider) about every accident, also a small one. Working through an agency? Tell the agency too. In an emergency, call 112 first. The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital, also for a few hours.
 >
 > *Slotregel:* General information. For your situation: ask your employer, the union or the Juridisch Loket.
 
@@ -231,9 +231,9 @@ ______________________________________________________________
 
 **⚠ Getallen en termijnen:**
 - In an emergency, call 112 first.
-- The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital.
+- The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital, also for a few hours.
 
-**Onze eigen vraag hierbij:** Wij baseren de meldplicht op artikel 9 Arbowet (ernstig arbeidsongeval: dood, blijvend letsel of ziekenhuisopname, „onverwijld” melden). Klopt „must stay in hospital” als eenvoudige weergave van een ziekenhuisopname (niet alleen een bezoek aan de spoedeisende hulp)? Wij noemen bewust geen termijn. En „Your employer may not punish you for reporting it” (zoals in `c.unsafe.w`): de werknemer moet gevaren melden (art. 11 Arbowet). Is de belofte zo houdbaar? Is „the BHV’er” juist, of is „the BHV’er or the first-aider (EHBO’er)” beter, omdat niet elk bedrijf een BHV’er met EHBO-taak heeft?
+**Onze eigen vraag hierbij:** Wij baseren de meldplicht op artikel 9 Arbowet (ernstig arbeidsongeval: dood, blijvend letsel of ziekenhuisopname, „onverwijld” melden). Klopt „must stay in hospital, also for a few hours” (sinds 25 december 2026; nlarbeidsinspectie.nl) als eenvoudige weergave van een ziekenhuisopname (niet alleen een bezoek aan de spoedeisende hulp)? Wij noemen bewust geen termijn. En „Your employer may not punish you for reporting it” (zoals in `c.unsafe.w`): de werknemer moet gevaren melden (art. 11 Arbowet). Is de belofte zo houdbaar? Is „the BHV’er” juist, of is „the BHV’er or the first-aider (EHBO’er)” beter, omdat niet elk bedrijf een BHV’er met EHBO-taak heeft?
 
 **✅ Inmiddels aangepast (17 oktober, na de kritische ronde):** wie meldt bij een uitzendkracht. Eerst stond er „Your employer must report”; voor een uitzendkracht is dat het uitzendbureau, terwijl het ongeval bij het inlenende bedrijf gebeurt. Nu: „The company where the accident happened must report … (also if you work through an agency)”, plus „Working through an agency? Tell the agency too.” (zoals in `c.sick`). „Your employer may not punish you” is nu „Your employer is not allowed to punish you for reporting it”, en de situatie gaat over rugpijn na het tillen en de angst om je werk te verliezen.
 
@@ -333,11 +333,11 @@ ______________________________________________________________
 
 *Unit „Solliciteren”, les „The job interview” (`l.interview`)*
 
-**Samenvatting (NL):** Gedragstips voor een sollicitatiegesprek. Juridische claim: een werkgever mag niet vragen naar religie, zwangerschap of gezondheid, en je hoeft daar niet op te antwoorden.
+**Samenvatting (NL):** Gedragstips voor een sollicitatiegesprek. Juridische claim: een werkgever mag niet vragen naar religie, zwangerschap of gezondheid, en je hoeft daar niet op te antwoorden. Wel moet je het zeggen als je door je gezondheid een deel van het werk niet kunt doen.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Come on time: 5 to 10 minutes early. Greet politely and look at the person. Tell briefly what you can do. Asking questions yourself is normal and positive, for example about the hours, the work or training. At the end you may ask when you will hear something. It is fine to say that you are still learning Dutch. An employer may not ask about your religion, a pregnancy or your health. You do not have to answer: you may politely say that you prefer not to answer.
+> Come on time: 5 to 10 minutes early. Greet politely and look at the person. Tell briefly what you can do. Asking questions yourself is normal and positive, for example about the hours, the work or training. At the end you may ask when you will hear something. It is fine to say that you are still learning Dutch. An employer may not ask about your religion, a pregnancy or your health. You do not have to answer: you may politely say that you prefer not to answer. Can you not do a part of this work because of your health? Then you do have to say so.
 >
 > *(geen slotregel)*
 
@@ -346,6 +346,8 @@ ______________________________________________________________
 **Situatie in de les:** At the end of the interview, the employer asks: "Heb je nog vragen?" What do you do? (*„Heb je nog vragen?”*)  
 **Goede antwoord:** Ask a question about the hours or training.  
 **Uitleg na het antwoord (`c.interview.w`):** Questions show that you are interested in the job. Dutch employers often expect them.
+
+**Onze eigen vraag hierbij:** De zin over wat je wél moet zeggen is nieuw sinds 25 december 2026 (Rijksoverheid: „in bepaalde gevallen” moet je je werkgever informeren, als je klachten problemen kunnen geven in het werk; een zwangerschap niet). Is „a part of this work” de goede grens? En hoeft iemand daarbij niet te zeggen welke ziekte het is?
 
 **Oordeel deskundige:**
 
@@ -364,11 +366,11 @@ ______________________________________________________________
 
 *Unit „Werk en contract”, les „Finding work” (`l.findwork`)*
 
-**Samenvatting (NL):** Vraag altijd om een schriftelijk contract en een kopie; lees vóór je tekent; een uitzendbureau mag geen geld vragen om je aan werk te helpen.
+**Samenvatting (NL):** Vraag altijd om een schriftelijk contract en een kopie; lees vóór je tekent; met de camera van Google Translate lees je het in je eigen taal (dek je BSN af, vraag ook een persoon om uitleg); een uitzendbureau mag geen geld vragen om je aan werk te helpen.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Always ask for a written contract and a copy for yourself. Read it before you sign, or ask someone you trust to help you. A temp agency (uitzendbureau) may not ask you for money to find you a job.
+> Always ask for a written contract and a copy for yourself. Read it before you sign, or ask someone you trust to help you. With the camera in Google Translate you can read it in your own language. First cover your BSN. The app makes mistakes, so also ask a person to explain it. A temp agency (uitzendbureau) may not ask you for money to find you a job.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
@@ -639,11 +641,11 @@ ______________________________________________________________
 
 *Unit „Loon”, les „Extra money” (`l.extra`)*
 
-**Samenvatting (NL):** Vakantiegeld min. 8% van het brutoloon, meestal in mei of juni; loon nooit onder het wettelijk minimumloon; onder de 21 lager; bedrag verandert jaarlijks (rijksoverheid.nl); cao geeft vaak toeslag voor overwerk of nachtwerk. Uitleg na de oefening: je bouwt vakantiegeld op per gewerkt uur en krijgt het bij vertrek met je laatste loon.
+**Samenvatting (NL):** Vakantiegeld min. 8% van het brutoloon, meestal in mei of juni; loon nooit onder het wettelijk minimumloon; onder de 21 lager; bedrag verandert elk jaar in januari en juli (rijksoverheid.nl); cao geeft vaak toeslag voor overwerk of nachtwerk. Uitleg na de oefening: je bouwt vakantiegeld op per gewerkt uur en krijgt het bij vertrek met je laatste loon.
 
 **Tekst (Engels, wordt vertaald):**
 
-> You get holiday pay (vakantiegeld): at least 8% of your gross wage. Most employers pay it once a year, in May or June. Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower. The amount changes every year: check it on rijksoverheid.nl. A cao often gives extra pay for overtime or night work.
+> You get holiday pay (vakantiegeld): at least 8% of your gross wage. Most employers pay it once a year, in May or June. Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower. The amount changes every year in January and July: check it on rijksoverheid.nl. A cao often gives extra pay for overtime or night work.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
@@ -659,7 +661,7 @@ ______________________________________________________________
 - You get holiday pay (vakantiegeld): at least 8% of your gross wage.
 - Most employers pay it once a year, in May or June.
 - Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower.
-- The amount changes every year: check it on rijksoverheid.nl.
+- The amount changes every year in January and July: check it on rijksoverheid.nl.
 - Holiday pay: at least 8% of your gross wage.
 
 **✅ Inmiddels aangepast: "so it can be checked on the payslip". Klopt dit zo?**
@@ -1002,11 +1004,11 @@ ______________________________________________________________
 
 *Unit „Ziekte” (tot 5 november 2026 in „Verlof en ziekte”), les „Sick at home” (`l.illness`)*
 
-**Samenvatting (NL):** Bij ziekte min. 70% van het loon, tot 2 jaar; cao vaak meer; max. 2 wachtdagen zonder loon, alleen als contract of cao dat zegt; de baas mag niet vragen welke ziekte; gezondheid bespreek je met de bedrijfsarts; beter melden; in het eerste jaar minstens het minimumloon; een tijdelijk contract stopt op de einddatum, ook bij ziekte; via een uitzendbureau met een uitzendbeding kan het contract stoppen als je ziek wordt, vraag dan UWV naar de Ziektewet. Uitleg: de bedrijfsarts geeft geen medische details door, alleen wat je kunt.
+**Samenvatting (NL):** Bij ziekte min. 70% van het loon, tot 2 jaar; cao vaak meer; max. 2 wachtdagen zonder loon, alleen als contract of cao dat zegt; de baas mag niet vragen welke ziekte; gezondheid bespreek je met de bedrijfsarts; beter melden; in het eerste jaar minstens het minimumloon; een tijdelijk contract stopt op de einddatum, ook bij ziekte; werk je via een uitzendbureau van de ABU of NBBU, dan stopt het contract niet omdat je ziek bent, alleen op de einddatum; bij een ander bureau kan het met een uitzendbeding wel; is het contract gestopt en ben je nog ziek, vraag het bureau of UWV naar de Ziektewet. Uitleg: de bedrijfsarts geeft geen medische details door, alleen wat je kunt.
 
 **Tekst (Engels, wordt vertaald):**
 
-> When you are sick, your employer must pay at least 70% of your wage, for up to 2 years. A cao often gives more. There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so. Your boss may not ask what illness you have. You talk about your health and your work with the company doctor (bedrijfsarts). Call your employer when you are better (betermelden). In the first year you get at least the minimum wage. A temporary contract stops on its end date, also when you are sick. Working through an agency? If your contract has an agency clause (uitzendbeding), it can end when you get sick. Then ask UWV about the Ziektewet, or ask a union.
+> When you are sick, your employer must pay at least 70% of your wage, for up to 2 years. A cao often gives more. There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so. Your boss may not ask what illness you have. You talk about your health and your work with the company doctor (bedrijfsarts). Call your employer when you are better (betermelden). In the first year you get at least the minimum wage. A temporary contract stops on its end date, also when you are sick. Working through an agency that is a member of the ABU or NBBU? Then your contract does not stop because you are sick, only on its end date. With another agency it can stop, if it has an agency clause (uitzendbeding). Has your contract stopped and are you still sick? Ask the agency or UWV about the Ziektewet, or ask a union.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
@@ -1023,7 +1025,7 @@ ______________________________________________________________
 - There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so.
 - In the first year you get at least the minimum wage.
 
-**Onze eigen vraag hierbij:** Klopt de zin over het uitzendbeding (art. 7:691 lid 2 BW)? Werkregels (les 6.2) zegt nu hetzelfde: tijdelijk contract stopt op de einddatum, via een uitzendbureau kan het contract soms al stoppen bij ziekte, en dan Ziektewet via UWV.
+**Onze eigen vraag hierbij:** Aangepast op 24 december 2026: een bureau van de ABU of NBBU mag het contract niet stoppen bij ziekte, met of zonder uitzendbeding (UWV, „Uitzendkracht en ziek”, 30 juni 2025; Cao voor Uitzendkrachten 2026-2028, art. 18). Eerder zei de tip dat het met een uitzendbeding altijd kon. Klopt het zo, ook voor bureaus zonder deze cao (art. 7:691 lid 2 BW)? Werkregels (les 6.2) zegt hetzelfde.
 
 **Oordeel deskundige:**
 
@@ -2102,17 +2104,17 @@ ______________________________________________________________
 
 *Unit „Werken via een uitzendbureau”, les „Pay and deductions” (`l.deductions`)*
 
-**Samenvatting (NL):** Je hebt recht op minstens hetzelfde loon als werknemers van de inlener die hetzelfde werk doen. Een inhouding moet op je loonstrook staan. Belasting en premies gaan er volgens de wet af. Daarnaast mag het bureau van het minimumloon maar twee kosten inhouden: huur voor je huisvesting en de premie van je zorgverzekering, en alleen als je daar schriftelijk mee instemde. Andere kosten (vervoer, werkkleding, boetes, geld voor het vinden van werk) mogen niet van het minimumloon af. Snap je een inhouding niet? Vraag het bureau om schriftelijke uitleg.
+**Samenvatting (NL):** Je hebt recht op minstens hetzelfde loon als werknemers van de inlener die hetzelfde werk doen. Een inhouding moet op je loonstrook staan. Belasting en premies gaan er volgens de wet af. Daarnaast mag het bureau van het minimumloon maar twee kosten inhouden: huur voor je huisvesting en de premie van je zorgverzekering, en alleen als je daar schriftelijk mee instemde. Andere kosten (vervoer, werkkleding, boetes, geld voor het vinden van werk) mogen niet van het minimumloon af. Snap je een inhouding niet? Vraag het bureau om schriftelijke uitleg. Een zorgverzekering hoort niet altijd bij het werk: vraag of je via het bureau verzekerd bent en vraag om de polis; niet verzekerd, regel het dan snel zelf.
 
 **Tekst (Engels, wordt vertaald):**
 
-> You have a right to at least the same pay as workers of the hirer who do the same work. Money that is taken off your pay (inhouding) must be on your payslip. Tax and premiums come off by law. Apart from those, the agency may only take off two costs from the minimum wage: rent for your housing and the premium for health insurance, and only if you agreed to it in writing. Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage. Do not understand a deduction? Ask the agency to explain it in writing.
+> You have a right to at least the same pay as workers of the hirer who do the same work. Money that is taken off your pay (inhouding) must be on your payslip. Tax and premiums come off by law. Apart from those, the agency may only take off two costs from the minimum wage: rent for your housing and the premium for health insurance, and only if you agreed to it in writing. Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage. Do not understand a deduction? Ask the agency to explain it in writing. Health insurance does not always come with the job. Ask the agency if you are insured through them, and ask for the policy (polis). Not insured? Arrange it yourself quickly.
 >
 > *General information. For your situation: ask the union, the Juridisch Loket or FairWork.*
 
 **Grondslag (onze lezing):** Gelijk loon: Waadi art. 8 lid 1 (minstens het loon en de vergoedingen van werknemers in een gelijke of gelijkwaardige functie bij de inlener) en de inlenersbeloning in de uitzend-cao; dezelfde zin als c.agency. Vanaf 1 januari 2027 gelijkwaardige arbeidsvoorwaarden (Wet meer zekerheid flexwerkers; secundaire bronnen). Inhouding op de loonstrook: BW 7:626 lid 2. Belasting en premies: de wettelijke inhoudingen (WML art. 13 lid 1). Alleen huur en zorgverzekering van het minimumloon, met schriftelijke toestemming: WML art. 13 en het besluit over inhoudingen en verrekeningen op het minimumloon, sinds 1 januari 2017 (Wet aanpak schijnconstructies): huur hooguit 25% van het minimumloon en alleen voor huisvesting die aan de kwaliteitseisen voldoet, zorgverzekering hooguit de premie zelf (beide getallen staan bewust niet in de tip). Geen geld voor het vinden van werk: Waadi art. 9 lid 1. Beschermende werkkleding is gratis: Arbowet art. 8 en Arbobesluit art. 8.1. Gepland: geen huur meer van het minimumloon per 1 juli 2028 (Kamerbrief SZW 10 september 2026; `UPCOMING_LAW` in `src/content/updates.ts`).
 
-**Zeg het zo (Nederlands):** „Waarvoor is deze inhouding?” — *What is this deduction for?*
+**Zeg het zo (Nederlands):** „Ben ik via het bureau verzekerd?” — *Am I insured through the agency?*
 
 **Situatie in de les:** The agency takes money off your pay for the bus to work. You earn the minimum wage. What do you do?  
 **Goede antwoord:** Ask about it: this is not allowed.  
@@ -2127,6 +2129,51 @@ ______________________________________________________________
 - „Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage”: juist? Boven het minimumloon mag meer, met afspraken: is de tip zo niet misleidend voor wie meer verdient dan het minimumloon?
 - „Tax and premiums come off by law”: is dit genoeg, of moeten pensioenpremie (StiPP) en loonbeslag ook genoemd worden?
 - De situatie gaat over kosten voor de bus van het minimumloon. Is het goede antwoord „this is not allowed” zo stellig houdbaar?
+- Nieuw op 24 december 2026, de zorgverzekering (Zvw art. 2; Rijksoverheid, 4 maart 2026: binnen 4 maanden, bewust niet als getal in de tip; Cao voor Uitzendkrachten 2026-2028, art. 49). Klopt „Health insurance does not always come with the job” en „arrange it yourself quickly”, ook voor wie kort in Nederland werkt?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.breaking — Something broken: who pays? (nieuw, 28 december 2026)
+
+*Unit „Werken via een uitzendbureau”, les „You break something” (`l.breaking`)*
+
+**Samenvatting (NL):** Maak je op je werk per ongeluk iets kapot? Meld het meteen. Meestal betaalt de werkgever de schade, niet jij. Dat kan anders zijn bij opzet, of als je wist dat het heel gevaarlijk was. Maak je in je vrije tijd iets van een ander kapot, dan moet je vaak zelf betalen; daarvoor is de aansprakelijkheidsverzekering, die niet verplicht maar wel verstandig is. Wil de werkgever geld van je loon halen voor schade? Teken niet meteen en vraag eerst hulp.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Did you break something at work by accident? Report it straight away. Usually your employer pays for the damage, not you. That can be different if you did it on purpose, or knew it was very dangerous. Did you break something of someone else in your free time? Then you often have to pay yourself. Liability insurance (aansprakelijkheidsverzekering) is for that. It is not compulsory, but it is sensible. Does your employer want to take money off your pay for damage? Do not sign straight away. Ask for help first, for example at the Juridisch Loket.
+>
+> *General information. For your situation: ask the union, the Juridisch Loket or FairWork.*
+
+**Grondslag (onze lezing):** Schade aan de werkgever of aan een derde bij het werk: BW 7:661 lid 1 (de werknemer is niet aansprakelijk tegenover de werkgever, behalve bij opzet of bewuste roekeloosheid) en BW 6:170 (de werkgever is aansprakelijk tegenover de derde). Afwijken ten nadele van de werknemer: alleen schriftelijk en voor zover de werknemer verzekerd is (BW 7:661 lid 2). Verrekenen met loon: BW 7:632. Vrije tijd: BW 6:162. Verzekering niet verplicht: geen wet die haar eist. **De wettekst is alleen in zoekresultaten en commentaren gelezen, niet op wetten.overheid.nl.** Er is geen pagina van de overheid gevonden, dus de tip toont geen „Bron”.
+
+**Zeg het zo (Nederlands):** „Moet ik deze schade zelf betalen?” — *Do I have to pay for this damage myself?*
+
+**Situatie in de les:** You drop a scanner at work. It is broken. What do you do?  
+**Goede antwoord:** Tell your supervisor straight away.  
+**Uitleg na het antwoord (`c.breaking.w`):** An accident can happen to anyone. Report it straight away: usually your employer pays for the damage, not you.
+
+**Uitleg bij het gesprekje (`c.breaking.a.why`):** „Wat is er gebeurd?” → „De scanner is gevallen. Hij is kapot.”: Asked what happened: you say what fell, and that it is broken.
+
+**⚠ Getallen en termijnen:** geen getallen in de tip.
+
+**Onze eigen vraag hierbij:**
+- Klopt „usually your employer pays” ook als een uitzendkracht schade maakt bij de inlener?
+- Wanneer mag het uitzendbureau of de inlener schade van het loon halen?
+- Moet de tip zeggen dat een contract kan afwijken (schriftelijk, en alleen voor zover je verzekerd bent)?
+- Is „knew it was very dangerous” een goede, eenvoudige uitleg van bewuste roekeloosheid?
+- Moet er iets bij over schade met een auto of bestelbus?
 
 **Oordeel deskundige:**
 
@@ -2358,15 +2405,15 @@ ______________________________________________________________
 
 *Unit „Verlof”, les „Special days off” (`l.special`)*
 
-**Samenvatting (NL):** Krijgt je partner een baby? Dan krijg je 1 week geboorteverlof met behoud van loon, in de eerste 4 weken. Je cao geeft vaak bijzonder verlof voor je bruiloft of een begrafenis in je familie. Feestdagen zoals kerst: geen wet zegt dat je vrij bent; je contract of cao zegt of je vrij bent of extra betaald krijgt. Vraag je vrije dagen op tijd.
+**Samenvatting (NL):** Krijgt je partner een baby? Dan krijg je 1 week geboorteverlof met behoud van loon, in de eerste 4 weken. Daarna kun je tot 5 weken extra krijgen, binnen 6 maanden na de geboorte; UWV betaalt dan hoogstens 70% van je loon. Je cao geeft vaak bijzonder verlof voor je bruiloft of een begrafenis in je familie. Feestdagen zoals kerst: geen wet zegt dat je vrij bent; je contract of cao zegt of je vrij bent of extra betaald krijgt. Vraag je vrije dagen op tijd.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Is your baby born, and are you the partner? Then you get 1 week of birth leave with pay, in the first 4 weeks. Your cao often gives special leave (bijzonder verlof) for your wedding, or for a funeral in your family. Public holidays, like Christmas: no law says you are free. Your contract or cao says if you are free, or if you get extra pay. Ask for your days off in time.
+> Is your baby born, and are you the partner? Then you get 1 week of birth leave with pay, in the first 4 weeks. After that you can get up to 5 extra weeks, within 6 months after the birth. Then UWV pays at most 70% of your wage. Your cao often gives special leave (bijzonder verlof) for your wedding, or for a funeral in your family. Public holidays, like Christmas: no law says you are free. Your contract or cao says if you are free, or if you get extra pay. Ask for your days off in time.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
-**Grondslag (onze lezing):** Geboorteverlof: Wet arbeid en zorg art. 4:2 (eenmaal de wekelijkse arbeidsduur, met volledig loon, binnen vier weken na de geboorte). Het aanvullend geboorteverlof (tot vijf weken, met een UWV-uitkering, art. 4:2a) staat bewust niet in de tip. Bijzonder verlof: geen algemene wet, wel cao’s; het kort verzuimverlof van WAZO art. 4:1 dekt „zeer bijzondere persoonlijke omstandigheden”, zoals een overlijden in de familie: daarom zegt de tip „often” en het advies „ask”. Feestdagen: er is in Nederland geen wettelijk recht op een vrije dag op een feestdag; cao’s regelen het vaak (rijksoverheid.nl, „feestdagen”).
+**Grondslag (onze lezing):** Geboorteverlof: Wet arbeid en zorg art. 4:2 (eenmaal de wekelijkse arbeidsduur, met volledig loon, binnen vier weken na de geboorte). Het aanvullend geboorteverlof (art. 4:2a) staat sinds 25 december 2026 in de tip: maximaal 5 weken, binnen 6 maanden, pas na de eerste week, met een UWV-uitkering van maximaal 70% van het dagloon en van het maximumdagloon (Rijksoverheid, „Geboorteverlof voor partners”, 21 december 2026). Bijzonder verlof: geen algemene wet, wel cao’s; het kort verzuimverlof van WAZO art. 4:1 dekt „zeer bijzondere persoonlijke omstandigheden”, zoals een overlijden in de familie: daarom zegt de tip „often” en het advies „ask”. Feestdagen: er is in Nederland geen wettelijk recht op een vrije dag op een feestdag; cao’s regelen het vaak (rijksoverheid.nl, „feestdagen”).
 
 **Zeg het zo (Nederlands):** „Mijn vrouw krijgt een baby. Hoe vraag ik geboorteverlof aan?” — *My wife is having a baby. How do I ask for birth leave?*
 
@@ -2376,11 +2423,11 @@ ______________________________________________________________
 
 **Uitleg bij het gesprekje (`c.special.a.why`):** „Gefeliciteerd met je baby! Neem je geboorteverlof?” → „Ja, de eerste week ben ik thuis.”: Asked about birth leave: yes, and when.
 
-**⚠ Getallen en termijnen:** 1 week of birth leave; in the first 4 weeks.
+**⚠ Getallen en termijnen:** 1 week of birth leave; in the first 4 weeks; up to 5 extra weeks; within 6 months; at most 70%.
 
 **Onze eigen vraag hierbij:**
 - „1 week of birth leave with pay”: goed genoeg voor „eenmaal de wekelijkse arbeidsduur”?
-- Moeten we het aanvullend geboorteverlof (vijf weken, 70% via UWV) noemen?
+- Is „UWV pays at most 70% of your wage” goed genoeg voor „maximaal 70% van het dagloon, en van het maximumdagloon”?
 - Moet de tip het kort verzuimverlof bij een overlijden noemen, in plaats van alleen de cao?
 
 **Oordeel deskundige:**
@@ -3535,6 +3582,197 @@ ______________________________________________________________
 **Onze eigen vraag hierbij:**
 - Klopt „you can get a fine” nog goed na 1 januari 2027, of moeten we zeggen dat de gemeente ook een waarschuwing kan geven?
 - Is het goed om bij „savings” geen grens te noemen (de vermogensgrens)?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.clothes — Ask about exchanging before you pay (nieuw, 23 december 2026)
+
+*Unit „Boodschappen en kleren”, les „Buying clothes” (`l.clothes`)*
+
+**Samenvatting (NL):** Past het thuis niet? Een winkel hoeft kleren zonder gebrek niet terug te nemen. Vraag dus voor het betalen of je mag ruilen, en bewaar de bon. Online heb je meestal 14 dagen bedenktijd.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Does it not fit at home? Many shops let you exchange clothes, but a shop does not have to do that if nothing is wrong with them. So ask before you pay. Keep the receipt, and leave the price tag on. Do you buy online? Then you usually have 14 days to change your mind.
+
+**Grondslag (onze lezing):** art. 7:17 BW (alleen bij een gebrek heb je recht op herstel of vervanging) en art. 6:230o BW (14 dagen bedenktijd bij kopen op afstand, met uitzonderingen in art. 6:230p).
+
+**Zeg het zo (Nederlands):** „Mag ik dit ruilen als het niet past?” — *Can I exchange this if it does not fit?*
+
+**Situatie in de les:** You buy trousers for your son. You are not sure about the size. What do you do?  
+**Goede antwoord:** Ask if you can exchange them, and keep the receipt.  
+**Uitleg na het antwoord (`c.clothes.w`):** Each shop has its own rules. With the receipt you can show when and where you bought it.
+
+**⚠ Getallen en termijnen:**
+- Bedenktijd online: „usually 14 days”.
+
+**Onze eigen vraag hierbij:**
+- Is „nothing is wrong with them” duidelijk genoeg voor een gebrek?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.gpvisit — First your GP, then the hospital (nieuw, 23 december 2026)
+
+*Unit „Bij de dokter”, les „At the GP's” (`l.gpvisit`)*
+
+**Samenvatting (NL):** Voor de specialist heb je meestal een verwijzing van de huisarts nodig. De huisarts zelf telt niet mee voor het eigen risico; bloedonderzoek, medicijnen en het ziekenhuis vaak wel.
+
+**Tekst (Engels, wordt vertaald):**
+
+> For a specialist in the hospital you usually need a referral from your GP. A visit to the GP does not come out of your own risk (eigen risico). A blood test, medicine or the hospital can cost you money, until your own risk is used up. So ask about it first. Is it an emergency? Then you do not need a referral.
+
+**Grondslag (onze lezing):** art. 14 lid 2 Zvw (verwijzing), art. 19 Zvw en art. 2.17 Besluit zorgverzekering (wat niet onder het eigen risico valt).
+
+**Zeg het zo (Nederlands):** „Valt dit onder mijn eigen risico?” — *Does this come out of my own risk?*
+
+**Situatie in de les:** You have had a sore knee for weeks and want to see a specialist. What do you do?  
+**Goede antwoord:** Make an appointment with your GP first.  
+**Uitleg na het antwoord (`c.gpvisit.w`):** The GP can often help you already, and otherwise gives you a referral.
+
+**⚠ Getallen en termijnen:**
+- Geen bedragen in de tip: die veranderen elk jaar.
+
+**Onze eigen vraag hierbij:**
+- Klopt „is it an emergency? Then you do not need a referral” zo kort, of moeten we zeggen dat je eerst de huisartsenpost belt?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.rentproblem — Something broken? Tell your landlord in writing (nieuw, 23 december 2026)
+
+*Unit „Een huis zoeken en houden”, les „A problem with your home” (`l.rentproblem`)*
+
+**Samenvatting (NL):** Schimmel, een lekkage of een kapotte verwarming? Meld het schriftelijk, met foto's en de datum, en vraag om reparatie binnen zes weken. Gebeurt er niets, dan kun je bij veel woningen naar de Huurcommissie. Stop niet zomaar met betalen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Is there mould or a leak, or is the heating broken? Tell your landlord by e-mail or letter, with photos and the date. Keep a copy. Ask to have it repaired within six weeks, or sooner if it is urgent. Does nothing happen? With many homes you can go to the Huurcommissie. Do not just stop paying the rent, because then you can lose your home.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 7:206, 7:207 en 7:222 BW (gebreken, huurvermindering en melden) en art. 16 Uitvoeringswet huurprijzen woonruimte (na zes weken naar de Huurcommissie).
+
+**Zeg het zo (Nederlands):** „Ik stuur u vandaag een mail met foto's.” — *I will send you an e-mail with photos today.*
+
+**Situatie in de les:** The heating has been broken for a week. You called, but nothing happens. What do you do?  
+**Goede antwoord:** Send an e-mail with the date, and keep a copy.  
+**Uitleg na het antwoord (`c.rentproblem.w`):** On paper you can prove when you reported it. You need that if you ask for help later.
+
+**⚠ Getallen en termijnen:**
+- „Within six weeks”: de termijn waarna de huurder naar de Huurcommissie kan.
+
+**Onze eigen vraag hierbij:**
+- Is „with many homes” een eerlijke samenvatting van welke huurders bij de Huurcommissie terechtkunnen, ook na de Wet betaalbare huur?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.childmoney — More income? Pass it on, or you pay back later (nieuw, 23 december 2026)
+
+*Unit „DigiD en toeslagen”, les „Child benefit and allowances” (`l.childmoney`)*
+
+**Samenvatting (NL):** Een toeslag hangt af van je inkomen en van wie er bij je woont. Geef een wijziging binnen vier weken door, anders moet je misschien veel terugbetalen. Kinderbijslag vraag je aan bij de SVB en hangt niet af van je inkomen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> An allowance (toeslag) is help with costs such as rent, health insurance or childcare. How much you get depends on your income and who lives with you. Do you earn more, or does someone come to live with you? Pass it on within four weeks, otherwise you may have to pay back a lot later. Child benefit is something else: you apply for that at the SVB, and it does not depend on your income.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 17 en 26 Awir (wijzigingen doorgeven en terugvorderen) en de Algemene Kinderbijslagwet.
+
+**Zeg het zo (Nederlands):** „Ik wil mijn nieuwe inkomen doorgeven.” — *I want to pass on my new income.*
+
+**Situatie in de les:** You are going to work more hours. You get a rent allowance. What do you do?  
+**Goede antwoord:** Pass on your new income right away.  
+**Uitleg na het antwoord (`c.childmoney.w`):** Then the amount is right again, and you do not get a high bill later.
+
+**⚠ Getallen en termijnen:**
+- Wijziging toeslag: „within four weeks”.
+
+**Onze eigen vraag hierbij:**
+- Klopt „within four weeks” voor elke wijziging van een toeslag?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.safehelp — Afraid for your residence permit? Ask for advice first (nieuw, 23 december 2026)
+
+*Unit „Veilig thuis”, les „Getting help” (`l.safehelp`)*
+
+**Samenvatting (NL):** Een slachtoffer van huiselijk geweld van wie de verblijfsvergunning van de partner afhangt, kan soms een eigen vergunning krijgen. Laat je niet bang maken en vraag Veilig Thuis of een advocaat.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Some people stay with a violent partner because their residence permit depends on that partner. There are special rules for victims of domestic violence: you can sometimes get a permit of your own. So do not let anyone frighten you with this. Ask Veilig Thuis or a lawyer what applies to you. A shelter can give you a safe place to sleep, also with your children.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 3.51 Vreemdelingenbesluit en de werkwijze van de IND bij huiselijk geweld (via zoekresultaten bekeken, niet in de wettekst).
+
+**Zeg het zo (Nederlands):** „Kan ik met een advocaat praten?” — *Can I talk to a lawyer?*
+
+**Situatie in de les:** Someone at home says: "If you leave, you will be sent out of the country." What do you do?  
+**Goede antwoord:** Ask Veilig Thuis or a lawyer if that is true.  
+**Uitleg na het antwoord (`c.safehelp.w`):** A threat is not the same as the law. Someone who knows the rules can tell you what you can do.
+
+**⚠ Getallen en termijnen:**
+- Geen getallen in de tip.
+
+**Onze eigen vraag hierbij:**
+- Is „you can sometimes get a permit of your own” genoeg, of moeten we zeggen dat er bewijs nodig is?
 
 **Oordeel deskundige:**
 

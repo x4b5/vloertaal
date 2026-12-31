@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Кодът не е верен. Опитай пак.',
     unlock: 'Отключи',
     sector: 'Твоята работа',
-    chooseSector: 'Къде работиш?',
+    chooseSector: 'В кой сектор работиш?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'В коя държава работиш?',
     countryHint: 'Ще получиш думите и съветите за тази страна.', // nieuw, nalezen // nagelezen AI 15 dec
@@ -110,6 +110,10 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Преговор за днес',
     reviewTodayN: { one: '{n} дума за преговор · няколко минути', other: '{n} думи за преговор · няколко минути' },
     notSureYet: 'Още не знам',
+    lifeChoice: 'Уча за всекидневния живот', // nieuw, nalezen
+    homeTitle: 'Къде живееш?',
+    homeHint: 'Ще получиш уроците за жилище, здраве и пари за това място.', // nieuw, nalezen
+    borderNote: 'Живееш и работиш в различни държави. При теб това може да е различно. Поискай безплатен съвет от GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Логистика',
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',
@@ -253,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Да, към Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'По раздели',
     inOrder: 'По ред',
-    searchTopics: 'Търсене на тема', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Търсене на дума или тема', // nieuw, nalezen
     searchNone: 'Няма тема с тази дума.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'урок', other: 'урока' },
     lessonsUnitOne: 'урок',
@@ -475,6 +479,8 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'При нова дума: колко време да гледаш, да слушаш и да я повториш?', // nieuw, nalezen
     wordTimeLots: 'Много време', // nieuw, nalezen
     wordTimeMore: 'Повече време', // nieuw, nalezen
+    watchAgain: 'Виж отново', // nieuw, nalezen
+    fromEarlier: 'От предишен урок', // nieuw, nalezen
     wordTimeLess: 'По-малко време', // nieuw, nalezen
     wordTimeLittle: 'Малко време', // nieuw, nalezen
     wordTimeSee: 'Думата се появява', // nieuw, nalezen
@@ -496,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Браво! Да смените ли ролите и да го направите още веднъж?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     samenSwap: 'Сменете ролите', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Готово', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Разговор', // nieuw, nalezen
+    gesprekIntro: 'Чуваш другия човек. После кажи своето изречение на глас.', // nieuw, nalezen
+    gesprekAgain: 'Още веднъж, наизуст', // nieuw, nalezen
+    gesprekEnd: 'Проведе цял разговор на нидерландски!', // nieuw, nalezen
     checkStart: 'Знам това: кратка проверка', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Вече знаеш това. Да отметнеш ли тази тема?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'Тогава още няма сертификат. Ще го получиш след уроците.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -509,6 +519,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Кратки уроци на твоя телефон, с помощ на твоя език. Без акаунт.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Отвори на телефона си:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Опитай днес на работа', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Запомни това изречение за момента, когато ще ти трябва', // nieuw, nalezen
     briefjeCoach: 'Въпроси? Попитай своя наставник:', // nieuw, nalezen
     workTryWhen: 'Кога:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Тогава кажи:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -559,7 +570,11 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Един урок или преговорът за днес', // nieuw, nalezen
     infoMore: 'Повече обяснения', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'За тези съвети', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Няма звук или гласът е грешен? Отвори настройките на телефона, потърси „синтезиран говор“ и изтегли своя език.', // nieuw, nalezen
     tipsNotChecked: 'Експерт още не е проверил това обяснение.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Източник', // nieuw, nalezen
+    sourceUpdated: 'Страницата е обновена: {date}', // nieuw, nalezen
+    sourceChecked: 'Проверено от нас: {date}', // nieuw, nalezen
     lawStale: 'Дата на това обяснение: {month}. За най-новите правила провери в Juridisch Loket или в Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Дата на това обяснение: {month}. За най-новите правила провери в justitiehuis или на werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Повече за Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

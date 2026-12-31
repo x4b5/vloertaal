@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { PAL } from '../kit';
 
 /** A block of text lines: a dark heading bar and grey lines under it. */
 const section = (y: number) => (

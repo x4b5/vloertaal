@@ -1,5 +1,6 @@
+import { houtstoel, prikpen } from '../echt/figspul';
 import type { JSX } from 'react';
-import { GRIP, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Move, Ground } from '../kit';
 import { Pose } from '../poses';
 
 /** Jada's hip on the chair, and the scale of her figure. */
@@ -16,24 +17,16 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={56} cy={105} rx={46} ry={4} />
       {/* The chair: back, seat, legs */}
-      <rect x="14" y="40" width="7" height="40" rx="1.6" fill={PAL.steelDark} />
-      <rect x="14" y="76" width="46" height="7" rx="1.6" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
-      <rect x="18" y="83" width="5" height="22" fill={PAL.steelDark} />
-      <rect x="52" y="83" width="5" height="22" fill={PAL.steelDark} />
+      {houtstoel()}
       <Pose who="jada" x={HIP[0]} y={HIP[1]} s={S} emotion="worried" gaze={[0.6, 1]} thighFront
         near={[[24, 0], [25, 22]]} far={[[23, 0.6], [23, 22]]}
-        nearArm={[[12, -8], [15, -18]]} farArm={[[6, -10], [16, -6]]} />
-      <Move kind="fast" dy={-18} once>
-        {/* The pen: the big orange tip on the thigh, the yellow body, the blue cap */}
-        <rect x="52" y="62" width="12" height="11" rx="2" fill={PAL.orange} />
-        <rect x="59" y="62" width="5" height="11" rx="1.6" fill={PAL.orangeShade} />
-        <rect x="51" y="36" width="14" height="28" rx="2.4" fill={PAL.yellow} />
-        <rect x="60" y="36" width="5" height="28" rx="2" fill={PAL.yellowShade} />
-        <rect x="53" y="28" width="10" height="9" rx="2" fill={PAL.sky} />
-        <Shine d="M54 40V46" color={PAL.yellowShine} width={2.4} opacity={0.9} />
-        {/* Her fist round the pen */}
-        <Hand pose="grip" x={58} y={50 - GRIP[1] * 0.5} scale={0.5} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={8} />
-      </Move>
+        nearArm={[[9, -9], [16, -15]]} farArm={[[6, -10], [16, -4]]}>
+        <Move kind="fast" dy={-5} once>
+        <g transform={`scale(${1 / S}) translate(${-HIP[0]} ${-HIP[1]})`}>
+      <g transform="translate(23 21.6) scale(.7)">{prikpen()}</g>
+        </g>
+        </Move>
+      </Pose>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

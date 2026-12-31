@@ -1,61 +1,42 @@
+import { pakt } from '../mens/meet';
+import { Strijkt } from '../film';
+import { snoeistruik, snoeitak, takkenmes, takkenschaar } from '../echt/eenendertigste';
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade } from '../kit';
+import { Figure } from '../bust';
+import { diep } from '../hand';
+import { Ground, Move, SKIN } from '../kit';
 
-/** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right). */
-const leaf = (x: number, y: number, len: number, deg: number, c: string) => (
-  <path transform={`translate(${x} ${y}) rotate(${deg})`} d={`M0 0Q${len * 0.45} ${-len * 0.36} ${len} 0Q${len * 0.45} ${len * 0.36} 0 0Z`} fill={c} />
-);
+/** The bolt of the loppers: the blades lie to the left, round the shoot. */
+const PX = 56;
+const PY = 50.5;
+const VINGERS = 'M11 -65.2L11.5 -62.2M13 -65.6L13.5 -62.500M15 -65.700L15.400 -62.900M16.900 -65.400L17.200 -63.100';
 
-/** The bolt of the shears, and how they lie: blades to the left round the branch, handles to the right. */
-const PX = 62;
-const PY = 42;
-const LIE = -90;
-const K = 0.62;
+/** Her hand round the upper handle of the loppers: we see its back. */
+const SCHAAR = pakt('jada', 'rug', [14, -56], 180, false, 1.2);
 
 export default {
-  // "snoeien": to prune — a green bush with one branch growing up out of it; a hand from the right
-  // holds red pruning shears round the branch, and the cut-off top, with its leaves, lies on the ground.
-  // On the intro card the shears close, then the top falls off the branch onto the ground (once: a
+  // "snoeien": to prune — a garden shrub with one long shoot; Jada stands beside it with long loppers,
+  // a hand round each handle, the blades round the shoot; the top that was cut off lies on the ground.
+  // On the intro card the blade closes, then the top falls off the shoot onto the ground (once: a
   // story with an end).
   'w.snoeien': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={58} cy={103} rx={48} ry={4} />
-      {/* The branch up out of the bush, cut at the shears */}
-      <path d="M38 70L46 44" stroke={PAL.wood} strokeWidth="6" />
-      {/* The bush */}
-      <Shade color={PAL.greenShade} opacity={1} at={[62, 90, 14, 26]}>
-        <g fill={PAL.green}>
-          <circle cx="22" cy="78" r="15" />
-          <circle cx="38" cy="70" r="17" />
-          <circle cx="52" cy="84" r="14" />
-          <rect x="8" y="78" width="56" height="24" rx="11" />
-        </g>
-      </Shade>
-      <path d="M24 76Q28 72 32 76M40 90Q44 86 48 90" fill="none" stroke={PAL.greenShade} strokeWidth="2" />
-      {/* The cut-off top: it falls from the branch and lies on the ground */}
-      <Move kind="drop" dx={-34} dy={-66} once>
-        <Move kind="tip" turn={-55} at={[84, 94]}>
-          <path d="M70 100L98 88" stroke={PAL.wood} strokeWidth="5" />
-          {leaf(98, 88, 15, -60, PAL.leaf)}
-          {leaf(98, 88, 14, 10, PAL.green)}
-          {leaf(86, 93, 13, -110, PAL.leaf)}
-        </Move>
+      <Ground cx={96} cy={108} rx={19} ry={3} />
+      {snoeistruik()}
+      {/* The cut-off top: it falls from the shoot and lies on the ground */}
+      <Move kind="drop" dx={-9} dy={-62} once>
+        <Move kind="tip" turn={-55} at={[56, 106]}>{snoeitak()}</Move>
       </Move>
-      {/* The shears: the fixed half (anvil and handle) */}
-      <g transform={`translate(${PX} ${PY}) rotate(${LIE}) scale(${K})`}>
-        <path d="M2 2Q16 -18 8 -40Q4 -44 1 -40Q4 -22 -3 -2Z" fill={PAL.slate} />
-        <path d="M5 4L18 58" stroke={PAL.redShade} strokeWidth="13" />
-      </g>
-      {/* The moving half: the blade and the other handle */}
-      <Move kind="turn" turn={-28} at={[PX, PY]}>
-        <g transform={`translate(${PX} ${PY}) rotate(${LIE}) scale(${K})`}>
-          <path d="M-5 4Q-16 -18 -4 -48Q10 -30 6 2Z" fill={PAL.mist} />
-          <path d="M-5 4L-18 58" stroke={PAL.red} strokeWidth="13" />
-          <circle cx="0" cy="0" r="6" fill={PAL.steel} />
+      <Figure who="jada" x={97} y={108} s={0.98} step={0.35} left expr="neutral" gaze={[1, 0.4]} hand={false} near={[[2, -65], SCHAAR.pols]} far={[[12, -58], [13.500, -63]]}>
+        <g transform={`translate(${(97 - PX) / 0.98} ${(PY - 108) / 0.98}) scale(-1.02 1.02)`}>
+          {takkenschaar()}
+          <Strijkt zaag n={2} ms={1300} turn={-24}>{takkenmes()}</Strijkt>
         </g>
-      </Move>
-      {/* The hand from above round both handles (the kit's "grip", 5 December 2026) */}
-      <Hand pose="grip" x={86} y={30} rotate={180} scale={0.86} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />
+        {/* The fingers of her far hand, round the upper handle */}
+        <path d={VINGERS} stroke={diep(SKIN.jada[1])} strokeWidth="2.5" />
+        <path d={VINGERS} stroke={SKIN.jada[1]} strokeWidth="1.9" />
+        {SCHAAR.hand}
+      </Figure>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

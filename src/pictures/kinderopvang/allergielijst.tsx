@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, PAL, SKIN, Shade, Shine } from '../kit';
+import { Cross } from '../kitMeer';
+import { PAL, SKIN, Shade, Shine } from '../kit';
 import { ChildBust } from '../child';
 
 export default {

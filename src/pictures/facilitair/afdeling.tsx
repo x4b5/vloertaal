@@ -1,5 +1,7 @@
+import { tafelvlak } from '../echt/aantafel';
+import { Armen, Plaats } from '../echt/tafelmens';
 import type { JSX } from 'react';
-import { PAL, Shine } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -8,21 +10,23 @@ export default {
   // area (their part of the office).
   'w.afdeling': () => (
     <g strokeLinejoin="round">
-      {/* Their floor area */}
-      <rect x="6" y="18" width="108" height="90" rx="12" fill={PAL.ice} opacity=".55" />
-      <Bust who="jada" x={28} y={86} scale={0.42} expr="pleased" bold />
-      <Bust who="amina" x={92} y={86} scale={0.42} expr="pleased" bold />
-      <Bust who="henk" x={60} y={82} scale={0.46} expr="pleased" bold />
-      {/* The long desk */}
-      <rect x="8" y="80" width="104" height="8" rx="3" fill={PAL.card} />
-      <rect x="8" y="86" width="104" height="5" rx="2" fill={PAL.cardShade} />
-      <path d="M16 90V106M104 90V106" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
-      <Shine d="M14 82H40" width={2.2} opacity={0.6} />
-      {/* Three screens, backs to us */}
-      {[28, 60, 92].map((x) => (
-        <g key={x}>
-          <rect x={x - 2} y="74" width="4" height="7" fill={PAL.slateDark} />
-          <rect x={x - 10} y="62" width="20" height="13" rx="2.5" fill={PAL.slate} />
+      {/* The wall of their own part of the building */}
+      <rect x="4" y="14" width="112" height="84" rx="10" fill={PAL.ice} opacity=".55" />
+      {([['jada', 21], ['henk', 60], ['amina', 99]] as const).map(([who, x]) => (
+        <Plaats key={who} who={who} x={x} k={0.46} y={85}>
+          <Bust who={who} x={x} y={85} scale={0.46} expr="pleased" bold />
+        </Plaats>
+      ))}
+      {tafelvlak()}
+      {/* Each at an open laptop, its back to us */}
+      {([['jada', 21], ['henk', 60], ['amina', 99]] as const).map(([who, x]) => (
+        <g key={who}>
+          <Armen who={who} x={x} k={0.46} y={85} sleeve={who === 'amina' ? [PAL.green, PAL.greenShade] : undefined} />
+          <path d={`M${x - 11} 110H${x + 12}L${x + 13} 112H${x - 10}Z`} fill={PAL.brown} opacity=".35" />
+          <path d={`M${x - 9.6} 97.6Q${x - 9.4} 96.400 ${x - 8.2} 96.400H${x + 8.2}Q${x + 9.4} 96.400 ${x + 9.6} 97.600L${x + 10.8} 110.400H${x - 10.8}Z`} fill={PAL.slate} />
+          <path d={`M${x + 2} 96.400H${x + 8.2}Q${x + 9.4} 96.400 ${x + 9.6} 97.600L${x + 10.8} 110.400H${x - 3}Z`} fill={PAL.slateDark} opacity=".6" />
+          <path d={`M${x - 8.6} 97.200H${x + 8.6}`} stroke={PAL.steel} strokeWidth=".7" />
+          <circle cx={x} cy="103" r="1.5" fill={PAL.steel} />
         </g>
       ))}
     </g>

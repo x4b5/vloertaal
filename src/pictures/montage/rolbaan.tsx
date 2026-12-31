@@ -1,5 +1,8 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL, Shine, r1 } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -17,6 +20,10 @@ type P = [number, number];
 const iso = (u: number, v: number, z = 0): P => [r1(OX + u + v * DX), r1(OY - z + v * DY)];
 const quad = (...p: P[]) => `M${p.map(([x, y]) => `${x} ${y}`).join('L')}Z`;
 const line = (a: P, b: P) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;
+
+const MS = 3200;
+/** How far the box still has to go. */
+const ver = (t: number) => -46 * (1 - zacht(t, -0.4, 1));
 
 export default {
   // "de rolbaan": the roller conveyor — a short slanted section on four legs: two steel side rails with a row of
@@ -38,14 +45,19 @@ export default {
             <path d={line(iso(u - 0.8, 1, 0.8), iso(u - 0.8, D - 1, 0.8))} stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
           </g>
         ))}
+        {/* The rollers turn under the box: a mark goes over the top of each, as fast as the box */}
+        <Film ms={MS} draw={(t) => {
+          const h = (ver(t) / 3.2 + 7) % (2 * Math.PI);
+          return <>{t < 1 && h < Math.PI && ROLLERS.map((u) => <path key={u} d={line(iso(u - 3 * Math.cos(h), 2), iso(u - 3 * Math.cos(h), D - 2))} stroke={PAL.slate} strokeWidth={r1(1.6 * Math.sin(h))} />)}</>;
+        }} />
         {/* The box riding on the rollers: right side, top, front; it rolls in from the left */}
-        <Move kind="from" dx={-26}>
+        <Film ms={MS} draw={(t) => <g transform={`translate(${r1(ver(t))} 0)`}>
         <path d={quad(iso(box.u1, box.v0, 3), iso(box.u1, box.v1, 3), iso(box.u1, box.v1, 3 + box.h), iso(box.u1, box.v0, 3 + box.h))} fill={PAL.cardShade} />
         <path d={quad(iso(box.u0, box.v0, 3 + box.h), iso(box.u1, box.v0, 3 + box.h), iso(box.u1, box.v1, 3 + box.h), iso(box.u0, box.v1, 3 + box.h))} fill="#f0c48a" />
         <path d={quad(iso(box.u0, box.v0, 3), iso(box.u1, box.v0, 3), iso(box.u1, box.v0, 3 + box.h), iso(box.u0, box.v0, 3 + box.h))} fill={PAL.card} />
         <path d={quad(iso(46, box.v0, 3 + box.h), iso(50, box.v0, 3 + box.h), iso(50, box.v1, 3 + box.h), iso(46, box.v1, 3 + box.h))} fill="#f6dcae" />
         <path d={quad(iso(46, box.v0, 3 + box.h), iso(50, box.v0, 3 + box.h), iso(50, box.v0, 3 + box.h - 8), iso(46, box.v0, 3 + box.h - 8))} fill="#f6dcae" />
-        </Move>
+        </g>} />
         {/* The front legs and the front rail */}
         <path d={line(iso(4, 0, -6), iso(4, 0, -26))} stroke={PAL.slate} strokeWidth="5" />
         <path d={line(iso(L - 4, 0, -6), iso(L - 4, 0, -26))} stroke={PAL.slate} strokeWidth="5" />
